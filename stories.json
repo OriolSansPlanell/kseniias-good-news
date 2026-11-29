@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T05:14:08Z",
+ "updated": "2026-11-29T05:13:14Z",
  "sources": [
   "Positive News",
   "Good News Network",
@@ -11,10 +11,227 @@
   "Grist",
   "Africanews"
  ],
- "count": 135,
- "last_run": "run-20261128T0514Z.json",
- "note": "15 new, 44 skipped, 13 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 136,
+ "last_run": "run-20261129T0513Z.json",
+ "note": "15 new, 44 skipped, 14 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "sd-moderate-calorie-cutting-may-lower-an-ageing-linke",
+   "title": "Moderate calorie cutting may lower an ageing-linked immune protein",
+   "summary": "Yale researchers found that moderate calorie restriction reduces an immune protein tied to ageing and inflammation, apparently without needing weight loss.",
+   "why": "Early research that may lead to health benefits later.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "Connecticut, USA",
+   "published": "2026-11-28T13:44:12Z",
+   "continent": "North America",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "La reducció moderada de calories podria baixar una proteïna immunitària vinculada a l'envelliment",
+     "summary": "Investigadors de Yale han comprovat que la restricció calòrica moderada redueix una proteïna immunitària relacionada amb l'envelliment i la inflamació, aparentment sense necessitat de perdre pes.",
+     "why": "Investigació inicial que podria dur a beneficis per a la salut en el futur."
+    },
+    "fr": {
+     "title": "Une réduction modérée des calories pourrait faire baisser une protéine immunitaire liée au vieillissement",
+     "summary": "Des chercheurs de Yale ont constaté qu'une restriction calorique modérée réduit une protéine immunitaire associée au vieillissement et à l'inflammation, apparemment sans qu'une perte de poids soit nécessaire.",
+     "why": "Recherche préliminaire qui pourrait conduire à des bénéfices pour la santé à l'avenir."
+    },
+    "ru": {
+     "title": "Умеренное снижение калорийности рациона может уменьшить иммунный белок, связанный со старением",
+     "summary": "Исследователи из Йельского университета выяснили, что умеренное ограничение калорий снижает уровень иммунного белка, связанного со старением и воспалением, по-видимому, без необходимости терять вес.",
+     "why": "Ранние исследования, которые в будущем могут принести пользу для здоровья."
+    }
+   }
+  },
+  {
+   "id": "tbi-new-begonia-species-found-in-arunachal-pradesh-for",
+   "title": "New begonia species found in Arunachal Pradesh forests",
+   "summary": "Researchers described Begonia siangensis, a previously unknown plant from the forests of Arunachal Pradesh in the Himalayas.",
+   "why": "A real discovery that adds to knowledge of Himalayan biodiversity.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/conservation/nature/new-begonia-species-siangensis-discovery-arunachal-pradesh-himalayas-12841651",
+   "score": 6,
+   "category": "Science",
+   "region": "Arunachal Pradesh, India",
+   "published": "2026-11-28T10:30:37Z",
+   "continent": "Asia",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Descobreixen una nova espècie de begònia als boscos d'Arunachal Pradesh",
+     "summary": "Els investigadors han descrit Begonia siangensis, una planta desconeguda fins ara, procedent dels boscos d'Arunachal Pradesh, a l'Himàlaia.",
+     "why": "Un descobriment real que amplia el coneixement de la biodiversitat de l'Himàlaia."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce de bégonia découverte dans les forêts de l'Arunachal Pradesh",
+     "summary": "Des chercheurs ont décrit Begonia siangensis, une plante jusqu'alors inconnue des forêts de l'Arunachal Pradesh, dans l'Himalaya.",
+     "why": "Une véritable découverte qui enrichit la connaissance de la biodiversité himalayenne."
+    },
+    "ru": {
+     "title": "В лесах штата Аруначал-Прадеш обнаружен новый вид бегонии",
+     "summary": "Учёные описали Begonia siangensis — ранее неизвестное растение из лесов Аруначал-Прадеша в Гималаях.",
+     "why": "Реальное открытие, которое расширяет знания о гималайском биоразнообразии."
+    }
+   }
+  },
+  {
+   "id": "an-uganda-starts-first-african-trial-of-an-mrna-ebola",
+   "title": "Uganda starts first African trial of an mRNA Ebola vaccine",
+   "summary": "The Uganda Virus Research Institute has begun a trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
+   "why": "Important step toward protection, but trial results are still to come.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
+   "score": 7,
+   "category": "Health",
+   "region": "Uganda",
+   "published": "2026-11-28T09:14:15Z",
+   "continent": "Africa",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Uganda inicia el primer assaig africà d'una vacuna d'ARNm contra l'ebola",
+     "summary": "L'Institut de Recerca de Virus d'Uganda ha començat un assaig d'una vacuna d'ARNm contra la soca Bundibugyo de l'ebola.",
+     "why": "Pas important cap a la protecció, però encara falten els resultats de l'assaig."
+    },
+    "fr": {
+     "title": "L'Ouganda lance le premier essai africain d'un vaccin à ARNm contre Ebola",
+     "summary": "L'Institut de recherche sur les virus de l'Ouganda a entamé un essai d'un vaccin à ARNm contre la souche Bundibugyo d'Ebola.",
+     "why": "Étape importante vers la protection, mais les résultats de l'essai restent à venir."
+    },
+    "ru": {
+     "title": "Уганда начала первое в Африке испытание мРНК-вакцины против Эболы",
+     "summary": "Институт исследований вирусов Уганды начал испытание мРНК-вакцины против штамма Бундибугьо вируса Эбола.",
+     "why": "Важный шаг к защите, но результаты испытания ещё впереди."
+    }
+   }
+  },
+  {
+   "id": "tbi-nagaland-holds-statewide-clean-up-ahead-of-hornbil",
+   "title": "Nagaland holds statewide clean-up ahead of Hornbill Festival",
+   "summary": "Shops closed and residents joined a statewide clean-up on 13 November to tidy public spaces before the Hornbill Festival.",
+   "why": "Good community effort, limited in scope.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/governance/nagaland-social-work-clean-up-hornbill-festival-12846440",
+   "score": 6,
+   "category": "Society",
+   "region": "Nagaland, India",
+   "published": "2026-11-28T08:25:32Z",
+   "continent": "Asia",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Nagaland organitza una neteja a tot l'estat abans del Festival Hornbill",
+     "summary": "Els comerços van tancar i els residents es van sumar a una neteja a tot l'estat el 13 de novembre per ordenar els espais públics abans del Festival Hornbill.",
+     "why": "Bon esforç comunitari, però d'abast limitat."
+    },
+    "fr": {
+     "title": "Le Nagaland organise un nettoyage à l'échelle de l'État avant le Festival Hornbill",
+     "summary": "Les commerces ont fermé et les habitants ont participé à un nettoyage à l'échelle de l'État, le 13 novembre, pour remettre en ordre les espaces publics avant le Festival Hornbill.",
+     "why": "Bel effort collectif, mais de portée limitée."
+    },
+    "ru": {
+     "title": "Нагаленд провёл общегосударственную уборку перед фестивалем Хорнбилл",
+     "summary": "13 ноября магазины закрылись, а жители присоединились к общегосударственной уборке, чтобы привести в порядок общественные пространства перед фестивалем Хорнбилл.",
+     "why": "Хорошая общественная инициатива, но ограниченная по масштабу."
+    }
+   }
+  },
+  {
+   "id": "sd-endangered-leatherback-turtles-nest-on-ecuador-s-c",
+   "title": "Endangered leatherback turtles nest on Ecuador's cooler coast",
+   "summary": "Leatherback turtles, whose population has fallen by over 90%, are nesting in record numbers along Ecuador's cooler coast, with promising hatch rates.",
+   "why": "Hopeful sign for a critically threatened species, though the population remains small.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "score": 7,
+   "category": "Animals",
+   "region": "Ecuador",
+   "published": "2026-11-28T04:03:17Z",
+   "continent": "South America",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Les tortugues baula en perill niuen a la costa més freda de l'Equador",
+     "summary": "Les tortugues baula, la població de les quals ha caigut més d'un 90%, niuen en nombres rècord a la costa més freda de l'Equador, amb taxes d'eclosió prometedores.",
+     "why": "Senyal esperançador per a una espècie amenaçada de manera crítica, tot i que la població continua sent petita."
+    },
+    "fr": {
+     "title": "Des tortues luth menacées pondent sur la côte plus fraîche de l'Équateur",
+     "summary": "Les tortues luth, dont la population a chuté de plus de 90 %, nichent en nombre record sur la côte plus fraîche de l'Équateur, avec des taux d'éclosion prometteurs.",
+     "why": "Signe encourageant pour une espèce en danger critique, même si la population reste faible."
+    },
+    "ru": {
+     "title": "Исчезающие кожистые черепахи откладывают яйца на прохладном побережье Эквадора",
+     "summary": "Кожистые черепахи, численность которых сократилась более чем на 90%, рекордными темпами откладывают яйца на более прохладном побережье Эквадора, и уровень вылупления яиц обнадёживает.",
+     "why": "Обнадёживающий признак для критически угрожаемого вида, хотя популяция остаётся малочисленной."
+    }
+   }
+  },
+  {
+   "id": "sd-webb-telescope-finds-a-nearly-pristine-galaxy-from",
+   "title": "Webb telescope finds a nearly pristine galaxy from 13 billion years ago",
+   "summary": "The James Webb Space Telescope spotted a very primitive galaxy that may hold traces of the universe's first stars.",
+   "why": "Interesting discovery with no direct benefit yet.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-11-28T01:30:16Z",
+   "continent": "Global",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "El telescopi Webb troba una galàxia gairebé prístina de fa 13.000 milions d'anys",
+     "summary": "El telescopi espacial James Webb ha detectat una galàxia molt primitiva que podria conservar rastres de les primeres estrelles de l'univers.",
+     "why": "Descobriment interessant sense benefici directe per ara."
+    },
+    "fr": {
+     "title": "Le télescope Webb découvre une galaxie presque vierge datant de 13 milliards d'années",
+     "summary": "Le télescope spatial James Webb a repéré une galaxie très primitive qui pourrait conserver des traces des toutes premières étoiles de l'univers.",
+     "why": "Découverte intéressante, sans bénéfice direct pour l'instant."
+    },
+    "ru": {
+     "title": "Телескоп «Уэбб» обнаружил почти первозданную галактику возрастом 13 миллиардов лет",
+     "summary": "Космический телескоп имени Джеймса Уэбба обнаружил очень примитивную галактику, которая, возможно, хранит следы первых звёзд Вселенной.",
+     "why": "Интересное открытие, пока без прямой пользы."
+    }
+   }
+  },
+  {
+   "id": "mb-jaguars-hold-on-at-the-edges-of-their-range",
+   "title": "Jaguars hold on at the edges of their range",
+   "summary": "On International Jaguar Day, the article notes that the big cats' range has shrunk by more than half, though populations persist at its margins.",
+   "why": "Mixed: ongoing loss, with some survival at the edges.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/international-jaguar-day-big-cats-hold-on-at-the-edges-of-their-range/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Latin America",
+   "published": "2026-11-27T17:37:23Z",
+   "continent": "South America",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els jaguars resisteixen als límits de la seva distribució",
+     "summary": "Amb motiu del Dia Internacional del Jaguar, l'article indica que l'àrea de distribució d'aquests felins s'ha reduït en més de la meitat, tot i que les poblacions persisteixen als seus marges.",
+     "why": "Situació mixta: pèrdua contínua, però amb supervivència en algunes zones perifèriques."
+    },
+    "fr": {
+     "title": "Les jaguars tiennent bon aux limites de leur aire de répartition",
+     "summary": "À l'occasion de la Journée internationale du jaguar, l'article souligne que l'aire de répartition de ces grands félins a diminué de plus de moitié, bien que des populations subsistent à ses marges.",
+     "why": "Situation mitigée : perte continue, mais survie dans certaines zones périphériques."
+    },
+    "ru": {
+     "title": "Ягуары удерживаются на границах своего ареала",
+     "summary": "В Международный день ягуара статья отмечает, что ареал этих крупных кошек сократился более чем вдвое, однако популяции сохраняются на его окраинах.",
+     "why": "Неоднозначная картина: продолжающаяся потеря, но есть выживание на окраинах ареала."
+    }
+   }
+  },
   {
    "id": "tbi-carbon-craft-air-pollution-tiles",
    "title": "Indian designer makes building tiles from recovered air-pollution carbon",
@@ -78,6 +295,37 @@
    }
   },
   {
+   "id": "an-europe-s-largest-museum-complex-set-to-open-in-bru",
+   "title": "Europe's largest museum complex set to open in Brussels",
+   "summary": "The Kanal-Centre Pompidou in Brussels is about to open as the biggest museum complex in Europe.",
+   "why": "A cultural landmark offering broad public access to art.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/27/europes-biggest-museum-complex-about-to-open-in-the-belgian-capital/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Belgium",
+   "published": "2026-11-27T15:19:31Z",
+   "continent": "Europe",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "El major complex de museus d'Europa s'obre a Brussel·les",
+     "summary": "El Kanal-Centre Pompidou de Brussel·les està a punt d'obrir com el major complex de museus d'Europa.",
+     "why": "Un referent cultural que ofereix un ampli accés públic a l'art."
+    },
+    "fr": {
+     "title": "Le plus grand complexe muséal d'Europe s'apprête à ouvrir à Bruxelles",
+     "summary": "Le Kanal-Centre Pompidou de Bruxelles est sur le point d'ouvrir ses portes, faisant de lui le plus grand complexe muséal d'Europe.",
+     "why": "Un jalon culturel qui offre un large accès public à l'art."
+    },
+    "ru": {
+     "title": "В Брюсселе вот-вот откроется крупнейший музейный комплекс Европы",
+     "summary": "Канал-центр Помпиду в Брюсселе вот-вот откроется и станет крупнейшим музейным комплексом Европы.",
+     "why": "Культурная достопримечательность, открывающая широкий публичный доступ к искусству."
+    }
+   }
+  },
+  {
    "id": "mb-florida-bay-everglades-recovery",
    "title": "Aerial photos show Florida Bay recovering as Everglades restoration advances",
    "summary": "More freshwater flowing under Everglades restoration is linked to returning wading birds and waterfowl in Florida Bay.",
@@ -105,6 +353,68 @@
      "title": "Аэроснимки показывают восстановление залива Флорида по мере продвижения восстановления Эверглейдс",
      "summary": "Увеличение потока пресной воды в рамках восстановления Эверглейдс связывают с возвращением болотных птиц и водоплавающих в залив Флорида.",
      "why": "Заметное экологическое восстановление в результате долгосрочной программы."
+    }
+   }
+  },
+  {
+   "id": "mb-taiwan-community-rallies-to-protect-beloved-woods",
+   "title": "Taiwan community rallies to protect beloved woods",
+   "summary": "Residents of Ciaotou oppose a government redevelopment plan for a 154-hectare woodland and hope a respected local figure can help save it.",
+   "why": "Active community effort, outcome still uncertain.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/11/vote-for-trees-taiwan-community-pins-hope-on-forest-grandma-to-save-beloved-woods/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Taiwan",
+   "published": "2026-11-27T13:52:03Z",
+   "continent": "Asia",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Una comunitat de Taiwan es mobilitza per protegir un bosc molt estimat",
+     "summary": "Els residents de Ciaotou s'oposen a un pla de remodelació del govern per a un bosc de 154 hectàrees i confien que una figura local molt respectada pugui ajudar a salvar-lo.",
+     "why": "Activitat comunitària activa, però el resultat encara és incert."
+    },
+    "fr": {
+     "title": "Une communauté de Taïwan se mobilise pour protéger une forêt chère à ses habitants",
+     "summary": "Les habitants de Ciaotou s'opposent à un projet de réaménagement gouvernemental visant une zone boisée de 154 hectares, et espèrent qu'une figure locale respectée pourra contribuer à la sauver.",
+     "why": "Mobilisation citoyenne active, mais issue encore incertaine."
+    },
+    "ru": {
+     "title": "Жители Тайваня объединяются, чтобы защитить любимый лес",
+     "summary": "Жители Цяотоу выступают против правительственного плана реконструкции леса площадью 154 гектара и надеются, что уважаемый местный деятель поможет его спасти.",
+     "why": "Активная работа общины, но результат пока неясен."
+    }
+   }
+  },
+  {
+   "id": "tbi-former-ship-captain-builds-robot-to-clean-toxic-oi",
+   "title": "Former ship captain builds robot to clean toxic oil tanks",
+   "summary": "DC Sekhar of Bengaluru, who spent years cleaning oil tanks as a merchant navy captain, built a robot to do the hazardous job instead.",
+   "why": "Technology that could protect workers from toxic conditions.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/web-stories/technology/robotic-oil-tank-cleaning-betatank-dc-sekhar-bengaluru-12846311",
+   "score": 7,
+   "category": "Science",
+   "region": "Bengaluru, India",
+   "published": "2026-11-27T13:07:02Z",
+   "continent": "Asia",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un antic capità de vaixell construeix un robot per netejar tancs de petroli tòxics",
+     "summary": "DC Sekhar, de Bengaluru, va passar anys netejant tancs de petroli com a capità de la marina mercant, i ara ha construït un robot que fa aquesta feina perillosa en el seu lloc.",
+     "why": "Tecnologia que podria protegir els treballadors de condicions tòxiques."
+    },
+    "fr": {
+     "title": "Un ancien capitaine de navire met au point un robot pour nettoyer des citernes à pétrole toxiques",
+     "summary": "DC Sekhar, de Bengaluru, qui a passé des années à nettoyer des citernes à pétrole en tant que capitaine de la marine marchande, a conçu un robot pour effectuer ce travail dangereux à sa place.",
+     "why": "Une technologie qui pourrait protéger les travailleurs de conditions toxiques."
+    },
+    "ru": {
+     "title": "Бывший капитан судна создал робота для очистки токсичных нефтяных танков",
+     "summary": "DC Sekhar из Бенгалуру, который годами очищал нефтяные танки в должности капитана торгового флота, создал робота, который будет выполнять эту опасную работу.",
+     "why": "Технология, которая может защитить работников от токсичных условий."
     }
    }
   },
@@ -326,6 +636,37 @@
    }
   },
   {
+   "id": "sd-genetic-data-hint-at-a-hidden-extinction-crisis-in",
+   "title": "Genetic data hint at a hidden extinction crisis in the deep ocean",
+   "summary": "More than a decade of genetic data from five deep-sea fish and shrimp species suggests populations are declining, a risk that has gone largely unseen.",
+   "why": "A useful warning, not good news in itself.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
+   "score": 3,
+   "category": "Environment",
+   "region": "Deep ocean",
+   "published": "2026-11-27T01:55:42Z",
+   "continent": "Global",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Les dades genètiques apunten a una crisi d'extinció oculta a les profunditats oceàniques",
+     "summary": "Més d'una dècada de dades genètiques de cinc espècies de peixos i gambes d'aigües profundes suggereix que les poblacions estan disminuint, un risc que gairebé no s'ha detectat.",
+     "why": "Un avís útil, però no és una bona notícia en si mateixa."
+    },
+    "fr": {
+     "title": "Des données génétiques laissent présager une crise d'extinction cachée dans les grands fonds marins",
+     "summary": "Plus de dix ans de données génétiques portant sur cinq espèces de poissons et de crevettes des grands fonds suggèrent un déclin des populations, un risque largement passé inaperçu.",
+     "why": "Un avertissement utile, mais pas une bonne nouvelle en soi."
+    },
+    "ru": {
+     "title": "Генетические данные указывают на скрытый кризис вымирания в глубоководных районах океана",
+     "summary": "Более десяти лет генетических данных по пяти видам глубоководных рыб и креветок свидетельствуют о сокращении популяций — риск, который в основном оставался незамеченным.",
+     "why": "Полезное предупреждение, но само по себе не хорошая новость."
+    }
+   }
+  },
+  {
    "id": "mb-drc-community-forests-growth",
    "title": "Community forest titles in DR Congo rise from eight to over 350",
    "summary": "Congolese community forest concessions have grown sharply since 2017, giving local people a stake in conservation, though funding hurdles remain.",
@@ -357,6 +698,68 @@
    }
   },
   {
+   "id": "pn-brothers-push-for-covid-style-briefings-on-climate",
+   "title": "Brothers push for Covid-style briefings on climate",
+   "summary": "A grassroots campaign in the UK is asking for the climate crisis to get the same national briefings as the pandemic, and the idea is now spreading to other countries.",
+   "why": "Citizen-led, still early, but growing internationally.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/the-brothers-bringing-covid-style-emergency-briefings-to-the-climate-crisis/",
+   "score": 6,
+   "category": "Society",
+   "region": "United Kingdom",
+   "published": "2026-11-26T15:33:04Z",
+   "continent": "Europe",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els germans reclamen sessions informatives d'estil Covid sobre el clima",
+     "summary": "Una campanya ciutadana al Regne Unit demana que la crisi climàtica tingui les mateixes sessions informatives nacionals que la pandèmia, i la idea s'està estenent a altres països.",
+     "why": "Iniciativa ciutadana, encara incipient, però en creixement internacional."
+    },
+    "fr": {
+     "title": "Des frères réclament des points d'information sur le climat à la manière de ceux sur le Covid",
+     "summary": "Une campagne citoyenne au Royaume-Uni demande que la crise climatique bénéficie des mêmes points d'information nationaux que la pandémie, et l'idée gagne d'autres pays.",
+     "why": "Initiative citoyenne, encore au début, mais en progression à l'international."
+    },
+    "ru": {
+     "title": "Братья добиваются брифингов о климате в духе ковидных",
+     "summary": "Низовая кампания в Великобритании требует, чтобы климатическому кризису уделялось такое же внимание в национальных брифингах, как и пандемии, и эта идея распространяется на другие страны.",
+     "why": "Инициатива снизу, пока на раннем этапе, но набирает международную поддержку."
+    }
+   }
+  },
+  {
+   "id": "an-guinea-orders-large-clean-up-of-rubbish-in-conakry",
+   "title": "Guinea orders large clean-up of rubbish in Conakry",
+   "summary": "Garbage has piled up in Conakry's streets since a dangerous landfill was closed months ago, and authorities have ordered a major clean-up operation.",
+   "why": "Positive response to a public health problem; results still to be seen.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/26/guinea-order-massive-clean-up-operation-of-dumped-rubbish-in-conakry/",
+   "score": 5,
+   "category": "Society",
+   "region": "Guinea",
+   "published": "2026-11-26T14:08:45Z",
+   "continent": "Africa",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Guinea ordena una gran neteja d'escombraries a Conakry",
+     "summary": "Les escombraries s'han acumulat als carrers de Conakry des que fa mesos es va tancar un perillós abocador, i les autoritats han ordenat una operació de neteja a gran escala.",
+     "why": "Resposta positiva a un problema de salut pública; els resultats encara s'han de veure."
+    },
+    "fr": {
+     "title": "La Guinée ordonne un vaste nettoyage des déchets à Conakry",
+     "summary": "Les ordures s'accumulent dans les rues de Conakry depuis la fermeture, il y a quelques mois, d'une décharge dangereuse, et les autorités ont ordonné une opération de nettoyage majeure.",
+     "why": "Réponse positive à un problème de santé publique ; les résultats restent à voir."
+    },
+    "ru": {
+     "title": "Гвинея распорядилась провести масштабную уборку мусора в Конакри",
+     "summary": "Мусор скапливается на улицах Конакри с тех пор, как несколько месяцев назад была закрыта опасная свалка, и власти распорядились провести масштабную операцию по уборке.",
+     "why": "Позитивная реакция на проблему общественного здравоохранения; результаты ещё предстоит увидеть."
+    }
+   }
+  },
+  {
    "id": "gnn-infant-brain-cancer-free-after-st-jude-referral",
    "title": "Infant with aggressive brain cancer recovers after referral to St. Jude",
    "summary": "A baby given weeks to live is now cancer-free after her case reached a hospital that had just completed a study on her tumour type.",
@@ -384,6 +787,37 @@
      "title": "Младенец с агрессивной опухолью мозга выздоровел после направления в St. Jude",
      "summary": "Девочке, которой врачи давали несколько недель жизни, теперь диагноз рака не подтверждается. Её случай попал в больницу, которая только что завершила исследование опухоли такого типа.",
      "why": "Полное выздоровление одного ребёнка, но результат зависит от доступа к профильным специалистам."
+    }
+   }
+  },
+  {
+   "id": "gnn-texans-volunteer-on-farms-to-fund-scholarships-for",
+   "title": "Texans volunteer on farms to fund scholarships for local students",
+   "summary": "Residents of a Texas community give their labour on farms that are not their own, and the money raised pays for high school graduates' college scholarships. The 15-year tradition has paid out about $3 million.",
+   "why": "A lasting community model that has helped many students.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+   "score": 7,
+   "category": "Society",
+   "region": "Texas, USA",
+   "published": "2026-11-26T12:30:16Z",
+   "continent": "North America",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Veïns de Texas fan de voluntaris en granges per finançar beques per a estudiants locals",
+     "summary": "Els residents d'una comunitat de Texas treballen sense cobrar en granges que no són seves, i els diners recaptats paguen beques universitàries per als graduats de secundària. La tradició, de 15 anys, ha repartit uns 3 milions de dòlars.",
+     "why": "Un model comunitari durador que ha ajudat molts estudiants."
+    },
+    "fr": {
+     "title": "Des Texans travaillent bénévolement dans des fermes pour financer des bourses pour les étudiants locaux",
+     "summary": "Des habitants d'une communauté du Texas donnent leur travail dans des fermes qui ne leur appartiennent pas, et l'argent récolté finance les bourses d'études supérieures des jeunes diplômés du secondaire. Cette tradition, vieille de 15 ans, a déjà versé environ 3 millions de dollars.",
+     "why": "Un modèle communautaire durable qui a aidé de nombreux étudiants."
+    },
+    "ru": {
+     "title": "Жители Техаса работают волонтёрами на фермах, чтобы финансировать стипендии местным студентам",
+     "summary": "Жители одного из техасских сообществ безвозмездно трудятся на чужих фермах, а собранные деньги идут на стипендии для выпускников средних школ, которые поступают в колледж. Традиции 15 лет, за это время выплачено около 3 миллионов долларов.",
+     "why": "Устойчивая модель жизни сообщества, которая помогла многим студентам."
     }
    }
   },
@@ -818,6 +1252,37 @@
      "title": "Морских птиц оснастили датчиками для мониторинга океана",
      "summary": "Исследователи оснастили морских птиц аудиорегистраторами и устройствами слежения, чтобы отслеживать активность по всему океану.",
      "why": "Датчики, установленные на животных, могут улучшить мониторинг океана при слабом воздействии на них."
+    }
+   }
+  },
+  {
+   "id": "gr-michigan-pauses-permits-to-replace-line-5-oil-pipe",
+   "title": "Michigan pauses permits to replace Line 5 oil pipeline",
+   "summary": "Governor Gretchen Whitmer paused pending state permits for replacing the Line 5 pipeline under the Straits of Mackinac.",
+   "why": "A pause, not a final decision, but welcomed by those worried about spills.",
+   "source": "Grist",
+   "url": "https://grist.org/energy/michigan-line-5-permit-pause-straits-of-mackinac-oil-pipeline/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Michigan, USA",
+   "published": "2026-11-25T17:52:27Z",
+   "continent": "North America",
+   "added": "2026-11-29T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Michigan suspèn els permisos per substituir l'oleoducte Line 5",
+     "summary": "La governadora Gretchen Whitmer ha paralitzat els permisos estatals pendents per substituir la canonada de la Line 5 sota l'estret de Mackinac.",
+     "why": "Una pausa, no una decisió definitiva, però ben acollida per qui està preocupat pels vessaments."
+    },
+    "fr": {
+     "title": "Le Michigan suspend les autorisations pour remplacer l'oléoduc Line 5",
+     "summary": "La gouverneure Gretchen Whitmer a suspendu les autorisations étatiques en attente pour remplacer la canalisation Line 5 sous le détroit de Mackinac.",
+     "why": "Une pause, et non une décision définitive, mais saluée par ceux qui craignent les déversements."
+    },
+    "ru": {
+     "title": "Мичиган приостановил выдачу разрешений на замену нефтепровода Line 5",
+     "summary": "Губернатор Гретхен Уитмер приостановила рассмотрение государственных разрешений на замену трубопровода Line 5 под проливом Макино.",
+     "why": "Это пауза, а не окончательное решение, но её приветствуют те, кто опасается разливов."
     }
    }
   },
@@ -3763,440 +4228,6 @@
      "title": "Объявлены победители премии Earthshot 2026",
      "summary": "Названы победители премии Earthshot 2026, и впервые при отборе учитывались исследования положительных точек перелома.",
      "why": "Признание экологических решений, но это награда, а не реально достигнутый результат."
-    }
-   }
-  },
-  {
-   "id": "rtbc-co2-laundry-machines",
-   "title": "Washing machines that clean clothes with liquid carbon dioxide",
-   "summary": "Liquid carbon dioxide under pressure can clean fabrics without water or dryer heat, and manufacturers are developing machines that use it.",
-   "why": "Promising water and energy savings, but still early in adoption.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/carbon-dioxide-laundry-machine/",
-   "score": 7,
-   "category": "Energy",
-   "region": "Global",
-   "published": "2026-11-19T08:00:13Z",
-   "continent": "Global",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Rentadores que netegen la roba amb diòxid de carboni líquid",
-     "summary": "El diòxid de carboni líquid a pressió pot netejar els teixits sense aigua ni calor de l'assecadora, i alguns fabricants desenvolupen màquines que l'utilitzen.",
-     "why": "Estalvi prometedor d'aigua i energia, però encara en una fase inicial d'adopció."
-    },
-    "fr": {
-     "title": "Des machines à laver qui nettoient le linge au dioxyde de carbone liquide",
-     "summary": "Le dioxyde de carbone liquide sous pression peut nettoyer les textiles sans eau ni chaleur de séchage, et des fabricants mettent au point des machines qui l'utilisent.",
-     "why": "Économies d'eau et d'énergie prometteuses, mais adoption encore débutante."
-    },
-    "ru": {
-     "title": "Стиральные машины, которые очищают одежду жидким углекислым газом",
-     "summary": "Жидкий углекислый газ под давлением может очищать ткани без воды и без нагрева в сушилке, и производители разрабатывают машины, которые его используют.",
-     "why": "Перспективная экономия воды и энергии, но внедрение пока на раннем этапе."
-    }
-   }
-  },
-  {
-   "id": "mb-giant-anteaters-return",
-   "title": "Giant anteaters return to parts of their former range",
-   "summary": "Habitat restoration and rewilding are bringing vulnerable giant anteaters back to areas they left; one was recorded in Argentina's Alma Guaraní reserve in 2025, the first there since 1986.",
-   "why": "Real recovery for a vulnerable species, still in limited areas.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/world-anteater-day-rewilding-and-restoration-offer-hope-for-enigmatic-species/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Argentina",
-   "published": "2026-11-19T06:52:26Z",
-   "continent": "South America",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Els óssos formiguers gegants tornen a parts del seu antic territori",
-     "summary": "La restauració d'hàbitats i la reintroducció d'animals salvatges fan tornar els óssos formiguers gegants, una espècie vulnerable, a zones d'on havien desaparegut. El 2025 se'n va registrar un a la reserva Alma Guaraní, a l'Argentina, el primer des del 1986.",
-     "why": "Recuperació real d'una espècie vulnerable, encara en zones limitades."
-    },
-    "fr": {
-     "title": "Les grands fourmiliers reviennent dans certaines zones de leur ancienne aire de répartition",
-     "summary": "La restauration des habitats et le réensauvagement permettent à ce grand fourmilier, une espèce vulnérable, de revenir dans des zones qu'il avait quittées. En 2025, un individu a été observé dans la réserve Alma Guaraní, en Argentine, le premier depuis 1986.",
-     "why": "Une véritable reprise pour une espèce vulnérable, encore limitée à certaines zones."
-    },
-    "ru": {
-     "title": "Большие муравьеды возвращаются в некоторые части своего прежнего ареала",
-     "summary": "Восстановление среды обитания и возвращение диких животных в природу помогают вернуть уязвимых больших муравьедов в места, которые они покинули. В 2025 году одного из них зафиксировали в заповеднике Альма-Гуарани в Аргентине, впервые там с 1986 года.",
-     "why": "Реальное восстановление популяции уязвимого вида, пока на ограниченных территориях."
-    }
-   }
-  },
-  {
-   "id": "mb-peru-tarantula-seizure-count-rises-to-12000",
-   "title": "Peruvian officials raise tarantula seizure count to over 12,000",
-   "summary": "Authorities raised their tally of tarantulas seized at Lima's airport from 3,000 to 12,796, reportedly.",
-   "why": "Animals seized, but it reveals large-scale trafficking.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/peruvian-officials-reportedly-increase-tally-to-more-than-12000-tarantulas-in-recent-seizure/",
-   "score": 5,
-   "category": "Animals",
-   "region": "Peru",
-   "published": "2026-11-19T00:00:00Z",
-   "continent": "South America",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Les autoritats peruanes eleven a més de 12.000 el nombre de taràntules confiscades",
-     "summary": "Les autoritats van elevar de 3.000 a 12.796 el recompte de taràntules confiscades a l'aeroport de Lima, segons els informes.",
-     "why": "Animals confiscats, però revela un tràfic a gran escala."
-    },
-    "fr": {
-     "title": "Les autorités péruviennes portent à plus de 12 000 le nombre de tarentules saisies",
-     "summary": "Les autorités ont relevé de 3 000 à 12 796 le nombre de tarentules saisies à l'aéroport de Lima, selon les informations disponibles.",
-     "why": "Des animaux saisis, mais cela révèle un trafic à grande échelle."
-    },
-    "ru": {
-     "title": "Власти Перу увеличили число конфискованных тарантулов более чем до 12 000",
-     "summary": "Власти увеличили количество тарантулов, конфискованных в аэропорту Лимы, с 3 000 до 12 796, как сообщается.",
-     "why": "Животных конфисковали, но это показывает масштабы торговли ими."
-    }
-   }
-  },
-  {
-   "id": "mb-hong-kong-hub-for-australian-reptile-trafficking",
-   "title": "Hong Kong seizures reveal hub for trafficking Australian reptiles",
-   "summary": "Hong Kong customs seized live Australian reptiles, including lizards hidden in sheepskin boots, showing the city's role in the illegal trade.",
-   "why": "Seizures help, but the trafficking harms native wildlife.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/skinks-in-boots-how-hong-kong-emerges-as-key-hub-in-australias-native-reptile-trafficking/",
-   "score": 3,
-   "category": "Animals",
-   "region": "Australia",
-   "published": "2026-11-19T00:00:00Z",
-   "continent": "Oceania",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Les confiscacions a Hong Kong revelen un centre de tràfic de rèptils australians",
-     "summary": "La duana de Hong Kong va confiscar rèptils australians vius, inclosos sargantanes amagades en botes de pell d'ovella, cosa que mostra el paper de la ciutat en el comerç il·legal.",
-     "why": "Les confiscacions ajuden, però el tràfic perjudica la fauna autòctona."
-    },
-    "fr": {
-     "title": "Des saisies à Hong Kong révèlent une plaque tournante du trafic de reptiles australiens",
-     "summary": "Les douanes de Hong Kong ont saisi des reptiles australiens vivants, dont des lézards dissimulés dans des bottes en peau de mouton, ce qui montre le rôle de la ville dans ce commerce illégal.",
-     "why": "Les saisies aident, mais le trafic nuit à la faune sauvage indigène."
-    },
-    "ru": {
-     "title": "Конфискации в Гонконге выявили центр торговли австралийскими рептилиями",
-     "summary": "Таможня Гонконга конфисковала живых австралийских рептилий, в том числе ящериц, спрятанных в ботинках из овчины, что показывает роль города в незаконной торговле.",
-     "why": "Конфискации помогают, но торговля вредит местной дикой природе."
-    }
-   }
-  },
-  {
-   "id": "mb-borneo-indigenous-land-rights-stone",
-   "title": "Borneo Indigenous groups mark land-rights victory with memorial stone",
-   "summary": "Berawan, Penan and Tering communities in Malaysian Borneo placed a memorial stone marking their land-rights win and as a message to future generations.",
-   "why": "A legal win for communities, tempered by continuing pressures.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/borneo-indigenous-groups-turn-land-rights-victory-into-warning-for-future-generations/",
-   "score": 7,
-   "category": "Society",
-   "region": "Sarawak, Malaysia",
-   "published": "2026-11-18T23:34:38Z",
-   "continent": "Asia",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Els grups indígenes del Borneo marquen amb una pedra commemorativa la seva victòria en drets sobre la terra",
-     "summary": "Les comunitats berawan, penan i tering del Borneo malai han col·locat una pedra commemorativa per marcar la seva victòria en drets sobre la terra i com a missatge per a les generacions futures.",
-     "why": "Una victòria legal per a les comunitats, amb pressions que continuen."
-    },
-    "fr": {
-     "title": "Des peuples autochtones de Bornéo marquent leur victoire sur les droits fonciers par une stèle commémorative",
-     "summary": "Les communautés berawan, penan et tering du Bornéo malaisien ont érigé une pierre commémorative pour marquer leur victoire en matière de droits fonciers et adresser un message aux générations futures.",
-     "why": "Une victoire juridique pour ces communautés, mais des pressions persistent."
-    },
-    "ru": {
-     "title": "Коренные народы Борнео отметили победу в борьбе за земельные права памятным камнем",
-     "summary": "Общины беравань, пенан и теринг в малайзийском Борнео установили памятный камень в честь своей победы в вопросе земельных прав и как послание будущим поколениям.",
-     "why": "Правовая победа для общин, однако давление продолжается."
-    }
-   }
-  },
-  {
-   "id": "an-tunisia-olive-oil-exports",
-   "title": "Tunisia's olive oil exports jump nearly 50% after bumper harvest",
-   "summary": "Tunisia's olive oil exports rose by nearly 50% on a bumper harvest, boosting income for the sector.",
-   "why": "Economic gain for producers, tied to one good harvest.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/18/tunisia-olive-oil-exports-jump-nearly-50-on-bumper-harvest/",
-   "score": 6,
-   "category": "Society",
-   "region": "Tunisia",
-   "published": "2026-11-18T20:39:15Z",
-   "continent": "Africa",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Les exportacions d'oli d'oliva de Tunísia pugen gairebé un 50% després d'una collita abundant",
-     "summary": "Les exportacions d'oli d'oliva de Tunísia han augmentat gairebé un 50% gràcies a una collita abundant, cosa que ha millorat els ingressos del sector.",
-     "why": "Guany econòmic per als productors, vinculat a una bona collita."
-    },
-    "fr": {
-     "title": "Les exportations d'huile d'olive de la Tunisie bondissent de près de 50 % après une récolte abondante",
-     "summary": "Les exportations d'huile d'olive de la Tunisie ont progressé de près de 50 % grâce à une récolte abondante, ce qui a accru les revenus du secteur.",
-     "why": "Gain économique pour les producteurs, lié à une seule bonne récolte."
-    },
-    "ru": {
-     "title": "Экспорт оливкового масла из Туниса вырос почти на 50% после обильного урожая",
-     "summary": "Экспорт оливкового масла из Туниса вырос почти на 50% благодаря обильному урожаю, что увеличило доходы отрасли.",
-     "why": "Экономическая выгода для производителей, но связанная с одним удачным урожаем."
-    }
-   }
-  },
-  {
-   "id": "mb-greenpeace-attenboulder-north-sea",
-   "title": "Greenpeace places boulders to deter bottom trawling in UK marine reserve",
-   "summary": "Greenpeace put about ten boulders on the seafloor of a protected area in the Southern North Sea to stop bottom trawlers damaging it.",
-   "why": "Protects seabed habitat locally, though the action is symbolic and contested.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/greenpeace-drops-attenboulder-to-deter-uk-bottom-trawlers-in-a-marine-protected-area/",
-   "score": 5,
-   "category": "Environment",
-   "region": "Southern North Sea, UK",
-   "published": "2026-11-18T20:31:20Z",
-   "continent": "Europe",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Greenpeace col·loca pedres per dissuadir l'arrossegament de fons en una reserva marina britànica",
-     "summary": "Greenpeace ha col·locat unes deu pedres grans sobre el fons marí d'una àrea protegida del sud del mar del Nord per evitar que els arrossegadors de fons la malmetin.",
-     "why": "Protegeix localment l'hàbitat del fons marí, tot i que l'acció és simbòlica i controvertida."
-    },
-    "fr": {
-     "title": "Greenpeace pose des blocs pour dissuader le chalutage de fond dans une réserve marine britannique",
-     "summary": "Greenpeace a déposé une dizaine de gros blocs sur le fond marin d'une zone protégée de la mer du Nord méridionale, afin d'empêcher les chalutiers de fond de l'endommager.",
-     "why": "Protège localement l'habitat des fonds marins, bien que l'action soit symbolique et contestée."
-    },
-    "ru": {
-     "title": "Greenpeace выложила валуны, чтобы помешать донному траулингу в британском морском заповеднике",
-     "summary": "Greenpeace разместила около десяти валунов на морском дне охраняемого района в южной части Северного моря, чтобы донные траулеры не могли его повредить.",
-     "why": "Локально защищает донные местообитания, хотя эта акция символическая и вызывает споры."
-    }
-   }
-  },
-  {
-   "id": "gnn-students-work-to-save-a-plant-found-only-near-thei",
-   "title": "Students work to save a plant found only near their campus",
-   "summary": "Santa Clara University scientists are protecting the Santa Clara Valley liveforever, a rare succulent threatened by poaching.",
-   "why": "Local conservation effort protecting a very rare plant.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
-   "score": 6,
-   "category": "Environment",
-   "region": "California, USA",
-   "published": "2026-11-18T19:30:50Z",
-   "continent": "North America",
-   "added": "2026-11-19T05:13:40Z",
-   "i18n": {
-    "ca": {
-     "title": "Estudiants treballen per salvar una planta que només es troba prop del seu campus",
-     "summary": "Científics de la Universitat de Santa Clara protegeixen el Santa Clara Valley liveforever, una suculenta rara amenaçada pel furtivisme.",
-     "why": "Iniciativa local de conservació que protegeix una planta molt rara."
-    },
-    "fr": {
-     "title": "Des étudiants se mobilisent pour sauver une plante qui ne pousse qu'à proximité de leur campus",
-     "summary": "Des scientifiques de l'Université de Santa Clara protègent la Santa Clara Valley liveforever, une plante grasse rare menacée par le prélèvement illégal.",
-     "why": "Initiative locale de conservation qui protège une plante très rare."
-    },
-    "ru": {
-     "title": "Студенты борются за спасение растения, которое растёт только рядом с их кампусом",
-     "summary": "Учёные Университета Санта-Клары защищают Santa Clara Valley liveforever, редкое суккулентное растение, которому угрожает незаконный сбор.",
-     "why": "Местная природоохранная работа по защите очень редкого растения."
-    }
-   }
-  },
-  {
-   "id": "gnn-sky-ladder-china-mother",
-   "title": "Siblings hand-build 430-step staircase for their mother in China",
-   "summary": "The children of an elderly Chinese mother built a staircase up a mountainside so she could keep living in her home rather than move to the city.",
-   "why": "A heartwarming family story with local impact.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/siblings-build-430-step-sky-ladder-for-their-mother-who-refuses-to-live-in-the-city/",
-   "score": 6,
-   "category": "Society",
-   "region": "China",
-   "published": "2026-11-18T16:30:42Z",
-   "continent": "Asia",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Els germans construeixen a mà una escala de 430 graons per a la seva mare a la Xina",
-     "summary": "Els fills d'una mare gran xinesa han construït una escala per la vessant d'una muntanya perquè pugui continuar vivint a casa seva en lloc de traslladar-se a la ciutat.",
-     "why": "Una història familiar entranyable amb un impacte local."
-    },
-    "fr": {
-     "title": "Une fratrie construit à la main un escalier de 430 marches pour leur mère en Chine",
-     "summary": "Les enfants d'une mère âgée chinoise ont construit un escalier à flanc de montagne pour qu'elle puisse continuer à vivre chez elle plutôt que de déménager en ville.",
-     "why": "Une histoire familiale touchante aux retombées locales."
-    },
-    "ru": {
-     "title": "Братья и сёстры сами построили лестницу из 430 ступеней для своей матери в Китае",
-     "summary": "Дети пожилой китаянки построили лестницу вверх по горному склону, чтобы мать могла жить в своём доме, а не переезжать в город.",
-     "why": "Трогательная семейная история с местным значением."
-    }
-   }
-  },
-  {
-   "id": "gnn-antarctic-blue-whale-population-grows-about-tenfol",
-   "title": "Antarctic blue whale population grows about tenfold since whaling ended",
-   "summary": "Antarctic blue whales rose from 418 individuals in 1973 to roughly 4,018, growing about 4.5% a year after commercial whaling stopped.",
-   "why": "Clear recovery of a once-nearly-extinct species, though numbers remain small.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Antarctic Ocean",
-   "published": "2026-11-18T14:00:45Z",
-   "continent": "Antarctica",
-   "added": "2026-11-19T05:13:40Z",
-   "i18n": {
-    "ca": {
-     "title": "La població de balenes blaves de l'Antàrtida s'ha multiplicat per deu des de la fi de la caça de balenes",
-     "summary": "Les balenes blaves de l'Antàrtida han passat de 418 individus el 1973 a unes 4.018, i han crescut un 4,5% cada any després que s'aturés la caça comercial de balenes.",
-     "why": "Clara recuperació d'una espècie que va estar a punt d'extingir-se, tot i que les xifres encara són petites."
-    },
-    "fr": {
-     "title": "La population de baleines bleues de l'Antarctique a été multipliée par dix depuis la fin de la chasse à la baleine",
-     "summary": "Les baleines bleues de l'Antarctique sont passées de 418 individus en 1973 à environ 4 018, avec une croissance d'environ 4,5 % par an depuis l'arrêt de la chasse commerciale à la baleine.",
-     "why": "Redressement manifeste d'une espèce qui a frôlé l'extinction, même si les effectifs restent faibles."
-    },
-    "ru": {
-     "title": "Популяция антарктических синих китов выросла примерно в десять раз после прекращения китобойного промысла",
-     "summary": "Численность антарктических синих китов выросла с 418 особей в 1973 году примерно до 4018, а после прекращения коммерческого китобойного промысла ежегодный прирост составляет около 4,5%.",
-     "why": "Явное восстановление вида, который когда-то был почти полностью истреблён, хотя численность по-прежнему невелика."
-    }
-   }
-  },
-  {
-   "id": "mb-jaguar-connectivity-americas",
-   "title": "Study maps jaguar habitat links across the Americas",
-   "summary": "A Global Change Biology study assesses habitat connectivity for jaguars across the Americas to guide efforts to help populations recover.",
-   "why": "Useful planning tool for conservation; results depend on follow-up action.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/study-maps-jaguars-across-the-americas-to-help-their-populations-rebound/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Americas",
-   "published": "2026-11-18T13:14:25Z",
-   "continent": "South America",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi cartografia els enllaços d'hàbitat dels jaguars a tot Amèrica",
-     "summary": "Un estudi publicat a Global Change Biology avalua la connectivitat de l'hàbitat dels jaguars a tot Amèrica per orientar els esforços que ajudin les poblacions a recuperar-se.",
-     "why": "Eina de planificació útil per a la conservació; els resultats depenen de les accions posteriors."
-    },
-    "fr": {
-     "title": "Une étude cartographie les corridors d'habitat du jaguar à travers les Amériques",
-     "summary": "Une étude parue dans Global Change Biology évalue la connectivité des habitats du jaguar à travers les Amériques afin d'orienter les efforts de rétablissement des populations.",
-     "why": "Outil de planification utile pour la conservation ; les résultats dépendent des actions qui suivront."
-    },
-    "ru": {
-     "title": "Исследование показало, как связаны места обитания ягуаров по всей Америке",
-     "summary": "Исследование, опубликованное в Global Change Biology, оценивает связность мест обитания ягуаров на всём американском континенте, чтобы помочь восстановлению их популяций.",
-     "why": "Полезный инструмент планирования для охраны природы; итоги зависят от последующих действий."
-    }
-   }
-  },
-  {
-   "id": "am-acorn-mice-lyme-disease",
-   "title": "Thirty-year study links acorn years to Lyme disease risk",
-   "summary": "A 30-year study in New York forests finds surges in deer tick numbers follow mouse booms triggered by heavy acorn crops, helping predict Lyme risk.",
-   "why": "Better prediction can help prevent disease, though it is research rather than a cure.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/11/ecologists-followed-an-acorn-trail-it-led-to-lyme-disease/?utm_source=rss&utm_medium=rss&utm_campaign=ecologists-followed-an-acorn-trail-it-led-to-lyme-disease",
-   "score": 6,
-   "category": "Health",
-   "region": "New York, United States",
-   "published": "2026-11-18T13:00:00Z",
-   "continent": "North America",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi de trenta anys relaciona els anys de glans amb el risc de la malaltia de Lyme",
-     "summary": "Un estudi de 30 anys en boscos de Nova York constata que els augments de paparres segueixen els brots de ratolins desencadenats per collites abundants de glans, cosa que ajuda a predir el risc de Lyme.",
-     "why": "Una millor predicció pot ajudar a prevenir la malaltia, tot i que és recerca i no una cura."
-    },
-    "fr": {
-     "title": "Une étude de trente ans relie les années de glands au risque de maladie de Lyme",
-     "summary": "Une étude de 30 ans menée dans les forêts de New York montre que les hausses du nombre de tiques suivent les explosions de populations de souris, déclenchées par d'abondantes récoltes de glands, ce qui permet de prévoir le risque de maladie de Lyme.",
-     "why": "Une meilleure prévision peut aider à prévenir la maladie, même s'il s'agit de recherche et non d'un remède."
-    },
-    "ru": {
-     "title": "Тридцатилетнее исследование связывает урожайные годы желудей с риском болезни Лайма",
-     "summary": "Тридцатилетнее исследование в лесах Нью-Йорка показало, что рост численности оленьих клещей следует за всплесками популяции мышей, которые, в свою очередь, вызваны обильными урожаями желудей. Это помогает прогнозировать риск болезни Лайма.",
-     "why": "Лучшее прогнозирование может помочь предотвращать заболевание, хотя это исследование, а не лекарство."
-    }
-   }
-  },
-  {
-   "id": "tbi-two-women-turn-burnt-crop-straw-into-a-business",
-   "title": "Two women turn burnt crop straw into a business",
-   "summary": "Founders from Haryana and Rajasthan started SSAR Biomass Green, turning farm straw that is often burned into useful products.",
-   "why": "Reduces burning and pollution while creating income.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/startup/haryana-women-paddy-stubble-biofuel-business-12820239",
-   "score": 7,
-   "category": "Environment",
-   "region": "Haryana and Rajasthan, India",
-   "published": "2026-11-18T12:47:37Z",
-   "continent": "Asia",
-   "added": "2026-11-19T05:13:40Z",
-   "i18n": {
-    "ca": {
-     "title": "Dues dones converteixen la palla cremada dels conreus en un negoci",
-     "summary": "Les fundadores d'Haryana i Rajasthan van crear SSAR Biomass Green, que transforma la palla de les collites, sovint cremada, en productes útils.",
-     "why": "Redueix les cremades i la contaminació alhora que genera ingressos."
-    },
-    "fr": {
-     "title": "Deux femmes transforment la paille brûlée des cultures en entreprise",
-     "summary": "Les fondatrices, originaires de l'Haryana et du Rajasthan, ont créé SSAR Biomass Green, qui transforme la paille agricole, souvent brûlée, en produits utiles.",
-     "why": "Réduit le brûlage et la pollution tout en créant des revenus."
-    },
-    "ru": {
-     "title": "Две женщины превращают сожжённую солому в бизнес",
-     "summary": "Основательницы из Харьяны и Раджастхана создали SSAR Biomass Green, которая превращает сельскохозяйственную солому, которую часто сжигают, в полезные продукты.",
-     "why": "Сокращает сжигание и загрязнение и приносит доход."
-    }
-   }
-  },
-  {
-   "id": "gnn-immune-cell-therapy-clears-brain-tumors-in-mice",
-   "title": "Immune cell therapy clears brain tumors in mice",
-   "summary": "UC San Francisco researchers designed an immune cell therapy that activates only inside the brain, eliminating aggressive tumors in every mouse tested.",
-   "why": "Promising but only tested in mice so far.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy/",
-   "score": 5,
-   "category": "Health",
-   "region": "California, USA",
-   "published": "2026-11-18T12:30:20Z",
-   "continent": "North America",
-   "added": "2026-11-19T05:13:40Z",
-   "i18n": {
-    "ca": {
-     "title": "Una teràpia amb cèl·lules immunitàries elimina tumors cerebrals en ratolins",
-     "summary": "Investigadors de la Universitat de Califòrnia a San Francisco han dissenyat una teràpia amb cèl·lules immunitàries que només s'activa dins del cervell i que ha eliminat els tumors agressius en tots els ratolins analitzats.",
-     "why": "Prometedora, però només s'ha provat en ratolins fins ara."
-    },
-    "fr": {
-     "title": "Une thérapie à base de cellules immunitaires élimine des tumeurs cérébrales chez la souris",
-     "summary": "Des chercheurs de l'Université de Californie à San Francisco ont conçu une thérapie à base de cellules immunitaires qui ne s'active qu'à l'intérieur du cerveau et qui a éliminé les tumeurs agressives chez toutes les souris testées.",
-     "why": "Prometteuse, mais testée uniquement chez la souris pour l'instant."
-    },
-    "ru": {
-     "title": "Иммунноклеточная терапия уничтожает опухоли мозга у мышей",
-     "summary": "Исследователи Калифорнийского университета в Сан-Франциско разработали иммунноклеточную терапию, которая активируется только внутри мозга, и она устранила агрессивные опухоли у всех протестированных мышей.",
-     "why": "Перспективно, но пока испытано только на мышах."
     }
    }
   }
