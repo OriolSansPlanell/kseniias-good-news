@@ -249,7 +249,21 @@ button,select{font:inherit;color:inherit}
 .ev h3{margin:0;font-family:var(--f-display);font-size:1rem;line-height:1.25}
 .ev p{margin:0;font-size:.9rem;opacity:.9}
 .ev .meta{margin-bottom:2px}
-.cat-Sky{color:#5B6BD6}.cat-Space{color:#8A55C9}.cat-Awards{color:var(--sun)}.cat-Environment{color:#2F9E5B}.cat-Society{color:#D0577A}.cat-Science{color:#2B8FB3}
+:root{--c-Culture:#B4520F;--c-Sky:#4B5AC4;--c-Space:#7A46B8;--c-Awards:#A86400;--c-Environment:#23804A;--c-Society:#B8436A;--c-Science:#1F7799}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--c-Culture:#F0A15E;--c-Sky:#9AA6F0;--c-Space:#C29BEE;--c-Awards:#F2B544;--c-Environment:#66CC90;--c-Society:#EE8FAC;--c-Science:#6CC0E0}}
+:root[data-theme="dark"]{--c-Culture:#F0A15E;--c-Sky:#9AA6F0;--c-Space:#C29BEE;--c-Awards:#F2B544;--c-Environment:#66CC90;--c-Society:#EE8FAC;--c-Science:#6CC0E0}
+.meta .cat.cat-Culture{color:var(--c-Culture)}.meta .cat.cat-Sky{color:var(--c-Sky)}.meta .cat.cat-Space{color:var(--c-Space)}.meta .cat.cat-Awards{color:var(--c-Awards)}.meta .cat.cat-Environment{color:var(--c-Environment)}.meta .cat.cat-Society{color:var(--c-Society)}.meta .cat.cat-Science{color:var(--c-Science)}
+.ev .where{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:.78rem;color:var(--muted);margin:1px 0 3px}
+.imp{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.imp .dots{display:inline-flex;gap:2px}
+.imp .dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.imp .dots i.on{background:var(--c-Culture)}
+.ev.big{border-left:3px solid var(--c-Culture)}
+.evopts{display:flex;align-items:center;gap:8px;margin-top:-6px;font-size:.78rem;color:var(--muted)}
+.chip.toggle{display:inline-flex;align-items:center;gap:6px}
+.chip.toggle::before{content:"";width:12px;height:12px;border-radius:4px;border:1.5px solid currentColor;box-sizing:border-box}
+.chip.toggle[aria-pressed="true"]{background:var(--c-Culture);border-color:var(--c-Culture);color:var(--surface)}
+.chip.toggle[aria-pressed="true"]::before{background:currentColor;box-shadow:inset 0 0 0 2px var(--c-Culture)}
 .linkbtn{justify-self:start;border:0;background:none;padding:0;color:var(--accent);font-weight:700;font-size:.8rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 
 /* About */
@@ -442,38 +456,42 @@ button,select{font:inherit;color:inherit}
   };
   const SCALE_N = [[0,"0–1"],[2,"2–3"],[4,"4"],[5,"5"],[6,"6–7"],[8,"8–9"],[10,"10"]];
   const C = {
-    en:{ calTitle:"Coming up", calIntro:"Notable good things in the next three months: discoveries, sky events, space missions and days worth celebrating.",
+    en:{ calTitle:"Coming up", calIntro:"Good things in the next three months: festivities from around the world, sky events, space missions and days worth celebrating.",
       nobel:"Nobel Prizes {y}", live:"Live", nobelIntro:"Who won, who they are, and their work explained simply. Updated every hour on announcement days.",
       soon:"Announcement {t}", earliest:"Times are the earliest possible.", now:"Being announced now. Details appear here within the hour.",
       waiting:"Announced. Details are on their way.", motivation:"Awarded for", explained:"Explained simply", hideExpl:"Hide explanation",
       why:"Why it matters", laureates:"The laureates", sources:"Sources", addCal:"Add to calendar", more:"More",
       all:"All", tbc:"Exact date to be confirmed", ceremony:"Award ceremonies: {d}", none:["Nothing coming up","The calendar refreshes every week."],
+      imp:["Local","Notable","Big","Major","Worldwide"], impLabel:"Importance", bigOnly:"Big ones only", bigHint:"Hides the smaller, local festivities.", 
       prizes:{medicine:"Physiology or Medicine",physics:"Physics",chemistry:"Chemistry",literature:"Literature",peace:"Peace",economics:"Economic Sciences"},
-      cats:{Sky:"Night sky",Space:"Space",Awards:"Awards",Environment:"Environment",Society:"Society",Science:"Science"}},
-    ca:{ calTitle:"Properament", calIntro:"Coses bones destacades dels pròxims tres mesos: descobriments, fenòmens al cel, missions espacials i dies que val la pena celebrar.",
+      cats:{Culture:"Festivities",Sky:"Night sky",Space:"Space",Awards:"Awards",Environment:"Environment",Society:"Society",Science:"Science"}},
+    ca:{ calTitle:"Properament", calIntro:"Coses bones dels pròxims tres mesos: festes de tot el món, fenòmens al cel, missions espacials i dies que val la pena celebrar.",
       nobel:"Premis Nobel {y}", live:"En directe", nobelIntro:"Qui guanya, qui són i la seva feina explicada de manera senzilla. S'actualitza cada hora els dies d'anunci.",
       soon:"Anunci {t}", earliest:"Les hores són les més aviat possibles.", now:"S'està anunciant ara. Els detalls apareixeran aquí en menys d'una hora.",
       waiting:"Anunciat. Els detalls arriben aviat.", motivation:"Guardonat per", explained:"Explicat de manera senzilla", hideExpl:"Amaga l'explicació",
       why:"Per què és important", laureates:"Els guardonats", sources:"Fonts", addCal:"Afegeix al calendari", more:"Més informació",
       all:"Tot", tbc:"Data exacta per confirmar", ceremony:"Cerimònies de lliurament: {d}", none:["No hi ha res programat","L'agenda s'actualitza cada setmana."],
+      imp:["Local","Destacada","Important","Molt important","Mundial"], impLabel:"Importància", bigOnly:"Només les grans", bigHint:"Amaga les festes més petites i locals.", 
       prizes:{medicine:"Fisiologia o Medicina",physics:"Física",chemistry:"Química",literature:"Literatura",peace:"Pau",economics:"Ciències Econòmiques"},
-      cats:{Sky:"Cel nocturn",Space:"Espai",Awards:"Premis",Environment:"Medi ambient",Society:"Societat",Science:"Ciència"}},
-    fr:{ calTitle:"À venir", calIntro:"Les bonnes choses à noter dans les trois prochains mois : découvertes, phénomènes célestes, missions spatiales et journées à célébrer.",
+      cats:{Culture:"Festes",Sky:"Cel nocturn",Space:"Espai",Awards:"Premis",Environment:"Medi ambient",Society:"Societat",Science:"Ciència"}},
+    fr:{ calTitle:"À venir", calIntro:"Les bonnes choses des trois prochains mois : fêtes du monde entier, phénomènes célestes, missions spatiales et journées à célébrer.",
       nobel:"Prix Nobel {y}", live:"En direct", nobelIntro:"Qui a gagné, qui sont les lauréats, et leurs travaux expliqués simplement. Mis à jour toutes les heures les jours d'annonce.",
       soon:"Annonce {t}", earliest:"Les heures indiquées sont les plus tôt possibles.", now:"Annonce en cours. Les détails arrivent ici dans l'heure.",
       waiting:"Annoncé. Les détails arrivent.", motivation:"Récompensé pour", explained:"Expliqué simplement", hideExpl:"Masquer l'explication",
       why:"Pourquoi c'est important", laureates:"Les lauréats", sources:"Sources", addCal:"Ajouter à l'agenda", more:"En savoir plus",
       all:"Tout", tbc:"Date exacte à confirmer", ceremony:"Cérémonies de remise : {d}", none:["Rien de prévu","L'agenda est mis à jour chaque semaine."],
+      imp:["Locale","Notable","Importante","Majeure","Mondiale"], impLabel:"Importance", bigOnly:"Les grandes seulement", bigHint:"Masque les petites fêtes locales.", 
       prizes:{medicine:"Physiologie ou médecine",physics:"Physique",chemistry:"Chimie",literature:"Littérature",peace:"Paix",economics:"Sciences économiques"},
-      cats:{Sky:"Ciel",Space:"Espace",Awards:"Prix",Environment:"Environnement",Society:"Société",Science:"Science"}},
-    ru:{ calTitle:"Скоро", calIntro:"Заметные хорошие события ближайших трёх месяцев: открытия, небесные явления, космические миссии и дни, которые стоит отметить.",
+      cats:{Culture:"Fêtes",Sky:"Ciel",Space:"Espace",Awards:"Prix",Environment:"Environnement",Society:"Société",Science:"Science"}},
+    ru:{ calTitle:"Скоро", calIntro:"Хорошее в ближайшие три месяца: праздники со всего мира, небесные явления, космические миссии и дни, которые стоит отметить.",
       nobel:"Нобелевские премии {y}", live:"В эфире", nobelIntro:"Кто победил, кто эти люди и в чём суть их работы — простыми словами. В дни объявлений обновляется каждый час.",
       soon:"Объявление {t}", earliest:"Указано самое раннее возможное время.", now:"Объявление идёт сейчас. Подробности появятся здесь в течение часа.",
       waiting:"Объявлено. Подробности скоро появятся.", motivation:"За что", explained:"Простыми словами", hideExpl:"Скрыть объяснение",
       why:"Почему это важно", laureates:"Лауреаты", sources:"Источники", addCal:"Добавить в календарь", more:"Подробнее",
       all:"Все", tbc:"Точная дата уточняется", ceremony:"Церемонии вручения: {d}", none:["Ничего не запланировано","Календарь обновляется каждую неделю."],
+      imp:["Местный","Заметный","Большой","Крупный","Мировой"], impLabel:"Значимость", bigOnly:"Только крупные", bigHint:"Скрывает небольшие местные праздники.", 
       prizes:{medicine:"Физиология или медицина",physics:"Физика",chemistry:"Химия",literature:"Литература",peace:"Премия мира",economics:"Экономика"},
-      cats:{Sky:"Небо",Space:"Космос",Awards:"Премии",Environment:"Природа",Society:"Общество",Science:"Наука"}}
+      cats:{Culture:"Праздники",Sky:"Небо",Space:"Космос",Awards:"Премии",Environment:"Природа",Society:"Общество",Science:"Наука"}}
   };
 
   function pickLang(){
@@ -491,7 +509,7 @@ button,select{font:inherit;color:inherit}
     lang: pickLang(), stories: [], meta: null, site: null, loaded: false, failed: false,
     min: store.get("min", 6), cat: store.get("cat", "All"), cont: store.get("cont", "All"), sort: store.get("sort", "new"),
     tab: "news", saved: new Set(store.get("saved", [])), read: new Set(store.get("read", [])),
-    open: new Set(), fetchedAt: 0, world: null, events: null, nobel: null, evCat: "All", openPrize: new Set(), special: null, specialOpen: false, confettiDone: false, prevVisit: store.get("lastVisit", null)
+    open: new Set(), fetchedAt: 0, world: null, events: null, nobel: null, evCat: "All", evBig: store.get("evBig", false), openPrize: new Set(), special: null, specialOpen: false, confettiDone: false, prevVisit: store.get("lastVisit", null)
   };
   const L = () => T[st.lang];
   const fmt = (s, o) => String(s).replace(/\{(\w+)\}/g, (_, k) => o[k] ?? "");
@@ -730,8 +748,10 @@ button,select{font:inherit;color:inherit}
   }
   function renderNobel(){
     const n = st.nobel; if(!n || !Array.isArray(n.prizes) || !n.prizes.length) return "";
-    const end = Date.parse((n.ceremony || "") + "T23:59:59Z") || (Date.parse(n.prizes[n.prizes.length-1].at) + 70*86400000);
-    if(Date.now() > end) return "";
+    // Live coverage is news, so it only stays for a short window: from a day before the first
+    // announcement until two days after the last one. The award ceremony stays as a normal event.
+    const times = n.prizes.map(p => Date.parse(p.at)).filter(t => !isNaN(t));
+    if(!times.length || Date.now() < Math.min(...times) - 86400e3 || Date.now() > Math.max(...times) + 2*86400e3) return "";
     const c = CL(), now = Date.now();
     const isLive = n.prizes.some(p => { const t = Date.parse(p.at); return now >= t - 3600e3 && now <= t + 8*3600e3; });
     const cards = n.prizes.map(p => {
@@ -776,12 +796,17 @@ button,select{font:inherit;color:inherit}
     const c = CL(), box = $("#calview");
     const today = new Date(); const todayStr = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,"0")}-${String(today.getDate()).padStart(2,"0")}`;
     const evs = ((st.events && st.events.events) || []).filter(e => evLastDay(e) >= todayStr);
-    const cats = ["All", ...Array.from(new Set(evs.map(e => e.category)))];
+    const ORDER = ["Culture","Sky","Space","Awards","Environment","Society","Science"];
+    const present = new Set(evs.map(e => e.category));
+    const cats = ["All", ...ORDER.filter(k => present.has(k)), ...Array.from(present).filter(k => !ORDER.includes(k))];
     if(!cats.includes(st.evCat)) st.evCat = "All";
-    const shown = evs.filter(e => st.evCat === "All" || e.category === st.evCat);
+    const hasImp = evs.some(e => e.importance);
+    // "Big ones only" hides festivities rated below 3 of 5; events without a rating always show.
+    const shown = evs.filter(e => (st.evCat === "All" || e.category === st.evCat) && !(st.evBig && hasImp && e.importance && e.importance < 3));
     let html = renderNobel();
     html += `<div class="day" style="margin-top:4px">${esc(c.calTitle)}</div><p class="hint">${esc(c.calIntro)}</p>`;
     html += `<div class="evfilters">${cats.map(k => `<button class="chip" data-evcat="${esc(k)}" aria-pressed="${k===st.evCat}">${esc(k==="All" ? c.all : (c.cats[k]||k))}</button>`).join("")}</div>`;
+    if(hasImp) html += `<div class="evopts"><button class="chip toggle" data-evbig aria-pressed="${!!st.evBig}">${esc(c.bigOnly)}</button><span>${esc(c.bigHint)}</span></div>`;
     if(!st.events){ html += empty(L().fetching); }
     else if(!shown.length){ html += empty(c.none); }
     else {
@@ -798,10 +823,12 @@ button,select{font:inherit;color:inherit}
         else if(e.at){ range = fmtWhen(e.at, {weekday:"long", day:"numeric", month:"long", hour:"2-digit", minute:"2-digit"}); }
         else range = cap(d.toLocaleDateString(st.lang, {weekday:"long", day:"numeric", month:"long"}));
         const isToday = e.date <= todayStr && evLastDay(e) >= todayStr;
-        html += `<article class="ev${isToday?" today":""}">
+        const imp = Number(e.importance) || 0, where = evText(e,"where") || "";
+        const impHtml = imp ? `<span class="imp" title="${esc(c.impLabel)}: ${imp}/5" aria-label="${esc(c.impLabel)}: ${imp}/5, ${esc(c.imp[imp-1])}"><span class="dots" aria-hidden="true">${[1,2,3,4,5].map(i => `<i class="${i<=imp?"on":""}"></i>`).join("")}</span>${esc(c.imp[imp-1])}</span>` : "";
+        html += `<article class="ev${isToday?" today":""}${imp>=4?" big":""}">
           <div class="evdate">${monthOnly ? `<b>·</b><span>${esc(d.toLocaleDateString(st.lang,{month:"short"}))}</span>` : `<b>${d.getDate()}</b><span>${esc(d.toLocaleDateString(st.lang,{weekday:"short"}))}</span>`}</div>
           <div class="body"><div class="meta"><span class="cat cat-${esc(e.category)}">${esc(c.cats[e.category]||e.category)}</span><span class="dot">·</span>${esc(range)}</div>
-          <h3>${esc(evText(e,"title"))}</h3><p>${esc(evText(e,"summary"))}</p>
+          <h3>${esc(evText(e,"title"))}</h3>${(where || impHtml) ? `<div class="where">${where ? `<span>${esc(where)}</span>` : ""}${impHtml}</div>` : ""}<p>${esc(evText(e,"summary"))}</p>
           <div class="actions"><a class="linkbtn" href="${esc(e.link)}" target="_blank" rel="noopener">${esc(c.more)}</a>${monthOnly ? "" : `<button class="linkbtn" data-ics="${esc(e.id)}">${esc(c.addCal)}</button>`}</div></div></article>`;
       }
       html += `</div>`;
@@ -899,6 +926,7 @@ button,select{font:inherit;color:inherit}
     const sm = e.target.closest("[data-setmin]");
     if(sm){ st.min = Number(sm.dataset.setmin); store.set("min", st.min); $("#min").value = st.min; render(); return; }
     const ec = e.target.closest("[data-evcat]"); if(ec){ st.evCat = ec.dataset.evcat; renderCalendar(); return; }
+    if(e.target.closest("[data-evbig]")){ st.evBig = !st.evBig; store.set("evBig", st.evBig); renderCalendar(); return; }
     const pz = e.target.closest("[data-prize]");
     if(pz){ const id = pz.dataset.prize; st.openPrize.has(id) ? st.openPrize.delete(id) : st.openPrize.add(id); renderCalendar(); document.getElementById("prize-"+id)?.scrollIntoView({block:"nearest", behavior:"smooth"}); return; }
     const ip = e.target.closest("[data-ics-prize]");

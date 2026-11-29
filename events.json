@@ -1,25 +1,85 @@
 {
- "updated": "2026-11-23T13:05:07Z",
+ "updated": "2026-11-29T06:08:11Z",
  "events": [
   {
-   "id": "supermoon-2026-11",
-   "date": "2026-11-24",
-   "category": "Sky",
-   "title": "Supermoon",
-   "summary": "The full Moon is close to Earth and looks slightly bigger and brighter than usual.",
-   "link": "https://starwalk.space/en/news/astronomy-calendar-2026",
+   "id": "christmas-markets-2026",
+   "date": "2026-11-27",
+   "end": "2026-12-24",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Christmas markets light up Europe",
+   "summary": "From Nuremberg's famous Christkindlesmarkt, open until Christmas Eve, to Vienna and Strasbourg, town squares fill with wooden stalls, gingerbread, mulled wine and handmade decorations.",
+   "where": "Germany, Austria, France and Central Europe",
+   "link": "https://tourismus.nuernberg.de/en/traveltrade/nuremberg-christkindlesmarkt/at-a-glance/",
    "i18n": {
     "ca": {
-     "title": "Superlluna",
-     "summary": "La lluna plena és a prop de la Terra i es veu una mica més gran i brillant que de costum."
+     "title": "Els mercats de Nadal il·luminen Europa",
+     "summary": "Del famós Christkindlesmarkt de Nuremberg, obert fins a la nit de Nadal, a Viena i Estrasburg, les places s'omplen de parades de fusta, pa de pessic amb espècies, vi calent i adorns fets a mà.",
+     "where": "Alemanya, Àustria, França i l'Europa central"
     },
     "fr": {
-     "title": "Super Lune",
-     "summary": "La pleine Lune est proche de la Terre et paraît un peu plus grande et plus brillante que d'habitude."
+     "title": "Les marchés de Noël illuminent l'Europe",
+     "summary": "Du célèbre Christkindlesmarkt de Nuremberg, ouvert jusqu'au 24 décembre, à Vienne et Strasbourg, les places se remplissent de chalets en bois, de pain d'épices, de vin chaud et de décorations artisanales.",
+     "where": "Allemagne, Autriche, France et Europe centrale"
     },
     "ru": {
-     "title": "Суперлуние",
-     "summary": "Полная Луна близко к Земле и выглядит чуть крупнее и ярче обычного."
+     "title": "Рождественские ярмарки по всей Европе",
+     "summary": "От знаменитой нюрнбергской ярмарки Christkindlesmarkt, открытой до Сочельника, до Вены и Страсбурга: площади заполняются деревянными домиками, имбирными пряниками, глинтвейном и украшениями ручной работы.",
+     "where": "Германия, Австрия, Франция и Центральная Европа"
+    }
+   }
+  },
+  {
+   "id": "advent-2026",
+   "date": "2026-11-29",
+   "category": "Culture",
+   "importance": 3,
+   "title": "First Sunday of Advent",
+   "summary": "The countdown to Christmas begins. Families light the first of four candles on an Advent wreath, and Advent calendars with a little surprise for each day come out.",
+   "where": "Christian countries, especially Europe",
+   "link": "https://en.wikipedia.org/wiki/Advent",
+   "i18n": {
+    "ca": {
+     "title": "Primer diumenge d'Advent",
+     "summary": "Comença el compte enrere fins a Nadal. Les famílies encenen la primera de les quatre espelmes de la corona d'Advent i surten els calendaris d'Advent, amb una petita sorpresa per a cada dia.",
+     "where": "Països cristians, sobretot Europa"
+    },
+    "fr": {
+     "title": "Premier dimanche de l'Avent",
+     "summary": "Le compte à rebours jusqu'à Noël commence. Les familles allument la première des quatre bougies de la couronne de l'Avent, et les calendriers de l'Avent, avec une petite surprise par jour, font leur apparition.",
+     "where": "Pays chrétiens, surtout en Europe"
+    },
+    "ru": {
+     "title": "Первое воскресенье Адвента",
+     "summary": "Начинается обратный отсчёт до Рождества. Семьи зажигают первую из четырёх свечей на рождественском венке, а дети достают адвент-календари с маленьким сюрпризом на каждый день.",
+     "where": "Христианские страны, прежде всего Европа"
+    }
+   }
+  },
+  {
+   "id": "st-andrews-day-2026",
+   "date": "2026-11-30",
+   "category": "Culture",
+   "importance": 2,
+   "title": "St Andrew's Day",
+   "summary": "Scotland celebrates its patron saint with ceilidh dancing, music and Scottish food. In Poland and Romania, St Andrew's Eve is a night of playful folk fortune-telling.",
+   "where": "Scotland, Romania and Poland",
+   "link": "https://en.wikipedia.org/wiki/Saint_Andrew%27s_Day",
+   "i18n": {
+    "ca": {
+     "title": "Sant Andreu",
+     "summary": "Escòcia celebra el seu patró amb balls de ceilidh, música i menjar escocès. A Polònia i Romania, la vigília de Sant Andreu és una nit d'endevinacions populars i jocs.",
+     "where": "Escòcia, Romania i Polònia"
+    },
+    "fr": {
+     "title": "La Saint-André",
+     "summary": "L'Écosse fête son saint patron avec des bals ceilidh, de la musique et de la cuisine écossaise. En Pologne et en Roumanie, la veille de la Saint-André est une nuit de divinations populaires et ludiques.",
+     "where": "Écosse, Roumanie et Pologne"
+    },
+    "ru": {
+     "title": "День святого Андрея",
+     "summary": "Шотландия чествует своего покровителя танцами кейли, музыкой и национальной кухней. В Польше и Румынии канун Андреева дня — вечер весёлых народных гаданий.",
+     "where": "Шотландия, Румыния и Польша"
     }
    }
   },
@@ -68,6 +128,62 @@
    }
   },
   {
+   "id": "hornbill-festival-2026",
+   "date": "2026-12-01",
+   "end": "2026-12-10",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Hornbill Festival",
+   "summary": "Nagaland's 'festival of festivals' brings all the state's Naga tribes together for ten days of dances, songs, crafts, traditional games and food at the Kisama heritage village.",
+   "where": "Nagaland, India",
+   "link": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+   "i18n": {
+    "ca": {
+     "title": "Festival Hornbill",
+     "summary": "El «festival dels festivals» de Nagaland reuneix totes les tribus naga de l'estat durant deu dies de danses, cançons, artesania, jocs tradicionals i menjar al poble patrimonial de Kisama.",
+     "where": "Nagaland, Índia"
+    },
+    "fr": {
+     "title": "Festival Hornbill",
+     "summary": "Le « festival des festivals » du Nagaland réunit toutes les tribus naga de l'État pendant dix jours de danses, de chants, d'artisanat, de jeux traditionnels et de cuisine au village patrimonial de Kisama.",
+     "where": "Nagaland, Inde"
+    },
+    "ru": {
+     "title": "Фестиваль Хорнбилл",
+     "summary": "«Фестиваль фестивалей» Нагаленда на десять дней собирает все племена нага в этнодеревне Кисама: танцы, песни, ремёсла, традиционные игры и национальная кухня.",
+     "where": "Нагаленд, Индия"
+    }
+   }
+  },
+  {
+   "id": "chichibu-night-festival-2026",
+   "date": "2026-12-02",
+   "end": "2026-12-03",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Chichibu Night Festival",
+   "summary": "One of Japan's three great float festivals: towering floats covered in lanterns are hauled through town to drums and flutes, under a big winter fireworks display.",
+   "where": "Chichibu, Japan",
+   "link": "https://en.wikipedia.org/wiki/Chichibu_Night_Festival",
+   "i18n": {
+    "ca": {
+     "title": "Festival nocturn de Chichibu",
+     "summary": "Un dels tres grans festivals de carrosses del Japó: enormes carrosses cobertes de fanalets recorren la ciutat al so de tambors i flautes, sota un gran espectacle de focs artificials d'hivern.",
+     "where": "Chichibu, Japó"
+    },
+    "fr": {
+     "title": "Fête nocturne de Chichibu",
+     "summary": "L'une des trois grandes fêtes de chars du Japon : d'immenses chars couverts de lanternes sont tirés à travers la ville au son des tambours et des flûtes, sous un grand feu d'artifice d'hiver.",
+     "where": "Chichibu, Japon"
+    },
+    "ru": {
+     "title": "Ночной фестиваль Титибу",
+     "summary": "Один из трёх великих фестивалей повозок Японии: огромные платформы с фонарями везут по городу под барабаны и флейты, а в небе — большой зимний салют.",
+     "where": "Титибу, Япония"
+    }
+   }
+  },
+  {
    "id": "disability-day-2026",
    "date": "2026-12-03",
    "category": "Society",
@@ -86,6 +202,34 @@
     "ru": {
      "title": "Международный день людей с инвалидностью",
      "summary": "День ООН, посвящённый правам и инклюзии более миллиарда людей с инвалидностью."
+    }
+   }
+  },
+  {
+   "id": "hanukkah-2026",
+   "date": "2026-12-04",
+   "end": "2026-12-12",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Hanukkah, the Festival of Lights",
+   "summary": "Eight nights of light, from sundown on 4 December. Each evening families light one more candle on the menorah, play dreidel and eat latkes and doughnuts fried in oil.",
+   "where": "Jewish communities worldwide",
+   "link": "https://www.hebcal.com/holidays/hanukkah-2026",
+   "i18n": {
+    "ca": {
+     "title": "Hanukkà, la festa de les llums",
+     "summary": "Vuit nits de llum, a partir de la posta de sol del 4 de desembre. Cada vespre les famílies encenen una espelma més a la menorà, juguen al dreidel i mengen latkes i bunyols fregits amb oli.",
+     "where": "Comunitats jueves de tot el món"
+    },
+    "fr": {
+     "title": "Hanoukka, la fête des Lumières",
+     "summary": "Huit nuits de lumière, à partir du coucher du soleil le 4 décembre. Chaque soir, les familles allument une bougie de plus sur la hanoukkia, jouent à la toupie et mangent latkes et beignets frits dans l'huile.",
+     "where": "Communautés juives du monde entier"
+    },
+    "ru": {
+     "title": "Ханука, праздник огней",
+     "summary": "Восемь вечеров света, начиная с заката 4 декабря. Каждый вечер семьи зажигают на ханукии ещё одну свечу, играют в волчок и едят латкес и пончики, жаренные в масле.",
+     "where": "Еврейские общины по всему миру"
     }
    }
   },
@@ -130,6 +274,169 @@
     "ru": {
      "title": "Всемирный день почв",
      "summary": "День, посвящённый здоровым почвам — тихой основе продовольствия, лесов и чистой воды."
+    }
+   }
+  },
+  {
+   "id": "sinterklaas-2026",
+   "date": "2026-12-05",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Sinterklaas evening",
+   "summary": "On the eve of St Nicholas, Dutch families swap presents wrapped with funny rhyming poems, and children find chocolate letters. In Belgium, gifts arrive on the morning of 6 December.",
+   "where": "Netherlands and Belgium",
+   "link": "https://en.wikipedia.org/wiki/Sinterklaas",
+   "i18n": {
+    "ca": {
+     "title": "Vetllada de Sinterklaas",
+     "summary": "La vigília de Sant Nicolau, les famílies neerlandeses s'intercanvien regals acompanyats de poemes rimats i divertits, i els infants troben lletres de xocolata. A Bèlgica, els regals arriben el matí del 6 de desembre.",
+     "where": "Països Baixos i Bèlgica"
+    },
+    "fr": {
+     "title": "Soirée de Sinterklaas",
+     "summary": "La veille de la Saint-Nicolas, les familles néerlandaises s'échangent des cadeaux accompagnés de poèmes rimés et drôles, et les enfants trouvent des lettres en chocolat. En Belgique, les cadeaux arrivent le matin du 6 décembre.",
+     "where": "Pays-Bas et Belgique"
+    },
+    "ru": {
+     "title": "Вечер Синтерклааса",
+     "summary": "В канун Николина дня нидерландские семьи обмениваются подарками со смешными стихами, а дети находят шоколадные буквы. В Бельгии подарки появляются утром 6 декабря.",
+     "where": "Нидерланды и Бельгия"
+    }
+   }
+  },
+  {
+   "id": "lyon-fete-des-lumieres-2026",
+   "date": "2026-12-05",
+   "end": "2026-12-08",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Lyon's Festival of Lights",
+   "summary": "For four nights artists light up Lyon's buildings, parks and streets with projections and installations, while residents put candles on their windowsills, a tradition dating back to 1852.",
+   "where": "Lyon, France",
+   "link": "https://www.lyon.fr/node/952681",
+   "i18n": {
+    "ca": {
+     "title": "Festa de les Llums de Lió",
+     "summary": "Durant quatre nits, artistes il·luminen edificis, parcs i carrers de Lió amb projeccions i instal·lacions, mentre els veïns posen espelmes a les finestres, una tradició que es remunta a 1852.",
+     "where": "Lió, França"
+    },
+    "fr": {
+     "title": "Fête des Lumières",
+     "summary": "Pendant quatre nuits, des artistes illuminent les bâtiments, les parcs et les rues de Lyon de projections et d'installations, tandis que les habitants posent des lumignons à leurs fenêtres, une tradition qui remonte à 1852.",
+     "where": "Lyon, France"
+    },
+    "ru": {
+     "title": "Праздник света в Лионе",
+     "summary": "Четыре ночи художники подсвечивают здания, парки и улицы Лиона проекциями и инсталляциями, а жители ставят свечи на подоконники — эта традиция существует с 1852 года.",
+     "where": "Лион, Франция"
+    }
+   }
+  },
+  {
+   "id": "st-nicholas-day-2026",
+   "date": "2026-12-06",
+   "category": "Culture",
+   "importance": 3,
+   "title": "St Nicholas Day",
+   "summary": "Children wake up to sweets and small gifts in their boots, left overnight by St Nicholas. In Alpine towns, the evening before belongs to the shaggy, bell-ringing Krampus.",
+   "where": "Germany, Austria, Poland, Czechia and beyond",
+   "link": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day",
+   "i18n": {
+    "ca": {
+     "title": "Sant Nicolau",
+     "summary": "Els infants es desperten amb llaminadures i petits regals a les botes, que Sant Nicolau hi ha deixat durant la nit. Als pobles alpins, la vetlla és per al pelut Krampus i les seves esquelles.",
+     "where": "Alemanya, Àustria, Polònia, Txèquia i més enllà"
+    },
+    "fr": {
+     "title": "La Saint-Nicolas",
+     "summary": "Les enfants trouvent au réveil des friandises et de petits cadeaux dans leurs bottes, laissés pendant la nuit par saint Nicolas. Dans les villages alpins, la veille appartient au Krampus, hirsute et couvert de cloches.",
+     "where": "Allemagne, Autriche, Pologne, Tchéquie et au-delà"
+    },
+    "ru": {
+     "title": "День святого Николая",
+     "summary": "Утром дети находят в сапожках сладости и маленькие подарки от святого Николая. В альпийских городках накануне вечером по улицам бродит лохматый Крампус с колокольчиками.",
+     "where": "Германия, Австрия, Польша, Чехия и другие страны"
+    }
+   }
+  },
+  {
+   "id": "velitas-2026",
+   "date": "2026-12-07",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Night of the Little Candles",
+   "summary": "Colombians open the Christmas season by setting candles and paper lanterns on windows, balconies and pavements, lighting up whole neighbourhoods on the eve of the Immaculate Conception.",
+   "where": "Colombia",
+   "link": "https://en.wikipedia.org/wiki/D%C3%ADa_de_las_Velitas",
+   "i18n": {
+    "ca": {
+     "title": "Nit de les Espelmetes",
+     "summary": "Els colombians obren la temporada de Nadal posant espelmes i fanalets de paper a finestres, balcons i voreres, i il·luminen barris sencers la vigília de la Immaculada.",
+     "where": "Colòmbia"
+    },
+    "fr": {
+     "title": "Nuit des petites bougies",
+     "summary": "Les Colombiens ouvrent la saison de Noël en posant bougies et lanternes en papier aux fenêtres, aux balcons et sur les trottoirs, illuminant des quartiers entiers la veille de l'Immaculée Conception.",
+     "where": "Colombie"
+    },
+    "ru": {
+     "title": "Ночь маленьких свечей",
+     "summary": "Колумбийцы открывают рождественский сезон: ставят свечи и бумажные фонарики на окна, балконы и тротуары, и в канун праздника Непорочного зачатия светятся целые кварталы.",
+     "where": "Колумбия"
+    }
+   }
+  },
+  {
+   "id": "bodhi-day-2026",
+   "date": "2026-12-08",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Bodhi Day",
+   "summary": "Buddhists remember the Buddha's enlightenment under the Bodhi tree with meditation, chanting and kindness. Zen temples in Japan mark it as Rōhatsu, after a week of intense meditation.",
+   "where": "Buddhist communities, especially Japan",
+   "link": "https://en.wikipedia.org/wiki/Bodhi_Day",
+   "i18n": {
+    "ca": {
+     "title": "Dia del Bodhi",
+     "summary": "Els budistes recorden la il·luminació de Buda sota l'arbre Bodhi amb meditació, cants i actes de bondat. Als temples zen del Japó se celebra com a Rōhatsu, després d'una setmana de meditació intensa.",
+     "where": "Comunitats budistes, sobretot al Japó"
+    },
+    "fr": {
+     "title": "Jour de la Bodhi",
+     "summary": "Les bouddhistes célèbrent l'Éveil du Bouddha sous l'arbre de la Bodhi par la méditation, les chants et la bienveillance. Les temples zen du Japon le fêtent sous le nom de Rōhatsu, après une semaine de méditation intense.",
+     "where": "Communautés bouddhistes, surtout au Japon"
+    },
+    "ru": {
+     "title": "День Бодхи",
+     "summary": "Буддисты вспоминают просветление Будды под деревом Бодхи медитацией, песнопениями и добрыми делами. В дзэнских храмах Японии это Рохацу — завершение недели интенсивной медитации.",
+     "where": "Буддийские общины, особенно в Японии"
+    }
+   }
+  },
+  {
+   "id": "immaculate-conception-2026",
+   "date": "2026-12-08",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Feast of the Immaculate Conception",
+   "summary": "A public holiday across much of southern Europe. Many Italians put up their Christmas tree today, and in Rome the Pope lays flowers at the Marian column by the Spanish Steps.",
+   "where": "Spain, Italy, Portugal and Latin America",
+   "link": "https://en.wikipedia.org/wiki/Feast_of_the_Immaculate_Conception",
+   "i18n": {
+    "ca": {
+     "title": "La Immaculada",
+     "summary": "Festiu en bona part del sud d'Europa. Molts italians posen l'arbre de Nadal avui, i a Roma el papa ofereix flors a la columna de la Immaculada, al costat de la Plaça d'Espanya.",
+     "where": "Espanya, Itàlia, Portugal i Amèrica Llatina"
+    },
+    "fr": {
+     "title": "L'Immaculée Conception",
+     "summary": "Un jour férié dans une grande partie de l'Europe du Sud. Beaucoup d'Italiens installent leur sapin aujourd'hui, et à Rome le pape dépose des fleurs au pied de la colonne mariale près de la place d'Espagne.",
+     "where": "Espagne, Italie, Portugal et Amérique latine"
+    },
+    "ru": {
+     "title": "Праздник Непорочного зачатия",
+     "summary": "Выходной день на большей части юга Европы. Многие итальянцы наряжают ёлку именно сегодня, а в Риме папа возлагает цветы к колонне Девы Марии у Испанской лестницы.",
+     "where": "Испания, Италия, Португалия и Латинская Америка"
     }
    }
   },
@@ -200,6 +507,61 @@
    }
   },
   {
+   "id": "guadalupe-2026",
+   "date": "2026-12-12",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Our Lady of Guadalupe",
+   "summary": "Millions of pilgrims travel to the Basilica of Guadalupe in Mexico City, one of the world's most visited shrines, with mariachi serenades at midnight, flowers and traditional dances.",
+   "where": "Mexico and the Americas",
+   "link": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Guadalupe",
+   "i18n": {
+    "ca": {
+     "title": "Mare de Déu de Guadalupe",
+     "summary": "Milions de pelegrins arriben a la basílica de Guadalupe, a Ciutat de Mèxic, un dels santuaris més visitats del món, amb serenates de mariachis a mitjanit, flors i danses tradicionals.",
+     "where": "Mèxic i les Amèriques"
+    },
+    "fr": {
+     "title": "Notre-Dame de Guadalupe",
+     "summary": "Des millions de pèlerins se rendent à la basilique de Guadalupe, à Mexico, l'un des sanctuaires les plus visités au monde, avec sérénades de mariachis à minuit, fleurs et danses traditionnelles.",
+     "where": "Mexique et Amériques"
+    },
+    "ru": {
+     "title": "День Девы Марии Гваделупской",
+     "summary": "Миллионы паломников приходят в базилику Гваделупы в Мехико — одну из самых посещаемых святынь мира. В полночь звучат серенады мариачи, повсюду цветы и народные танцы.",
+     "where": "Мексика и Америка"
+    }
+   }
+  },
+  {
+   "id": "yule-lads-2026",
+   "date": "2026-12-12",
+   "end": "2026-12-24",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Iceland's Yule Lads arrive",
+   "summary": "Thirteen mischievous Yule Lads come down from the mountains, one each night, leaving small gifts in children's shoes on the windowsill, or a raw potato for the naughty ones.",
+   "where": "Iceland",
+   "link": "https://en.wikipedia.org/wiki/Yule_Lads",
+   "i18n": {
+    "ca": {
+     "title": "Arriben els follets de Nadal d'Islàndia",
+     "summary": "Tretze follets entremaliats baixen de les muntanyes, un cada nit, i deixen petits regals a les sabates que els infants posen a la finestra, o una patata crua si s'han portat malament.",
+     "where": "Islàndia"
+    },
+    "fr": {
+     "title": "Arrivée des lutins de Noël islandais",
+     "summary": "Treize lutins farceurs descendent des montagnes, un chaque nuit, et laissent de petits cadeaux dans les chaussures posées à la fenêtre, ou une pomme de terre crue pour les enfants pas sages.",
+     "where": "Islande"
+    },
+    "ru": {
+     "title": "В Исландию приходят Йольские парни",
+     "summary": "Тринадцать озорных Йольских парней спускаются с гор, по одному за ночь, и оставляют в детских ботинках на подоконнике маленькие подарки, а непослушным — сырую картофелину.",
+     "where": "Исландия"
+    }
+   }
+  },
+  {
    "id": "geminids-2026",
    "date": "2026-12-13",
    "end": "2026-12-14",
@@ -219,6 +581,89 @@
     "ru": {
      "title": "Пик метеорного потока Геминиды",
      "summary": "Часто лучший звездопад года: до 120 метеоров в час под тёмным небом."
+    }
+   }
+  },
+  {
+   "id": "st-lucia-2026",
+   "date": "2026-12-13",
+   "category": "Culture",
+   "importance": 3,
+   "title": "St Lucia's Day",
+   "summary": "In the darkest weeks of the year, processions led by a girl in a crown of candles sing in schools, churches and homes, with saffron buns and gingerbread.",
+   "where": "Sweden, Norway and Finland",
+   "link": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day",
+   "i18n": {
+    "ca": {
+     "title": "Santa Llúcia",
+     "summary": "En les setmanes més fosques de l'any, processons encapçalades per una noia amb una corona d'espelmes canten a escoles, esglésies i cases, amb brioixos de safrà i galetes de gingebre.",
+     "where": "Suècia, Noruega i Finlàndia"
+    },
+    "fr": {
+     "title": "La Sainte-Lucie",
+     "summary": "Au cœur des semaines les plus sombres de l'année, des cortèges menés par une jeune fille couronnée de bougies chantent dans les écoles, les églises et les maisons, avec brioches au safran et pains d'épices.",
+     "where": "Suède, Norvège et Finlande"
+    },
+    "ru": {
+     "title": "День святой Люсии",
+     "summary": "В самые тёмные недели года процессии во главе с девушкой в венце из свечей поют в школах, церквях и домах, а к столу подают шафрановые булочки и имбирное печенье.",
+     "where": "Швеция, Норвегия и Финляндия"
+    }
+   }
+  },
+  {
+   "id": "las-posadas-2026",
+   "date": "2026-12-16",
+   "end": "2026-12-24",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Las Posadas",
+   "summary": "Nine nights of processions re-enacting Mary and Joseph's search for shelter. Neighbours sing at each other's doors, then share tamales, hot fruit punch and a star-shaped piñata.",
+   "where": "Mexico and Central America",
+   "link": "https://en.wikipedia.org/wiki/Las_Posadas",
+   "i18n": {
+    "ca": {
+     "title": "Las Posadas",
+     "summary": "Nou nits de processons que recreen la recerca d'allotjament de Maria i Josep. Els veïns canten a les portes dels altres i després comparteixen tamales, ponx calent de fruita i una piñata en forma d'estrella.",
+     "where": "Mèxic i l'Amèrica Central"
+    },
+    "fr": {
+     "title": "Las Posadas",
+     "summary": "Neuf nuits de processions qui rejouent la recherche d'un abri par Marie et Joseph. Les voisins chantent aux portes les uns des autres, puis partagent tamales, punch chaud aux fruits et une piñata en forme d'étoile.",
+     "where": "Mexique et Amérique centrale"
+    },
+    "ru": {
+     "title": "Лас-Посадас",
+     "summary": "Девять вечеров шествий в память о том, как Мария и Иосиф искали ночлег. Соседи поют у дверей друг друга, а потом вместе едят тамалес, пьют горячий фруктовый пунш и разбивают пиньяту-звезду.",
+     "where": "Мексика и Центральная Америка"
+    }
+   }
+  },
+  {
+   "id": "simbang-gabi-2026",
+   "date": "2026-12-16",
+   "end": "2026-12-24",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Simbang Gabi",
+   "summary": "Filipinos attend nine dawn masses before Christmas, then gather outside the churches for bibingka rice cakes and purple puto bumbong under glowing parol star lanterns.",
+   "where": "Philippines",
+   "link": "https://en.wikipedia.org/wiki/Simbang_Gabi",
+   "i18n": {
+    "ca": {
+     "title": "Simbang Gabi",
+     "summary": "Els filipins assisteixen a nou misses a trenc d'alba abans de Nadal i després es troben davant les esglésies per menjar pastissos d'arròs bibingka i puto bumbong sota fanals d'estel parol.",
+     "where": "Filipines"
+    },
+    "fr": {
+     "title": "Simbang Gabi",
+     "summary": "Les Philippins assistent à neuf messes à l'aube avant Noël, puis se retrouvent devant les églises autour de gâteaux de riz bibingka et de puto bumbong, sous les lanternes étoilées parol.",
+     "where": "Philippines"
+    },
+    "ru": {
+     "title": "Симбанг Габи",
+     "summary": "Перед Рождеством филиппинцы посещают девять предрассветных месс, а после собираются у церквей за рисовыми пирожками бибингка и путо бумбонг под светящимися фонарями-звёздами парол.",
+     "where": "Филиппины"
     }
    }
   },
@@ -289,6 +734,33 @@
    }
   },
   {
+   "id": "yalda-2026",
+   "date": "2026-12-21",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Yalda Night",
+   "summary": "On the longest night of the year, Iranian families stay up together eating pomegranates and watermelon, reading the poetry of Hafez and welcoming the return of the sun.",
+   "where": "Iran, Afghanistan and Central Asia",
+   "link": "https://en.wikipedia.org/wiki/Yalda_Night",
+   "i18n": {
+    "ca": {
+     "title": "Nit de Yalda",
+     "summary": "La nit més llarga de l'any, les famílies iranianes vetllen juntes menjant magranes i síndria, llegint la poesia de Hafez i donant la benvinguda al retorn del sol.",
+     "where": "Iran, Afganistan i Àsia Central"
+    },
+    "fr": {
+     "title": "Nuit de Yalda",
+     "summary": "Pendant la nuit la plus longue de l'année, les familles iraniennes veillent ensemble en mangeant grenades et pastèque, en lisant la poésie de Hafez et en saluant le retour du soleil.",
+     "where": "Iran, Afghanistan et Asie centrale"
+    },
+    "ru": {
+     "title": "Ночь Ялда",
+     "summary": "В самую длинную ночь года иранские семьи не спят до утра: едят гранаты и арбуз, читают стихи Хафиза и встречают возвращение солнца.",
+     "where": "Иран, Афганистан и Центральная Азия"
+    }
+   }
+  },
+  {
    "id": "ursids-2026",
    "date": "2026-12-22",
    "category": "Sky",
@@ -307,6 +779,87 @@
     "ru": {
      "title": "Пик метеорного потока Урсиды",
      "summary": "Тихий, но очаровательный метеорный поток, видимый из созвездия Малой Медведицы; лучше всего наблюдать в тёмные ночи около солнцестояния."
+    }
+   }
+  },
+  {
+   "id": "dongzhi-2026",
+   "date": "2026-12-22",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Winter Solstice Festival",
+   "summary": "In China, Dongzhi means a family dinner of dumplings or sweet rice balls. Koreans eat red bean porridge, and in Japan people soak in hot baths with floating yuzu fruit.",
+   "where": "China, Taiwan, Korea and Japan",
+   "link": "https://en.wikipedia.org/wiki/Dongzhi_Festival",
+   "i18n": {
+    "ca": {
+     "title": "Festa del solstici d'hivern",
+     "summary": "A la Xina, el Dongzhi vol dir sopar en família amb raviolis o boletes dolces d'arròs. Els coreans mengen farinetes de mongetes vermelles, i al Japó la gent es banya en aigua calenta amb fruits de yuzu.",
+     "where": "Xina, Taiwan, Corea i Japó"
+    },
+    "fr": {
+     "title": "Fête du solstice d'hiver",
+     "summary": "En Chine, Dongzhi rime avec dîner de famille autour de raviolis ou de boulettes de riz sucrées. Les Coréens mangent une bouillie de haricots rouges, et au Japon on prend un bain chaud où flottent des yuzus.",
+     "where": "Chine, Taïwan, Corée et Japon"
+    },
+    "ru": {
+     "title": "Праздник зимнего солнцестояния",
+     "summary": "В Китае Дунчжи — это семейный ужин с пельменями или сладкими рисовыми шариками. Корейцы едят кашу из красной фасоли, а японцы принимают горячую ванну с плодами юдзу.",
+     "where": "Китай, Тайвань, Корея и Япония"
+    }
+   }
+  },
+  {
+   "id": "el-gordo-2026",
+   "date": "2026-12-22",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Spain's Christmas lottery, El Gordo",
+   "summary": "Schoolchildren sing out the winning numbers live on TV all morning. Because tickets are shared by whole offices, villages and families, winners often celebrate together in the street.",
+   "where": "Spain",
+   "link": "https://en.wikipedia.org/wiki/Spanish_Christmas_Lottery",
+   "i18n": {
+    "ca": {
+     "title": "La Loteria de Nadal",
+     "summary": "Els nens de San Ildefonso canten els números premiats en directe tot el matí. Com que els bitllets es comparteixen entre oficines, pobles i famílies, sovint els guanyadors ho celebren junts al carrer.",
+     "where": "Espanya"
+    },
+    "fr": {
+     "title": "La loterie de Noël espagnole, El Gordo",
+     "summary": "Des écoliers chantent les numéros gagnants en direct à la télévision toute la matinée. Comme les billets sont partagés par des bureaux, des villages et des familles entiers, les gagnants fêtent souvent ça ensemble dans la rue.",
+     "where": "Espagne"
+    },
+    "ru": {
+     "title": "Рождественская лотерея Испании «Эль Гордо»",
+     "summary": "Школьники всё утро нараспев объявляют выигрышные номера в прямом эфире. Билеты обычно покупают вскладчину целыми офисами, деревнями и семьями, поэтому победители часто празднуют вместе прямо на улице.",
+     "where": "Испания"
+    }
+   }
+  },
+  {
+   "id": "noche-de-rabanos-2026",
+   "date": "2026-12-23",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Night of the Radishes",
+   "summary": "In Oaxaca's main square, farmers and artists show off giant radishes carved into nativity scenes, saints, animals and dancers, in a contest held since 1897.",
+   "where": "Oaxaca, Mexico",
+   "link": "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
+   "i18n": {
+    "ca": {
+     "title": "Nit dels Raves",
+     "summary": "A la plaça major d'Oaxaca, pagesos i artistes exhibeixen raves gegants tallats en forma de pessebres, sants, animals i ballarins, en un concurs que se celebra des de 1897.",
+     "where": "Oaxaca, Mèxic"
+    },
+    "fr": {
+     "title": "Nuit des radis",
+     "summary": "Sur la grand-place d'Oaxaca, paysans et artistes exposent des radis géants sculptés en crèches, en saints, en animaux et en danseurs, lors d'un concours organisé depuis 1897.",
+     "where": "Oaxaca, Mexique"
+    },
+    "ru": {
+     "title": "Ночь редисок",
+     "summary": "На главной площади Оахаки фермеры и художники показывают гигантские редиски, вырезанные в виде вертепов, святых, животных и танцоров. Этот конкурс проводят с 1897 года.",
+     "where": "Оахака, Мексика"
     }
    }
   },
@@ -333,6 +886,278 @@
    }
   },
   {
+   "id": "christmas-eve-2026",
+   "date": "2026-12-24",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Christmas Eve",
+   "summary": "The main Christmas celebration in much of Europe and Latin America: Poland's Wigilia supper, Germany's Heiligabend, Spain's Nochebuena and France's réveillon, often followed by midnight mass.",
+   "where": "Europe and Latin America",
+   "link": "https://en.wikipedia.org/wiki/Christmas_Eve",
+   "i18n": {
+    "ca": {
+     "title": "Nit de Nadal",
+     "summary": "La gran celebració nadalenca de bona part d'Europa i l'Amèrica Llatina: la Wigilia polonesa, el Heiligabend alemany, la Nochebuena espanyola i el réveillon francès, sovint amb missa del gall.",
+     "where": "Europa i Amèrica Llatina"
+    },
+    "fr": {
+     "title": "Réveillon de Noël",
+     "summary": "La grande fête de Noël dans une bonne partie de l'Europe et de l'Amérique latine : la Wigilia polonaise, le Heiligabend allemand, la Nochebuena espagnole et le réveillon français, souvent suivis de la messe de minuit.",
+     "where": "Europe et Amérique latine"
+    },
+    "ru": {
+     "title": "Сочельник",
+     "summary": "Главный рождественский вечер в большей части Европы и Латинской Америки: польская Вигилия, немецкий Heiligabend, испанская Ночебуэна и французский ревейон, а после — часто полуночная месса.",
+     "where": "Европа и Латинская Америка"
+    }
+   }
+  },
+  {
+   "id": "caga-tio-2026",
+   "date": "2026-12-24",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Caga Tió",
+   "summary": "Catalan children 'feed' a smiling log for weeks under a blanket. On Christmas Eve or Day they tap it with sticks while singing, and it 'gives' sweets and small presents.",
+   "where": "Catalonia",
+   "link": "https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal",
+   "i18n": {
+    "ca": {
+     "title": "Fer cagar el tió",
+     "summary": "Durant setmanes, la canalla «alimenta» un tronc somrient tapat amb una manta. La nit o el dia de Nadal el piquen amb bastons tot cantant, i el tió «caga» llaminadures i petits regals.",
+     "where": "Catalunya"
+    },
+    "fr": {
+     "title": "Caga Tió",
+     "summary": "Pendant des semaines, les enfants catalans « nourrissent » une bûche souriante couverte d'une couverture. Le soir ou le jour de Noël, ils la frappent avec des bâtons en chantant, et elle leur « donne » des bonbons et de petits cadeaux.",
+     "where": "Catalogne"
+    },
+    "ru": {
+     "title": "Кага Тио",
+     "summary": "Несколько недель каталонские дети «кормят» улыбающееся полено, укрытое пледом. В Сочельник или на Рождество его постукивают палками под песенку, и оно «дарит» сладости и маленькие подарки.",
+     "where": "Каталония"
+    }
+   }
+  },
+  {
+   "id": "christmas-2026",
+   "date": "2026-12-25",
+   "category": "Culture",
+   "importance": 5,
+   "title": "Christmas Day",
+   "summary": "Billions of people celebrate with family meals, gifts and carols, from Bethlehem to Manila, where Christmas lights have been up since September. In Japan, it is a day for strawberry sponge cake.",
+   "where": "Worldwide",
+   "link": "https://en.wikipedia.org/wiki/Christmas",
+   "i18n": {
+    "ca": {
+     "title": "Nadal",
+     "summary": "Milers de milions de persones ho celebren amb àpats en família, regals i nadales, de Betlem a Manila, on els llums de Nadal brillen des del setembre. Al Japó és el dia del pastís de maduixes.",
+     "where": "Arreu del món"
+    },
+    "fr": {
+     "title": "Noël",
+     "summary": "Des milliards de personnes le fêtent avec repas de famille, cadeaux et chants, de Bethléem à Manille, où les illuminations brillent depuis septembre. Au Japon, c'est le jour du gâteau aux fraises.",
+     "where": "Monde entier"
+    },
+    "ru": {
+     "title": "Рождество",
+     "summary": "Миллиарды людей празднуют семейным застольем, подарками и гимнами — от Вифлеема до Манилы, где рождественские огни горят с сентября. В Японии это день клубничного бисквитного торта.",
+     "where": "Весь мир"
+    }
+   }
+  },
+  {
+   "id": "st-stephens-day-2026",
+   "date": "2026-12-26",
+   "category": "Culture",
+   "importance": 2,
+   "title": "St Stephen's Day and Boxing Day",
+   "summary": "A second day of Christmas: Catalans eat canelons made from the leftovers, Irish 'wren boys' go door to door with music, and Britain heads out for Boxing Day walks and football.",
+   "where": "Catalonia, Ireland, the UK and Central Europe",
+   "link": "https://en.wikipedia.org/wiki/St._Stephen%27s_Day",
+   "i18n": {
+    "ca": {
+     "title": "Sant Esteve i Boxing Day",
+     "summary": "Un segon dia de Nadal: a Catalunya es mengen canelons fets amb les sobres, a Irlanda els «wren boys» van de porta en porta amb música, i els britànics surten a passejar i a veure futbol.",
+     "where": "Catalunya, Irlanda, el Regne Unit i l'Europa central"
+    },
+    "fr": {
+     "title": "La Saint-Étienne et le Boxing Day",
+     "summary": "Un deuxième jour de Noël : les Catalans mangent des cannellonis faits avec les restes, les « wren boys » irlandais vont de porte en porte en musique, et les Britanniques sortent marcher et voir du football.",
+     "where": "Catalogne, Irlande, Royaume-Uni et Europe centrale"
+    },
+    "ru": {
+     "title": "День святого Стефана и Boxing Day",
+     "summary": "Второй день Рождества: каталонцы едят канелоны из остатков праздничного ужина, ирландские «рен-бойз» ходят по домам с музыкой, а британцы гуляют и смотрят футбол.",
+     "where": "Каталония, Ирландия, Великобритания и Центральная Европа"
+    }
+   }
+  },
+  {
+   "id": "kwanzaa-2026",
+   "date": "2026-12-26",
+   "end": "2027-01-01",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Kwanzaa",
+   "summary": "Seven days celebrating African heritage and community, one principle each day, such as unity and creativity, with a candle lit on the kinara and a shared feast on 31 December.",
+   "where": "United States and the African diaspora",
+   "link": "https://en.wikipedia.org/wiki/Kwanzaa",
+   "i18n": {
+    "ca": {
+     "title": "Kwanzaa",
+     "summary": "Set dies que celebren l'herència africana i la comunitat, un principi cada dia, com la unitat o la creativitat, amb una espelma encesa al kinara i un gran àpat compartit el 31 de desembre.",
+     "where": "Estats Units i la diàspora africana"
+    },
+    "fr": {
+     "title": "Kwanzaa",
+     "summary": "Sept jours pour célébrer l'héritage africain et la communauté, un principe par jour, comme l'unité ou la créativité, avec une bougie allumée sur le kinara et un grand repas partagé le 31 décembre.",
+     "where": "États-Unis et diaspora africaine"
+    },
+    "ru": {
+     "title": "Кванза",
+     "summary": "Семь дней в честь африканского наследия и общности: каждый день посвящён одному принципу, например единству или творчеству. Зажигают свечу на подсвечнике кинара, а 31 декабря устраивают общий праздничный ужин.",
+     "where": "США и африканская диаспора"
+    }
+   }
+  },
+  {
+   "id": "junkanoo-2026",
+   "date": "2026-12-26",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Junkanoo",
+   "summary": "In the early hours, Nassau's Bay Street fills with dancers in giant crêpe-paper costumes, cowbells, goatskin drums and horns. A second parade follows on New Year's Day.",
+   "where": "The Bahamas",
+   "link": "https://en.wikipedia.org/wiki/Junkanoo",
+   "i18n": {
+    "ca": {
+     "title": "Junkanoo",
+     "summary": "De matinada, el carrer Bay de Nassau s'omple de ballarins amb vestits gegants de paper crespó, esquelles, tambors de pell de cabra i trompes. El dia de Cap d'Any hi ha una segona desfilada.",
+     "where": "Bahames"
+    },
+    "fr": {
+     "title": "Junkanoo",
+     "summary": "Aux petites heures, Bay Street, à Nassau, se remplit de danseurs aux costumes géants en papier crépon, de sonnailles, de tambours en peau de chèvre et de cuivres. Un second défilé a lieu le jour de l'An.",
+     "where": "Bahamas"
+    },
+    "ru": {
+     "title": "Джанкану",
+     "summary": "Ещё до рассвета улицу Бэй-стрит в Нассау заполняют танцоры в огромных костюмах из гофрированной бумаги, с колокольчиками, барабанами из козьей кожи и трубами. Второй парад — в Новый год.",
+     "where": "Багамы"
+    }
+   }
+  },
+  {
+   "id": "holy-innocents-2026",
+   "date": "2026-12-28",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Day of the Holy Innocents",
+   "summary": "The Spanish-speaking world's April Fools' Day: newspapers and TV run invented stories, and in Catalonia people secretly stick paper dolls, the 'llufes', on each other's backs.",
+   "where": "Spain and Latin America",
+   "link": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes",
+   "i18n": {
+    "ca": {
+     "title": "Dia dels Sants Innocents",
+     "summary": "El dia de les bromes del món hispà: diaris i televisions publiquen notícies inventades, i a Catalunya la gent penja llufes a l'esquena dels altres sense que se n'adonin.",
+     "where": "Espanya i Amèrica Llatina"
+    },
+    "fr": {
+     "title": "Jour des Saints Innocents",
+     "summary": "Le poisson d'avril du monde hispanophone : journaux et télévisions publient de fausses nouvelles, et en Catalogne on accroche discrètement des bonshommes en papier, les « llufes », dans le dos des autres.",
+     "where": "Espagne et Amérique latine"
+    },
+    "ru": {
+     "title": "День святых младенцев",
+     "summary": "Испаноязычный аналог 1 апреля: газеты и телевидение выпускают выдуманные новости, а в Каталонии люди незаметно прицепляют друг другу на спину бумажных человечков — «льюфес».",
+     "where": "Испания и Латинская Америка"
+    }
+   }
+  },
+  {
+   "id": "hogmanay-2026",
+   "date": "2026-12-29",
+   "end": "2027-01-01",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Hogmanay",
+   "summary": "Scotland's New Year starts with Edinburgh's torchlight procession on 29 December and peaks with fireworks over the castle, 'Auld Lang Syne' and first-footing visits after midnight.",
+   "where": "Scotland",
+   "link": "https://edwinterfest.com/hogmanay",
+   "i18n": {
+    "ca": {
+     "title": "Hogmanay",
+     "summary": "El Cap d'Any escocès comença amb la processó de torxes d'Edimburg el 29 de desembre i culmina amb focs artificials sobre el castell, «Auld Lang Syne» i les primeres visites després de mitjanit.",
+     "where": "Escòcia"
+    },
+    "fr": {
+     "title": "Hogmanay",
+     "summary": "Le Nouvel An écossais commence avec la procession aux flambeaux d'Édimbourg le 29 décembre et culmine avec le feu d'artifice au-dessus du château, « Auld Lang Syne » et les premières visites après minuit.",
+     "where": "Écosse"
+    },
+    "ru": {
+     "title": "Хогманай",
+     "summary": "Шотландский Новый год начинается с факельного шествия в Эдинбурге 29 декабря, а в полночь — салют над замком, песня «Auld Lang Syne» и обычай «первого гостя».",
+     "where": "Шотландия"
+    }
+   }
+  },
+  {
+   "id": "omisoka-2026",
+   "date": "2026-12-31",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Ōmisoka, New Year's Eve in Japan",
+   "summary": "Families eat toshikoshi soba noodles for a long life, and around midnight Buddhist temples ring their bells 108 times to clear away the troubles of the past year.",
+   "where": "Japan",
+   "link": "https://en.wikipedia.org/wiki/%C5%8Cmisoka",
+   "i18n": {
+    "ca": {
+     "title": "Ōmisoka, la nit de Cap d'Any al Japó",
+     "summary": "Les famílies mengen fideus toshikoshi soba per tenir una vida llarga, i cap a mitjanit els temples budistes fan sonar les campanes 108 vegades per esvair els mals de l'any que s'acaba.",
+     "where": "Japó"
+    },
+    "fr": {
+     "title": "Ōmisoka, la Saint-Sylvestre japonaise",
+     "summary": "Les familles mangent des nouilles toshikoshi soba pour une longue vie, et vers minuit les temples bouddhistes font sonner leurs cloches 108 fois pour chasser les soucis de l'année écoulée.",
+     "where": "Japon"
+    },
+    "ru": {
+     "title": "Омисока, японский канун Нового года",
+     "summary": "Семьи едят лапшу тосикоси-соба — к долгой жизни, а около полуночи буддийские храмы 108 раз бьют в колокола, чтобы прогнать заботы уходящего года.",
+     "where": "Япония"
+    }
+   }
+  },
+  {
+   "id": "new-years-eve-2026",
+   "date": "2026-12-31",
+   "category": "Culture",
+   "importance": 5,
+   "title": "New Year's Eve",
+   "summary": "Midnight travels around the planet: fireworks over Sydney Harbour, twelve grapes in Spain, Seoul's Bosingak bell, and Russia's Novy God with a decorated fir tree and Ded Moroz.",
+   "where": "Worldwide",
+   "link": "https://en.wikipedia.org/wiki/New_Year%27s_Eve",
+   "i18n": {
+    "ca": {
+     "title": "Cap d'Any",
+     "summary": "La mitjanit dona la volta al planeta: focs artificials al port de Sydney, dotze grans de raïm a Espanya, la campana Bosingak de Seül i el Nóvi God rus, amb l'avet guarnit i Ded Moroz.",
+     "where": "Arreu del món"
+    },
+    "fr": {
+     "title": "Saint-Sylvestre",
+     "summary": "Minuit fait le tour de la planète : feux d'artifice sur la baie de Sydney, douze grains de raisin en Espagne, la cloche Bosingak de Séoul et le Novy God russe, avec le sapin décoré et Ded Moroz.",
+     "where": "Monde entier"
+    },
+    "ru": {
+     "title": "Новогодняя ночь",
+     "summary": "Полночь обходит планету: салют над гаванью Сиднея, двенадцать виноградин в Испании, колокол Посингак в Сеуле и, конечно, российский Новый год с наряженной ёлкой и Дедом Морозом.",
+     "where": "Весь мир"
+    }
+   }
+  },
+  {
    "id": "im3-moon-2026",
    "date": "2026-12",
    "category": "Space",
@@ -351,6 +1176,62 @@
     "ru": {
      "title": "Посадочный модуль IM-3 летит к лунному «завитку»",
      "summary": "Робот-модуль при поддержке NASA должен сесть у Райнер-Гаммы — загадочного светлого завитка на Луне — и изучить местное магнитное поле."
+    }
+   }
+  },
+  {
+   "id": "shogatsu-2027",
+   "date": "2027-01-01",
+   "end": "2027-01-03",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Shōgatsu, Japanese New Year",
+   "summary": "Japan's biggest holiday: the year's first shrine visit (hatsumōde), lacquered boxes of osechi dishes, New Year cards, and children receiving otoshidama money envelopes.",
+   "where": "Japan",
+   "link": "https://en.wikipedia.org/wiki/Japanese_New_Year",
+   "i18n": {
+    "ca": {
+     "title": "Shōgatsu, el Cap d'Any japonès",
+     "summary": "La festa més gran del Japó: la primera visita de l'any al santuari (hatsumōde), capses lacades plenes de plats osechi, felicitacions d'Any Nou i sobres amb diners, els otoshidama, per als infants.",
+     "where": "Japó"
+    },
+    "fr": {
+     "title": "Shōgatsu, le Nouvel An japonais",
+     "summary": "La plus grande fête du Japon : première visite de l'année au sanctuaire (hatsumōde), boîtes laquées remplies de plats osechi, cartes de vœux et enveloppes d'argent otoshidama pour les enfants.",
+     "where": "Japon"
+    },
+    "ru": {
+     "title": "Сёгацу, японский Новый год",
+     "summary": "Главный праздник Японии: первый в году поход в храм (хацумодэ), лакированные коробки с блюдами осэти, новогодние открытки и конверты с деньгами отосидама для детей.",
+     "where": "Япония"
+    }
+   }
+  },
+  {
+   "id": "vodun-days-2027",
+   "date": "2027-01-02",
+   "end": "2027-01-10",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Vodun Days in Ouidah",
+   "summary": "Benin celebrates its Vodun heritage with masked Egungun dancers, drumming, ceremonies and concerts by the beach at Ouidah, now a full week, ending with the national Vodun holiday on 10 January.",
+   "where": "Ouidah, Benin",
+   "link": "https://beninwebtv.bj/en/benin-the-beninese-government-clarifies-the-reasons-for-the-extension-of-the-vodun-days-2027-in-ouidah/",
+   "i18n": {
+    "ca": {
+     "title": "Vodun Days a Ouidah",
+     "summary": "Benín celebra la seva herència vodun amb balladors emmascarats egungun, tambors, cerimònies i concerts vora la platja d'Ouidah, ara durant una setmana sencera que acaba amb la festa nacional del vodun, el 10 de gener.",
+     "where": "Ouidah, Benín"
+    },
+    "fr": {
+     "title": "Vodun Days à Ouidah",
+     "summary": "Le Bénin célèbre son patrimoine vodun avec les danseurs masqués Egungun, les tambours, des cérémonies et des concerts au bord de la plage de Ouidah, désormais sur une semaine entière qui s'achève avec la fête nationale du vodun, le 10 janvier.",
+     "where": "Ouidah, Bénin"
+    },
+    "ru": {
+     "title": "Дни вуду в Уиде",
+     "summary": "Бенин празднует наследие вуду: танцоры в масках эгунгун, барабаны, обряды и концерты у пляжа в Уиде. Теперь это целая неделя, которая завершается национальным днём вуду 10 января.",
+     "where": "Уида, Бенин"
     }
    }
   },
@@ -400,6 +1281,141 @@
    }
   },
   {
+   "id": "harbin-2027",
+   "date": "2027-01-05",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Harbin Ice and Snow Festival",
+   "summary": "The world's largest ice and snow festival officially opens, with whole palaces, towers and slides carved from frozen river ice and lit up in colour at night.",
+   "where": "Harbin, China",
+   "link": "https://www.icefestivalharbin.com/article-p368-harbin-ice-festival-2027-dates.html",
+   "i18n": {
+    "ca": {
+     "title": "Festival del Gel i la Neu de Harbin",
+     "summary": "S'inaugura oficialment el festival de gel i neu més gran del món, amb palaus, torres i tobogans sencers tallats amb gel del riu i il·luminats de colors a la nit.",
+     "where": "Harbin, Xina"
+    },
+    "fr": {
+     "title": "Festival de glace et de neige de Harbin",
+     "summary": "Le plus grand festival de glace et de neige du monde ouvre officiellement, avec des palais, des tours et des toboggans entiers taillés dans la glace du fleuve et illuminés de couleurs la nuit.",
+     "where": "Harbin, Chine"
+    },
+    "ru": {
+     "title": "Фестиваль льда и снега в Харбине",
+     "summary": "Официально открывается крупнейший в мире фестиваль льда и снега: дворцы, башни и горки из речного льда, вечером подсвеченные всеми цветами.",
+     "where": "Харбин, Китай"
+    }
+   }
+  },
+  {
+   "id": "epiphany-2027",
+   "date": "2027-01-06",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Epiphany, Three Kings' Day",
+   "summary": "Spanish children wake to gifts from the Three Kings after the evening parades of 5 January. Italians welcome the Befana, the French share a galette des rois, and Greeks dive for a cross.",
+   "where": "Spain, Italy, Latin America, Greece and beyond",
+   "link": "https://en.wikipedia.org/wiki/Epiphany_(holiday)",
+   "i18n": {
+    "ca": {
+     "title": "Reis",
+     "summary": "Els infants es lleven amb els regals dels Reis després de les cavalcades del vespre del 5 de gener. Els italians reben la Befana, els francesos comparteixen la galette des rois i els grecs es llancen a l'aigua a buscar una creu.",
+     "where": "Espanya, Itàlia, Amèrica Llatina, Grècia i més enllà"
+    },
+    "fr": {
+     "title": "L'Épiphanie, fête des Rois",
+     "summary": "Les enfants espagnols trouvent les cadeaux des Rois mages après les défilés du soir du 5 janvier. Les Italiens accueillent la Befana, les Français partagent la galette des rois et les Grecs plongent pour repêcher une croix.",
+     "where": "Espagne, Italie, Amérique latine, Grèce et au-delà"
+    },
+    "ru": {
+     "title": "Богоявление, День трёх королей",
+     "summary": "Испанские дети находят подарки от волхвов после вечерних шествий 5 января. Итальянцы встречают добрую ведьму Бефану, французы делят королевский пирог, а греки ныряют за крестом.",
+     "where": "Испания, Италия, Латинская Америка, Греция и другие страны"
+    }
+   }
+  },
+  {
+   "id": "orthodox-christmas-2027",
+   "date": "2027-01-07",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Orthodox Christmas",
+   "summary": "Orthodox Christians who follow the Julian calendar celebrate Christmas after candlelit night services, with family feasts that end the 40-day Nativity fast.",
+   "where": "Russia, Serbia, Georgia, Egypt, Ethiopia and beyond",
+   "link": "https://en.wikipedia.org/wiki/Christmas_in_Russia",
+   "i18n": {
+    "ca": {
+     "title": "Nadal ortodox",
+     "summary": "Els cristians ortodoxos que segueixen el calendari julià celebren Nadal després dels oficis nocturns a la llum de les espelmes, amb àpats familiars que posen fi al dejuni de 40 dies.",
+     "where": "Rússia, Sèrbia, Geòrgia, Egipte, Etiòpia i més enllà"
+    },
+    "fr": {
+     "title": "Noël orthodoxe",
+     "summary": "Les chrétiens orthodoxes qui suivent le calendrier julien fêtent Noël après les offices de nuit à la lueur des bougies, avec des repas de famille qui mettent fin au jeûne de 40 jours.",
+     "where": "Russie, Serbie, Géorgie, Égypte, Éthiopie et au-delà"
+    },
+    "ru": {
+     "title": "Православное Рождество",
+     "summary": "Православные, живущие по юлианскому календарю, встречают Рождество ночной службой при свечах, а потом семейным застольем, которое завершает сорокадневный Рождественский пост.",
+     "where": "Россия, Сербия, Грузия, Египет, Эфиопия и другие страны"
+    }
+   }
+  },
+  {
+   "id": "genna-2027",
+   "date": "2027-01-07",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Genna, Ethiopian Christmas",
+   "summary": "Ethiopians dress in white for all-night church services, then share doro wat stew and injera with family. The rock-hewn churches of Lalibela welcome thousands of pilgrims.",
+   "where": "Ethiopia and Eritrea",
+   "link": "https://www.timeanddate.com/holidays/ethiopia/2027",
+   "i18n": {
+    "ca": {
+     "title": "Genna, el Nadal etíop",
+     "summary": "Els etíops vesteixen de blanc per als oficis de tota la nit i després comparteixen en família l'estofat doro wat amb injera. Les esglésies excavades a la roca de Lalibela reben milers de pelegrins.",
+     "where": "Etiòpia i Eritrea"
+    },
+    "fr": {
+     "title": "Genna, le Noël éthiopien",
+     "summary": "Les Éthiopiens s'habillent de blanc pour les offices de nuit, puis partagent en famille le ragoût doro wat et l'injera. Les églises taillées dans le roc de Lalibela accueillent des milliers de pèlerins.",
+     "where": "Éthiopie et Érythrée"
+    },
+    "ru": {
+     "title": "Генна, эфиопское Рождество",
+     "summary": "Эфиопы в белых одеждах всю ночь проводят на службе, а потом всей семьёй едят рагу доро-ват с лепёшками инджера. Высеченные в скалах церкви Лалибелы принимают тысячи паломников.",
+     "where": "Эфиопия и Эритрея"
+    }
+   }
+  },
+  {
+   "id": "black-nazarene-2027",
+   "date": "2027-01-09",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Feast of the Black Nazarene",
+   "summary": "Millions of barefoot devotees join the Traslación, carrying a centuries-old statue of Christ through Manila's streets in one of the world's largest religious processions.",
+   "where": "Manila, Philippines",
+   "link": "https://en.wikipedia.org/wiki/Black_Nazarene",
+   "i18n": {
+    "ca": {
+     "title": "Festa del Natzarè Negre",
+     "summary": "Milions de devots descalços participen en la Traslación, que porta una imatge centenària de Crist pels carrers de Manila en una de les processons religioses més grans del món.",
+     "where": "Manila, Filipines"
+    },
+    "fr": {
+     "title": "Fête du Nazaréen noir",
+     "summary": "Des millions de fidèles pieds nus participent à la Traslación, qui porte une statue du Christ vieille de plusieurs siècles dans les rues de Manille, l'une des plus grandes processions religieuses du monde.",
+     "where": "Manille, Philippines"
+    },
+    "ru": {
+     "title": "Праздник Чёрного Назарянина",
+     "summary": "Миллионы босоногих верующих участвуют в «Трасласьоне» — шествии со старинной статуей Христа по улицам Манилы, одном из крупнейших религиозных шествий в мире.",
+     "where": "Манила, Филиппины"
+    }
+   }
+  },
+  {
    "id": "jupiter-opposition-2027",
    "date": "2027-01-10",
    "category": "Sky",
@@ -418,6 +1434,415 @@
     "ru": {
      "title": "Юпитер в лучшей видимости",
      "summary": "Юпитер в противостоянии с Солнцем и сияет всю ночь; в бинокль видны четыре его крупнейших спутника."
+    }
+   }
+  },
+  {
+   "id": "coming-of-age-2027",
+   "date": "2027-01-11",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Coming of Age Day",
+   "summary": "Japan celebrates everyone who turned 20 in the past year. New adults in colourful kimono and suits attend city ceremonies, then take photos and celebrate with old school friends.",
+   "where": "Japan",
+   "link": "https://en.wikipedia.org/wiki/Coming_of_Age_Day",
+   "i18n": {
+    "ca": {
+     "title": "Dia de la Majoria d'Edat",
+     "summary": "El Japó celebra tothom qui ha fet 20 anys durant l'últim any. Els nous adults, amb quimonos de colors i vestits, van a les cerimònies municipals i després es fan fotos i ho celebren amb els amics de l'escola.",
+     "where": "Japó"
+    },
+    "fr": {
+     "title": "Jour de la majorité",
+     "summary": "Le Japon fête tous ceux qui ont eu 20 ans dans l'année. Les nouveaux adultes, en kimonos colorés et en costume, assistent aux cérémonies municipales, puis prennent des photos et font la fête avec leurs amis d'école.",
+     "where": "Japon"
+    },
+    "ru": {
+     "title": "День совершеннолетия",
+     "summary": "Япония поздравляет всех, кому за последний год исполнилось 20. Молодые люди в ярких кимоно и костюмах приходят на городские церемонии, а потом фотографируются и празднуют со школьными друзьями.",
+     "where": "Япония"
+    }
+   }
+  },
+  {
+   "id": "yennayer-2027",
+   "date": "2027-01-12",
+   "end": "2027-01-14",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Yennayer, the Amazigh New Year",
+   "summary": "North Africa's Amazigh (Berber) people welcome the year 2977 with couscous, dried fruit and music. It is a public holiday on 12 January in Algeria and 14 January in Morocco.",
+   "where": "Morocco, Algeria and Amazigh communities",
+   "link": "https://www.officeholidays.com/holidays/morocco/yennayer",
+   "i18n": {
+    "ca": {
+     "title": "Yennayer, l'Any Nou amazic",
+     "summary": "Els amazics (berbers) del nord d'Àfrica donen la benvinguda a l'any 2977 amb cuscús, fruita seca i música. És festiu el 12 de gener a Algèria i el 14 de gener al Marroc.",
+     "where": "Marroc, Algèria i comunitats amazigues"
+    },
+    "fr": {
+     "title": "Yennayer, le Nouvel An amazigh",
+     "summary": "Les Amazighs (Berbères) d'Afrique du Nord accueillent l'an 2977 avec couscous, fruits secs et musique. C'est un jour férié le 12 janvier en Algérie et le 14 janvier au Maroc.",
+     "where": "Maroc, Algérie et communautés amazighes"
+    },
+    "ru": {
+     "title": "Еннайер, амазигский Новый год",
+     "summary": "Амазиги (берберы) Северной Африки встречают 2977 год кускусом, сухофруктами и музыкой. Выходной день — 12 января в Алжире и 14 января в Марокко.",
+     "where": "Марокко, Алжир и амазигские общины"
+    }
+   }
+  },
+  {
+   "id": "lohri-2027",
+   "date": "2027-01-13",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Lohri",
+   "summary": "Punjabi families gather round bonfires to mark the end of winter, tossing in popcorn and sesame sweets, singing folk songs and dancing bhangra and giddha.",
+   "where": "Punjab, India and Pakistan",
+   "link": "https://en.wikipedia.org/wiki/Lohri",
+   "i18n": {
+    "ca": {
+     "title": "Lohri",
+     "summary": "Les famílies del Panjab es reuneixen al voltant de fogueres per acomiadar l'hivern, hi llancen crispetes i dolços de sèsam, canten cançons populars i ballen bhangra i giddha.",
+     "where": "Panjab, Índia i Pakistan"
+    },
+    "fr": {
+     "title": "Lohri",
+     "summary": "Les familles pendjabies se réunissent autour de feux de joie pour marquer la fin de l'hiver, y jettent du pop-corn et des douceurs au sésame, chantent des airs populaires et dansent le bhangra et le giddha.",
+     "where": "Pendjab, Inde et Pakistan"
+    },
+    "ru": {
+     "title": "Лори",
+     "summary": "Пенджабские семьи собираются у костров, провожая зиму: бросают в огонь попкорн и кунжутные сладости, поют народные песни и танцуют бхангру и гиддху.",
+     "where": "Пенджаб, Индия и Пакистан"
+    }
+   }
+  },
+  {
+   "id": "old-new-year-2027",
+   "date": "2027-01-13",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Old New Year",
+   "summary": "On the night of 13 to 14 January, people in Russia and neighbouring countries celebrate New Year a second time, by the old Julian calendar, with one more festive meal.",
+   "where": "Russia, Belarus, Serbia and beyond",
+   "link": "https://en.wikipedia.org/wiki/Old_New_Year",
+   "i18n": {
+    "ca": {
+     "title": "Any Nou Vell",
+     "summary": "La nit del 13 al 14 de gener, a Rússia i als països veïns es torna a celebrar el Cap d'Any, segons l'antic calendari julià, amb un altre sopar de festa.",
+     "where": "Rússia, Bielorússia, Sèrbia i més enllà"
+    },
+    "fr": {
+     "title": "Ancien Nouvel An",
+     "summary": "Dans la nuit du 13 au 14 janvier, en Russie et dans les pays voisins, on fête le Nouvel An une seconde fois, selon l'ancien calendrier julien, avec un repas de fête de plus.",
+     "where": "Russie, Biélorussie, Serbie et au-delà"
+    },
+    "ru": {
+     "title": "Старый Новый год",
+     "summary": "В ночь с 13 на 14 января в России и соседних странах ещё раз встречают Новый год — по старому, юлианскому календарю — и снова садятся за праздничный стол.",
+     "where": "Россия, Беларусь, Сербия и другие страны"
+    }
+   }
+  },
+  {
+   "id": "makar-sankranti-2027",
+   "date": "2027-01-14",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Makar Sankranti and Uttarayan",
+   "summary": "The sun's move into Capricorn is celebrated across India and Nepal with holy river dips, sesame-and-jaggery sweets and, in Gujarat, skies full of kites for Uttarayan.",
+   "where": "India and Nepal",
+   "link": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+   "i18n": {
+    "ca": {
+     "title": "Makar Sankranti i Uttarayan",
+     "summary": "L'entrada del sol a Capricorn se celebra a tota l'Índia i el Nepal amb banys sagrats als rius, dolços de sèsam i sucre de palma i, al Gujarat, cels plens d'estels per l'Uttarayan.",
+     "where": "Índia i Nepal"
+    },
+    "fr": {
+     "title": "Makar Sankranti et Uttarayan",
+     "summary": "L'entrée du soleil dans le Capricorne est célébrée dans toute l'Inde et au Népal par des bains sacrés dans les rivières, des douceurs au sésame et au jaggery et, au Gujarat, un ciel rempli de cerfs-volants pour l'Uttarayan.",
+     "where": "Inde et Népal"
+    },
+    "ru": {
+     "title": "Макар-Санкранти и Уттараян",
+     "summary": "Переход солнца в знак Козерога празднуют по всей Индии и в Непале: омовениями в священных реках, сладостями из кунжута и пальмового сахара, а в Гуджарате небо заполняют воздушные змеи.",
+     "where": "Индия и Непал"
+    }
+   }
+  },
+  {
+   "id": "pongal-2027",
+   "date": "2027-01-14",
+   "end": "2027-01-17",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Pongal",
+   "summary": "A four-day Tamil harvest festival. On the main day, 15 January, families cook new rice with milk and jaggery until it boils over, a sign of plenty, shouting 'Pongalo pongal!'",
+   "where": "Tamil Nadu and Tamil communities worldwide",
+   "link": "https://en.wikipedia.org/wiki/Pongal_(festival)",
+   "i18n": {
+    "ca": {
+     "title": "Pongal",
+     "summary": "Festa tàmil de la collita de quatre dies. El dia principal, el 15 de gener, les famílies couen arròs nou amb llet i sucre de palma fins que vessa, senyal d'abundància, tot cridant «Pongalo pongal!».",
+     "where": "Tamil Nadu i comunitats tàmils de tot el món"
+    },
+    "fr": {
+     "title": "Pongal",
+     "summary": "Fête tamoule des récoltes, sur quatre jours. Le jour principal, le 15 janvier, les familles font cuire du riz nouveau avec du lait et du jaggery jusqu'à ce qu'il déborde, signe d'abondance, en criant « Pongalo pongal ! ».",
+     "where": "Tamil Nadu et communautés tamoules du monde entier"
+    },
+    "ru": {
+     "title": "Понгал",
+     "summary": "Четырёхдневный тамильский праздник урожая. В главный день, 15 января, семьи варят новый рис с молоком и пальмовым сахаром, пока он не перельётся через край, — к изобилию — и кричат «Понгало понгал!».",
+     "where": "Тамилнад и тамильские общины по всему миру"
+    }
+   }
+  },
+  {
+   "id": "laba-2027",
+   "date": "2027-01-15",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Laba Festival",
+   "summary": "Families cook laba porridge with grains, beans, nuts and dried fruit, and temples hand it out for free. It traditionally starts the countdown to Spring Festival.",
+   "where": "China",
+   "link": "https://www.travelchinaguide.com/essential/holidays/laba.htm",
+   "i18n": {
+    "ca": {
+     "title": "Festa de Laba",
+     "summary": "Les famílies cuinen farinetes de laba amb cereals, llegums, fruits secs i fruita seca, i els temples en reparteixen de franc. Tradicionalment obre el compte enrere cap a la Festa de la Primavera.",
+     "where": "Xina"
+    },
+    "fr": {
+     "title": "Fête de Laba",
+     "summary": "Les familles préparent la bouillie de laba avec céréales, haricots, noix et fruits secs, et les temples en distribuent gratuitement. Elle ouvre traditionnellement le compte à rebours vers la fête du Printemps.",
+     "where": "Chine"
+    },
+    "ru": {
+     "title": "Праздник Лаба",
+     "summary": "Семьи варят кашу лаба из злаков, бобов, орехов и сухофруктов, а храмы бесплатно раздают её всем желающим. По традиции с этого дня начинается отсчёт до Праздника весны.",
+     "where": "Китай"
+    }
+   }
+  },
+  {
+   "id": "sant-antoni-2027",
+   "date": "2027-01-16",
+   "end": "2027-01-17",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Sant Antoni",
+   "summary": "On the eve, Mallorca lights bonfires and dances with devils to folk songs. On the day, animals of every kind are blessed, and Catalan towns hold Tres Tombs horse-and-carriage parades.",
+   "where": "Mallorca, Catalonia and Valencia",
+   "link": "https://en.wikipedia.org/wiki/Anthony_the_Great",
+   "i18n": {
+    "ca": {
+     "title": "Sant Antoni",
+     "summary": "La vigília, Mallorca encén foguerons i balla amb dimonis al so de cançons populars. El dia de la festa es beneeixen animals de tota mena, i molts pobles catalans fan la cavalcada dels Tres Tombs.",
+     "where": "Mallorca, Catalunya i el País Valencià"
+    },
+    "fr": {
+     "title": "La Saint-Antoine",
+     "summary": "La veille, Majorque allume des feux de joie et danse avec des diables sur des chants populaires. Le jour même, on bénit les animaux de toutes sortes, et les villes catalanes organisent les défilés de chevaux et de calèches des Tres Tombs.",
+     "where": "Majorque, Catalogne et Valence"
+    },
+    "ru": {
+     "title": "День святого Антония",
+     "summary": "Накануне на Майорке разжигают костры и пляшут с ряжеными чертями под народные песни. В сам праздник освящают всех домашних животных, а в каталонских городках проходят конные шествия «Трес Томбс».",
+     "where": "Майорка, Каталония и Валенсия"
+    }
+   }
+  },
+  {
+   "id": "sinulog-2027",
+   "date": "2027-01-17",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Sinulog and Ati-Atihan",
+   "summary": "The Philippines' most colourful street festivals honour the Santo Niño with drums, face paint and dancing: Sinulog's grand parade fills Cebu City and Ati-Atihan the streets of Kalibo.",
+   "where": "Cebu and Aklan, Philippines",
+   "link": "https://en.wikipedia.org/wiki/Sinulog",
+   "i18n": {
+    "ca": {
+     "title": "Sinulog i Ati-Atihan",
+     "summary": "Les festes de carrer més acolorides de les Filipines honoren el Santo Niño amb tambors, cares pintades i danses: la gran desfilada del Sinulog omple Cebu i l'Ati-Atihan, els carrers de Kalibo.",
+     "where": "Cebu i Aklan, Filipines"
+    },
+    "fr": {
+     "title": "Sinulog et Ati-Atihan",
+     "summary": "Les fêtes de rue les plus colorées des Philippines honorent le Santo Niño avec tambours, visages peints et danses : la grande parade du Sinulog envahit Cebu, et l'Ati-Atihan les rues de Kalibo.",
+     "where": "Cebu et Aklan, Philippines"
+    },
+    "ru": {
+     "title": "Синулог и Ати-Атихан",
+     "summary": "Самые яркие уличные фестивали Филиппин в честь Санто-Ниньо: барабаны, раскрашенные лица и танцы. Большой парад Синулог заполняет Себу, а Ати-Атихан — улицы Калибо.",
+     "where": "Себу и Аклан, Филиппины"
+    }
+   }
+  },
+  {
+   "id": "timkat-2027",
+   "date": "2027-01-18",
+   "end": "2027-01-19",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Timkat",
+   "summary": "Ethiopia's Epiphany, listed by UNESCO: on the eve, colourful processions carry replicas of the Ark of the Covenant to water; the next morning brings joyful blessings, singing and sprinkling.",
+   "where": "Ethiopia",
+   "link": "https://www.timeanddate.com/holidays/ethiopia/2027",
+   "i18n": {
+    "ca": {
+     "title": "Timkat",
+     "summary": "L'Epifania etíop, reconeguda per la UNESCO: la vigília, processons acolorides porten rèpliques de l'Arca de l'Aliança fins a l'aigua, i l'endemà al matí hi ha benediccions, cants i aspersions festives.",
+     "where": "Etiòpia"
+    },
+    "fr": {
+     "title": "Timkat",
+     "summary": "L'Épiphanie éthiopienne, inscrite par l'UNESCO : la veille, des processions colorées portent des répliques de l'Arche d'alliance jusqu'à l'eau ; le lendemain matin viennent les bénédictions joyeuses, les chants et les aspersions.",
+     "where": "Éthiopie"
+    },
+    "ru": {
+     "title": "Тимкат",
+     "summary": "Эфиопское Крещение из списка ЮНЕСКО: накануне красочные процессии несут к воде копии Ковчега Завета, а утром следуют радостные благословения, песни и окропление.",
+     "where": "Эфиопия"
+    }
+   }
+  },
+  {
+   "id": "kreshchenie-2027",
+   "date": "2027-01-19",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Orthodox Epiphany",
+   "summary": "After priests bless the water, brave swimmers plunge into ice holes cut in the shape of a cross. Many people take blessed water home for the year.",
+   "where": "Russia, Belarus, Serbia, Georgia and beyond",
+   "link": "https://en.wikipedia.org/wiki/Epiphany_(holiday)",
+   "i18n": {
+    "ca": {
+     "title": "Epifania ortodoxa",
+     "summary": "Després que els sacerdots beneeixin l'aigua, els més valents es capbussen en forats al gel tallats en forma de creu. Molta gent s'emporta a casa aigua beneïda per a tot l'any.",
+     "where": "Rússia, Bielorússia, Sèrbia, Geòrgia i més enllà"
+    },
+    "fr": {
+     "title": "Épiphanie orthodoxe",
+     "summary": "Après la bénédiction des eaux par les prêtres, les plus courageux plongent dans des trous creusés dans la glace en forme de croix. Beaucoup rapportent de l'eau bénite chez eux pour l'année.",
+     "where": "Russie, Biélorussie, Serbie, Géorgie et au-delà"
+    },
+    "ru": {
+     "title": "Крещение",
+     "summary": "После того как священники освящают воду, смельчаки окунаются в проруби в форме креста. Многие набирают крещенскую воду домой на весь год.",
+     "where": "Россия, Беларусь, Сербия, Грузия и другие страны"
+    }
+   }
+  },
+  {
+   "id": "tamborrada-2027",
+   "date": "2027-01-20",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Tamborrada of San Sebastián",
+   "summary": "From midnight, the whole city drums for 24 hours: thousands of people dressed as cooks and soldiers march and play in honour of the patron saint.",
+   "where": "San Sebastián, Basque Country",
+   "link": "https://en.wikipedia.org/wiki/Tamborrada",
+   "i18n": {
+    "ca": {
+     "title": "Tamborrada de Donostia",
+     "summary": "Des de mitjanit, tota la ciutat toca el tambor durant 24 hores: milers de persones vestides de cuiners i de soldats desfilen i toquen en honor del patró.",
+     "where": "Donostia, País Basc"
+    },
+    "fr": {
+     "title": "Tamborrada de Saint-Sébastien",
+     "summary": "Dès minuit, toute la ville joue du tambour pendant 24 heures : des milliers de personnes déguisées en cuisiniers et en soldats défilent en l'honneur du saint patron.",
+     "where": "Saint-Sébastien, Pays basque"
+    },
+    "ru": {
+     "title": "Тамборрада в Сан-Себастьяне",
+     "summary": "С полуночи весь город 24 часа бьёт в барабаны: тысячи людей в костюмах поваров и солдат маршируют и играют в честь святого покровителя.",
+     "where": "Сан-Себастьян, Страна Басков"
+    }
+   }
+  },
+  {
+   "id": "babinden-2027",
+   "date": "2027-01-21",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Babinden, Midwives' Day",
+   "summary": "Bulgarian villages honour midwives and grandmothers: young mothers bring them soap, towels and a round loaf, and the day ends with songs, dancing and plenty of laughter.",
+   "where": "Bulgaria",
+   "link": "https://en.wikipedia.org/wiki/Babinden",
+   "i18n": {
+    "ca": {
+     "title": "Babinden, el dia de les llevadores",
+     "summary": "Els pobles búlgars homenatgen les llevadores i les àvies: les mares joves els porten sabó, tovalloles i un pa rodó, i el dia acaba amb cançons, balls i moltes rialles.",
+     "where": "Bulgària"
+    },
+    "fr": {
+     "title": "Babinden, la fête des sages-femmes",
+     "summary": "Les villages bulgares honorent les sages-femmes et les grands-mères : les jeunes mères leur apportent savon, serviettes et pain rond, et la journée se termine en chansons, en danses et en éclats de rire.",
+     "where": "Bulgarie"
+    },
+    "ru": {
+     "title": "Бабин день",
+     "summary": "Болгарские сёла чествуют повитух и бабушек: молодые мамы приносят им мыло, полотенца и круглый каравай, а день заканчивается песнями, плясками и смехом.",
+     "where": "Болгария"
+    }
+   }
+  },
+  {
+   "id": "thaipusam-2027",
+   "date": "2027-01-22",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Thaipusam",
+   "summary": "Tamil Hindus honour Lord Murugan with processions. At Malaysia's Batu Caves, devotees climb 272 steps carrying decorated kavadi and pots of milk, cheered on by huge crowds.",
+   "where": "Malaysia, Singapore, India and Mauritius",
+   "link": "https://en.wikipedia.org/wiki/Thaipusam",
+   "i18n": {
+    "ca": {
+     "title": "Thaipusam",
+     "summary": "Els hindús tàmils honoren el déu Murugan amb processons. A les coves de Batu, a Malàisia, els devots pugen 272 graons carregant kavadis decorats i gerres de llet, animats per grans multituds.",
+     "where": "Malàisia, Singapur, Índia i Maurici"
+    },
+    "fr": {
+     "title": "Thaipusam",
+     "summary": "Les hindous tamouls honorent le dieu Murugan par des processions. Aux grottes de Batu, en Malaisie, les fidèles gravissent 272 marches en portant des kavadi décorés et des pots de lait, encouragés par une foule immense.",
+     "where": "Malaisie, Singapour, Inde et Maurice"
+    },
+    "ru": {
+     "title": "Тайпусам",
+     "summary": "Тамилы-индуисты чествуют бога Муругана шествиями. В пещерах Бату в Малайзии паломники поднимаются по 272 ступеням с украшенными кавади и кувшинами молока под поддержку огромной толпы.",
+     "where": "Малайзия, Сингапур, Индия и Маврикий"
+    }
+   }
+  },
+  {
+   "id": "tu-bishvat-2027",
+   "date": "2027-01-23",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Tu BiShvat, New Year of the Trees",
+   "summary": "A Jewish festival of nature, starting at sundown on 22 January: people plant trees, especially in Israel where the almond trees bloom, and share dried fruit and nuts at a festive seder.",
+   "where": "Israel and Jewish communities",
+   "link": "https://www.hebcal.com/holidays/tu-bishvat-2027",
+   "i18n": {
+    "ca": {
+     "title": "Tu BiShvat, l'Any Nou dels arbres",
+     "summary": "Festa jueva de la natura, que comença a la posta de sol del 22 de gener: es planten arbres, sobretot a Israel, on floreixen els ametllers, i es comparteixen fruits secs en un sopar festiu.",
+     "where": "Israel i comunitats jueves"
+    },
+    "fr": {
+     "title": "Tou Bichvat, le Nouvel An des arbres",
+     "summary": "Une fête juive de la nature, qui commence au coucher du soleil le 22 janvier : on plante des arbres, surtout en Israël où les amandiers sont en fleur, et on partage fruits secs et noix lors d'un repas festif.",
+     "where": "Israël et communautés juives"
+    },
+    "ru": {
+     "title": "Ту би-Шват, Новый год деревьев",
+     "summary": "Еврейский праздник природы, с заката 22 января: сажают деревья, особенно в Израиле, где как раз цветёт миндаль, и угощаются сухофруктами и орехами на праздничном седере.",
+     "where": "Израиль и еврейские общины"
     }
    }
   },
@@ -444,6 +1869,87 @@
    }
   },
   {
+   "id": "alasitas-2027",
+   "date": "2027-01-24",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Alasitas Fair",
+   "summary": "People buy miniature houses, cars, diplomas and banknotes, blessed at noon, hoping Ekeko, the Andean god of plenty, will make their wishes real. UNESCO lists it as living heritage.",
+   "where": "La Paz, Bolivia",
+   "link": "https://en.wikipedia.org/wiki/Alasitas",
+   "i18n": {
+    "ca": {
+     "title": "Fira d'Alasitas",
+     "summary": "La gent compra cases, cotxes, diplomes i bitllets en miniatura, que es beneeixen a migdia, amb l'esperança que l'Ekeko, el déu andí de l'abundància, faci realitat els seus desitjos. La UNESCO la reconeix com a patrimoni viu.",
+     "where": "La Paz, Bolívia"
+    },
+    "fr": {
+     "title": "Foire d'Alasitas",
+     "summary": "On achète des maisons, des voitures, des diplômes et des billets miniatures, bénis à midi, dans l'espoir qu'Ekeko, le dieu andin de l'abondance, exauce ses vœux. L'UNESCO la reconnaît comme patrimoine vivant.",
+     "where": "La Paz, Bolivie"
+    },
+    "ru": {
+     "title": "Ярмарка Аласитас",
+     "summary": "Люди покупают миниатюрные дома, машины, дипломы и банкноты, освящённые в полдень, надеясь, что Экеко, андский бог изобилия, исполнит их желания. ЮНЕСКО включила ярмарку в список живого наследия.",
+     "where": "Ла-Пас, Боливия"
+    }
+   }
+  },
+  {
+   "id": "burns-night-2027",
+   "date": "2027-01-25",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Burns Night",
+   "summary": "Scots celebrate the poet Robert Burns with a supper of haggis, neeps and tatties, an address to the haggis, bagpipes, whisky and readings of his poems.",
+   "where": "Scotland and Scots worldwide",
+   "link": "https://en.wikipedia.org/wiki/Burns_supper",
+   "i18n": {
+    "ca": {
+     "title": "Nit de Burns",
+     "summary": "Els escocesos homenatgen el poeta Robert Burns amb un sopar de haggis, naps i patates, un discurs al haggis, gaites, whisky i lectures dels seus poemes.",
+     "where": "Escòcia i escocesos de tot el món"
+    },
+    "fr": {
+     "title": "Nuit de Burns",
+     "summary": "Les Écossais célèbrent le poète Robert Burns avec un dîner de haggis, navets et pommes de terre, un discours au haggis, des cornemuses, du whisky et la lecture de ses poèmes.",
+     "where": "Écosse et Écossais du monde entier"
+    },
+    "ru": {
+     "title": "Ночь Бёрнса",
+     "summary": "Шотландцы чествуют поэта Роберта Бёрнса ужином из хаггиса с репой и картофелем, торжественным «обращением к хаггису», волынками, виски и чтением его стихов.",
+     "where": "Шотландия и шотландцы по всему миру"
+    }
+   }
+  },
+  {
+   "id": "tatiana-day-2027",
+   "date": "2027-01-25",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Tatiana Day, Russian Students' Day",
+   "summary": "Marking the founding of Moscow University in 1755, it is the day students celebrate the end of winter exams with friends, concerts and parties.",
+   "where": "Russia",
+   "link": "https://en.wikipedia.org/wiki/Tatiana_Day",
+   "i18n": {
+    "ca": {
+     "title": "Dia de Tatiana, dia dels estudiants russos",
+     "summary": "Recorda la fundació de la Universitat de Moscou el 1755 i és el dia en què els estudiants celebren el final dels exàmens d'hivern amb amics, concerts i festes.",
+     "where": "Rússia"
+    },
+    "fr": {
+     "title": "Jour de Tatiana, fête des étudiants russes",
+     "summary": "En souvenir de la fondation de l'université de Moscou en 1755, c'est le jour où les étudiants fêtent la fin des examens d'hiver avec leurs amis, des concerts et des soirées.",
+     "where": "Russie"
+    },
+    "ru": {
+     "title": "Татьянин день, День студента",
+     "summary": "В память об основании Московского университета в 1755 году студенты празднуют окончание зимней сессии с друзьями, на концертах и вечеринках.",
+     "where": "Россия"
+    }
+   }
+  },
+  {
    "id": "clean-energy-day-2027",
    "date": "2027-01-26",
    "category": "Environment",
@@ -462,6 +1968,224 @@
     "ru": {
      "title": "Международный день чистой энергии",
      "summary": "День, посвящённый распространению чистой и доступной энергии и сотрудничеству, которое помогает сообществам по всему миру перейти на неё."
+    }
+   }
+  },
+  {
+   "id": "up-helly-aa-2027",
+   "date": "2027-01-26",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Up Helly Aa",
+   "summary": "Shetland's fire festival: hundreds of torch-carrying 'guizers', led by a squad in Viking dress, march through the dark streets of Lerwick and set a replica longship ablaze.",
+   "where": "Lerwick, Shetland",
+   "link": "https://en.wikipedia.org/wiki/Up_Helly_Aa",
+   "i18n": {
+    "ca": {
+     "title": "Up Helly Aa",
+     "summary": "El festival del foc de les Shetland: centenars de «guizers» amb torxes, encapçalats per un grup vestit de vikings, recorren els carrers foscos de Lerwick i calen foc a una rèplica d'un drakkar.",
+     "where": "Lerwick, Shetland"
+    },
+    "fr": {
+     "title": "Up Helly Aa",
+     "summary": "La fête du feu des Shetland : des centaines de « guizers » portant des torches, menés par une troupe en tenue viking, défilent dans les rues sombres de Lerwick puis embrasent une réplique de drakkar.",
+     "where": "Lerwick, Shetland"
+    },
+    "ru": {
+     "title": "Ап-Хелли-Аа",
+     "summary": "Огненный праздник Шетландов: сотни участников с факелами во главе с отрядом в костюмах викингов идут по тёмным улицам Леруика и поджигают копию драккара.",
+     "where": "Леруик, Шетландские острова"
+    }
+   }
+  },
+  {
+   "id": "india-republic-day-2027",
+   "date": "2027-01-26",
+   "end": "2027-01-29",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Republic Day in India",
+   "summary": "India's national day: a grand parade in New Delhi shows off folk dances and colourful floats from every state, and the celebrations close with the Beating Retreat band ceremony on 29 January.",
+   "where": "India",
+   "link": "https://en.wikipedia.org/wiki/Republic_Day_(India)",
+   "i18n": {
+    "ca": {
+     "title": "Dia de la República a l'Índia",
+     "summary": "La festa nacional de l'Índia: una gran desfilada a Nova Delhi mostra danses populars i carrosses de colors de tots els estats, i les celebracions es tanquen amb la cerimònia de bandes Beating Retreat el 29 de gener.",
+     "where": "Índia"
+    },
+    "fr": {
+     "title": "Fête de la République en Inde",
+     "summary": "La fête nationale indienne : un grand défilé à New Delhi présente danses populaires et chars colorés de tous les États, et les célébrations s'achèvent avec la cérémonie musicale du Beating Retreat le 29 janvier.",
+     "where": "Inde"
+    },
+    "ru": {
+     "title": "День Республики в Индии",
+     "summary": "Национальный праздник Индии: большой парад в Нью-Дели с народными танцами и яркими платформами от каждого штата, а 29 января празднование завершается церемонией оркестров Beating Retreat.",
+     "where": "Индия"
+    }
+   }
+  },
+  {
+   "id": "xiaonian-2027",
+   "date": "2027-01-30",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Little New Year",
+   "summary": "A week before Spring Festival, families sweep their homes clean and offer sweet malt candy to the Kitchen God, so that he reports only good things to heaven.",
+   "where": "China",
+   "link": "https://en.wikipedia.org/wiki/Kitchen_God",
+   "i18n": {
+    "ca": {
+     "title": "Any Nou Petit",
+     "summary": "Una setmana abans de la Festa de la Primavera, les famílies netegen a fons la casa i ofereixen caramels de malta al Déu de la Cuina perquè només expliqui coses bones al cel.",
+     "where": "Xina"
+    },
+    "fr": {
+     "title": "Petit Nouvel An",
+     "summary": "Une semaine avant la fête du Printemps, les familles font le grand ménage et offrent des bonbons de malt au dieu du Foyer, pour qu'il ne rapporte au ciel que de bonnes choses.",
+     "where": "Chine"
+    },
+    "ru": {
+     "title": "Малый Новый год",
+     "summary": "За неделю до Праздника весны семьи наводят в доме чистоту и угощают Бога очага сладкими солодовыми конфетами, чтобы он докладывал на небесах только хорошее.",
+     "where": "Китай"
+    }
+   }
+  },
+  {
+   "id": "sadeh-2027",
+   "date": "2027-01-30",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Sadeh fire festival",
+   "summary": "An ancient Persian midwinter feast, 50 days before Nowruz: people light big bonfires to celebrate the discovery of fire and send off the cold, a tradition kept alive by Zoroastrians in Kerman and Yazd.",
+   "where": "Iran",
+   "link": "https://en.wikipedia.org/wiki/Sadeh",
+   "i18n": {
+    "ca": {
+     "title": "Sadeh, la festa del foc",
+     "summary": "Una antiga festa persa d'hivern, 50 dies abans del Nowruz: s'encenen grans fogueres per celebrar el descobriment del foc i acomiadar el fred, una tradició que mantenen viva els zoroastrians de Kerman i Yazd.",
+     "where": "Iran"
+    },
+    "fr": {
+     "title": "Sadeh, la fête du feu",
+     "summary": "Une ancienne fête persane du cœur de l'hiver, 50 jours avant Norouz : on allume de grands feux pour célébrer la découverte du feu et chasser le froid, une tradition que les zoroastriens de Kerman et de Yazd font vivre.",
+     "where": "Iran"
+    },
+    "ru": {
+     "title": "Садэ, праздник огня",
+     "summary": "Древний персидский праздник середины зимы, за 50 дней до Новруза: зажигают большие костры в честь открытия огня и прогоняют холод. Традицию хранят зороастрийцы Кермана и Йезда.",
+     "where": "Иран"
+    }
+   }
+  },
+  {
+   "id": "venice-carnival-2027",
+   "date": "2027-01-30",
+   "end": "2027-02-09",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Venice Carnival",
+   "summary": "Masks and baroque costumes fill the squares and canals, with the 'Flight of the Angel' over St Mark's Square, boat parades on the Grand Canal and masked balls in old palaces.",
+   "where": "Venice, Italy",
+   "link": "https://www.visit-venice-italy.com/carnival-venice-italy-dates.html",
+   "i18n": {
+    "ca": {
+     "title": "Carnaval de Venècia",
+     "summary": "Màscares i vestits barrocs omplen places i canals, amb el «Vol de l'Àngel» sobre la plaça de Sant Marc, desfilades de barques pel Gran Canal i balls de màscares en palaus antics.",
+     "where": "Venècia, Itàlia"
+    },
+    "fr": {
+     "title": "Carnaval de Venise",
+     "summary": "Masques et costumes baroques envahissent places et canaux, avec le « Vol de l'Ange » au-dessus de la place Saint-Marc, des défilés de bateaux sur le Grand Canal et des bals masqués dans de vieux palais.",
+     "where": "Venise, Italie"
+    },
+    "ru": {
+     "title": "Венецианский карнавал",
+     "summary": "Маски и барочные костюмы заполняют площади и каналы: «Полёт ангела» над площадью Сан-Марко, парады лодок по Гранд-каналу и балы-маскарады в старинных дворцах.",
+     "where": "Венеция, Италия"
+    }
+   }
+  },
+  {
+   "id": "calcotada-2027",
+   "date": "2027-01-31",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Calçotada festival in Valls",
+   "summary": "The home town of calçots, sweet spring onions grilled over open flames and dipped in romesco sauce, holds its big festival with tastings, an eating contest and a parade.",
+   "where": "Valls, Catalonia",
+   "link": "https://en.wikipedia.org/wiki/Cal%C3%A7otada",
+   "i18n": {
+    "ca": {
+     "title": "Gran Festa de la Calçotada de Valls",
+     "summary": "La ciutat bressol dels calçots, cebes tendres i dolces fetes a la brasa i sucades en salsa romesco, celebra la seva gran festa amb degustacions, un concurs de menjadors i una cercavila.",
+     "where": "Valls, Catalunya"
+    },
+    "fr": {
+     "title": "Fête de la calçotada à Valls",
+     "summary": "La ville natale des calçots, oignons doux grillés à la flamme et trempés dans la sauce romesco, fête sa grande journée avec dégustations, concours de mangeurs et défilé.",
+     "where": "Valls, Catalogne"
+    },
+    "ru": {
+     "title": "Праздник кальсотады в Вальсе",
+     "summary": "Родина кальсотов — сладкого молодого лука, который жарят на открытом огне и макают в соус ромеско, — устраивает большой праздник с дегустациями, конкурсом едоков и шествием.",
+     "where": "Вальс, Каталония"
+    }
+   }
+  },
+  {
+   "id": "hwacheon-2027",
+   "date": "2027-01",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Hwacheon Sancheoneo Ice Festival",
+   "summary": "On a frozen river in Gangwon Province, visitors fish for mountain trout through holes in the ice, try catching them bare-handed and ride ice sleds. It usually opens in early January.",
+   "where": "Hwacheon, South Korea",
+   "link": "https://seoulstart.com/festivals/hwacheon-sancheoneo-ice-festival",
+   "i18n": {
+    "ca": {
+     "title": "Festival del gel Sancheoneo de Hwacheon",
+     "summary": "Sobre un riu glaçat de la província de Gangwon, els visitants pesquen truites de muntanya per forats al gel, proven d'atrapar-les amb les mans i baixen en trineus de gel. Sol obrir a principis de gener.",
+     "where": "Hwacheon, Corea del Sud"
+    },
+    "fr": {
+     "title": "Festival de la glace Sancheoneo de Hwacheon",
+     "summary": "Sur une rivière gelée de la province de Gangwon, les visiteurs pêchent la truite de montagne à travers des trous dans la glace, tentent de l'attraper à mains nues et glissent en luge. Il ouvre en général début janvier.",
+     "where": "Hwacheon, Corée du Sud"
+    },
+    "ru": {
+     "title": "Ледовый фестиваль Санчхоно в Хвачхоне",
+     "summary": "На замёрзшей реке в провинции Канвондо гости ловят горную форель через лунки, пробуют поймать её голыми руками и катаются на ледяных санках. Обычно фестиваль открывается в начале января.",
+     "where": "Хвачхон, Южная Корея"
+    }
+   }
+  },
+  {
+   "id": "st-brigid-2027",
+   "date": "2027-02-01",
+   "category": "Culture",
+   "importance": 2,
+   "title": "St Brigid's Day and Imbolc",
+   "summary": "Ireland's newest public holiday welcomes the first day of spring: people weave St Brigid's crosses from rushes, and Celtic communities mark the old festival of Imbolc.",
+   "where": "Ireland",
+   "link": "https://en.wikipedia.org/wiki/Imbolc",
+   "i18n": {
+    "ca": {
+     "title": "Santa Brígida i Imbolc",
+     "summary": "El festiu més nou d'Irlanda dona la benvinguda al primer dia de primavera: es teixeixen creus de Santa Brígida amb joncs, i les comunitats celtes celebren l'antiga festa d'Imbolc.",
+     "where": "Irlanda"
+    },
+    "fr": {
+     "title": "Sainte-Brigitte et Imbolc",
+     "summary": "Le plus récent jour férié irlandais célèbre le premier jour du printemps : on tresse des croix de sainte Brigitte en jonc, et les communautés celtes fêtent l'ancienne fête d'Imbolc.",
+     "where": "Irlande"
+    },
+    "ru": {
+     "title": "День святой Бригитты и Имболк",
+     "summary": "Самый новый государственный праздник Ирландии встречает первый день весны: из тростника плетут кресты святой Бригитты, а кельтские общины отмечают древний праздник Имболк.",
+     "where": "Ирландия"
     }
    }
   },
@@ -488,6 +2212,114 @@
    }
   },
   {
+   "id": "candlemas-2027",
+   "date": "2027-02-02",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Candlemas and La Candelaria",
+   "summary": "The French eat crêpes for la Chandeleur and Mexicans share tamales, while in Puno, Peru, thousands of dancers in dazzling costumes honour the Virgin of Candelaria in a UNESCO-listed fiesta.",
+   "where": "France, Mexico, Peru and Spain",
+   "link": "https://en.wikipedia.org/wiki/Candlemas",
+   "i18n": {
+    "ca": {
+     "title": "La Candelera",
+     "summary": "Els francesos mengen crêpes per la Chandeleur i els mexicans comparteixen tamales, mentre que a Puno, al Perú, milers de balladors amb vestits enlluernadors honoren la Mare de Déu de la Candelera en una festa reconeguda per la UNESCO.",
+     "where": "França, Mèxic, Perú i Espanya"
+    },
+    "fr": {
+     "title": "La Chandeleur et la Candelaria",
+     "summary": "Les Français mangent des crêpes pour la Chandeleur et les Mexicains partagent des tamales, tandis qu'à Puno, au Pérou, des milliers de danseurs aux costumes éblouissants honorent la Vierge de la Candelaria lors d'une fête inscrite par l'UNESCO.",
+     "where": "France, Mexique, Pérou et Espagne"
+    },
+    "ru": {
+     "title": "Сретение и праздник Канделярии",
+     "summary": "Французы пекут блины на Шанделёр, мексиканцы угощают друг друга тамалес, а в перуанском Пуно тысячи танцоров в ослепительных костюмах чествуют Деву Канделярию на празднике из списка ЮНЕСКО.",
+     "where": "Франция, Мексика, Перу и Испания"
+    }
+   }
+  },
+  {
+   "id": "groundhog-day-2027",
+   "date": "2027-02-02",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Groundhog Day",
+   "summary": "In Punxsutawney, Pennsylvania, crowds gather at dawn to see whether Phil the groundhog spots his shadow, which, the legend says, means six more weeks of winter.",
+   "where": "United States and Canada",
+   "link": "https://en.wikipedia.org/wiki/Groundhog_Day",
+   "i18n": {
+    "ca": {
+     "title": "Dia de la Marmota",
+     "summary": "A Punxsutawney, Pennsilvània, la gent es reuneix a l'alba per veure si la marmota Phil veu la seva ombra, cosa que, segons la llegenda, vol dir sis setmanes més d'hivern.",
+     "where": "Estats Units i Canadà"
+    },
+    "fr": {
+     "title": "Jour de la marmotte",
+     "summary": "À Punxsutawney, en Pennsylvanie, la foule se rassemble à l'aube pour voir si la marmotte Phil aperçoit son ombre, ce qui, selon la légende, annonce six semaines d'hiver de plus.",
+     "where": "États-Unis et Canada"
+    },
+    "ru": {
+     "title": "День сурка",
+     "summary": "В Панксатони, штат Пенсильвания, на рассвете собирается толпа: увидит ли сурок Фил свою тень? По легенде, это значит, что зима продлится ещё шесть недель.",
+     "where": "США и Канада"
+    }
+   }
+  },
+  {
+   "id": "iemanja-2027",
+   "date": "2027-02-02",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Festival of Iemanjá",
+   "summary": "Dressed in white and blue, crowds in Salvador da Bahia bring flowers, perfume and gifts to the sea for Iemanjá, the Afro-Brazilian goddess of the ocean, with drums and dancing on the beach.",
+   "where": "Salvador, Brazil",
+   "link": "https://en.wikipedia.org/wiki/Yemoja",
+   "i18n": {
+    "ca": {
+     "title": "Festa de Iemanjá",
+     "summary": "Vestits de blanc i blau, multituds de Salvador de Bahia porten flors, perfum i regals al mar per a Iemanjá, la deessa afrobrasilera de l'oceà, amb tambors i balls a la platja.",
+     "where": "Salvador, Brasil"
+    },
+    "fr": {
+     "title": "Fête de Iemanjá",
+     "summary": "Vêtues de blanc et de bleu, les foules de Salvador de Bahia apportent fleurs, parfums et offrandes à la mer pour Iemanjá, déesse afro-brésilienne de l'océan, au son des tambours et des danses sur la plage.",
+     "where": "Salvador, Brésil"
+    },
+    "ru": {
+     "title": "Праздник Йеманжи",
+     "summary": "В белом и голубом жители Салвадора несут к морю цветы, духи и подарки для Йеманжи, афробразильской богини океана, — под барабаны и танцы на пляже.",
+     "where": "Салвадор, Бразилия"
+    }
+   }
+  },
+  {
+   "id": "setsubun-2027",
+   "date": "2027-02-03",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Setsubun",
+   "summary": "On the eve of spring in the old calendar, families throw roasted soybeans while shouting 'Demons out, luck in!' and eat a long uncut sushi roll facing the year's lucky direction.",
+   "where": "Japan",
+   "link": "https://en.wikipedia.org/wiki/Setsubun",
+   "i18n": {
+    "ca": {
+     "title": "Setsubun",
+     "summary": "La vigília de la primavera segons el calendari antic, les famílies llancen soja torrada cridant «Fora dimonis, que entri la sort!» i mengen un rotllo de sushi sencer mirant cap a la direcció de la sort de l'any.",
+     "where": "Japó"
+    },
+    "fr": {
+     "title": "Setsubun",
+     "summary": "À la veille du printemps selon l'ancien calendrier, les familles lancent des graines de soja grillées en criant « Dehors les démons, dedans le bonheur ! » et mangent un long rouleau de sushi entier tourné vers la direction porte-bonheur de l'année.",
+     "where": "Japon"
+    },
+    "ru": {
+     "title": "Сэцубун",
+     "summary": "В канун весны по старому календарю семьи разбрасывают жареные соевые бобы с криком «Демоны — вон, счастье — в дом!» и едят целый ролл суши, повернувшись в счастливую сторону года.",
+     "where": "Япония"
+    }
+   }
+  },
+  {
    "id": "human-fraternity-2027",
    "date": "2027-02-04",
    "category": "Society",
@@ -506,6 +2338,118 @@
     "ru": {
      "title": "Международный день человеческого братства",
      "summary": "День, посвящённый диалогу, взаимному уважению и дружбе между людьми разных культур и убеждений."
+    }
+   }
+  },
+  {
+   "id": "sapporo-snow-festival-2027",
+   "date": "2027-02-04",
+   "end": "2027-02-11",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Sapporo Snow Festival",
+   "summary": "About two million visitors come to see hundreds of snow and ice sculptures, some as big as buildings, along Odori Park and the streets of Susukino.",
+   "where": "Sapporo, Japan",
+   "link": "https://www.sapporo.travel/en/event/event-list/sapporo_snow_festival/",
+   "i18n": {
+    "ca": {
+     "title": "Festival de la Neu de Sapporo",
+     "summary": "Uns dos milions de visitants hi van per veure centenars d'escultures de neu i gel, algunes tan grans com edificis, al llarg del parc Odori i pels carrers de Susukino.",
+     "where": "Sapporo, Japó"
+    },
+    "fr": {
+     "title": "Festival de la neige de Sapporo",
+     "summary": "Environ deux millions de visiteurs viennent admirer des centaines de sculptures de neige et de glace, certaines grandes comme des immeubles, le long du parc Odori et dans les rues de Susukino.",
+     "where": "Sapporo, Japon"
+    },
+    "ru": {
+     "title": "Снежный фестиваль в Саппоро",
+     "summary": "Около двух миллионов гостей приезжают посмотреть на сотни снежных и ледяных скульптур, некоторые размером с дом, в парке Одори и на улицах Сусукино.",
+     "where": "Саппоро, Япония"
+    }
+   }
+  },
+  {
+   "id": "rhineland-carnival-2027",
+   "date": "2027-02-04",
+   "end": "2027-02-09",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Rhineland Carnival",
+   "summary": "The 'fifth season' peaks: on Weiberfastnacht women snip off men's ties, and on Rose Monday huge parades throw tonnes of sweets and flowers to costumed crowds.",
+   "where": "Cologne, Düsseldorf and Mainz, Germany",
+   "link": "https://en.wikipedia.org/wiki/Cologne_Carnival",
+   "i18n": {
+    "ca": {
+     "title": "Carnaval de Renània",
+     "summary": "La «cinquena estació» arriba al punt àlgid: per la Weiberfastnacht les dones tallen la corbata als homes, i el Dilluns de Roses enormes desfilades llancen tones de caramels i flors a la gent disfressada.",
+     "where": "Colònia, Düsseldorf i Magúncia, Alemanya"
+    },
+    "fr": {
+     "title": "Carnaval rhénan",
+     "summary": "La « cinquième saison » bat son plein : à la Weiberfastnacht, les femmes coupent la cravate des hommes, et le lundi des Roses, d'immenses défilés lancent des tonnes de bonbons et de fleurs à une foule déguisée.",
+     "where": "Cologne, Düsseldorf et Mayence, Allemagne"
+    },
+    "ru": {
+     "title": "Рейнский карнавал",
+     "summary": "«Пятое время года» в разгаре: в «бабий четверг» женщины отрезают мужчинам галстуки, а в Розовый понедельник огромные шествия бросают тонны конфет и цветов костюмированной толпе.",
+     "where": "Кёльн, Дюссельдорф и Майнц, Германия"
+    }
+   }
+  },
+  {
+   "id": "quebec-carnival-2027",
+   "date": "2027-02-05",
+   "end": "2027-02-14",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Quebec Winter Carnival",
+   "summary": "One of the world's biggest winter carnivals: an ice palace, night parades, snow baths, ice-canoe races across the St Lawrence and its smiling snowman mascot, Bonhomme.",
+   "where": "Quebec City, Canada",
+   "link": "https://carnaval.qc.ca/en/",
+   "i18n": {
+    "ca": {
+     "title": "Carnaval d'hivern de Quebec",
+     "summary": "Un dels carnavals d'hivern més grans del món: un palau de gel, desfilades nocturnes, banys de neu, curses de canoa sobre el gel del Sant Llorenç i la seva mascota, el ninot de neu Bonhomme.",
+     "where": "Ciutat de Quebec, Canadà"
+    },
+    "fr": {
+     "title": "Carnaval de Québec",
+     "summary": "L'un des plus grands carnavals d'hiver du monde : palais de glace, défilés de nuit, bains de neige, courses de canot à glace sur le Saint-Laurent et son bonhomme de neige souriant, Bonhomme Carnaval.",
+     "where": "Québec, Canada"
+    },
+    "ru": {
+     "title": "Зимний карнавал в Квебеке",
+     "summary": "Один из крупнейших зимних карнавалов мира: ледяной дворец, ночные парады, «снежные ванны», гонки на каноэ по льду реки Святого Лаврентия и улыбчивый снеговик-талисман Бономм.",
+     "where": "Квебек, Канада"
+    }
+   }
+  },
+  {
+   "id": "brazil-carnival-2027",
+   "date": "2027-02-05",
+   "end": "2027-02-09",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Carnival in Brazil",
+   "summary": "Five days of samba and street parties: Rio's samba schools parade through the Sambadrome from 7 to 9 February, while Salvador and Recife dance behind music trucks and frevo bands.",
+   "where": "Rio de Janeiro, Salvador, Recife and all of Brazil",
+   "link": "https://riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule",
+   "i18n": {
+    "ca": {
+     "title": "Carnaval al Brasil",
+     "summary": "Cinc dies de samba i festa al carrer: les escoles de samba de Rio desfilen pel Sambòdrom del 7 al 9 de febrer, mentre Salvador i Recife ballen darrere de camions musicals i bandes de frevo.",
+     "where": "Rio de Janeiro, Salvador, Recife i tot el Brasil"
+    },
+    "fr": {
+     "title": "Carnaval au Brésil",
+     "summary": "Cinq jours de samba et de fêtes de rue : les écoles de samba de Rio défilent au Sambodrome du 7 au 9 février, tandis que Salvador et Recife dansent derrière des camions sonos et des fanfares de frevo.",
+     "where": "Rio de Janeiro, Salvador, Recife et tout le Brésil"
+    },
+    "ru": {
+     "title": "Карнавал в Бразилии",
+     "summary": "Пять дней самбы и уличных праздников: школы самбы Рио проходят по Самбодрому с 7 по 9 февраля, а Салвадор и Ресифи танцуют за музыкальными грузовиками и оркестрами фрево.",
+     "where": "Рио-де-Жанейро, Салвадор, Ресифи и вся Бразилия"
     }
    }
   },
@@ -534,22 +2478,245 @@
   {
    "id": "lunar-new-year-2027",
    "date": "2027-02-06",
-   "category": "Society",
-   "title": "Lunar New Year begins, Year of the Goat",
-   "summary": "Hundreds of millions of people across Asia and beyond welcome the new year with family reunions, lanterns, food and festivals.",
+   "category": "Culture",
+   "importance": 5,
+   "title": "Lunar New Year, Year of the Goat",
+   "summary": "The world's biggest annual celebration: family reunion dinners, red envelopes, lion and dragon dances and fireworks welcome the Year of the Goat in China and Chinatowns everywhere.",
+   "where": "China and East and Southeast Asia, celebrated worldwide",
    "link": "https://www.timeanddate.com/holidays/china/chinese-new-year",
    "i18n": {
     "ca": {
-     "title": "Comença l'Any Nou Lunar, any de la Cabra",
-     "summary": "Milions de persones d'Àsia i més enllà donen la benvinguda a l'any nou amb reunions familiars, fanalets, menjar i festes."
+     "title": "Any Nou lunar, any de la Cabra",
+     "summary": "La celebració anual més gran del món: sopars de retrobament familiar, sobres vermells, danses del lleó i del drac i focs artificials donen la benvinguda a l'any de la Cabra a la Xina i als barris xinesos de tot arreu.",
+     "where": "Xina i l'Àsia oriental i del sud-est, i arreu del món"
     },
     "fr": {
-     "title": "Début du Nouvel An lunaire, année de la Chèvre",
-     "summary": "Des centaines de millions de personnes en Asie et au-delà accueillent la nouvelle année avec des réunions de famille, des lanternes, des repas et des fêtes."
+     "title": "Nouvel An lunaire, année de la Chèvre",
+     "summary": "La plus grande fête annuelle du monde : dîners de retrouvailles en famille, enveloppes rouges, danses du lion et du dragon et feux d'artifice accueillent l'année de la Chèvre en Chine et dans tous les quartiers chinois.",
+     "where": "Chine, Asie de l'Est et du Sud-Est, et le monde entier"
     },
     "ru": {
-     "title": "Начинается Лунный Новый год, год Козы",
-     "summary": "Сотни миллионов людей в Азии и за её пределами встречают новый год семейными встречами, фонариками, угощениями и праздниками."
+     "title": "Лунный Новый год, год Козы",
+     "summary": "Самый массовый ежегодный праздник на планете: семейные ужины, красные конверты, танцы львов и драконов и фейерверки встречают год Козы в Китае и в чайна-таунах по всему миру.",
+     "where": "Китай, Восточная и Юго-Восточная Азия и весь мир"
+    }
+   }
+  },
+  {
+   "id": "oruro-carnival-2027",
+   "date": "2027-02-06",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Carnival of Oruro",
+   "summary": "Tens of thousands of dancers and musicians perform the diablada devil dance and other Andean dances along a four-kilometre route, a UNESCO masterpiece of living heritage.",
+   "where": "Oruro, Bolivia",
+   "link": "https://en.wikipedia.org/wiki/Carnival_of_Oruro",
+   "i18n": {
+    "ca": {
+     "title": "Carnaval d'Oruro",
+     "summary": "Desenes de milers de balladors i músics interpreten la diablada i altres danses andines al llarg d'un recorregut de quatre quilòmetres, una obra mestra del patrimoni viu segons la UNESCO.",
+     "where": "Oruro, Bolívia"
+    },
+    "fr": {
+     "title": "Carnaval d'Oruro",
+     "summary": "Des dizaines de milliers de danseurs et de musiciens interprètent la diablada, la danse des diables, et d'autres danses andines sur un parcours de quatre kilomètres, chef-d'œuvre du patrimoine vivant selon l'UNESCO.",
+     "where": "Oruro, Bolivie"
+    },
+    "ru": {
+     "title": "Карнавал в Оруро",
+     "summary": "Десятки тысяч танцоров и музыкантов исполняют дьябладу — «танец чертей» — и другие андские танцы на четырёхкилометровом маршруте. ЮНЕСКО признала карнавал шедевром живого наследия.",
+     "where": "Оруро, Боливия"
+    }
+   }
+  },
+  {
+   "id": "seollal-2027",
+   "date": "2027-02-06",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Seollal, Korean New Year",
+   "summary": "Koreans travel home, bow deeply to their elders in hanbok to receive lucky money, eat tteokguk rice-cake soup, said to add a year to your age, and play the board game yut.",
+   "where": "South Korea",
+   "link": "https://en.wikipedia.org/wiki/Korean_New_Year",
+   "i18n": {
+    "ca": {
+     "title": "Seollal, l'Any Nou coreà",
+     "summary": "Els coreans tornen a casa, fan una reverència als grans vestits amb hanbok per rebre diners de la sort, mengen sopa de pastissos d'arròs tteokguk, que diuen que et suma un any, i juguen al yut.",
+     "where": "Corea del Sud"
+    },
+    "fr": {
+     "title": "Seollal, le Nouvel An coréen",
+     "summary": "Les Coréens rentrent chez eux, s'inclinent devant leurs aînés en hanbok pour recevoir de l'argent porte-bonheur, mangent la soupe de gâteaux de riz tteokguk, qui ferait gagner un an, et jouent au yut.",
+     "where": "Corée du Sud"
+    },
+    "ru": {
+     "title": "Соллаль, корейский Новый год",
+     "summary": "Корейцы едут домой, в ханбоках низко кланяются старшим и получают «счастливые» деньги, едят суп с рисовыми клёцками ттоккук, который, говорят, прибавляет год, и играют в настольную игру ют.",
+     "where": "Южная Корея"
+    }
+   }
+  },
+  {
+   "id": "tet-2027",
+   "date": "2027-02-06",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Tết, Vietnamese New Year",
+   "summary": "Vietnam's biggest holiday: homes fill with peach blossom and kumquat trees, families wrap square bánh chưng rice cakes, and the year's first visitor is said to bring luck.",
+   "where": "Vietnam",
+   "link": "https://en.wikipedia.org/wiki/T%E1%BA%BFt",
+   "i18n": {
+    "ca": {
+     "title": "Tết, l'Any Nou vietnamita",
+     "summary": "La festa més gran del Vietnam: les cases s'omplen de flors de presseguer i de kumquats, les famílies emboliquen pastissos quadrats d'arròs bánh chưng i es diu que el primer visitant de l'any porta sort.",
+     "where": "Vietnam"
+    },
+    "fr": {
+     "title": "Tết, le Nouvel An vietnamien",
+     "summary": "La plus grande fête du Vietnam : les maisons se remplissent de fleurs de pêcher et de kumquats, les familles emballent les gâteaux de riz carrés bánh chưng, et le premier visiteur de l'année porterait chance.",
+     "where": "Vietnam"
+    },
+    "ru": {
+     "title": "Тет, вьетнамский Новый год",
+     "summary": "Главный праздник Вьетнама: дома украшают цветущим персиком и кумкватами, семьи заворачивают квадратные рисовые пироги баньчынг, а первый гость в году, говорят, приносит удачу.",
+     "where": "Вьетнам"
+    }
+   }
+  },
+  {
+   "id": "waitangi-day-2027",
+   "date": "2027-02-06",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Waitangi Day",
+   "summary": "New Zealand's national day marks the 1840 treaty between Māori chiefs and the British Crown, with waka canoe displays, kapa haka performances, music and family days across the country.",
+   "where": "New Zealand",
+   "link": "https://en.wikipedia.org/wiki/Waitangi_Day",
+   "i18n": {
+    "ca": {
+     "title": "Dia de Waitangi",
+     "summary": "La festa nacional de Nova Zelanda recorda el tractat de 1840 entre caps maoris i la Corona britànica, amb exhibicions de canoes waka, actuacions de kapa haka, música i activitats familiars arreu del país.",
+     "where": "Nova Zelanda"
+    },
+    "fr": {
+     "title": "Waitangi Day",
+     "summary": "La fête nationale néo-zélandaise célèbre le traité de 1840 entre les chefs maoris et la Couronne britannique, avec démonstrations de pirogues waka, spectacles de kapa haka, musique et journées en famille dans tout le pays.",
+     "where": "Nouvelle-Zélande"
+    },
+    "ru": {
+     "title": "День Вайтанги",
+     "summary": "Национальный праздник Новой Зеландии в память о договоре 1840 года между вождями маори и британской короной: показательные заплывы каноэ вака, выступления капа-хака, музыка и семейные праздники по всей стране.",
+     "where": "Новая Зеландия"
+    }
+   }
+  },
+  {
+   "id": "ramadan-2027",
+   "date": "2027-02-08",
+   "category": "Culture",
+   "importance": 5,
+   "title": "Ramadan begins",
+   "summary": "Expected to start on about 8 February, depending on the sighting of the new moon: a month of fasting from dawn to sunset, prayer and charity, with joyful iftar meals shared each evening.",
+   "where": "Muslim communities worldwide",
+   "link": "https://gulfnews.com/uae/ramadan/when-does-ramadan-2027-begin-everything-you-need-to-know-1.500630523",
+   "i18n": {
+    "ca": {
+     "title": "Comença el Ramadà",
+     "summary": "Es preveu que comenci cap al 8 de febrer, segons l'observació de la lluna nova: un mes de dejuni de l'alba a la posta de sol, pregària i caritat, amb alegres àpats d'iftar compartits cada vespre.",
+     "where": "Comunitats musulmanes de tot el món"
+    },
+    "fr": {
+     "title": "Début du ramadan",
+     "summary": "Il devrait commencer vers le 8 février, selon l'observation de la nouvelle lune : un mois de jeûne de l'aube au coucher du soleil, de prière et de charité, avec chaque soir de joyeux repas d'iftar partagés.",
+     "where": "Communautés musulmanes du monde entier"
+    },
+    "ru": {
+     "title": "Начало Рамадана",
+     "summary": "Ожидается около 8 февраля, в зависимости от появления новой луны: месяц поста от рассвета до заката, молитвы и благотворительности, а по вечерам — радостные общие ифтары.",
+     "where": "Мусульманские общины по всему миру"
+    }
+   }
+  },
+  {
+   "id": "trinidad-carnival-2027",
+   "date": "2027-02-08",
+   "end": "2027-02-09",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Trinidad and Tobago Carnival",
+   "summary": "Before dawn on Carnival Monday, J'ouvert covers revellers in paint, mud and cocoa; then steelpan bands and masqueraders in feathered costumes take over Port of Spain.",
+   "where": "Trinidad and Tobago",
+   "link": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago_Carnival",
+   "i18n": {
+    "ca": {
+     "title": "Carnaval de Trinitat i Tobago",
+     "summary": "Abans de l'alba del dilluns de Carnaval, el J'ouvert cobreix la gent de pintura, fang i cacau; després, les bandes de steelpan i les comparses amb vestits de plomes prenen Port of Spain.",
+     "where": "Trinitat i Tobago"
+    },
+    "fr": {
+     "title": "Carnaval de Trinité-et-Tobago",
+     "summary": "Avant l'aube du lundi gras, le J'ouvert couvre les fêtards de peinture, de boue et de cacao ; puis les steelbands et les mascarades en costumes à plumes envahissent Port-d'Espagne.",
+     "where": "Trinité-et-Tobago"
+    },
+    "ru": {
+     "title": "Карнавал Тринидада и Тобаго",
+     "summary": "До рассвета карнавального понедельника на празднике Жувер всех обливают краской, грязью и какао, а потом Порт-оф-Спейн заполняют оркестры стил-пэн и ряженые в костюмах из перьев.",
+     "where": "Тринидад и Тобаго"
+    }
+   }
+  },
+  {
+   "id": "mardi-gras-2027",
+   "date": "2027-02-09",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Mardi Gras, Shrove Tuesday",
+   "summary": "The last feast before Lent: New Orleans parades throw beads from floats, Britain and Ireland run pancake races, and much of Europe fries doughnuts and fritters.",
+   "where": "New Orleans, the UK, Ireland and much of Europe",
+   "link": "https://en.wikipedia.org/wiki/Shrove_Tuesday",
+   "i18n": {
+    "ca": {
+     "title": "Dimarts de Carnaval",
+     "summary": "L'última festa abans de la Quaresma: a Nova Orleans les carrosses llancen collarets, al Regne Unit i Irlanda es fan curses de creps, i a mitja Europa es fregeixen bunyols.",
+     "where": "Nova Orleans, el Regne Unit, Irlanda i bona part d'Europa"
+    },
+    "fr": {
+     "title": "Mardi gras",
+     "summary": "Le dernier festin avant le carême : à La Nouvelle-Orléans, les chars lancent des colliers, le Royaume-Uni et l'Irlande organisent des courses de crêpes, et une grande partie de l'Europe fait frire beignets et bugnes.",
+     "where": "La Nouvelle-Orléans, Royaume-Uni, Irlande et une grande partie de l'Europe"
+    },
+    "ru": {
+     "title": "Марди Гра, Жирный вторник",
+     "summary": "Последний пир перед Великим постом: в Новом Орлеане с карнавальных платформ бросают бусы, в Великобритании и Ирландии бегают наперегонки со сковородками блинов, а по всей Европе жарят пончики.",
+     "where": "Новый Орлеан, Великобритания, Ирландия и большая часть Европы"
+    }
+   }
+  },
+  {
+   "id": "nice-carnival-2027",
+   "date": "2027-02-09",
+   "end": "2027-02-28",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Nice Carnival",
+   "summary": "One of the world's great carnivals, themed 'Vive l'Amour' this year, with giant illuminated floats at night and flower battles where performers throw mimosa and gerberas to the crowd.",
+   "where": "Nice, France",
+   "link": "https://www.explorenicecotedazur.com/en/event/carnaval-de-nice-2027-vive-lamour/",
+   "i18n": {
+    "ca": {
+     "title": "Carnaval de Niça",
+     "summary": "Un dels grans carnavals del món, aquest any amb el lema «Vive l'Amour», amb carrosses gegants il·luminades a la nit i batalles de flors en què els artistes llancen mimosa i gerberes al públic.",
+     "where": "Niça, França"
+    },
+    "fr": {
+     "title": "Carnaval de Nice",
+     "summary": "L'un des grands carnavals du monde, sur le thème « Vive l'Amour » cette année, avec ses chars géants illuminés la nuit et ses batailles de fleurs où l'on lance mimosas et gerberas au public.",
+     "where": "Nice, France"
+    },
+    "ru": {
+     "title": "Карнавал в Ницце",
+     "summary": "Один из главных карнавалов мира, в этом году под девизом «Vive l'Amour»: гигантские светящиеся платформы по вечерам и «битвы цветов», где артисты бросают зрителям мимозу и герберы.",
+     "where": "Ницца, Франция"
     }
    }
   },
@@ -576,6 +2743,60 @@
    }
   },
   {
+   "id": "vasant-panchami-2027",
+   "date": "2027-02-11",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Vasant Panchami",
+   "summary": "An early spring festival for Saraswati, goddess of learning and music. People wear yellow, students place their books and pens before her for a blessing, and kites fill the sky in Punjab.",
+   "where": "India and Nepal",
+   "link": "https://en.wikipedia.org/wiki/Vasant_Panchami",
+   "i18n": {
+    "ca": {
+     "title": "Vasant Panchami",
+     "summary": "Festa de l'inici de la primavera dedicada a Saraswati, deessa del saber i de la música. La gent vesteix de groc, els estudiants li ofereixen llibres i bolígrafs perquè els beneeixi, i al Panjab el cel s'omple d'estels.",
+     "where": "Índia i Nepal"
+    },
+    "fr": {
+     "title": "Vasant Panchami",
+     "summary": "Une fête du début du printemps dédiée à Saraswati, déesse du savoir et de la musique. On s'habille en jaune, les élèves déposent livres et stylos devant elle pour une bénédiction, et les cerfs-volants envahissent le ciel du Pendjab.",
+     "where": "Inde et Népal"
+    },
+    "ru": {
+     "title": "Васант Панчами",
+     "summary": "Праздник ранней весны в честь Сарасвати, богини знаний и музыки. Люди одеваются в жёлтое, ученики кладут перед её образом книги и ручки для благословения, а в Пенджабе небо заполняют воздушные змеи.",
+     "where": "Индия и Непал"
+    }
+   }
+  },
+  {
+   "id": "santa-eulalia-2027",
+   "date": "2027-02-12",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Santa Eulàlia, Barcelona's winter festival",
+   "summary": "Barcelona honours its young patron saint with castellers' human towers, giant figures, dragons and fire runs (correfocs) through the old town.",
+   "where": "Barcelona, Catalonia",
+   "link": "https://en.wikipedia.org/wiki/Eulalia_of_Barcelona",
+   "i18n": {
+    "ca": {
+     "title": "Festes de Santa Eulàlia",
+     "summary": "Barcelona honora la seva jove patrona amb castells, gegants, dracs i correfocs pels carrers de la Ciutat Vella.",
+     "where": "Barcelona, Catalunya"
+    },
+    "fr": {
+     "title": "Sainte-Eulalie, la fête d'hiver de Barcelone",
+     "summary": "Barcelone honore sa jeune sainte patronne avec des tours humaines de castellers, des géants, des dragons et des correfocs, ces courses de feu dans la vieille ville.",
+     "where": "Barcelone, Catalogne"
+    },
+    "ru": {
+     "title": "Праздник святой Эулалии",
+     "summary": "Барселона чествует свою юную покровительницу: живые башни кастельеров, фигуры великанов, драконы и огненные шествия коррефоки по старому городу.",
+     "where": "Барселона, Каталония"
+    }
+   }
+  },
+  {
    "id": "radio-day-2027",
    "date": "2027-02-13",
    "category": "Society",
@@ -594,6 +2815,61 @@
     "ru": {
      "title": "Всемирный день радио",
      "summary": "День ООН, посвящённый радио как способу делиться новостями, культурой и голосами сообществ, в том числе в отдалённых местах."
+    }
+   }
+  },
+  {
+   "id": "valentines-day-2027",
+   "date": "2027-02-14",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Valentine's Day",
+   "summary": "A day for love and friendship: flowers, cards and chocolate in Europe and the Americas. In Japan and Korea women give the chocolate, and men return the favour on White Day in March.",
+   "where": "Worldwide",
+   "link": "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+   "i18n": {
+    "ca": {
+     "title": "Sant Valentí",
+     "summary": "Un dia per a l'amor i l'amistat: flors, targetes i xocolata a Europa i les Amèriques. Al Japó i Corea són les dones qui regalen xocolata, i els homes els tornen el detall pel White Day, al març.",
+     "where": "Arreu del món"
+    },
+    "fr": {
+     "title": "La Saint-Valentin",
+     "summary": "Un jour pour l'amour et l'amitié : fleurs, cartes et chocolat en Europe et dans les Amériques. Au Japon et en Corée, ce sont les femmes qui offrent le chocolat, et les hommes leur rendent la pareille au White Day, en mars.",
+     "where": "Monde entier"
+    },
+    "ru": {
+     "title": "День святого Валентина",
+     "summary": "День любви и дружбы: цветы, открытки и шоколад в Европе и Америке. В Японии и Корее шоколад дарят женщины, а мужчины отвечают им в марте, в «Белый день».",
+     "where": "Весь мир"
+    }
+   }
+  },
+  {
+   "id": "yokote-kamakura-2027",
+   "date": "2027-02-15",
+   "end": "2027-02-16",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Yokote Kamakura Festival",
+   "summary": "Children in snowy Akita invite visitors into glowing snow huts (kamakura) for rice cakes and sweet amazake, while hundreds of tiny snow lanterns light up the riverbanks.",
+   "where": "Yokote, Japan",
+   "link": "https://en.wikipedia.org/wiki/Yokote,_Akita",
+   "i18n": {
+    "ca": {
+     "title": "Festival Kamakura de Yokote",
+     "summary": "A la nevada Akita, els infants conviden els visitants a entrar en iglús il·luminats (kamakura) per menjar pastissos d'arròs i beure amazake dolç, mentre centenars de petits fanals de neu il·luminen les vores del riu.",
+     "where": "Yokote, Japó"
+    },
+    "fr": {
+     "title": "Fête des kamakura de Yokote",
+     "summary": "Dans la neigeuse préfecture d'Akita, des enfants invitent les visiteurs dans des huttes de neige illuminées (kamakura) pour des gâteaux de riz et de l'amazake sucré, tandis que des centaines de petites lanternes de neige éclairent les berges.",
+     "where": "Yokote, Japon"
+    },
+    "ru": {
+     "title": "Фестиваль камакура в Ёкотэ",
+     "summary": "В заснеженной префектуре Акита дети приглашают гостей в светящиеся снежные хижины камакура на рисовые лепёшки и сладкий амадзакэ, а берега реки освещают сотни крошечных снежных фонариков.",
+     "where": "Ёкотэ, Япония"
     }
    }
   },
@@ -620,6 +2896,33 @@
    }
   },
   {
+   "id": "lantern-festival-2027",
+   "date": "2027-02-20",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Lantern Festival",
+   "summary": "Spring Festival ends under the first full moon with lantern displays, riddles and sweet rice balls (tangyuan). Taiwan releases sky lanterns at Pingxi, and in Korea it's Daeboreum, when people crack nuts for good health.",
+   "where": "China, Taiwan, Korea and Chinese communities",
+   "link": "https://en.wikipedia.org/wiki/Lantern_Festival",
+   "i18n": {
+    "ca": {
+     "title": "Festa dels Fanals",
+     "summary": "La Festa de la Primavera s'acaba amb la primera lluna plena: fanals, endevinalles i boletes dolces d'arròs (tangyuan). A Pingxi, Taiwan, s'enlairen fanals al cel, i a Corea és el Daeboreum, quan es trenquen fruits secs per tenir bona salut.",
+     "where": "Xina, Taiwan, Corea i comunitats xineses"
+    },
+    "fr": {
+     "title": "Fête des lanternes",
+     "summary": "La fête du Printemps s'achève à la première pleine lune avec lanternes, devinettes et boulettes de riz sucrées (tangyuan). Taïwan lâche des lanternes célestes à Pingxi, et en Corée c'est Daeboreum, où l'on casse des noix pour la santé.",
+     "where": "Chine, Taïwan, Corée et communautés chinoises"
+    },
+    "ru": {
+     "title": "Праздник фонарей",
+     "summary": "Праздник весны завершается в первое полнолуние: фонари, загадки и сладкие рисовые шарики танъюань. На Тайване в Пинси запускают небесные фонарики, а в Корее отмечают Тэборым и колют орехи на здоровье.",
+     "where": "Китай, Тайвань, Корея и китайские общины"
+    }
+   }
+  },
+  {
    "id": "mother-language-2027",
    "date": "2027-02-21",
    "category": "Society",
@@ -638,6 +2941,60 @@
     "ru": {
      "title": "Международный день родного языка",
      "summary": "День, посвящённый языковому многообразию и усилиям по сохранению и преподаванию исчезающих языков."
+    }
+   }
+  },
+  {
+   "id": "baikasai-2027",
+   "date": "2027-02-25",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Plum Blossom Festival in Kyoto",
+   "summary": "At Kitano Tenmangu shrine, geiko and maiko from Kamishichiken serve green tea outdoors under about 1,500 blossoming plum trees, a sign that spring is on its way.",
+   "where": "Kyoto, Japan",
+   "link": "https://en.wikipedia.org/wiki/Kitano_Tenman-g%C5%AB",
+   "i18n": {
+    "ca": {
+     "title": "Festival de la flor de prunera a Kyoto",
+     "summary": "Al santuari Kitano Tenmangu, les geiko i maiko de Kamishichiken serveixen te verd a l'aire lliure sota unes 1.500 pruneres florides, senyal que la primavera s'acosta.",
+     "where": "Kyoto, Japó"
+    },
+    "fr": {
+     "title": "Fête des fleurs de prunier à Kyoto",
+     "summary": "Au sanctuaire Kitano Tenmangu, les geiko et maiko de Kamishichiken servent du thé vert en plein air sous quelque 1 500 pruniers en fleurs, signe que le printemps approche.",
+     "where": "Kyoto, Japon"
+    },
+    "ru": {
+     "title": "Праздник цветения сливы в Киото",
+     "summary": "В святилище Китано Тэммангу гейко и майко из квартала Камиситикэн угощают гостей зелёным чаем под открытым небом, среди примерно 1500 цветущих слив: весна уже близко.",
+     "where": "Киото, Япония"
+    }
+   }
+  },
+  {
+   "id": "kalevala-day-2027",
+   "date": "2027-02-28",
+   "category": "Culture",
+   "importance": 1,
+   "title": "Kalevala Day, Finnish Culture Day",
+   "summary": "Finland flies its flag for the national epic, the Kalevala, first published in 1835, with readings, folk music and celebrations of the Finnish language and culture.",
+   "where": "Finland",
+   "link": "https://en.wikipedia.org/wiki/Kalevala",
+   "i18n": {
+    "ca": {
+     "title": "Dia del Kalevala, dia de la cultura finlandesa",
+     "summary": "Finlàndia hissa la bandera en honor de la seva epopeia nacional, el Kalevala, publicat per primer cop el 1835, amb lectures, música popular i celebracions de la llengua i la cultura finlandeses.",
+     "where": "Finlàndia"
+    },
+    "fr": {
+     "title": "Jour du Kalevala, fête de la culture finlandaise",
+     "summary": "La Finlande pavoise en l'honneur de son épopée nationale, le Kalevala, publié pour la première fois en 1835, avec lectures, musique traditionnelle et célébrations de la langue et de la culture finnoises.",
+     "where": "Finlande"
+    },
+    "ru": {
+     "title": "День «Калевалы», день финской культуры",
+     "summary": "Финляндия поднимает флаги в честь национального эпоса «Калевала», впервые изданного в 1835 году: чтения, народная музыка и праздник финского языка и культуры.",
+     "where": "Финляндия"
     }
    }
   }

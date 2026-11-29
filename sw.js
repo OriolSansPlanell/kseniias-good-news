@@ -1,6 +1,6 @@
 // Offline support: the page shell is cached; data files (stories.json, site.json)
 // are always fetched fresh when online, with the last copy kept for offline reading.
-const CACHE = "kgn-v4";
+const CACHE = "kgn-v5";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "world.json", "icons/icon.svg", "icons/icon-192.png"];
 const FRESH = ["stories.json", "site.json", "events.json", "nobel.json", "special.json"];
 

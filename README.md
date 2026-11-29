@@ -23,8 +23,8 @@ news feeds ──► Claude scheduled task (every 6 h) ──► run file in a G
 
 Two more scheduled tasks feed the **Calendar** tab the same way:
 
-- **Calendar refresh** (Mondays): researches notable positive events for the next three months (sky events, space missions, prizes, conferences, UN days) and uploads `events-….json`.
-- **Nobel live** (hourly, 11:55–15:55 Paris time on 5–9 and 12 October): finds each new laureate, writes a short profile and a plain-language explanation of the work, translates it, and uploads `nobel-….json`. On those days the GitHub Action checks Drive every 10 minutes, so updates appear quickly.
+- **Calendar refresh** (Mondays): keeps the next three months filled with festivities from around the world (each with a short description, where it is celebrated and an importance from 1 to 5), plus sky events, space missions, prizes and UN days. It uploads only that week's changes as `calendar-….json`, which the GitHub Action merges into `events.json`. (A full `events-….json` file still works for a complete reset.)
+- **Nobel live** (hourly, 11:55–15:55 Paris time on 5–9 and 12 October): finds each new laureate, writes a short profile and a plain-language explanation of the work, translates it, and uploads `nobel-….json`. On those days the GitHub Action checks Drive every 10 minutes, so updates appear quickly. The Nobel section only shows from the day before the first announcement until two days after the last one; the award ceremony stays in the calendar as a normal event.
 
 ## What's in the repo
 

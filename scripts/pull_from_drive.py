@@ -25,7 +25,7 @@ import update_site  # noqa: E402
 import calendar_data  # noqa: E402
 
 API = "https://www.googleapis.com/drive/v3/files"
-NAME_RE = re.compile(r"^(run|events|nobel)-\d{8}T\d{4}Z\.json$")
+NAME_RE = re.compile(r"^(run|events|nobel|calendar)-\d{8}T\d{4}Z\.json$")
 
 
 def get(url, params):
@@ -87,6 +87,41 @@ def apply_replacement(kind, names, load, target, clean_fn):
     return False
 
 
+def stamp_of(name):
+    """The time part of an upload name (events-20261130T0652Z.json -> 20261130T0652Z)."""
+    m = re.search(r"(\d{8}T\d{4}Z)", name or "")
+    return m.group(1) if m else ""
+
+
+def apply_calendar_changes(names, load):
+    """Merge weekly calendar-*.json change files into events.json, oldest first.
+
+    A change file counts as applied when it is older than (or as old as) the last
+    change file applied or the last full events-*.json replacement."""
+    target = calendar_data.EVENTS
+    current = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {"events": []}
+    done = max(stamp_of(current.get("changes_through")), stamp_of(current.get("source_file")))
+    changed = False
+    for n in sorted(names, key=stamp_of):
+        if stamp_of(n) <= done:
+            continue
+        try:
+            changes, problems = calendar_data.clean_changes(json.loads(load(n).decode("utf-8-sig")))
+            merged, more = calendar_data.apply_changes(current, changes)
+        except Exception as e:
+            print(f"calendar: ignoring {n} ({e})")
+            continue
+        for pr in problems + more:
+            print(f"calendar: {n}: dropped {pr}")
+        merged["source_file"] = current.get("source_file")
+        merged["changes_through"] = n
+        current, done, changed = merged, stamp_of(n), True
+        print(f"calendar: applied {n} ({len(changes['upsert'])} added or changed, {len(changes['remove'])} removed)")
+    if changed:
+        target.write_text(json.dumps(current, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return changed
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--dir", help="read files from this local folder instead of Drive")
@@ -112,6 +147,7 @@ def main():
     names = [n for n in all_names if n.startswith("run-")]
     changed_events = apply_replacement("events", [n for n in all_names if n.startswith("events-")], load,
                                        calendar_data.EVENTS, calendar_data.clean_events)
+    changed_events = apply_calendar_changes([n for n in all_names if n.startswith("calendar-")], load) or changed_events
     changed_nobel = apply_replacement("nobel", [n for n in all_names if n.startswith("nobel-")], load,
                                       calendar_data.NOBEL, calendar_data.clean_nobel)
 
