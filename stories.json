@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:13:14Z",
+ "updated": "2026-11-30T05:13:31Z",
  "sources": [
   "Positive News",
   "Good News Network",
@@ -11,10 +11,258 @@
   "Grist",
   "Africanews"
  ],
- "count": 136,
- "last_run": "run-20261129T0513Z.json",
- "note": "15 new, 44 skipped, 14 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 132,
+ "last_run": "run-20261130T0513Z.json",
+ "note": "12 new, 44 skipped, 16 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-sumitra-gagrai-mental-health",
+   "title": "Adivasi woman brings mental health support to villages in Jharkhand",
+   "summary": "Sumitra Gagrai, a community health worker from the Ho Adivasi community, extends mental health services to villagers through the organisation Ekjut.",
+   "why": "Community-led care reaching many people in rural areas.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968",
+   "score": 7,
+   "category": "Health",
+   "region": "Jharkhand, India",
+   "published": "2026-11-30T02:30:37Z",
+   "continent": "Asia",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Una dona adivasi porta suport en salut mental a pobles de Jharkhand",
+     "summary": "Sumitra Gagrai, treballadora sanitària comunitària de la comunitat adivasi ho, amplia els serveis de salut mental als vilatans a través de l'organització Ekjut.",
+     "why": "Atenció liderada per la comunitat que arriba a moltes persones de les zones rurals."
+    },
+    "fr": {
+     "title": "Une femme adivasi apporte un soutien en santé mentale aux villages du Jharkhand",
+     "summary": "Sumitra Gagrai, agente de santé communautaire de la communauté adivasie ho, étend les services de santé mentale aux villageois grâce à l'organisation Ekjut.",
+     "why": "Des soins portés par la communauté, qui touchent de nombreuses personnes dans les zones rurales."
+    },
+    "ru": {
+     "title": "Женщина из народности адиваси приносит помощь в сфере психического здоровья в деревни Джаркханда",
+     "summary": "Сумитра Гаграй, сотрудница общинной службы здравоохранения из народности хо (адиваси), через организацию Ekjut предоставляет услуги психического здоровья жителям деревень.",
+     "why": "Забота, организованная самой общиной, охватывает многих людей в сельской местности."
+    }
+   }
+  },
+  {
+   "id": "an-baby-hema-survives-ebola",
+   "title": "A baby born at an Ebola treatment centre in DR Congo survives the disease",
+   "summary": "A two-week-old boy born while his mother was being treated for Ebola in eastern DR Congo has recovered from the virus.",
+   "why": "A single survival is heartening amid an ongoing outbreak.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/29/baby-hema-survives-ebola-after-being-born-in-treatment-center/",
+   "score": 7,
+   "category": "Health",
+   "region": "DR Congo",
+   "published": "2026-11-29T16:45:27Z",
+   "continent": "Africa",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Un nadó nascut en un centre de tractament de l'ebola a la RD del Congo sobreviu a la malaltia",
+     "summary": "Un nen de dues setmanes nascut mentre la mare rebia tractament per l'ebola a l'est de la RD del Congo s'ha recuperat del virus.",
+     "why": "Una sola supervivència és una bona notícia en mig d'un brot que continua."
+    },
+    "fr": {
+     "title": "Un bébé né dans un centre de traitement contre Ebola en RDC survit à la maladie",
+     "summary": "Un garçon de deux semaines, né alors que sa mère était soignée contre Ebola dans l'est de la RDC, a guéri du virus.",
+     "why": "La survie d'un seul enfant est encourageante au milieu d'une épidémie en cours."
+    },
+    "ru": {
+     "title": "Младенец, родившийся в центре лечения лихорадки Эбола в ДР Конго, выжил",
+     "summary": "Двухнедельный мальчик, родившийся, пока его мать проходила лечение от Эболы на востоке ДР Конго, выздоровел от вируса.",
+     "why": "Одна выжившая жизнь вселяет надежду на фоне продолжающейся вспышки."
+    }
+   }
+  },
+  {
+   "id": "tbi-inspiring-seniors-tutors",
+   "title": "Retired people tutor underprivileged children in Delhi",
+   "summary": "The Inspiring Seniors Foundation, founded in 2024, helps retirees stay active through a tutoring programme that now teaches over 1,200 children.",
+   "why": "Benefits both older adults and children locally.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/senior-citizens/inspiring-sr-citizens/delhi-malti-jaiswal-inspiring-seniors-foundation-teaching-underprivileged-children-finding-purpose-12846226",
+   "score": 6,
+   "category": "Society",
+   "region": "Delhi, India",
+   "published": "2026-11-29T14:21:18Z",
+   "continent": "Asia",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Persones jubilades fan classes particulars a infants en situació de vulnerabilitat a Delhi",
+     "summary": "La Fundació Inspiring Seniors, fundada el 2024, ajuda les persones grans jubilades a mantenir-se actives mitjançant un programa de reforç escolar que ja ensenya més de 1.200 infants.",
+     "why": "Beneficia alhora les persones grans i els infants de la zona."
+    },
+    "fr": {
+     "title": "Des retraités donnent des cours particuliers à des enfants défavorisés à Delhi",
+     "summary": "La fondation Inspiring Seniors, créée en 2024, aide les retraités à rester actifs grâce à un programme de soutien scolaire qui accueille aujourd'hui plus de 1 200 enfants.",
+     "why": "Profite à la fois aux personnes âgées et aux enfants de la région."
+    },
+    "ru": {
+     "title": "Пенсионеры занимаются с детьми из малообеспеченных семей в Дели",
+     "summary": "Фонд Inspiring Seniors, основанный в 2024 году, помогает пенсионерам оставаться активными благодаря программе репетиторства, которая сейчас охватывает более 1200 детей.",
+     "why": "Приносит пользу и пожилым людям, и детям в своём районе."
+    }
+   }
+  },
+  {
+   "id": "an-bee-hotels-south-africa",
+   "title": "Volunteers monitor tiny bee hotels in South African cities",
+   "summary": "Hundreds of volunteers in Johannesburg and Cape Town track wooden bee hotels and submit regular photos of the bees living in them.",
+   "why": "Community science that supports pollinators.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/29/tiny-hotels-offer-bees-a-place-to-live-in-south-africa/",
+   "score": 6,
+   "category": "Animals",
+   "region": "South Africa",
+   "published": "2026-11-29T10:33:38Z",
+   "continent": "Africa",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Voluntaris vigilen els petits hotels d'abelles de ciutats sud-africanes",
+     "summary": "Centenars de voluntaris de Johannesburg i Ciutat del Cap fan el seguiment d'hotels d'abelles de fusta i envien fotografies periòdiques de les abelles que hi viuen.",
+     "why": "Ciència comunitària que dona suport als pol·linitzadors."
+    },
+    "fr": {
+     "title": "Des bénévoles surveillent de minuscules hôtels à abeilles dans les villes sud-africaines",
+     "summary": "Des centaines de bénévoles à Johannesburg et au Cap suivent des hôtels à abeilles en bois et envoient régulièrement des photos des abeilles qui y vivent.",
+     "why": "Une science citoyenne qui soutient les pollinisateurs."
+    },
+    "ru": {
+     "title": "Волонтёры наблюдают за крошечными «гостиницами» для пчёл в городах ЮАР",
+     "summary": "Сотни волонтёров в Йоханнесбурге и Кейптауне следят за деревянными «гостиницами» для пчёл и регулярно присылают фотографии пчёл, которые в них живут.",
+     "why": "Гражданская наука, помогающая опылителям."
+    }
+   }
+  },
+  {
+   "id": "an-measles-deaths-record-low",
+   "title": "Global measles deaths fall to lowest level on record",
+   "summary": "The WHO reports measles deaths have reached a record low, with vaccination credited for saving over 60 million lives since 2000, though it warns of remaining immunisation gaps.",
+   "why": "Broad, lasting gain for many lives, tempered by vaccine gaps.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/29/measles-deaths-hit-historic-low-who-warns-of-vaccine-gaps/",
+   "score": 8,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-11-29T07:45:22Z",
+   "continent": "Global",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Les morts per xarampió a tot el món baixen al nivell més baix registrat",
+     "summary": "L'OMS informa que les morts per xarampió han arribat a un mínim històric i que la vacunació ha salvat més de 60 milions de vides des del 2000, tot i que avisa que encara hi ha llacunes en la immunització.",
+     "why": "Un benefici ampli i duradora per a moltes persones, atenuat per les llacunes en la vacunació."
+    },
+    "fr": {
+     "title": "Les décès dus à la rougeole dans le monde tombent à leur plus bas niveau jamais enregistré",
+     "summary": "L'OMS indique que les décès liés à la rougeole ont atteint un niveau historiquement bas, la vaccination ayant sauvé plus de 60 millions de vies depuis 2000, tout en mettant en garde contre des lacunes persistantes en matière d'immunisation.",
+     "why": "Un progrès large et durable pour de nombreuses vies, tempéré par les lacunes vaccinales."
+    },
+    "ru": {
+     "title": "Число смертей от кори в мире упало до самого низкого за всю историю наблюдений уровня",
+     "summary": "ВОЗ сообщает, что смертность от кори достигла рекордно низкого уровня; по её оценке, вакцинация спасла более 60 миллионов жизней с 2000 года, однако организация предупреждает о сохраняющихся пробелах в иммунизации.",
+     "why": "Широкий и долговременный успех для множества людей, омрачённый пробелами в вакцинации."
+    }
+   }
+  },
+  {
+   "id": "sd-blackbirds-innate-snake-recognition",
+   "title": "Blackbirds appear to recognise venomous snakes by instinct",
+   "summary": "Red-winged blackbirds attacked models of harmless gopher snakes but rarely struck rattlesnake models, suggesting an innate sense of threat.",
+   "why": "Interesting animal-behaviour finding.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+   "score": 5,
+   "category": "Animals",
+   "region": "USA",
+   "published": "2026-11-29T03:18:11Z",
+   "continent": "North America",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Els mirlos d'ales vermelles semblen reconèixer les serps verinoses per instint",
+     "summary": "Els mirlos d'ales vermelles van atacar models de serps gopher inofensives, però rarament van atacar models de serps de cascavell, cosa que suggereix un sentit innat de l'amenaça.",
+     "why": "Descoberta interessant sobre el comportament animal."
+    },
+    "fr": {
+     "title": "Les carouges à épaulettes semblent reconnaître instinctivement les serpents venimeux",
+     "summary": "Les carouges à épaulettes ont attaqué des leurres de couleuvres gopher inoffensives, mais ont rarement frappé les leurres de crotales, ce qui suggère un sentiment inné de la menace.",
+     "why": "Une découverte intéressante sur le comportement animal."
+    },
+    "ru": {
+     "title": "Краснокрылые трупиалы, похоже, инстинктивно распознают ядовитых змей",
+     "summary": "Краснокрылые трупиалы атаковали муляжи безвредных змей-гоферов, но редко нападали на муляжи гремучих змей, что говорит о врождённом чувстве опасности.",
+     "why": "Интересное открытие о поведении животных."
+    }
+   }
+  },
+  {
+   "id": "sd-nerve-regeneration-protein",
+   "title": "Researchers find a protein that limits nerve regrowth in mice",
+   "summary": "Scientists identified a molecular brake on nerve fibre regeneration; releasing it improved movement and sensation in injured mice.",
+   "why": "Early animal result, not yet a treatment.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "USA",
+   "published": "2026-11-29T00:58:19Z",
+   "continent": "North America",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors descobreixen una proteïna que limita la regeneració dels nervis en ratolins",
+     "summary": "Els científics han identificat un fre molecular per a la regeneració de les fibres nervioses; en alliberar-lo, van millorar el moviment i la sensibilitat dels ratolins lesionats.",
+     "why": "Resultat inicial en animals, encara no és un tractament."
+    },
+    "fr": {
+     "title": "Des chercheurs découvrent une protéine qui limite la repousse des nerfs chez la souris",
+     "summary": "Des scientifiques ont identifié un frein moléculaire à la régénération des fibres nerveuses ; en le levant, les souris blessées ont retrouvé une meilleure mobilité et une meilleure sensibilité.",
+     "why": "Résultat précoce chez l'animal, qui n'est pas encore un traitement."
+    },
+    "ru": {
+     "title": "Учёные нашли белок, ограничивающий рост нервов у мышей",
+     "summary": "Исследователи выявили молекулярный «тормоз» регенерации нервных волокон; при его снятии у поврежденных мышей улучшились движения и чувствительность.",
+     "why": "Ранний результат на животных, пока это не лечение."
+    }
+   }
+  },
+  {
+   "id": "gr-paradise-schools-rebound",
+   "title": "Families return to Paradise school district eight years after wildfire",
+   "summary": "Enrollment in Paradise, California is rebounding after the 2018 Camp Fire, driven partly by young families moving in, though chronic absenteeism remains a challenge.",
+   "why": "Recovery for a community, with challenges remaining.",
+   "source": "Grist",
+   "url": "https://grist.org/wildfires/8-years-after-a-deadly-wildfire-young-families-are-returning-to-this-california-school-district/",
+   "score": 6,
+   "category": "Society",
+   "region": "California, USA",
+   "published": "2026-11-28T14:00:00Z",
+   "continent": "North America",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Les famílies tornen al districte escolar de Paradise vuit anys després de l'incendi forestal",
+     "summary": "La matrícula a Paradise (Califòrnia) es recupera després de l'incendi Camp Fire del 2018, en part gràcies a l'arribada de joves famílies, tot i que l'absentisme crònic continua sent un problema.",
+     "why": "La recuperació d'una comunitat, amb reptes que encara perduren."
+    },
+    "fr": {
+     "title": "Des familles reviennent dans le district scolaire de Paradise huit ans après l'incendie",
+     "summary": "Les inscriptions dans les écoles de Paradise, en Californie, remontent après le Camp Fire de 2018, en partie grâce à l'arrivée de jeunes familles, même si l'absentéisme chronique reste un défi.",
+     "why": "La reconstruction d'une communauté, avec des défis qui subsistent."
+    },
+    "ru": {
+     "title": "Семьи возвращаются в школьный округ Парадайз через восемь лет после пожара",
+     "summary": "Число учеников в Парадайзе (Калифорния) восстанавливается после пожара Camp Fire 2018 года, отчасти благодаря переезду молодых семей, однако хроническое пропускание занятий остаётся проблемой.",
+     "why": "Восстановление общины, при этом проблемы сохраняются."
+    }
+   }
+  },
   {
    "id": "sd-moderate-calorie-cutting-may-lower-an-ageing-linke",
    "title": "Moderate calorie cutting may lower an ageing-linked immune protein",
@@ -419,6 +667,68 @@
    }
   },
   {
+   "id": "am-farm-robot-profits-green-policy",
+   "title": "Green policy may decide where farm robots become profitable",
+   "summary": "A modelling study estimates 42% of global farmland could support profitable smart farming now, rising to 71% by 2035 under strong environmental policies.",
+   "why": "Promising projection, but it is a model and not yet reality.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/11/the-best-predictor-of-farm-robot-profits-isnt-tech-its-green-policy/?utm_source=rss&utm_medium=rss&utm_campaign=smart-farming-is-more-sustainable-but-what-about-profit",
+   "score": 5,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-11-27T13:00:13Z",
+   "continent": "Global",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "La política verda podria decidir on els robots agrícoles seran rendibles",
+     "summary": "Un estudi de modelització estima que el 42 % de les terres de conreu del món podrien donar suport a una agricultura intel·ligent rendible ara mateix, xifra que pujaria al 71 % el 2035 amb polítiques ambientals sòlides.",
+     "why": "Projecció prometedora, però és un model i encara no és una realitat."
+    },
+    "fr": {
+     "title": "Les politiques environnementales pourraient déterminer où les robots agricoles deviendront rentables",
+     "summary": "Une étude de modélisation estime que 42 % des terres agricoles mondiales pourraient déjà soutenir une agriculture intelligente rentable, un chiffre qui passerait à 71 % d'ici 2035 avec des politiques environnementales ambitieuses.",
+     "why": "Projection prometteuse, mais il s'agit d'un modèle et non encore d'une réalité."
+    },
+    "ru": {
+     "title": "Экологическая политика может определить, где фермерские роботы станут прибыльными",
+     "summary": "По оценкам модельного исследования, сейчас 42% мировых сельскохозяйственных угодий могли бы обеспечить прибыльное «умное» земледелие, а к 2035 году эта доля может вырасти до 71% при действенной экологической политике.",
+     "why": "Перспективный прогноз, но это модель, а не реальность."
+    }
+   }
+  },
+  {
+   "id": "mb-deep-sea-cardinalfish-new-species",
+   "title": "Fish found in a stomach in 1984 is named a new deep-sea species",
+   "summary": "A deepwater cardinalfish specimen from the stomach of a beardfish caught in 1984, held in a Tokyo museum, has now been described as a new species.",
+   "why": "Museum collections still yield discoveries.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/",
+   "score": 5,
+   "category": "Science",
+   "region": "Japan",
+   "published": "2026-11-27T12:40:25Z",
+   "continent": "Asia",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Un peix trobat dins l'estómac d'un altre peix el 1984 rep el nom d'una nova espècie d'aigües profundes",
+     "summary": "Un exemplar de peix cardenal d'aigües profundes, trobat a l'estómac d'un peix barbut capturat el 1984 i conservat en un museu de Tòquio, ha estat descrit ara com a nova espècie.",
+     "why": "Les col·leccions dels museus encara permeten fer descobertes."
+    },
+    "fr": {
+     "title": "Un poisson trouvé dans un estomac en 1984 est désormais reconnu comme une nouvelle espèce des grands fonds",
+     "summary": "Un spécimen de cardinal des grands fonds, retrouvé dans l'estomac d'un poisson-barbu capturé en 1984 et conservé dans un musée de Tokyo, vient d'être décrit comme une nouvelle espèce.",
+     "why": "Les collections muséales continuent de livrer des découvertes."
+    },
+    "ru": {
+     "title": "Рыбка, найденная в желудке другой рыбы в 1984 году, получила название нового глубоководного вида",
+     "summary": "Экземпляр глубоководной кардинальной рыбки, обнаруженный в желудке бородача, пойманного в 1984 году и хранящегося в токийском музее, описан как новый вид.",
+     "why": "Музейные коллекции по-прежнему дают новые открытия."
+    }
+   }
+  },
+  {
    "id": "mb-whales-return-patagonia",
    "title": "Whale populations recover in Argentine waters after whaling bans",
    "summary": "Humpback and other whale populations are returning to Patagonia, though they now face new pressures such as shipping and fishing.",
@@ -636,6 +946,37 @@
    }
   },
   {
+   "id": "mb-sri-lanka-elephant-task-force",
+   "title": "Sri Lanka sets up military-backed task force to protect rare tuskers",
+   "summary": "After a well-known tusker died from a gunshot wound, Sri Lanka launched a task force, though experts urge caution about the approach.",
+   "why": "Protective step with doubts about its design.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/sri-lanka-deploys-elephant-army-to-protect-rare-tuskers-but-experts-urge-caution/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Sri Lanka",
+   "published": "2026-11-27T04:43:37Z",
+   "continent": "Asia",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Sri Lanka crea una força especial amb suport militar per protegir els elefants amb ullals rars",
+     "summary": "Després que un elefant amb ullals molt conegut morís per una ferida de bala, Sri Lanka ha posat en marxa una força especial, tot i que els experts demanen cautela amb l'enfocament.",
+     "why": "Pas protector amb dubtes sobre el seu disseny."
+    },
+    "fr": {
+     "title": "Le Sri Lanka crée une force spéciale soutenue par l'armée pour protéger les rares éléphants à défenses",
+     "summary": "Après la mort d'un éléphant à défenses bien connu, tué par une blessure par balle, le Sri Lanka a lancé une cellule spéciale, mais des experts appellent à la prudence quant à cette approche.",
+     "why": "Mesure de protection qui suscite des doutes sur sa conception."
+    },
+    "ru": {
+     "title": "Шри-Ланка создаёт целевую группу при поддержке военных для защиты редких слонов с крупными бивнями",
+     "summary": "После гибели известного слона с крупными бивнями от огнестрельного ранения Шри-Ланка создала целевую группу, однако эксперты призывают с осторожностью отнестись к такому подходу.",
+     "why": "Защитная мера, но её устройство вызывает сомнения."
+    }
+   }
+  },
+  {
    "id": "sd-genetic-data-hint-at-a-hidden-extinction-crisis-in",
    "title": "Genetic data hint at a hidden extinction crisis in the deep ocean",
    "summary": "More than a decade of genetic data from five deep-sea fish and shrimp species suggests populations are declining, a risk that has gone largely unseen.",
@@ -787,6 +1128,37 @@
      "title": "Младенец с агрессивной опухолью мозга выздоровел после направления в St. Jude",
      "summary": "Девочке, которой врачи давали несколько недель жизни, теперь диагноз рака не подтверждается. Её случай попал в больницу, которая только что завершила исследование опухоли такого типа.",
      "why": "Полное выздоровление одного ребёнка, но результат зависит от доступа к профильным специалистам."
+    }
+   }
+  },
+  {
+   "id": "tbi-matter-party-fabric-decor",
+   "title": "Bengaluru startup rents party decor made from waste fabric",
+   "summary": "Matter Party rents reusable party decorations made from post-consumer textile waste, diverting fabric from landfill.",
+   "why": "Small but practical waste-reduction business.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/startup/reusable-birthday-party-decorations-textile-waste-bengaluru-startup-matter-party-12843776",
+   "score": 6,
+   "category": "Environment",
+   "region": "Bengaluru, India",
+   "published": "2026-11-26T13:54:50Z",
+   "continent": "Asia",
+   "added": "2026-11-30T05:13:31Z",
+   "i18n": {
+    "ca": {
+     "title": "Una startup de Bengaluru lloga decoració per a festes feta amb residus tèxtils",
+     "summary": "Matter Party lloga decoracions reutilitzables per a festes fetes amb residus tèxtils posconsum, i així desvia tela de l'abocador.",
+     "why": "Negoci petit però pràctic per reduir residus."
+    },
+    "fr": {
+     "title": "Une start-up de Bangalore loue des décorations de fête fabriquées à partir de chutes textiles",
+     "summary": "Matter Party loue des décorations de fête réutilisables fabriquées à partir de déchets textiles post-consommation, évitant ainsi que ces tissus ne finissent en décharge.",
+     "why": "Une entreprise modeste mais concrète de réduction des déchets."
+    },
+    "ru": {
+     "title": "Стартап из Бенгалуру сдаёт в аренду праздничный декор из текстильных отходов",
+     "summary": "Matter Party сдаёт в аренду многоразовые праздничные украшения из текстильных отходов после потребления, не давая ткани попадать на свалку.",
+     "why": "Небольшой, но практичный бизнес по сокращению отходов."
     }
    }
   },
@@ -3732,502 +4104,6 @@
      "title": "Четверть наземных рептилий зависит от каменистых местообитаний, которые не защищены",
      "summary": "Исследование 9 729 видов рептилий показало, что более 25% из них обитают в каменистых местах, которые слабо охраняются.",
      "why": "Полезное предупреждение, указывающее на явный пробел в охране природы."
-    }
-   }
-  },
-  {
-   "id": "rtbc-montreal-ocean-sounds",
-   "title": "Montreal park uses ocean sounds to soften traffic noise",
-   "summary": "A Montreal park now plays recorded coastal sounds to make the space calmer beside busy roads. The project draws on Magdalen Islands heritage and has been made permanent.",
-   "why": "A low-cost urban comfort fix, local in reach.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/montreal-harnessing-ocean-sounds-countering-traffic-noise/",
-   "score": 6,
-   "category": "Society",
-   "region": "Montreal, Canada",
-   "published": "2026-11-20T08:00:05Z",
-   "continent": "North America",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Un parc de Mont-real utilitza sons de l'oceà per atenuar el soroll del trànsit",
-     "summary": "Un parc de Mont-real reprodueix ara sons gravats de la costa per fer més tranquil l'espai situat al costat de carreteres transitades. El projecte s'inspira en el patrimoni de les illes de la Magdalena i ara és permanent.",
-     "why": "Una millora urbana de baix cost i a l'abast de la comunitat local."
-    },
-    "fr": {
-     "title": "Un parc de Montréal diffuse des bruits de l'océan pour atténuer le bruit de la circulation",
-     "summary": "Un parc de Montréal diffuse désormais des sons côtiers enregistrés pour rendre plus apaisant l'espace situé à côté de routes très fréquentées. Le projet s'inspire du patrimoine des îles de la Madeleine et a été rendu permanent.",
-     "why": "Une amélioration urbaine peu coûteuse et accessible localement."
-    },
-    "ru": {
-     "title": "В парке Монреаля звуки океана смягчают шум транспорта",
-     "summary": "В одном из парков Монреаля теперь звучат записи прибрежных звуков, которые делают пространство рядом с оживлёнными дорогами более спокойным. Проект опирается на наследие Магдаленских островов и стал постоянным.",
-     "why": "Недорогое городское решение для комфорта, доступное местным жителям."
-    }
-   }
-  },
-  {
-   "id": "sd-fat-burning-compound-mice",
-   "title": "Compound burns fat in mice without major muscle loss",
-   "summary": "A UC Berkeley compound raised energy use and caused weight loss in mice without major muscle loss, and worked better alongside GLP-1 drugs.",
-   "why": "Early animal results, far from available treatment.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261118073918.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "California, United States",
-   "published": "2026-11-20T00:19:49Z",
-   "continent": "North America",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Un compost crema greix en ratolins sense una pèrdua important de múscul",
-     "summary": "Un compost de la Universitat de Califòrnia a Berkeley va augmentar la despesa energètica i va provocar una pèrdua de pes en ratolins sense una pèrdua important de múscul. Va funcionar millor combinat amb medicaments GLP-1.",
-     "why": "Resultats inicials en animals, lluny de ser un tractament disponible."
-    },
-    "fr": {
-     "title": "Un composé brûle les graisses chez la souris sans perte musculaire importante",
-     "summary": "Un composé mis au point à l'université de Californie à Berkeley a augmenté la dépense énergétique et provoqué une perte de poids chez des souris, sans perte musculaire importante. Il s'est révélé plus efficace associé à des médicaments GLP-1.",
-     "why": "Premiers résultats sur des animaux, loin d'un traitement disponible."
-    },
-    "ru": {
-     "title": "Соединение сжигает жир у мышей без значительной потери мышечной массы",
-     "summary": "Соединение, разработанное в Калифорнийском университете в Беркли, повысило энергозатраты и вызвало снижение веса у мышей, не приведя к заметной потере мышечной массы. В сочетании с препаратами GLP-1 оно работало лучше.",
-     "why": "Предварительные результаты на животных, до доступного лечения далеко."
-    }
-   }
-  },
-  {
-   "id": "sd-taung-child-fossil-suggests-more-early-hominin-groups",
-   "title": "Taung Child fossil study points to more complex early human evolution",
-   "summary": "A study of the 3-million-year-old Taung Child fossil suggests several early hominin groups once thought to be one species may have been separate.",
-   "why": "Interesting science with no direct benefit yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261118065531.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "South Africa",
-   "published": "2026-11-20T00:00:00Z",
-   "continent": "Africa",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi sobre el fòssil del Nen de Taung apunta a una evolució humana primerenca més complexa",
-     "summary": "Un estudi del fòssil del Nen de Taung, de 3 milions d'anys, suggereix que diversos grups d'homínids primerencs que es creien d'una mateixa espècie podrien haver estat separats.",
-     "why": "Ciència interessant sense cap benefici directe encara."
-    },
-    "fr": {
-     "title": "Une étude sur le fossile de l'Enfant de Taung suggère une évolution humaine plus complexe",
-     "summary": "Une étude du fossile de l'Enfant de Taung, vieux de 3 millions d'années, laisse penser que plusieurs groupes d'hominines primitifs, considérés comme une seule espèce, pourraient avoir été distincts.",
-     "why": "Découverte scientifique intéressante, sans bénéfice direct pour l'instant."
-    },
-    "ru": {
-     "title": "Исследование ископаемых останков Таунгского ребёнка указывает на более сложную эволюцию ранних людей",
-     "summary": "Исследование ископаемых останков Таунгского ребёнка, возраст которых составляет 3 миллиона лет, показывает, что несколько групп ранних гоминин, считавшихся одним видом, могли быть отдельными.",
-     "why": "Интересное научное открытие, пока без прямой пользы."
-    }
-   }
-  },
-  {
-   "id": "an-benin-requests-return-of-35-looted-artifacts-from-paris",
-   "title": "Benin asks Paris museum to return 35 looted artifacts",
-   "summary": "Benin formally requested the return of 35 artifacts held by a Paris museum, five years after France returned other items.",
-   "why": "A request only; outcome is not yet decided.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/20/benin-requests-return-of-35-looted-artifacts-from-paris-museum/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Benin",
-   "published": "2026-11-20T00:00:00Z",
-   "continent": "Africa",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Benín demana al museu de París la devolució de 35 objectes espoliats",
-     "summary": "Benín ha demanat formalment la devolució de 35 objectes conservats en un museu de París, cinc anys després que França retornés altres peces.",
-     "why": "Només és una sol·licitud; el resultat encara no s'ha decidit."
-    },
-    "fr": {
-     "title": "Le Bénin demande à un musée parisien la restitution de 35 objets pillés",
-     "summary": "Le Bénin a officiellement demandé la restitution de 35 objets conservés dans un musée parisien, cinq ans après que la France a restitué d'autres pièces.",
-     "why": "Il ne s'agit que d'une demande ; l'issue n'est pas encore décidée."
-    },
-    "ru": {
-     "title": "Бенин требует от парижского музея вернуть 35 награбленных артефактов",
-     "summary": "Бенин официально попросил вернуть 35 артефактов, хранящихся в парижском музее, через пять лет после того, как Франция вернула другие предметы.",
-     "why": "Пока это только запрос; решение ещё не принято."
-    }
-   }
-  },
-  {
-   "id": "mb-philippine-t-boli-farmers-test-chemical-farming-erosion-l",
-   "title": "Indigenous Philippine farmers investigate farming and soil erosion link",
-   "summary": "T'boli farmers in Lake Sebu, Mindanao, with NGO and scientific support, are testing whether chemical farming contributes to soil erosion.",
-   "why": "Community-led research with practical potential.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Mindanao, Philippines",
-   "published": "2026-11-20T00:00:00Z",
-   "continent": "Asia",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Agricultors indígenes de les Filipines investiguen el vincle entre l'agricultura química i l'erosió del sòl",
-     "summary": "Agricultors T'boli de Lake Sebu, a Mindanao, amb el suport d'una ONG i de científics, comproven si l'agricultura química contribueix a l'erosió del sòl.",
-     "why": "Recerca liderada per la comunitat amb potencial pràctic."
-    },
-    "fr": {
-     "title": "Des agriculteurs autochtones philippins étudient le lien entre agriculture chimique et érosion des sols",
-     "summary": "Des agriculteurs T'boli du lac Sebu, à Mindanao, soutenus par une ONG et des scientifiques, testent si l'agriculture chimique contribue à l'érosion des sols.",
-     "why": "Une recherche menée par la communauté, au potentiel pratique."
-    },
-    "ru": {
-     "title": "Коренные фермеры Филиппин изучают связь между химическим земледелием и эрозией почвы",
-     "summary": "Фермеры народа T'boli из Лейк-Себу на Минданао при поддержке НПО и учёных проверяют, способствует ли химическое земледелие эрозии почвы.",
-     "why": "Исследование, которое ведётся самим сообществом и имеет практический потенциал."
-    }
-   }
-  },
-  {
-   "id": "an-zimbabwe-landmines-destroyed",
-   "title": "Zimbabwe has destroyed 250,000 landmines since 2013",
-   "summary": "The HALO Trust says it has cleared 250,000 landmines in Zimbabwe since 2013, but warns that funding shortfalls threaten the goal of finishing by 2030.",
-   "why": "Large safety gain for communities, with the finish line at risk.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/19/zimbabwe-destroys-250000-landmines-but-funding-threatens-2030-clearance-goal/",
-   "score": 8,
-   "category": "Society",
-   "region": "Zimbabwe",
-   "published": "2026-11-19T20:05:03Z",
-   "continent": "Africa",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Zimbabwe ha destruït 250.000 mines terrestres des del 2013",
-     "summary": "The HALO Trust assegura que des del 2013 ha netejat 250.000 mines terrestres a Zimbabwe, però avisa que la falta de finançament amenaça l'objectiu d'acabar la tasca el 2030.",
-     "why": "Gran millora de la seguretat per a les comunitats, però la meta final està en risc."
-    },
-    "fr": {
-     "title": "Le Zimbabwe a détruit 250 000 mines terrestres depuis 2013",
-     "summary": "The HALO Trust affirme avoir déminé 250 000 mines au Zimbabwe depuis 2013, mais met en garde : le manque de financements menace l'objectif d'achever le déminage d'ici 2030.",
-     "why": "Un gain de sécurité important pour les communautés, mais la ligne d'arrivée est menacée."
-    },
-    "ru": {
-     "title": "С 2013 года в Зимбабве уничтожено 250 000 наземных мин",
-     "summary": "По словам The HALO Trust, с 2013 года в Зимбабве обезврежено 250 000 мин, однако организация предупреждает: нехватка финансирования ставит под угрозу цель завершить разминирование к 2030 году.",
-     "why": "Большой шаг к безопасности местных общин, но финишная черта под угрозой."
-    }
-   }
-  },
-  {
-   "id": "mb-sri-lanka-peafowl-cities",
-   "title": "Wild animals moving into Sri Lankan cities as habitat shifts",
-   "summary": "Peafowl are appearing in growing numbers in Colombo neighbourhoods where they were not seen before, with experts linking this to habitat and environmental changes.",
-   "why": "A warning sign of habitat pressure rather than clear progress.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/in-sri-lanka-human-actions-are-driving-wild-animals-into-cities-and-suburbs/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Colombo, Sri Lanka",
-   "published": "2026-11-19T18:18:34Z",
-   "continent": "Asia",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Animals salvatges entren a les ciutats de Sri Lanka a mesura que canvia el seu hàbitat",
-     "summary": "Els paons apareixen cada cop en més nombre en barris de Colombo on abans no se'n veien, i els experts ho relacionen amb canvis en l'hàbitat i en el medi ambient.",
-     "why": "Un senyal d'alerta sobre la pressió que pateixen els hàbitats, més que un progrés clar."
-    },
-    "fr": {
-     "title": "Des animaux sauvages s'installent dans les villes du Sri Lanka à mesure que leur habitat évolue",
-     "summary": "Des paons apparaissent en nombre croissant dans des quartiers de Colombo où on ne les voyait pas auparavant. Selon les experts, ce phénomène est lié à des changements de l'habitat et de l'environnement.",
-     "why": "Un signal d'alerte sur la pression exercée sur les habitats, plutôt qu'un progrès clair."
-    },
-    "ru": {
-     "title": "Дикие животные переселяются в города Шри-Ланки по мере изменения среды обитания",
-     "summary": "Павлины всё чаще появляются в районах Коломбо, где раньше их не было. Эксперты связывают это с изменениями среды обитания и окружающей среды.",
-     "why": "Тревожный признак давления на среду обитания, а не явный прогресс."
-    }
-   }
-  },
-  {
-   "id": "an-deaf-nigerians-sign-languages",
-   "title": "Deaf Nigerians work to preserve indigenous sign languages",
-   "summary": "Deaf people in Nigeria are working to keep indigenous sign languages alive, with Hausa sign serving as a common language in the north and central to their identity.",
-   "why": "Cultural preservation effort by a community, modest in scale.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/19/our-culture-and-identity-deaf-nigerians-fight-to-preserve-indigenous-sign-languages/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Nigeria",
-   "published": "2026-11-19T17:02:40Z",
-   "continent": "Africa",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Persones sordes de Nigèria lluiten per preservar les llengües de signes autòctones",
-     "summary": "Persones sordes de Nigèria treballen per mantenir vives les llengües de signes autòctones. La llengua de signes haussa, llengua comuna al nord i al centre del país, és un element central de la seva identitat.",
-     "why": "Esforç de preservació cultural impulsat per la pròpia comunitat, de dimensions modestes."
-    },
-    "fr": {
-     "title": "Des sourds nigérians s'efforcent de préserver les langues des signes autochtones",
-     "summary": "Des personnes sourdes au Nigeria œuvrent à la sauvegarde des langues des signes autochtones. La langue des signes haoussa, langue commune dans le nord et le centre du pays, est au cœur de leur identité.",
-     "why": "Un effort de préservation culturelle porté par la communauté, de portée modeste."
-    },
-    "ru": {
-     "title": "Глухие жители Нигерии сохраняют местные жестовые языки",
-     "summary": "Глухие люди в Нигерии работают над сохранением местных жестовых языков. Хаусанский жестовый язык, распространённый на севере и в центре страны, является важной частью их самобытности.",
-     "why": "Усилия общины по сохранению культуры, скромные по масштабу."
-    }
-   }
-  },
-  {
-   "id": "gnn-neighbor-raises-funds-parkinsons",
-   "title": "Neighbor's check-in leads strangers to raise over $109,000 for woman, 87",
-   "summary": "After a neighbor checked on a noisy upstairs resident, strangers raised more than $109,000 for Carole, 87, who lives alone with Parkinson's disease.",
-   "why": "Direct, lasting help for one person and an inspiring act of community.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
-   "score": 7,
-   "category": "Society",
-   "region": "United States",
-   "published": "2026-11-19T16:26:23Z",
-   "continent": "North America",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "La visita d'un veí fa que desconeguts recaptin més de 109.000 dòlars per a una dona de 87 anys",
-     "summary": "Després que un veí anés a veure una persona del pis de dalt, que feia molt de soroll, desconeguts han recaptat més de 109.000 dòlars per a la Carole, de 87 anys, que viu sola amb la malaltia de Parkinson.",
-     "why": "Ajuda directa i duradora per a una persona i un acte de solidaritat comunitària inspirador."
-    },
-    "fr": {
-     "title": "La visite d'un voisin pousse des inconnus à collecter plus de 109 000 dollars pour une femme de 87 ans",
-     "summary": "Après qu'un voisin est allé voir une personne du dernier étage, qui faisait beaucoup de bruit, des inconnus ont récolté plus de 109 000 dollars pour Carole, 87 ans, qui vit seule avec la maladie de Parkinson.",
-     "why": "Aide directe et durable pour une personne, et geste de solidarité communautaire inspirant."
-    },
-    "ru": {
-     "title": "Визит соседа побудил незнакомцев собрать более 109 000 долларов для 87-летней женщины",
-     "summary": "После того как сосед зашёл проверить жильца из квартиры наверху, который шумел, незнакомые люди собрали более 109 000 долларов для Кэрол, 87 лет, которая живёт одна и страдает болезнью Паркинсона.",
-     "why": "Прямая и долгосрочная помощь одному человеку и вдохновляющий пример общественной солидарности."
-    }
-   }
-  },
-  {
-   "id": "tbi-paddy-straw-mushrooms-icar",
-   "title": "Indian research turns paddy straw into a mushroom growing medium",
-   "summary": "ICAR-NRRI research shows rice straw can be used to grow mushrooms, offering an alternative use for crop stubble.",
-   "why": "Practical idea that could cut stubble burning and add farm income.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/videos/food/stubble-to-mushrooms-how-is-it-even-possible-12824864",
-   "score": 7,
-   "category": "Environment",
-   "region": "India",
-   "published": "2026-11-19T15:52:46Z",
-   "continent": "Asia",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Una recerca índia converteix la palla d'arròs en substrat per cultivar bolets",
-     "summary": "Una recerca de l'ICAR-NRRI demostra que la palla d'arròs es pot utilitzar per cultivar bolets, cosa que ofereix un ús alternatiu per al rostoll dels cultius.",
-     "why": "Idea pràctica que podria reduir la crema del rostoll i augmentar els ingressos dels agricultors."
-    },
-    "fr": {
-     "title": "Une recherche indienne transforme la paille de riz en substrat de culture de champignons",
-     "summary": "Des travaux de l'ICAR-NRRI montrent que la paille de riz peut servir à faire pousser des champignons, offrant une autre utilisation aux chaumes des cultures.",
-     "why": "Idée concrète qui pourrait réduire le brûlage des chaumes et augmenter les revenus agricoles."
-    },
-    "ru": {
-     "title": "Индийские учёные предложили использовать рисовую солому как субстрат для выращивания грибов",
-     "summary": "Исследование ICAR-NRRI показало, что рисовую солому можно использовать для выращивания грибов, что даёт альтернативное применение стерне.",
-     "why": "Практичная идея, которая может сократить сжигание стерни и увеличить доходы фермеров."
-    }
-   }
-  },
-  {
-   "id": "gnn-voyager-1-one-light-day",
-   "title": "Voyager 1 passes one light-day from Earth",
-   "summary": "The Empire State Building was lit gold to mark Voyager 1 reaching a distance of one light-day from Earth, a milestone for the long-running NASA mission.",
-   "why": "A space-exploration milestone with little direct impact on lives.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/empire-state-building-lit-up-with-gold-to-celebrate-nasa-spacecraft-passing-one-light-day-from-earth/",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-11-19T14:00:49Z",
-   "continent": "Global",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "La Voyager 1 arriba a una distància d'un dia llum de la Terra",
-     "summary": "L'Empire State Building es va il·luminar d'or per celebrar que la Voyager 1 ha arribat a una distància d'un dia llum de la Terra, una fita de la llarga missió de la NASA.",
-     "why": "Una fita de l'exploració espacial amb poc impacte directe en la vida de les persones."
-    },
-    "fr": {
-     "title": "Voyager 1 franchit la distance d'un jour-lumière de la Terre",
-     "summary": "L'Empire State Building a été illuminé en or pour marquer le passage de Voyager 1 à une distance d'un jour-lumière de la Terre, une étape de la longue mission de la NASA.",
-     "why": "Une étape de l'exploration spatiale, sans impact direct notable sur la vie quotidienne."
-    },
-    "ru": {
-     "title": "«Вояджер-1» удалился от Земли на расстояние одного светового дня",
-     "summary": "Empire State Building окрасили в золотой цвет в честь того, что «Вояджер-1» достиг отметки в один световой день от Земли, — это рубеж долгой миссии NASA.",
-     "why": "Веха в освоении космоса с небольшим прямым влиянием на жизнь людей."
-    }
-   }
-  },
-  {
-   "id": "am-wind-blade-waste-graphene",
-   "title": "Old wind turbine blades turned into stronger new material",
-   "summary": "Tsinghua University researchers used flash heating to convert ground blade waste into silicon carbide and graphene, which made new epoxy resin stiffer and stronger.",
-   "why": "Promising answer to wind blade waste, still at lab stage.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/11/wind-power-has-a-trash-problem-a-lightning-fast-fix-turns-old-blades-into-graphene/?utm_source=rss&utm_medium=rss&utm_campaign=turning-old-wind-turbine-blades-into-new-ones",
-   "score": 6,
-   "category": "Energy",
-   "region": "China",
-   "published": "2026-11-19T13:00:59Z",
-   "continent": "Asia",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Les pales antigues d'aerogeneradors es converteixen en un material més resistent",
-     "summary": "Investigadors de la Universitat Tsinghua van utilitzar un escalfament ràpid per convertir residus de pales triturades en carbur de silici i grafè. Els materials obtinguts van fer la nova resina epoxi més rígida i resistent.",
-     "why": "Resposta prometedora als residus de les pales eòliques, encara en fase de laboratori."
-    },
-    "fr": {
-     "title": "De vieilles pales d'éoliennes transformées en un matériau plus solide",
-     "summary": "Des chercheurs de l'université Tsinghua ont utilisé un chauffage flash pour transformer des déchets de pales broyées en carbure de silicium et en graphène. Les matériaux obtenus ont rendu une nouvelle résine époxy plus rigide et plus solide.",
-     "why": "Solution prometteuse au problème des déchets de pales d'éoliennes, encore au stade du laboratoire."
-    },
-    "ru": {
-     "title": "Старые лопасти ветряков превращают в более прочный материал",
-     "summary": "Исследователи из Университета Цинхуа с помощью быстрого нагрева превратили измельчённые отходы лопастей в карбид кремния и графен. Полученные материалы сделали новую эпоксидную смолу жёстче и прочнее.",
-     "why": "Перспективное решение проблемы отходов лопастей ветряков, пока на лабораторном этапе."
-    }
-   }
-  },
-  {
-   "id": "mb-lundy-island-conservation",
-   "title": "Lundy island profiled as a conservation success",
-   "summary": "A video feature looks at Lundy, a small island in the Bristol Channel between Wales and England, and the conservation results achieved there.",
-   "why": "A local conservation success that offers a model for others.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/how-one-tiny-island-made-conservation-work/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Lundy, United Kingdom",
-   "published": "2026-11-19T12:34:42Z",
-   "continent": "Europe",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Lundy, una illa petita, presentada com a exemple d'èxit en conservació",
-     "summary": "Un reportatge en vídeo presenta Lundy, una petita illa del canal de Bristol entre Gal·les i Anglaterra, i els resultats de conservació que s'hi han aconseguit.",
-     "why": "Un èxit local de conservació que ofereix un model per a altres llocs."
-    },
-    "fr": {
-     "title": "Lundy, une petite île présentée comme un succès de la conservation",
-     "summary": "Un reportage vidéo présente Lundy, une petite île du canal de Bristol entre le pays de Galles et l'Angleterre, ainsi que les résultats de conservation obtenus sur place.",
-     "why": "Un succès local de conservation qui peut servir de modèle à d'autres."
-    },
-    "ru": {
-     "title": "Остров Лунди признан образцом успешной охраны природы",
-     "summary": "Видеоматериал рассказывает о Лунди, небольшом острове в Бристольском канале между Уэльсом и Англией, и о достигнутых там результатах в охране природы.",
-     "why": "Местный успех в охране природы, который может стать примером для других."
-    }
-   }
-  },
-  {
-   "id": "tbi-fetal-monitoring-million-pregnancies",
-   "title": "IIT Bombay startup's AI monitor has screened 1 million pregnancies in India",
-   "summary": "A startup born at IIT Bombay has screened one million pregnancies across India with AI-powered fetal and labour monitoring devices.",
-   "why": "Wide reach in maternal healthcare in India.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/videos/health/the-device-that-screened-1-million-pregnancies-across-india-12824907",
-   "score": 8,
-   "category": "Health",
-   "region": "India",
-   "published": "2026-11-19T12:30:18Z",
-   "continent": "Asia",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "L'aparell d'una startup de l'IIT Bombay amb IA ha examinat un milió d'embarassos a l'Índia",
-     "summary": "Una startup sorgida de l'IIT Bombay ha examinat un milió d'embarassos a tot l'Índia amb dispositius d'intel·ligència artificial per al monitoratge fetal i del part.",
-     "why": "Gran abast en l'atenció a la salut materna a l'Índia."
-    },
-    "fr": {
-     "title": "Le moniteur IA d'une start-up issue de l'IIT Bombay a examiné un million de grossesses en Inde",
-     "summary": "Une start-up née à l'IIT Bombay a examiné un million de grossesses à travers l'Inde grâce à des appareils de surveillance fœtale et du travail fondés sur l'IA.",
-     "why": "Large portée pour la santé maternelle en Inde."
-    },
-    "ru": {
-     "title": "ИИ-монитор стартапа из IIT Bombay обследовал миллион беременностей в Индии",
-     "summary": "Стартап, возникший при IIT Bombay, обследовал миллион беременностей по всей Индии с помощью устройств на основе ИИ для мониторинга плода и родовой деятельности.",
-     "why": "Широкий охват в сфере материнского здравоохранения Индии."
-    }
-   }
-  },
-  {
-   "id": "gnn-cave-bear-skeletons-alps",
-   "title": "Over 100 cave bear skeletons found in an Alpine cave",
-   "summary": "Authorities revealed a cave holding more than 100 extinct cave bear skeletons, found by a mountain guide and kept secret to protect the site.",
-   "why": "A notable scientific find protected from looting.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
-   "score": 6,
-   "category": "Science",
-   "region": "Alps",
-   "published": "2026-11-19T12:30:10Z",
-   "continent": "Europe",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Més de 100 esquelets d'ós de cavern trobats en una cova alpina",
-     "summary": "Les autoritats han revelat una cova amb més de 100 esquelets d'ossos de cavern extints, descoberta per un guia de muntanya i mantinguda en secret per protegir el lloc.",
-     "why": "Un descobriment científic notable protegit del saqueig."
-    },
-    "fr": {
-     "title": "Plus de 100 squelettes d'ours des cavernes découverts dans une grotte alpine",
-     "summary": "Les autorités ont révélé une grotte contenant plus de 100 squelettes d'ours des cavernes disparus, découverte par un guide de montagne et tenue secrète pour protéger le site.",
-     "why": "Une découverte scientifique notable, préservée du pillage."
-    },
-    "ru": {
-     "title": "В альпийской пещере найдено более 100 скелетов пещерных медведей",
-     "summary": "Власти сообщили о пещере, в которой обнаружено более 100 скелетов вымерших пещерных медведей. Находку сделал горный проводник, а её держали в секрете, чтобы защитить место.",
-     "why": "Заметная научная находка, защищённая от мародёров."
-    }
-   }
-  },
-  {
-   "id": "pn-earthshot-prize-2026-winners",
-   "title": "Earthshot Prize 2026 winners announced",
-   "summary": "The 2026 Earthshot Prize winners were announced, and for the first time research on positive tipping points helped shape the selection.",
-   "why": "Recognition for environmental solutions, but a prize rather than delivered impact.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/economics/torchbearers-of-a-global-movement-prince-william-celebrates-winners-of-earthshot-prize-2026/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-11-19T10:57:46Z",
-   "continent": "Global",
-   "added": "2026-11-20T05:13:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Anunciats els guanyadors del Premi Earthshot 2026",
-     "summary": "S'han anunciat els guanyadors del Premi Earthshot 2026 i, per primera vegada, la recerca sobre punts d'inflexió positius ha ajudat a configurar la selecció.",
-     "why": "Reconeixement de solucions ambientals, però es tracta d'un premi i no d'un impacte ja aconseguit."
-    },
-    "fr": {
-     "title": "Les lauréats du Earthshot Prize 2026 annoncés",
-     "summary": "Les lauréats du Earthshot Prize 2026 ont été annoncés et, pour la première fois, des travaux sur les points de bascule positifs ont contribué à la sélection.",
-     "why": "Reconnaissance de solutions environnementales, mais un prix plutôt qu'un impact concret."
-    },
-    "ru": {
-     "title": "Объявлены победители премии Earthshot 2026",
-     "summary": "Названы победители премии Earthshot 2026, и впервые при отборе учитывались исследования положительных точек перелома.",
-     "why": "Признание экологических решений, но это награда, а не реально достигнутый результат."
     }
    }
   }
