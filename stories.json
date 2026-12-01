@@ -1,20 +1,454 @@
 {
- "updated": "2026-11-30T05:13:31Z",
+ "updated": "2026-12-01T05:13:51Z",
  "sources": [
   "Positive News",
-  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Anthropocene Magazine",
   "Grist",
-  "Africanews"
+  "Africanews",
+  "Good News Network"
  ],
- "count": 132,
- "last_run": "run-20261130T0513Z.json",
- "note": "12 new, 44 skipped, 16 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 120,
+ "last_run": "run-20261201T0513Z.json",
+ "note": "15 new, 42 skipped, 27 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "rtbc-uber-drivers-evs",
+   "title": "Uber drivers switch to electric vehicles as fuel prices climb",
+   "summary": "High gasoline prices are pushing Uber drivers toward electric cars, which now make up a growing share of the vehicles on the platform.",
+   "why": "Cleaner cars adopted for practical reasons, spreading among working drivers.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
+   "score": 7,
+   "category": "Energy",
+   "region": "Uber drivers",
+   "published": "2026-11-30T14:58:47Z",
+   "continent": "Global",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Els conductors d'Uber passen als vehicles elèctrics a mesura que pugen els preus del combustible",
+     "summary": "Els preus alts de la gasolina empenyen els conductors d'Uber cap als cotxes elèctrics, que ja representen una part creixent dels vehicles de la plataforma.",
+     "why": "Cotxes més nets adoptats per raons pràctiques, que s'estenen entre els conductors professionals."
+    },
+    "fr": {
+     "title": "Les chauffeurs Uber passent aux véhicules électriques face à la hausse des prix du carburant",
+     "summary": "La flambée des prix de l'essence pousse les chauffeurs Uber vers les voitures électriques, qui représentent désormais une part croissante des véhicules de la plateforme.",
+     "why": "Des voitures plus propres adoptées pour des raisons pratiques, qui se diffusent parmi les chauffeurs professionnels."
+    },
+    "ru": {
+     "title": "Водители Uber переходят на электромобили на фоне роста цен на топливо",
+     "summary": "Высокие цены на бензин подталкивают водителей Uber к электромобилям, которые занимают всё большую долю машин на платформе.",
+     "why": "Более экологичные автомобили выбирают по практическим причинам, и такой выбор распространяется среди работающих водителей."
+    }
+   }
+  },
+  {
+   "id": "pn-dress-coded-disabled-formalwear",
+   "title": "Dress Coded exhibition rethinks formal wear for disabled bodies",
+   "summary": "A London exhibition put disabled people at the centre of formalwear design, challenging conventional ideas of how formal clothes should look and fit.",
+   "why": "Inclusive design benefits a community, though the reach is a single exhibition.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/uk/fresh-designs-rethink-formal-wear-for-disabled-bodies/",
+   "score": 6,
+   "category": "Culture",
+   "region": "London, UK",
+   "published": "2026-11-30T13:46:54Z",
+   "continent": "Europe",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "L'exposició Dress Coded repensa la roba de gala per a cossos amb discapacitat",
+     "summary": "Una exposició a Londres va situar les persones amb discapacitat al centre del disseny de roba de gala, qüestionant les idees convencionals sobre com han de semblar i encaixar les peces formals.",
+     "why": "El disseny inclusiu beneficia una comunitat, tot i que l'abast és el d'una sola exposició."
+    },
+    "fr": {
+     "title": "L'exposition Dress Coded repense les tenues de cérémonie pour les corps en situation de handicap",
+     "summary": "Une exposition londonienne a placé les personnes handicapées au cœur de la conception des tenues de cérémonie, remettant en question les idées reçues sur l'apparence et la coupe des vêtements formels.",
+     "why": "La conception inclusive profite à une communauté, mais la portée se limite à une seule exposition."
+    },
+    "ru": {
+     "title": "Выставка Dress Coded переосмысливает вечернюю одежду для людей с инвалидностью",
+     "summary": "В Лондоне прошла выставка, в центре которой оказались люди с инвалидностью при создании вечерней одежды. Она ставит под сомнение привычные представления о том, как должна выглядеть и садиться официальная одежда.",
+     "why": "Инклюзивный дизайн приносит пользу сообществу, однако охват ограничен одной выставкой."
+    }
+   }
+  },
+  {
+   "id": "sd-metal-foam-safer-cars",
+   "title": "Lightweight metal foam could make car crashes less severe",
+   "summary": "Simulations suggest a lightweight metal foam could substantially reduce crash severity compared with conventional materials.",
+   "why": "Promising but based on simulations, not yet in real vehicles.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-11-30T12:45:40Z",
+   "continent": "Global",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Una escuma metàl·lica lleugera podria fer que els accidents de cotxe siguin menys greus",
+     "summary": "Les simulacions suggereixen que una escuma metàl·lica lleugera podria reduir de manera considerable la gravetat dels accidents en comparació amb els materials convencionals.",
+     "why": "Prometedor, però basat en simulacions i encara no implementat en vehicles reals."
+    },
+    "fr": {
+     "title": "Une mousse métallique légère pourrait rendre les accidents de voiture moins graves",
+     "summary": "Des simulations suggèrent qu'une mousse métallique légère pourrait réduire sensiblement la gravité des chocs par rapport aux matériaux conventionnels.",
+     "why": "Prometteur, mais fondé sur des simulations et pas encore intégré dans de vrais véhicules."
+    },
+    "ru": {
+     "title": "Легкая металлическая пена может сделать автомобильные аварии менее тяжёлыми",
+     "summary": "Результаты моделирования показывают, что легкая металлическая пена может существенно снизить тяжесть аварий по сравнению с традиционными материалами.",
+     "why": "Перспективно, но основано на моделировании, а не на испытаниях реальных автомобилей."
+    }
+   }
+  },
+  {
+   "id": "sd-happiness-close-relationships",
+   "title": "Six centuries of happiness research highlights close relationships",
+   "summary": "A review of 600 years of writing and research on happiness finds that close personal relationships are a major contributor to well-being.",
+   "why": "Useful, interesting insight, but not a new development for people's lives.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-11-30T12:25:06Z",
+   "continent": "Global",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Sis segles d'investigació sobre la felicitat destaquen les relacions properes",
+     "summary": "Una revisió de 600 anys d'escrits i investigacions sobre la felicitat conclou que les relacions personals properes són un factor important del benestar.",
+     "why": "Una idea útil i interessant, però no és una novetat per a la vida de les persones."
+    },
+    "fr": {
+     "title": "Six siècles de recherche sur le bonheur mettent en lumière les relations proches",
+     "summary": "Une étude portant sur 600 ans d'écrits et de recherches sur le bonheur conclut que les relations personnelles étroites contribuent largement au bien-être.",
+     "why": "Un constat utile et intéressant, mais qui n'apporte pas de nouveauté concrète à la vie des gens."
+    },
+    "ru": {
+     "title": "Шесть веков исследований счастья выделяют близкие отношения",
+     "summary": "Обзор 600 лет текстов и исследований о счастье показывает, что близкие личные отношения являются важным фактором благополучия.",
+     "why": "Полезное и интересное наблюдение, однако оно не открывает новых возможностей для жизни людей."
+    }
+   }
+  },
+  {
+   "id": "an-kenyan-dj-homemade-wooden-deck",
+   "title": "Kenyan DJ gets Nairobi dancing with a homemade wooden deck",
+   "summary": "Paul Mwangi, known as Deejay Boboss, built his own wooden DJ deck with self-taught electronics skills and performs for crowds in Nairobi.",
+   "why": "Uplifting local creativity with limited wider impact.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/30/a-kenyan-dj-gets-nairobi-dancing-with-his-homemade-wooden-deck/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Nairobi, Kenya",
+   "published": "2026-11-30T12:16:04Z",
+   "continent": "Africa",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Un DJ kenyà fa ballar Nairobi amb una taula de mescles de fusta feta a casa",
+     "summary": "Paul Mwangi, conegut com a Deejay Boboss, va construir la seva pròpia taula de mescles de fusta amb coneixements autodidactes d'electrònica i actua davant del públic de Nairobi.",
+     "why": "Creativitat local inspiradora, de projecció més limitada."
+    },
+    "fr": {
+     "title": "Un DJ kényan fait danser Nairobi avec une platine en bois fabriquée maison",
+     "summary": "Paul Mwangi, connu sous le nom de Deejay Boboss, a construit sa propre platine DJ en bois grâce à des compétences en électronique acquises en autodidacte, et se produit devant le public de Nairobi.",
+     "why": "Une créativité locale réjouissante, à la portée toutefois limitée."
+    },
+    "ru": {
+     "title": "Кенийский диджей заставляет танцевать Найроби на самодельном деревянном DJ-пульте",
+     "summary": "Пол Мванги, известный как Deejay Boboss, сам сделал деревянный DJ-пульт, используя знания электроники, полученные самостоятельно, и выступает перед публикой в Найроби.",
+     "why": "Вдохновляющее проявление местного творчества с ограниченным влиянием за пределами сообщества."
+    }
+   }
+  },
+  {
+   "id": "mb-new-deep-sea-shark-indian-ocean",
+   "title": "New deep-sea shark species described from the Indian Ocean",
+   "summary": "Researchers formally described the Indian bramble shark, a deep-sea species living several hundred metres down in the Indian Ocean.",
+   "why": "Discovery adds to knowledge of ocean biodiversity.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Indian Ocean",
+   "published": "2026-11-30T11:15:08Z",
+   "continent": "Global",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Descriuen una nova espècie de tauró d'aigües profundes a l'oceà Índic",
+     "summary": "Els investigadors han descrit formalment el tauró espinós indi, una espècie d'aigües profundes que viu a diversos centenars de metres de fondària a l'oceà Índic.",
+     "why": "El descobriment amplia el coneixement de la biodiversitat oceànica."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce de requin des grands fonds décrite dans l'océan Indien",
+     "summary": "Des chercheurs ont décrit officiellement le requin ronce indien, une espèce des grands fonds qui vit à plusieurs centaines de mètres de profondeur dans l'océan Indien.",
+     "why": "Cette découverte enrichit les connaissances sur la biodiversité océanique."
+    },
+    "ru": {
+     "title": "В Индийском океане описан новый глубоководный вид акул",
+     "summary": "Учёные официально описали индийскую колючую акулу — глубоководный вид, обитающий на глубине нескольких сотен метров в Индийском океане.",
+     "why": "Открытие расширяет знания о биоразнообразии океана."
+    }
+   }
+  },
+  {
+   "id": "an-goma-youth-party-for-peace",
+   "title": "Young people in Goma gather to party and call for peace",
+   "summary": "Several hundred young people attended a 'White Mood Barbecue' in Goma, a city hit by armed conflict, calling for peace in eastern DR Congo.",
+   "why": "A hopeful community gesture, though the conflict continues.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/30/gomas-young-people-are-partying-and-calling-for-peace-in-eastern-dr-congo/",
+   "score": 5,
+   "category": "Society",
+   "region": "Goma, DR Congo",
+   "published": "2026-11-30T09:50:10Z",
+   "continent": "Africa",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Joves de Goma es reuneixen per festejar i reclamar la pau",
+     "summary": "Diversos centenars de joves van assistir a un «White Mood Barbecue» a Goma, una ciutat castigada pel conflicte armat, per reclamar la pau a l'est de la República Democràtica del Congo.",
+     "why": "Un gest comunitari esperançador, tot i que el conflicte continua."
+    },
+    "fr": {
+     "title": "À Goma, des jeunes se réunissent pour faire la fête et réclamer la paix",
+     "summary": "Plusieurs centaines de jeunes ont participé à un « White Mood Barbecue » à Goma, ville touchée par le conflit armé, pour réclamer la paix dans l'est de la République démocratique du Congo.",
+     "why": "Un geste communautaire porteur d'espoir, bien que le conflit se poursuive."
+    },
+    "ru": {
+     "title": "Молодёжь Гомы собирается на праздник и призывает к миру",
+     "summary": "Несколько сотен молодых людей пришли на «White Mood Barbecue» в Гоме, городе, пострадавшем от вооружённого конфликта, чтобы призвать к миру на востоке Демократической Республики Конго.",
+     "why": "Обнадёживающий жест сообщества, хотя конфликт продолжается."
+    }
+   }
+  },
+  {
+   "id": "gr-quiet-atlantic-hurricane-season",
+   "title": "The 2026 Atlantic hurricane season was unusually quiet",
+   "summary": "Only one hurricane formed this Atlantic season, far below average, largely because of weather patterns linked to El Niño.",
+   "why": "Fewer storms meant less harm, though the cause is natural variation.",
+   "source": "Grist",
+   "url": "https://grist.org/extreme-weather/why-this-atlantic-hurricane-season-was-utterly-bonkers-in-a-good-way/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Atlantic",
+   "published": "2026-11-30T09:30:00Z",
+   "continent": "North America",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "La temporada d'huracans de l'Atlàntic del 2026 ha estat inusualment tranquil·la",
+     "summary": "Només es va formar un huracà en aquesta temporada atlàntica, molt per sota de la mitjana, sobretot per patrons meteorològics vinculats a El Niño.",
+     "why": "Menys tempestes han significat menys danys, tot i que la causa és una variació natural."
+    },
+    "fr": {
+     "title": "La saison des ouragans 2026 dans l'Atlantique a été exceptionnellement calme",
+     "summary": "Un seul ouragan s'est formé lors de cette saison dans l'Atlantique, bien en deçà de la moyenne, principalement en raison de configurations météorologiques liées à El Niño.",
+     "why": "Moins de tempêtes ont signifié moins de dégâts, même si la cause tient à une variation naturelle."
+    },
+    "ru": {
+     "title": "Сезон ураганов 2026 года в Атлантике выдался необычайно спокойным",
+     "summary": "В этом атлантическом сезоне сформировался только один ураган, что намного ниже среднего, главным образом из-за погодных условий, связанных с Эль-Ниньо.",
+     "why": "Меньше штормов означало меньше ущерба, хотя причина — естественные колебания климата."
+    }
+   }
+  },
+  {
+   "id": "mb-lears-macaw-recovery-stalling",
+   "title": "Lear's macaw recovery may be stalling in Brazil",
+   "summary": "An August census counted 2,476 Lear's macaws, slightly down from 2,548 two years earlier, after two decades of growth.",
+   "why": "Long-term recovery is real, but the latest count shows a possible plateau.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Brazil",
+   "published": "2026-11-30T09:27:43Z",
+   "continent": "South America",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "La recuperació de l'ara de Lear podria estancar-se al Brasil",
+     "summary": "Un cens realitzat l'agost va comptar 2.476 exemplars d'ara de Lear, una xifra lleugerament inferior als 2.548 de fa dos anys, després de dues dècades de creixement.",
+     "why": "La recuperació a llarg termini és real, però l'últim recompte apunta a una possible estabilització."
+    },
+    "fr": {
+     "title": "Le rétablissement de l'ara de Lear pourrait marquer le pas au Brésil",
+     "summary": "Un recensement réalisé en août a dénombré 2 476 aras de Lear, contre 2 548 deux ans plus tôt, après deux décennies de croissance.",
+     "why": "Le rétablissement à long terme est réel, mais le dernier recensement laisse entrevoir un possible palier."
+    },
+    "ru": {
+     "title": "Восстановление популяции ары Лира в Бразилии, возможно, замедляется",
+     "summary": "Перепись, проведённая в августе, насчитала 2 476 ар Лира — немного меньше, чем 2 548 двумя годами ранее, — после двух десятилетий роста.",
+     "why": "Долгосрочное восстановление вида реально, но последняя перепись указывает на возможное замедление."
+    }
+   }
+  },
+  {
+   "id": "mb-thai-dugong-drones-satellites",
+   "title": "Thai scientists use drones and satellites to help protect dugongs",
+   "summary": "A university study off Koh Libong combines drones, satellite imagery and ground surveys to monitor and help save the local dugong population.",
+   "why": "New monitoring tools support protection of a threatened species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/11/from-sky-to-seabed-thai-scientists-harness-drones-and-satellites-to-help-save-dugong-population/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Thailand",
+   "published": "2026-11-30T09:14:38Z",
+   "continent": "Asia",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Científics tailandesos usen drons i satèl·lits per protegir els dugongs",
+     "summary": "Un estudi universitari al costat de Koh Libong combina drons, imatges de satèl·lit i enquestes sobre el terreny per monitoritzar la població local de dugongs i ajudar a salvar-la.",
+     "why": "Noves eines de seguiment donen suport a la protecció d'una espècie amenaçada."
+    },
+    "fr": {
+     "title": "Des scientifiques thaïlandais utilisent drones et satellites pour protéger les dugongs",
+     "summary": "Une étude universitaire menée au large de Koh Libong combine drones, imagerie satellite et relevés sur le terrain pour surveiller la population locale de dugongs et contribuer à la sauver.",
+     "why": "De nouveaux outils de suivi soutiennent la protection d'une espèce menacée."
+    },
+    "ru": {
+     "title": "Тайские учёные используют дроны и спутники для защиты дюгоней",
+     "summary": "Исследование университета у острова Ко Либонг сочетает дроны, спутниковые снимки и наземные обследования, чтобы отслеживать местную популяцию дюгоней и помочь её сохранить.",
+     "why": "Новые инструменты мониторинга помогают защищать находящийся под угрозой вид."
+    }
+   }
+  },
+  {
+   "id": "tbi-aerobos-rooftop-air-purifier",
+   "title": "Indian startup builds rooftop air purifiers for vehicles",
+   "summary": "Aerobos Environment Solutions has developed a unit that filters air as a bus or vehicle moves, aiming to help clean city air.",
+   "why": "Practical clean-air idea, but still at an early stage.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/startup/vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental-solutions-startup-12852354",
+   "score": 6,
+   "category": "Environment",
+   "region": "India",
+   "published": "2026-11-30T06:32:53Z",
+   "continent": "Asia",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Una startup índia construeix purificadors d'aire per instal·lar al sostre de vehicles",
+     "summary": "Aerobos Environment Solutions ha desenvolupat una unitat que filtra l'aire mentre un autobús o un vehicle es desplaça, amb l'objectiu de contribuir a netejar l'aire de les ciutats.",
+     "why": "Una idea pràctica per a l'aire net, però encara en una fase inicial."
+    },
+    "fr": {
+     "title": "Une start-up indienne conçoit des purificateurs d'air à installer sur le toit des véhicules",
+     "summary": "La société Aerobos Environment Solutions a mis au point un dispositif qui filtre l'air pendant qu'un bus ou un véhicule roule, dans le but de contribuer à assainir l'air des villes.",
+     "why": "Une idée concrète pour un air plus propre, mais encore au stade précoce."
+    },
+    "ru": {
+     "title": "Индийский стартап создаёт очистители воздуха для крыш автомобилей",
+     "summary": "Компания Aerobos Environment Solutions разработала устройство, которое очищает воздух во время движения автобуса или автомобиля, чтобы помочь улучшить качество воздуха в городах.",
+     "why": "Практичная идея чистого воздуха, но пока на ранней стадии."
+    }
+   }
+  },
+  {
+   "id": "mb-five-new-frogs-arunachal",
+   "title": "Five new miniature horned frog species found in the Indian Himalayas",
+   "summary": "Field surveys in Arunachal Pradesh between 2021 and 2025 turned up five new species of miniature horned frogs.",
+   "why": "New species discoveries show the region's biodiversity and support protection.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Arunachal Pradesh, India",
+   "published": "2026-11-30T05:55:20Z",
+   "continent": "Asia",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Descobreixen cinc noves espècies de granotes cornudes en miniatura a l'Himàlaia indi",
+     "summary": "Els treballs de camp a Arunachal Pradesh entre el 2021 i el 2025 han permès trobar cinc noves espècies de granotes cornudes en miniatura.",
+     "why": "El descobriment de noves espècies mostra la biodiversitat de la regió i reforça la necessitat de protegir-la."
+    },
+    "fr": {
+     "title": "Cinq nouvelles espèces de petites grenouilles cornues découvertes dans l'Himalaya indien",
+     "summary": "Des prospections de terrain menées dans l'Arunachal Pradesh entre 2021 et 2025 ont permis de découvrir cinq nouvelles espèces de petites grenouilles cornues.",
+     "why": "La découverte de nouvelles espèces illustre la richesse biologique de la région et appuie les efforts de protection."
+    },
+    "ru": {
+     "title": "В индийских Гималаях найдены пять новых видов миниатюрных рогатых лягушек",
+     "summary": "Полевые исследования в Аруначал-Прадеше в 2021–2025 годах выявили пять новых видов миниатюрных рогатых лягушек.",
+     "why": "Открытие новых видов показывает богатство биоразнообразия региона и подтверждает необходимость его защиты."
+    }
+   }
+  },
+  {
+   "id": "tbi-teacher-ali-asqar-arunachal",
+   "title": "Teacher from Kerala brings readers' support to a remote Arunachal school",
+   "summary": "Teacher Ali Asqar moved to a remote school in Shi-Yomi district near the India-China border, and reader donations then helped improve it.",
+   "why": "Benefits a small community of children directly.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
+   "score": 6,
+   "category": "Society",
+   "region": "Arunachal Pradesh, India",
+   "published": "2026-11-30T05:48:32Z",
+   "continent": "Asia",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Un professor de Kerala porta el suport dels lectors a una escola remota d'Arunachal",
+     "summary": "El professor Ali Asqar es va traslladar a una escola remota del districte de Shi-Yomi, prop de la frontera entre l'Índia i la Xina, i després les donacions dels lectors van ajudar a millorar-la.",
+     "why": "Beneficia directament un petit grup d'infants."
+    },
+    "fr": {
+     "title": "Un enseignant du Kerala apporte le soutien des lecteurs à une école isolée de l'Arunachal",
+     "summary": "L'enseignant Ali Asqar a rejoint une école isolée du district de Shi-Yomi, près de la frontière entre l'Inde et la Chine, puis les dons des lecteurs ont contribué à améliorer l'établissement.",
+     "why": "Profite directement à une petite communauté d'enfants."
+    },
+    "ru": {
+     "title": "Учитель из Кералы привлёк поддержку читателей для отдалённой школы в Аруначал-Прадеше",
+     "summary": "Учитель Али Аскар переехал в отдалённую школу в округе Ши-Йоми, недалеко от границы Индии с Китаем, а затем пожертвования читателей помогли улучшить её.",
+     "why": "Непосредственно помогает небольшой группе детей."
+    }
+   }
+  },
+  {
+   "id": "mb-devils-hole-pupfish-doubles",
+   "title": "Devils Hole pupfish population doubles",
+   "summary": "The US National Park Service counted 137 critically endangered Devils Hole pupfish in October, roughly twice the previous count, though numbers remain historically low.",
+   "why": "A clear recovery for a critically endangered fish, still at low numbers.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/devils-hole-pupfish-population-doubles-but-remains-historically-low/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Nevada, USA",
+   "published": "2026-11-30T05:07:19Z",
+   "continent": "North America",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "La població de peixets Devils Hole es duplica",
+     "summary": "El Servei de Parcs Nacionals dels Estats Units va comptar 137 peixets Devils Hole, en perill crític d'extinció, a l'octubre, gairebé el doble del recompte anterior, tot i que les xifres continuen sent històricament baixes.",
+     "why": "Una clara recuperació d'un peix en perill crític d'extinció, encara amb xifres baixes."
+    },
+    "fr": {
+     "title": "La population de cyprinodons de Devils Hole double",
+     "summary": "Le National Park Service américain a recensé 137 cyprinodons de Devils Hole, espèce en danger critique d'extinction, en octobre, soit environ le double du recensement précédent, même si les effectifs restent historiquement bas.",
+     "why": "Un net rétablissement pour un poisson en danger critique, bien que les effectifs restent faibles."
+    },
+    "ru": {
+     "title": "Популяция карпозубых рыб Devils Hole удвоилась",
+     "summary": "Национальная служба парков США насчитала в октябре 137 карпозубых рыб Devils Hole, находящихся под угрозой критического исчезновения, — примерно вдвое больше предыдущего подсчёта, однако численность по-прежнему остаётся исторически низкой.",
+     "why": "Явное восстановление численности критически исчезающей рыбы, хотя особей по-прежнему немного."
+    }
+   }
+  },
   {
    "id": "tbi-sumitra-gagrai-mental-health",
    "title": "Adivasi woman brings mental health support to villages in Jharkhand",
@@ -43,6 +477,37 @@
      "title": "Женщина из народности адиваси приносит помощь в сфере психического здоровья в деревни Джаркханда",
      "summary": "Сумитра Гаграй, сотрудница общинной службы здравоохранения из народности хо (адиваси), через организацию Ekjut предоставляет услуги психического здоровья жителям деревень.",
      "why": "Забота, организованная самой общиной, охватывает многих людей в сельской местности."
+    }
+   }
+  },
+  {
+   "id": "mb-tigers-reclaim-thailand",
+   "title": "Tigers reclaim lost territory in Thailand",
+   "summary": "Camera traps in Salak Phra Wildlife Sanctuary photographed five Indochinese tigers in 2025, a sign that conservation efforts are starting to pay off.",
+   "why": "Endangered tigers returning to former range shows conservation working.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Thailand",
+   "published": "2026-11-30T02:01:32Z",
+   "continent": "Asia",
+   "added": "2026-12-01T05:13:51Z",
+   "i18n": {
+    "ca": {
+     "title": "Els tigres recuperen territori perdut a Tailàndia",
+     "summary": "Les càmeres trampa del Santuari de Fauna de Salak Phra han fotografiat cinc tigres indoxinesos el 2025, un senyal que els esforços de conservació comencen a donar fruit.",
+     "why": "El retorn de tigres en perill a la seva antiga àrea de distribució demostra que la conservació funciona."
+    },
+    "fr": {
+     "title": "Des tigres reconquièrent des territoires perdus en Thaïlande",
+     "summary": "Des pièges photographiques installés dans le sanctuaire faunique de Salak Phra ont photographié cinq tigres indochinois en 2025, signe que les efforts de conservation commencent à porter leurs fruits.",
+     "why": "Le retour de tigres menacés sur leur ancienne aire de répartition montre que la conservation fonctionne."
+    },
+    "ru": {
+     "title": "Тигры возвращают утраченные территории в Таиланде",
+     "summary": "Фотоловушки в заповеднике дикой природы Салак Пра зафиксировали в 2025 году пять индокитайских тигров — признак того, что природоохранные усилия начинают приносить плоды.",
+     "why": "Возвращение исчезающих тигров на прежние территории показывает, что охрана природы работает."
     }
    }
   },
@@ -3267,843 +3732,6 @@
      "title": "Дрон собрал выдыхаемый китом воздух, и по нему удалось получить полный геном",
      "summary": "Исследователи с помощью дрона собрали выдыхаемый китом воздух и секвенировали из него полный геном, что позволило обойтись без инвазивного забора проб.",
      "why": "Неинвазивный метод, который может упростить генетические исследования диких животных и снизить нагрузку на них."
-    }
-   }
-  },
-  {
-   "id": "gnn-crispr-single-infusion-cholesterol",
-   "title": "One-time CRISPR therapy cuts bad cholesterol by about half in early trial",
-   "summary": "A Phase 1 trial at Cleveland Clinic found a single infusion of a CRISPR gene-editing therapy lowered harmful cholesterol by roughly 50%.",
-   "why": "Promising result, but it is an early human trial with a small group.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
-   "score": 6,
-   "category": "Health",
-   "region": "Ohio, USA",
-   "published": "2026-11-21T14:24:30Z",
-   "continent": "North America",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Una teràpia CRISPR administrada una sola vegada redueix a la meitat aproximadament el colesterol dolent en un assaig inicial",
-     "summary": "Un assaig de fase 1 a la Cleveland Clinic ha constatat que una sola infusió d'una teràpia d'edició gènica CRISPR va reduir el colesterol nociu en aproximadament un 50%.",
-     "why": "Resultat prometedor, però es tracta d'un assaig humà inicial amb un grup reduït."
-    },
-    "fr": {
-     "title": "Une thérapie CRISPR en une seule injection réduit de moitié environ le mauvais cholestérol lors d'un essai précoce",
-     "summary": "Un essai de phase 1 mené à la Cleveland Clinic a montré qu'une seule perfusion d'une thérapie d'édition génique CRISPR a fait baisser le cholestérol nocif d'environ 50 %.",
-     "why": "Résultat prometteur, mais il s'agit d'un essai précoce sur l'humain portant sur un petit groupe."
-    },
-    "ru": {
-     "title": "Однократная терапия CRISPR снизила уровень «плохого» холестерина примерно вдвое в раннем испытании",
-     "summary": "Испытание первой фазы в Клинике Кливленда показало, что однократная инфузия терапии на основе редактирования генов CRISPR снизила уровень вредного холестерина примерно на 50%.",
-     "why": "Перспективный результат, однако это ранее испытание на людях с небольшой группой участников."
-    }
-   }
-  },
-  {
-   "id": "tbi-india-geological-sites-unesco",
-   "title": "Nine Indian geological sites seek UNESCO World Heritage recognition",
-   "summary": "An article profiles nine geological sites in India that are on or proposed for UNESCO's Tentative List.",
-   "why": "Recognition could help protect natural heritage.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/indian-natural-heritage-sites-unesco-responsible-travel-12826958",
-   "score": 5,
-   "category": "Culture",
-   "region": "India",
-   "published": "2026-11-21T10:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Nou indrets geològics de l'Índia aspiren al reconeixement de patrimoni mundial de la UNESCO",
-     "summary": "Un article presenta nou jaciments geològics de l'Índia que són a la Llista Indicativa de la UNESCO o hi han estat proposats.",
-     "why": "El reconeixement podria ajudar a protegir el patrimoni natural."
-    },
-    "fr": {
-     "title": "Neuf sites géologiques indiens demandent à être reconnus au patrimoine mondial de l'UNESCO",
-     "summary": "Un article présente neuf sites géologiques indiens, inscrits sur la Liste indicative de l'UNESCO ou proposés pour y figurer.",
-     "why": "Cette reconnaissance pourrait contribuer à protéger le patrimoine naturel."
-    },
-    "ru": {
-     "title": "Девять геологических объектов Индии добиваются включения в список всемирного наследия ЮНЕСКО",
-     "summary": "В статье рассказывается о девяти геологических объектах Индии, которые включены в предварительный список ЮНЕСКО или предложены для него.",
-     "why": "Признание может помочь защитить природное наследие."
-    }
-   }
-  },
-  {
-   "id": "an-pilotless-electric-air-taxi-carries-a-passenger-in",
-   "title": "Pilotless electric air taxi carries a passenger in Japan",
-   "summary": "A Chinese-built electric flying taxi carried a passenger in a pilotless demonstration flight in Japan.",
-   "why": "An interesting technology step, but far from everyday use.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/21/japan-autonomous-air-taxi-completes-passenger-flight-without-a-pilot/",
-   "score": 5,
-   "category": "Science",
-   "region": "Japan",
-   "published": "2026-11-21T10:20:32Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Un taxi aeri elèctric sense pilot transporta un passatger al Japó",
-     "summary": "Un taxi volador elèctric fabricat a la Xina ha transportat un passatger en una demostració de vol sense pilot al Japó.",
-     "why": "Un pas tecnològic interessant, però lluny de l'ús quotidià."
-    },
-    "fr": {
-     "title": "Un taxi aérien électrique sans pilote transporte un passager au Japon",
-     "summary": "Un taxi volant électrique de fabrication chinoise a transporté un passager lors d'une démonstration de vol sans pilote au Japon.",
-     "why": "Une avancée technologique intéressante, mais encore loin d'un usage quotidien."
-    },
-    "ru": {
-     "title": "Беспилотное электрическое воздушное такси перевезло пассажира в Японии",
-     "summary": "Электрическое летающее такси китайского производства перевезло пассажира во время демонстрационного полёта без пилота в Японии.",
-     "why": "Интересный технологический шаг, но до повседневного использования ещё далеко."
-    }
-   }
-  },
-  {
-   "id": "mb-lundy-island-nature-deal",
-   "title": "Lundy Island shows results of decades of conservation",
-   "summary": "A video report describes how long-running conservation on Lundy Island in the Bristol Channel has brought wildlife back.",
-   "why": "Long-term protection delivering visible recovery.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/video/2026/11/the-british-island-that-made-a-deal-with-nature/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Lundy, United Kingdom",
-   "published": "2026-11-21T09:10:37Z",
-   "continent": "Europe",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "L'illa de Lundy mostra els resultats de dècades de conservació",
-     "summary": "Un reportatge en vídeo explica com la conservació duradora a l'illa de Lundy, al canal de Bristol, ha permès recuperar la fauna salvatge.",
-     "why": "Protecció a llarg termini que dona resultats visibles de recuperació."
-    },
-    "fr": {
-     "title": "L'île de Lundy montre les résultats de plusieurs décennies de conservation",
-     "summary": "Un reportage vidéo décrit comment la conservation menée depuis des décennies sur l'île de Lundy, dans le canal de Bristol, a permis le retour de la faune sauvage.",
-     "why": "Une protection sur le long terme qui produit une récupération visible."
-    },
-    "ru": {
-     "title": "Остров Лунди демонстрирует результаты многолетней охраны природы",
-     "summary": "В видеорепортаже рассказывается, как долговременная природоохранная работа на острове Лунди в Бристольском заливе вернула дикую природу.",
-     "why": "Долгосрочная охрана, которая приносит заметное восстановление природы."
-    }
-   }
-  },
-  {
-   "id": "sd-mercury-xray-telescope-first-light",
-   "title": "X-ray telescope bound for Mercury makes first observations",
-   "summary": "After eight years in space, an X-ray telescope on its way to Mercury has made its first cosmic observations and is working well.",
-   "why": "A scientific milestone, with limited direct benefit to daily life.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-11-21T02:11:14Z",
-   "continent": "Global",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Un telescopi de raigs X destinat a Mercuri fa les primeres observacions",
-     "summary": "Després de vuit anys a l'espai, un telescopi de raigs X que es dirigeix a Mercuri ha fet les primeres observacions còsmiques i funciona bé.",
-     "why": "Fita científica amb un benefici directe limitat per a la vida quotidiana."
-    },
-    "fr": {
-     "title": "Un télescope à rayons X destiné à Mercure réalise ses premières observations",
-     "summary": "Après huit ans dans l'espace, un télescope à rayons X en route vers Mercure a réalisé ses premières observations cosmiques et fonctionne correctement.",
-     "why": "Une étape scientifique, avec un bénéfice direct limité pour la vie quotidienne."
-    },
-    "ru": {
-     "title": "Рентгеновский телескоп, направляющийся к Меркурию, провёл первые наблюдения",
-     "summary": "Спустя восемь лет в космосе рентгеновский телескоп, который движется к Меркурию, провёл первые космические наблюдения и работает исправно.",
-     "why": "Научная веха с ограниченной непосредственной пользой для повседневной жизни."
-    }
-   }
-  },
-  {
-   "id": "gnn-pub-owner-funds-festive-light-display-knaresborough",
-   "title": "Pub owner funds large festive light display to lift locals' spirits",
-   "summary": "Pub owner Christian Ogley spent thousands on a festive light display in Knaresborough, England, hoping to cheer up residents feeling low.",
-   "why": "A warm community gesture with a small reach.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/pub-owner-spends-thousands-on-stunning-holiday-display-all-to-cheer-up-depressed-locals/",
-   "score": 5,
-   "category": "Society",
-   "region": "Knaresborough, England",
-   "published": "2026-11-21T00:00:00Z",
-   "continent": "Europe",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Un propietari de pub finança una gran il·luminació nadalenca per animar els veïns",
-     "summary": "Christian Ogley, propietari d'un pub, va gastar milers en una gran il·luminació nadalenca a Knaresborough (Anglaterra), amb l'objectiu d'animar els residents que tenien l'ànim baix.",
-     "why": "Un gest càlid de la comunitat, amb un abast reduït."
-    },
-    "fr": {
-     "title": "Le propriétaire d'un pub finance une grande décoration lumineuse de fêtes pour remonter le moral des habitants",
-     "summary": "Christian Ogley, propriétaire d'un pub, a dépensé des milliers pour une grande décoration lumineuse de fêtes à Knaresborough, en Angleterre, afin de remonter le moral des habitants.",
-     "why": "Un geste chaleureux pour la communauté, à la portée limitée."
-    },
-    "ru": {
-     "title": "Владелец паба оплатил большую праздничную иллюминацию, чтобы подбодрить местных жителей",
-     "summary": "Владелец паба Кристиан Огли потратил тысячи на праздничную иллюминацию в Нерсборо (Англия), желая поднять настроение жителям, которые чувствовали себя подавленно.",
-     "why": "Тёплый жест по отношению к местному сообществу, но с небольшим охватом."
-    }
-   }
-  },
-  {
-   "id": "gr-michigan-first-virtual-power-plant-net-zero-community",
-   "title": "Michigan net-zero community to become state's first virtual power plant",
-   "summary": "Homes in the Veridian development in Ann Arbor will join a DTE Energy pilot that lets the utility draw on residential energy resources to support the grid.",
-   "why": "A useful pilot for clean, flexible power, still small in scale.",
-   "source": "Grist",
-   "url": "https://grist.org/cities/new-net-zero-community-will-become-michigans-first-virtual-power-plant/",
-   "score": 6,
-   "category": "Energy",
-   "region": "Michigan, USA",
-   "published": "2026-11-21T00:00:00Z",
-   "continent": "North America",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Una comunitat de zero emissions netes de Michigan serà la primera central elèctrica virtual de l'estat",
-     "summary": "Les llars de la promoció Veridian, a Ann Arbor, s'uniran a un projecte pilot de DTE Energy que permet a la companyia aprofitar els recursos energètics residencials per donar suport a la xarxa.",
-     "why": "Un projecte pilot útil per a l'energia neta i flexible, encara de petita escala."
-    },
-    "fr": {
-     "title": "Une communauté à bilan carbone net zéro du Michigan deviendra la première centrale électrique virtuelle de l'État",
-     "summary": "Les logements du programme Veridian, à Ann Arbor, rejoindront un projet pilote de DTE Energy qui permet à l'opérateur de puiser dans les ressources énergétiques résidentielles pour soutenir le réseau.",
-     "why": "Un projet pilote utile pour une énergie propre et flexible, mais encore de petite taille."
-    },
-    "ru": {
-     "title": "Жилой комплекс с нулевым углеродным балансом в Мичигане станет первой виртуальной электростанцией штата",
-     "summary": "Дома в жилом комплексе Veridian в Энн-Арборе войдут в пилотный проект DTE Energy, который позволяет энергокомпании использовать ресурсы жилых домов для поддержки энергосети.",
-     "why": "Полезный пилотный проект чистой и гибкой энергетики, пока небольшого масштаба."
-    }
-   }
-  },
-  {
-   "id": "sd-westminster-abbey-roman-coffin-occupant-may-be-identified",
-   "title": "New dating may identify occupant of Westminster Abbey's Roman coffin",
-   "summary": "New dating evidence suggests the skeleton found in a Roman sarcophagus at Westminster Abbey belonged to a high-ranking person, possibly solving a 150-year mystery.",
-   "why": "A neat historical finding, not consequential for most people.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261119194553.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "London, England",
-   "published": "2026-11-21T00:00:00Z",
-   "continent": "Europe",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Una nova datació podria identificar l'ocupant del sarcòfag romà de l'abadia de Westminster",
-     "summary": "Noves dades de datació indiquen que l'esquelet trobat en un sarcòfag romà de l'abadia de Westminster pertanyia a una persona d'alt rang, cosa que podria resoldre un misteri de 150 anys.",
-     "why": "Un descobriment històric interessant, poc rellevant per a la majoria de la gent."
-    },
-    "fr": {
-     "title": "Une nouvelle datation pourrait permettre d'identifier l'occupant du sarcophage romain de l'abbaye de Westminster",
-     "summary": "De nouvelles données de datation suggèrent que le squelette trouvé dans un sarcophage romain de l'abbaye de Westminster appartenait à une personne de haut rang, ce qui pourrait résoudre un mystère vieux de 150 ans.",
-     "why": "Une découverte historique intéressante, peu importante pour la plupart des gens."
-    },
-    "ru": {
-     "title": "Новое датирование может помочь установить, кому принадлежал римский саркофаг в Вестминстерском аббатстве",
-     "summary": "Новые данные датирования указывают, что скелет, найденный в римском саркофаге в Вестминстерском аббатстве, принадлежал человеку высокого ранга, что может разгадать 150-летнюю загадку.",
-     "why": "Интересная историческая находка, которая мало влияет на жизнь большинства людей."
-    }
-   }
-  },
-  {
-   "id": "an-french-police-jailed-for-assaulting-black-music-producer",
-   "title": "French police officers jailed for assaulting Black music producer",
-   "summary": "A French court sentenced three officers to five years in prison, partly suspended, and treated racism as an aggravating factor in the assault.",
-   "why": "Accountability for police violence, though the case itself is a harm.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/21/french-police-officers-sentenced-to-jail-for-assaulting-black-music-producer/",
-   "score": 6,
-   "category": "Society",
-   "region": "France",
-   "published": "2026-11-21T00:00:00Z",
-   "continent": "Europe",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Tres policies francesos condemnats a presó per agredir un productor musical negre",
-     "summary": "Un tribunal francès va condemnar tres agents a cinc anys de presó, parcialment suspesos, i va considerar el racisme com a circumstància agreujant de l'agressió.",
-     "why": "Rendició de comptes per la violència policial, tot i que el cas en si és un perjudici."
-    },
-    "fr": {
-     "title": "Trois policiers français condamnés à de la prison pour avoir agressé un producteur de musique noir",
-     "summary": "Un tribunal français a condamné trois policiers à cinq ans de prison, dont une partie avec sursis, et a retenu le racisme comme circonstance aggravante de l'agression.",
-     "why": "Une reddition de comptes pour des violences policières, même si l'affaire elle-même constitue un préjudice."
-    },
-    "ru": {
-     "title": "Французские полицейские приговорены к тюремному сроку за нападение на чернокожего музыкального продюсера",
-     "summary": "Французский суд приговорил трёх полицейских к пяти годам лишения свободы, частично условно, и признал расизм отягчающим обстоятельством нападения.",
-     "why": "Привлечение к ответственности за полицейское насилие, хотя сам случай является вредом."
-    }
-   }
-  },
-  {
-   "id": "mb-american-samoa-seabed-mining-lease",
-   "title": "US leases American Samoan seabed for mining despite court ruling",
-   "summary": "The US auctioned about 12.7 million hectares of seabed off American Samoa for mining in a sale a court found illegal.",
-   "why": "Harmful for ocean ecosystems.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/us-leases-american-samoan-seabed-for-mining-in-auction-deemed-illegal-by-court/",
-   "score": 2,
-   "category": "Environment",
-   "region": "American Samoa",
-   "published": "2026-11-20T22:18:33Z",
-   "continent": "Oceania",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Els EUA lloguen el fons marí de Samoa Nord-americana per a la mineria malgrat una sentència judicial",
-     "summary": "Els EUA han subhastat uns 12,7 milions d'hectàrees de fons marí al voltant de Samoa Nord-americana per a la mineria, en una venda que un tribunal ha considerat il·legal.",
-     "why": "Perjudicial per als ecosistemes marins."
-    },
-    "fr": {
-     "title": "Les États-Unis louent le fond marin des Samoa américaines pour l'exploitation minière malgré une décision de justice",
-     "summary": "Les États-Unis ont mis aux enchères environ 12,7 millions d'hectares de fond marin au large des Samoa américaines pour l'exploitation minière, dans une vente jugée illégale par un tribunal.",
-     "why": "Préjudiciable pour les écosystèmes océaniques."
-    },
-    "ru": {
-     "title": "США сдают в аренду морское дно у Американского Самоа под добычу полезных ископаемых вопреки решению суда",
-     "summary": "США провели аукцион по продаже около 12,7 млн гектаров морского дна у Американского Самоа для добычи полезных ископаемых; суд признал эту продажу незаконной.",
-     "why": "Наносит вред морским экосистемам."
-    }
-   }
-  },
-  {
-   "id": "mb-abq-biopark-bugarium-reopens",
-   "title": "Albuquerque BUGarium reopens to connect people with insects",
-   "summary": "The ABQ BioPark BUGarium in New Mexico reopened in October 2026 after a $1.4 million renovation.",
-   "why": "A local education project fostering appreciation of insects.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/renovated-bugarium-in-the-us-aims-to-connect-people-and-insects/",
-   "score": 5,
-   "category": "Culture",
-   "region": "New Mexico, USA",
-   "published": "2026-11-20T19:59:10Z",
-   "continent": "North America",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "El BUGarium d'Albuquerque reobre per acostar la gent als insectes",
-     "summary": "El BUGarium de l'ABQ BioPark, a Nou Mèxic, ha reobert l'octubre de 2026 després d'una reforma de 1,4 milions de dòlars.",
-     "why": "Un projecte educatiu local que fomenta l'apreciació dels insectes."
-    },
-    "fr": {
-     "title": "Le BUGarium d'Albuquerque rouvre pour rapprocher les gens des insectes",
-     "summary": "Le BUGarium de l'ABQ BioPark, au Nouveau-Mexique, a rouvert en octobre 2026 après une rénovation de 1,4 million de dollars.",
-     "why": "Un projet éducatif local qui favorise l'intérêt pour les insectes."
-    },
-    "ru": {
-     "title": "BUGarium в Альбукерке вновь открылся, чтобы познакомить людей с насекомыми",
-     "summary": "BUGarium в составе ABQ BioPark в Нью-Мексико вновь открылся в октябре 2026 года после реконструкции стоимостью 1,4 млн долларов.",
-     "why": "Местный образовательный проект, который повышает интерес к насекомым."
-    }
-   }
-  },
-  {
-   "id": "mb-laos-short-tailed-langur-new-species",
-   "title": "Researchers propose short-tailed langur as a new species in Laos",
-   "summary": "Scientists have proposed Trachypithecus brevicaudus as a new langur species based on its short tail, though not all agree.",
-   "why": "An interesting discovery, still debated.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/could-a-short-tail-mean-a-new-monkey-species-in-laos-some-scientists-think-so/",
-   "score": 5,
-   "category": "Science",
-   "region": "Laos",
-   "published": "2026-11-20T17:30:56Z",
-   "continent": "Asia",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors proposen que el langur de cua curta de Laos sigui una espècie nova",
-     "summary": "Els científics han proposat Trachypithecus brevicaudus com a nova espècie de langur, basant-se en la seva cua curta, tot i que no tothom hi està d'acord.",
-     "why": "Un descobriment interessant, encara en debat."
-    },
-    "fr": {
-     "title": "Des chercheurs proposent de reconnaître le langur à queue courte du Laos comme une nouvelle espèce",
-     "summary": "Des scientifiques ont proposé de classer Trachypithecus brevicaudus comme nouvelle espèce de langur, en se fondant sur sa queue courte, mais tous ne sont pas d'accord.",
-     "why": "Une découverte intéressante, qui reste débattue."
-    },
-    "ru": {
-     "title": "Исследователи предлагают выделить короткохвостого лангура из Лаоса в отдельный вид",
-     "summary": "Учёные предложили выделить Trachypithecus brevicaudus как новый вид лангуров на основании короткого хвоста, однако не все с этим согласны.",
-     "why": "Интересное открытие, которое пока обсуждается."
-    }
-   }
-  },
-  {
-   "id": "mb-peru-quechua-andean-bear-camera-traps",
-   "title": "Quechua community in Peru runs its own Andean bear camera-trap project",
-   "summary": "The Quechua community of Pillco Grande uses camera traps on its reserve in Pumataki to study Andean bears.",
-   "why": "Community-led monitoring supports protection of a vulnerable species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/quechua-community-in-peru-builds-up-andean-bear-camera-trap-project-on-their-own-reserve/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Peru",
-   "published": "2026-11-20T17:28:27Z",
-   "continent": "South America",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Una comunitat quítxua del Perú impulsa el seu propi projecte de fototrampeig de l'ós andí",
-     "summary": "La comunitat quítxua de Pillco Grande fa servir càmeres-trampa a la seva reserva de Pumataki per estudiar els óssos andins.",
-     "why": "El seguiment liderat per la comunitat contribueix a la protecció d'una espècie vulnerable."
-    },
-    "fr": {
-     "title": "Une communauté quechua du Pérou mène son propre projet de pièges photographiques pour l'ours andin",
-     "summary": "La communauté quechua de Pillco Grande utilise des pièges photographiques dans sa réserve de Pumataki pour étudier l'ours andin.",
-     "why": "Un suivi dirigé par la communauté contribue à la protection d'une espèce vulnérable."
-    },
-    "ru": {
-     "title": "Община кечуа в Перу самостоятельно ведёт проект по наблюдению за андскими медведями с помощью фотоловушек",
-     "summary": "Община кечуа Пилько-Гранде использует фотоловушки в своём заповеднике в Пуматаки, чтобы изучать андских медведей.",
-     "why": "Мониторинг, который ведётся силами местного сообщества, помогает защищать уязвимый вид."
-    }
-   }
-  },
-  {
-   "id": "gnn-kansas-teen-landscaper-equipment-replaced",
-   "title": "Community replaces teen landscaper's stolen equipment",
-   "summary": "After about $20,000 of landscaping gear was stolen from a teenage business owner in Kansas, local people stepped in to replace it.",
-   "why": "A local act of kindness that helps one young entrepreneur.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
-   "score": 6,
-   "category": "Society",
-   "region": "Kansas, USA",
-   "published": "2026-11-20T16:00:53Z",
-   "continent": "North America",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "La comunitat reposa l'equip robat a un adolescent paisatgista",
-     "summary": "Després que a un adolescent propietari d'un negoci de jardineria de Kansas li robessin uns 20.000 dòlars en equip, persones de la localitat s'han mobilitzat per reposar-lo.",
-     "why": "Un acte de solidaritat local que ajuda un jove emprenedor."
-    },
-    "fr": {
-     "title": "La communauté remplace le matériel volé à un adolescent paysagiste",
-     "summary": "Après le vol d'environ 20 000 dollars de matériel de paysagisme appartenant à un adolescent chef d'entreprise du Kansas, des habitants de la région se sont mobilisés pour le remplacer.",
-     "why": "Un geste de solidarité locale qui aide un jeune entrepreneur."
-    },
-    "ru": {
-     "title": "Местное сообщество возместило украденное оборудование подростка-садовника",
-     "summary": "После кражи примерно на 20 000 долларов садового оборудования у подростка, владельца бизнеса в Канзасе, местные жители помогли заменить его.",
-     "why": "Проявление местной доброты, которое помогает молодому предпринимателю."
-    }
-   }
-  },
-  {
-   "id": "mb-japan-offshore-wind-commercial",
-   "title": "Japan begins commercial offshore wind power",
-   "summary": "Japan's offshore wind sector has started commercial operations with about 0.5 GW online, though hurdles to expansion remain.",
-   "why": "Real clean energy progress, still small and facing obstacles.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/japan-looks-to-offshore-wind-to-boost-energy-security-but-hurdles-remain/",
-   "score": 6,
-   "category": "Energy",
-   "region": "Japan",
-   "published": "2026-11-20T15:46:23Z",
-   "continent": "Asia",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "El Japó inicia la producció comercial d'energia eòlica marina",
-     "summary": "El sector eòlic marí del Japó ha començat les operacions comercials, amb uns 0,5 GW en funcionament, tot i que encara hi ha obstacles per a l'expansió.",
-     "why": "Progrés real en energia neta, encara petit i amb obstacles."
-    },
-    "fr": {
-     "title": "Le Japon lance l'exploitation commerciale de l'éolien en mer",
-     "summary": "Le secteur japonais de l'éolien en mer a commencé ses activités commerciales avec environ 0,5 GW raccordés au réseau, mais des obstacles freinent encore son développement.",
-     "why": "Un réel progrès pour l'énergie propre, encore modeste et confronté à des obstacles."
-    },
-    "ru": {
-     "title": "Япония начинает коммерческую эксплуатацию морской ветроэнергетики",
-     "summary": "Японский сектор морской ветроэнергетики начал коммерческую работу: в сеть введено около 0,5 ГВт, однако препятствия для расширения сохраняются.",
-     "why": "Реальный прогресс в области чистой энергетики, пока небольшой и сталкивающийся с трудностями."
-    }
-   }
-  },
-  {
-   "id": "an-christina-assi-cpj-press-freedom-award",
-   "title": "Journalist Christina Assi receives CPJ Press Freedom Award",
-   "summary": "AFP journalist Christina Assi, who lost a leg in an Israeli strike while reporting in Lebanon, received the CPJ Press Freedom Award.",
-   "why": "Recognition of press freedom, born of a harmful event.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/20/lebanese-journalist-injured-in-israeli-strike-receives-cpj-press-freedom-award/",
-   "score": 5,
-   "category": "Society",
-   "region": "Lebanon",
-   "published": "2026-11-20T15:34:40Z",
-   "continent": "Asia",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "La periodista Christina Assi rep el premi de llibertat de premsa del CPJ",
-     "summary": "La periodista de l'AFP Christina Assi, que va perdre una cama en un atac israelià mentre informava al Líban, ha rebut el premi de llibertat de premsa del CPJ.",
-     "why": "Reconeixement de la llibertat de premsa, nascut d'un esdeveniment dolorós."
-    },
-    "fr": {
-     "title": "La journaliste Christina Assi reçoit le prix de la liberté de la presse du CPJ",
-     "summary": "La journaliste de l'AFP Christina Assi, qui a perdu une jambe lors d'une frappe israélienne alors qu'elle couvrait la situation au Liban, a reçu le prix de la liberté de la presse du CPJ.",
-     "why": "Une reconnaissance de la liberté de la presse, née d'un événement douloureux."
-    },
-    "ru": {
-     "title": "Журналистка Кристина Асси получила премию CPJ за свободу прессы",
-     "summary": "Журналистка агентства AFP Кристина Асси, которая лишилась ноги в результате израильского удара во время работы в Ливане, получила премию CPJ за свободу прессы.",
-     "why": "Признание свободы прессы, вызванное трагическим событием."
-    }
-   }
-  },
-  {
-   "id": "mb-floating-wind-momentum",
-   "title": "Floating wind gains momentum toward commercial scale",
-   "summary": "Floating turbines, which work in deep water, remain at small demonstration scale but industry momentum toward commercialization is growing.",
-   "why": "Promising technology that is not yet widely deployed.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/floating-wind-is-building-a-lot-of-momentum-toward-commercialization/",
-   "score": 6,
-   "category": "Energy",
-   "region": "Global",
-   "published": "2026-11-20T15:18:42Z",
-   "continent": "Global",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "L'eòlica flotant guanya impuls cap a la escala comercial",
-     "summary": "Les turbines flotants, que funcionen en aigües profundes, encara són a escala de demostració reduïda, però l'impuls de la indústria cap a la comercialització creix.",
-     "why": "Tecnologia prometedora que encara no està gaire desplegada."
-    },
-    "fr": {
-     "title": "L'éolien flottant gagne en élan vers une échelle commerciale",
-     "summary": "Les éoliennes flottantes, qui fonctionnent en eau profonde, restent à l'échelle de démonstration, mais la dynamique de l'industrie vers la commercialisation s'accroît.",
-     "why": "Technologie prometteuse qui n'est pas encore largement déployée."
-    },
-    "ru": {
-     "title": "Плавучая ветроэнергетика набирает темп на пути к коммерческому масштабу",
-     "summary": "Плавучие турбины, которые работают на больших глубинах, пока остаются на уровне небольших демонстрационных проектов, однако движение отрасли к коммерциализации усиливается.",
-     "why": "Перспективная технология, которая пока не получила широкого распространения."
-    }
-   }
-  },
-  {
-   "id": "tbi-tamiraparani-river-grant",
-   "title": "Young researchers win $15,000 for Tamiraparani river work",
-   "summary": "A team studying a 30-km stretch of Tamil Nadu's Tamiraparani river won a $15,000 grant for community-based monitoring of a river facing pollution.",
-   "why": "Recognition and funding for river protection, with pollution still a problem.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/changemakers/tamiraparani-river-conservation-personhood-two-young-women-12826763",
-   "score": 6,
-   "category": "Environment",
-   "region": "Tamil Nadu, India",
-   "published": "2026-11-20T14:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Joves investigadors guanyen 15.000 dòlars per un projecte al riu Tamiraparani",
-     "summary": "Un equip que estudia un tram de 30 km del riu Tamiraparani, a Tamil Nadu, ha guanyat una beca de 15.000 dòlars per fer un seguiment comunitari d'un riu amb problemes de contaminació.",
-     "why": "Reconeixement i finançament per a la protecció d'un riu, tot i que la contaminació continua sent un problema."
-    },
-    "fr": {
-     "title": "De jeunes chercheurs remportent 15 000 dollars pour leurs travaux sur la rivière Tamiraparani",
-     "summary": "Une équipe qui étudie un tronçon de 30 km de la rivière Tamiraparani, au Tamil Nadu, a remporté une subvention de 15 000 dollars pour assurer un suivi participatif d'un cours d'eau confronté à la pollution.",
-     "why": "Reconnaissance et financement pour la protection d'une rivière, alors que la pollution reste un problème."
-    },
-    "ru": {
-     "title": "Молодые исследователи получили грант в 15 000 долларов на работу с рекой Тамирапарани",
-     "summary": "Команда, изучающая 30-километровый участок реки Тамирапарани в индийском штате Тамил-Наду, получила грант в 15 000 долларов на мониторинг реки, которой угрожает загрязнение, силами местного сообщества.",
-     "why": "Признание и финансирование защиты реки, при этом загрязнение остаётся проблемой."
-    }
-   }
-  },
-  {
-   "id": "an-south-africa-murder-rate-falls",
-   "title": "South Africa's murder rate keeps falling but remains high",
-   "summary": "South Africa recorded 5,590 murders between July and September, continuing a downward trend, though the country still averages about 60 killings a day.",
-   "why": "A falling trend, but the level is still very high.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/20/south-africas-murder-rate-falls-but-killings-average-60-a-day/",
-   "score": 4,
-   "category": "Society",
-   "region": "South Africa",
-   "published": "2026-11-20T14:26:35Z",
-   "continent": "Africa",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "La taxa d'homicidis de Sud-àfrica continua baixant, però segueix sent alta",
-     "summary": "Sud-àfrica va registrar 5.590 homicidis entre juliol i setembre, en la línia d'una tendència a la baixa, però el país encara té uns 60 assassinats diaris de mitjana.",
-     "why": "Una tendència a la baixa, però el nivell continua sent molt alt."
-    },
-    "fr": {
-     "title": "Le taux d'homicides en Afrique du Sud continue de baisser mais reste élevé",
-     "summary": "L'Afrique du Sud a enregistré 5 590 homicides entre juillet et septembre, poursuivant une tendance à la baisse, mais le pays compte encore environ 60 meurtres par jour en moyenne.",
-     "why": "Une tendance à la baisse, mais un niveau toujours très élevé."
-    },
-    "ru": {
-     "title": "Уровень убийств в ЮАР продолжает снижаться, но остаётся высоким",
-     "summary": "В ЮАР с июля по сентябрь было зафиксировано 5 590 убийств. Тенденция продолжает идти на спад, однако в среднем в стране по-прежнему происходит около 60 убийств в день.",
-     "why": "Устойчивое снижение, но уровень по-прежнему очень высок."
-    }
-   }
-  },
-  {
-   "id": "gnn-rhino-dung-paper",
-   "title": "Family business makes paper from rhino dung in India",
-   "summary": "A father and daughter in India turn rhino dung collected by villagers into paper and stationery, giving locals steady income and a reason to protect the animals.",
-   "why": "Local income tied directly to rhino protection, though on a small scale.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/father-daughter-business-sells-paper-and-stationery-made-from-rhino-dung/",
-   "score": 7,
-   "category": "Animals",
-   "region": "India",
-   "published": "2026-11-20T14:00:46Z",
-   "continent": "Asia",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Un negoci familiar fa paper amb excrements de rinoceront a l'Índia",
-     "summary": "Un pare i una filla de l'Índia converteixen en paper i material d'escriptori els excrements de rinoceront que recullen els habitants de la zona. Això dona ingressos estables a la població local i un motiu per protegir els animals.",
-     "why": "Ingressos locals vinculats directament a la protecció dels rinoceronts, tot i que a petita escala."
-    },
-    "fr": {
-     "title": "Une entreprise familiale fabrique du papier à partir d'excréments de rhinocéros en Inde",
-     "summary": "Un père et sa fille, en Inde, transforment en papier et en articles de papeterie les excréments de rhinocéros collectés par des villageois. Cela procure aux habitants un revenu stable et une raison de protéger les animaux.",
-     "why": "Des revenus locaux directement liés à la protection des rhinocéros, bien qu'à petite échelle."
-    },
-    "ru": {
-     "title": "Семейный бизнес делает бумагу из помёта носорогов в Индии",
-     "summary": "Отец и дочь из Индии перерабатывают помёт носорогов, который собирают жители деревень, в бумагу и канцелярские товары. Это даёт местным жителям стабильный доход и стимул защищать животных.",
-     "why": "Местный доход напрямую связан с защитой носорогов, хотя и в небольшом масштабе."
-    }
-   }
-  },
-  {
-   "id": "am-all-algae-diet-trout",
-   "title": "Trout raised on an all-algae diet could reduce wild fish use in farming",
-   "summary": "Researchers fed farmed rainbow trout a diet made entirely of two marine microalgae, pointing to a way to stop using wild fish as feed.",
-   "why": "Promising for ocean health, but still a research result.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/11/if-humans-eat-eco-friendly-diets-why-cant-our-seafood-do-the-same/?utm_source=rss&utm_medium=rss&utm_campaign=if-humans-eat-eco-friendly-diets-why-cant-our-seafood-do-the-same",
-   "score": 7,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-11-20T13:00:14Z",
-   "continent": "Global",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Les truites criades amb una dieta només d'algues podrien reduir l'ús de peix salvatge en l'aqüicultura",
-     "summary": "Investigadors han alimentat truites arc de Sant Martí criades en piscifactoria amb una dieta formada íntegrament per dues microalgues marines, cosa que apunta a una manera de deixar d'utilitzar peix salvatge com a aliment.",
-     "why": "Prometedor per a la salut dels oceans, però encara és un resultat de recerca."
-    },
-    "fr": {
-     "title": "Des truites élevées avec un régime exclusivement à base d'algues pourraient réduire le recours aux poissons sauvages dans l'élevage",
-     "summary": "Des chercheurs ont nourri des truites arc-en-ciel d'élevage avec un régime composé entièrement de deux microalgues marines, ce qui ouvre la voie à l'arrêt de l'utilisation de poissons sauvages comme aliment.",
-     "why": "Prometteur pour la santé des océans, mais il ne s'agit encore que d'un résultat de recherche."
-    },
-    "ru": {
-     "title": "Форель, выращенная на диете только из водорослей, может сократить использование диких рыб в аквакультуре",
-     "summary": "Исследователи кормили товарную радужную форель рационом, состоящим целиком из двух морских микроводорослей, что указывает на способ отказаться от использования диких рыб в качестве корма.",
-     "why": "Перспективно для здоровья океанов, но пока это лишь результат исследования."
-    }
-   }
-  },
-  {
-   "id": "sd-moon-dust-bricks",
-   "title": "Moon dust 3D-printed into interlocking bricks",
-   "summary": "Researchers printed lunar dust into interlocking bricks that could one day help build Moon bases, although the experimental blocks still need to be made stronger.",
-   "why": "Early-stage experiment with a clear technical hurdle left.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-11-20T12:34:56Z",
-   "continent": "Global",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Pols lunar imprès en 3D en maons que encaixen entre si",
-     "summary": "Investigadors han imprès pols lunar en maons que encaixen entre si, i que algun dia podrien ajudar a construir bases a la Lluna. Els blocs experimentals encara han de ser més resistents.",
-     "why": "Experiment en fase inicial, amb un obstacle tècnic clar pendent."
-    },
-    "fr": {
-     "title": "De la poussière lunaire imprimée en 3D en briques emboîtables",
-     "summary": "Des chercheurs ont imprimé de la poussière lunaire en briques emboîtables qui pourraient un jour contribuer à la construction de bases lunaires, même si les blocs expérimentaux doivent encore être renforcés.",
-     "why": "Expérience en phase précoce, avec un obstacle technique clair à franchir."
-    },
-    "ru": {
-     "title": "Лунную пыль напечатали на 3D-принтере в виде блоков, которые соединяются друг с другом",
-     "summary": "Исследователи напечатали из лунной пыли блоки, которые в будущем могут помочь в строительстве лунных баз. Экспериментальные блоки пока нужно сделать прочнее.",
-     "why": "Ранний эксперимент с понятной технической задачей, которую предстоит решить."
-    }
-   }
-  },
-  {
-   "id": "gnn-chef-cooks-for-100",
-   "title": "Toronto-area chef cooks weekly meals for 100 people in need",
-   "summary": "Chef Maddy Goldberg volunteers every Tuesday, preparing meals for 100 people from whatever ingredients a local food bank has available.",
-   "why": "A reliable community kindness that helps many neighbours.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/every-tuesday-this-chef-cooks-for-100-people-in-need-using-random-food-bank-ingredients/",
-   "score": 6,
-   "category": "Society",
-   "region": "Toronto area, Canada",
-   "published": "2026-11-20T12:30:29Z",
-   "continent": "North America",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "Un xef de la zona de Toronto cuina cada setmana per a 100 persones necessitades",
-     "summary": "Maddy Goldberg, xef, fa voluntariat cada dimarts i prepara menjar per a 100 persones amb els ingredients que hi ha disponibles en un banc d'aliments local.",
-     "why": "Un gest de solidaritat constant que ajuda molts veïns."
-    },
-    "fr": {
-     "title": "Un chef de la région de Toronto cuisine chaque semaine pour 100 personnes dans le besoin",
-     "summary": "Maddy Goldberg, chef, fait du bénévolat tous les mardis et prépare des repas pour 100 personnes, à partir des ingrédients disponibles dans une banque alimentaire locale.",
-     "why": "Un geste de solidarité régulier qui aide de nombreux voisins."
-    },
-    "ru": {
-     "title": "Шеф-повар из района Торонто каждую неделю готовит для 100 нуждающихся",
-     "summary": "Шеф-повар Мэдди Голдберг каждый вторник безвозмездно готовит еду для 100 человек из продуктов, которые есть в местном продовольственном банке.",
-     "why": "Постоянная помощь местной общине, которая поддерживает многих соседей."
-    }
-   }
-  },
-  {
-   "id": "mb-last-javan-rhino-habitat-caught-between-mining-pla",
-   "title": "Last Javan rhino habitat caught between mining plans and relocation debate",
-   "summary": "Indonesian lawmakers and NGOs urge revoking a mining map covering waters near Ujung Kulon, the last home of the critically endangered Javan rhino.",
-   "why": "A threat to a critically endangered species, though campaigners are pushing back.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/last-javan-rhino-habitat-caught-between-mining-plans-and-relocation-debate/",
-   "score": 3,
-   "category": "Animals",
-   "region": "Java, Indonesia",
-   "published": "2026-11-20T12:30:07Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "L'últim hàbitat del rinoceront de Java, atrapat entre plans miners i el debat sobre la reubicació",
-     "summary": "Legisladors i ONG indonèsies demanen revocar un mapa de concessions mineres que cobreix les aigües properes a Ujung Kulon, l'última llar del rinoceront de Java, una espècie en perill crític.",
-     "why": "Una amenaça per a una espècie en perill crític, tot i que els activistes s'hi oposen."
-    },
-    "fr": {
-     "title": "Le dernier habitat du rhinocéros de Java pris entre projets miniers et débat sur la relocalisation",
-     "summary": "Des législateurs et des ONG indonésiens demandent l'annulation d'une carte minière couvrant les eaux proches d'Ujung Kulon, dernier habitat du rhinocéros de Java, espèce en danger critique d'extinction.",
-     "why": "Une menace pour une espèce en danger critique, bien que les militants résistent."
-    },
-    "ru": {
-     "title": "Последний ареал яванского носорога оказался между планами добычи полезных ископаемых и спором о переселении",
-     "summary": "Законодатели и неправительственные организации Индонезии призывают отозвать карту горнодобычи, охватывающую воды близ Уджунг-Кулона, последнего места обитания яванского носорога, находящегося под угрозой критического исчезновения.",
-     "why": "Угроза для вида, находящегося под угрозой критического исчезновения, хотя активисты выступают против."
-    }
-   }
-  },
-  {
-   "id": "sd-cern-rare-particle-decay",
-   "title": "CERN finds first evidence of extremely rare particle decay",
-   "summary": "Researchers at CERN found first evidence of a particle decay expected only about once in every 10 billion beauty particles, after a roughly 40-year search.",
-   "why": "A scientific milestone, with no direct benefit to people yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261119194530.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "CERN, Switzerland",
-   "published": "2026-11-20T12:23:23Z",
-   "continent": "Europe",
-   "added": "2026-11-21T05:13:29Z",
-   "i18n": {
-    "ca": {
-     "title": "El CERN troba les primeres evidències d'una desintegració de partícules extremadament rara",
-     "summary": "Investigadors del CERN han trobat les primeres evidències d'una desintegració de partícules que s'espera aproximadament una vegada cada 10.000 milions de partícules beauty, després d'una recerca d'uns 40 anys.",
-     "why": "Una fita científica, sense benefici directe per a les persones de moment."
-    },
-    "fr": {
-     "title": "Le CERN observe pour la première fois une désintégration de particule extrêmement rare",
-     "summary": "Des chercheurs du CERN ont trouvé les premières preuves d'une désintégration de particule attendue environ une fois sur 10 milliards de particules beauté, après une recherche d'environ 40 ans.",
-     "why": "Une avancée scientifique, sans bénéfice direct pour les populations pour l'instant."
-    },
-    "ru": {
-     "title": "В CERN впервые получены свидетельства крайне редкого распада частицы",
-     "summary": "Исследователи CERN впервые зафиксировали признаки распада, который ожидается примерно раз на 10 миллиардов бьюти-частиц, после поисков длиной около 40 лет.",
-     "why": "Научная веха, пока без прямой пользы для людей."
-    }
-   }
-  },
-  {
-   "id": "tbi-tamil-nadu-students-turn-old-newspapers-into-waste",
-   "title": "Tamil Nadu students turn old newspapers into waste bags",
-   "summary": "Students at a Tamil Nadu middle school made waste bags from old newspapers and won recognition in the I CAN Earthshot Challenge.",
-   "why": "A school project that cuts plastic use, small but encouraging.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/changemakers/tamil-nadu-school-students-decom-possible-childrens-earthshot-prize-12826578",
-   "score": 6,
-   "category": "Environment",
-   "region": "Tamil Nadu, India",
-   "published": "2026-11-20T11:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Alumnes de Tamil Nadu converteixen diaris vells en bosses per a residus",
-     "summary": "Alumnes d'una escola de Tamil Nadu han fet bosses per als residus amb diaris vells i han obtingut un reconeixement en el I CAN Earthshot Challenge.",
-     "why": "Un projecte escolar que redueix l'ús de plàstic, petit però encoratjador."
-    },
-    "fr": {
-     "title": "Des élèves du Tamil Nadu transforment de vieux journaux en sacs à déchets",
-     "summary": "Des élèves d'un collège du Tamil Nadu ont fabriqué des sacs à déchets à partir de vieux journaux et ont été récompensés dans le cadre du I CAN Earthshot Challenge.",
-     "why": "Un projet scolaire qui réduit l'usage du plastique, modeste mais encourageant."
-    },
-    "ru": {
-     "title": "Школьники из Тамил Наду делают мешки для мусора из старых газет",
-     "summary": "Ученики средней школы в Тамил Наду сделали мешки для мусора из старых газет и получили признание в рамках конкурса I CAN Earthshot Challenge.",
-     "why": "Школьный проект, который сокращает использование пластика; он мал, но обнадёживает."
-    }
-   }
-  },
-  {
-   "id": "mb-rock-habitat-reptiles-unprotected",
-   "title": "A quarter of land reptiles depend on rocky habitats that lack protection",
-   "summary": "A study of 9,729 reptile species found over 25% use rocky habitats, which are poorly protected.",
-   "why": "A useful warning that points to a clear conservation gap.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/one-in-four-land-reptiles-depends-on-rock-habitats-lack-of-protection-leaves-them-in-a-hard-place/",
-   "score": 3,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-11-20T11:04:15Z",
-   "continent": "Global",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Un quart dels rèptils terrestres depèn d'hàbitats rocosos que no tenen protecció",
-     "summary": "Un estudi de 9.729 espècies de rèptils ha constatat que més del 25% usen hàbitats rocosos, que estan poc protegits.",
-     "why": "Un avís útil que assenyala una clara llacuna en la conservació."
-    },
-    "fr": {
-     "title": "Un quart des reptiles terrestres dépend d'habitats rocheux qui ne sont pas protégés",
-     "summary": "Une étude portant sur 9 729 espèces de reptiles a montré que plus de 25 % d'entre elles utilisent des habitats rocheux, qui sont mal protégés.",
-     "why": "Un avertissement utile qui met en évidence un déficit clair en matière de conservation."
-    },
-    "ru": {
-     "title": "Четверть наземных рептилий зависит от каменистых местообитаний, которые не защищены",
-     "summary": "Исследование 9 729 видов рептилий показало, что более 25% из них обитают в каменистых местах, которые слабо охраняются.",
-     "why": "Полезное предупреждение, указывающее на явный пробел в охране природы."
     }
    }
   }
