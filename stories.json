@@ -1,20 +1,454 @@
 {
- "updated": "2026-12-01T05:13:51Z",
+ "updated": "2026-12-02T05:12:58Z",
  "sources": [
-  "Positive News",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Anthropocene Magazine",
   "Grist",
   "Africanews",
-  "Good News Network"
+  "Positive News",
+  "Good News Network",
+  "Anthropocene Magazine"
  ],
- "count": 120,
- "last_run": "run-20261201T0513Z.json",
- "note": "15 new, 42 skipped, 27 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 127,
+ "last_run": "run-20261202T0512Z.json",
+ "note": "14 new, 42 skipped, 7 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-kerala-tinkerhub-student-community",
+   "title": "Kerala student community TinkerHub helps over 100,000 youth build tech projects",
+   "summary": "TinkerHub, founded in 2015 at CUSAT, is a student community where young people learn by building apps, games and robots and teaching one another.",
+   "why": "Peer learning opening tech skills to many young people.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/technology/student-tech-community-build-ai-projects-kerala-tinkerhub-12857358",
+   "score": 7,
+   "category": "Society",
+   "region": "Kerala, India",
+   "published": "2026-12-02T03:59:04Z",
+   "continent": "Asia",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "La comunitat d'estudiants TinkerHub de Kerala ajuda més de 100.000 joves a crear projectes tecnològics",
+     "summary": "TinkerHub, fundada el 2015 a la CUSAT, és una comunitat d'estudiants on els joves aprenen construint aplicacions, jocs i robots, i ensenyant-se els uns als altres.",
+     "why": "Aprenentatge entre iguals que obre les competències tecnològiques a molts joves."
+    },
+    "fr": {
+     "title": "La communauté étudiante TinkerHub, au Kerala, aide plus de 100 000 jeunes à créer des projets technologiques",
+     "summary": "TinkerHub, fondée en 2015 à la CUSAT, est une communauté étudiante où les jeunes apprennent en créant des applications, des jeux et des robots, et en s'enseignant mutuellement.",
+     "why": "Un apprentissage entre pairs qui ouvre les compétences technologiques à de nombreux jeunes."
+    },
+    "ru": {
+     "title": "Студенческое сообщество TinkerHub из Кералы помогает более чем 100 000 молодых людей создавать технологические проекты",
+     "summary": "TinkerHub, основанное в 2015 году в CUSAT, — это студенческое сообщество, где молодые люди учатся, создавая приложения, игры и роботов, и обучают друг друга.",
+     "why": "Обучение в кругу сверстников, которое открывает технические навыки многим молодым людям."
+    }
+   }
+  },
+  {
+   "id": "mb-cameroon-smoked-fish-mangroves",
+   "title": "Cameroon fish smokers and mangrove restoration go hand in hand",
+   "summary": "Women in Londji, Cameroon, rely on nearby mangroves for the wood that smokes their fish, and restoration projects are under way to protect both the forest and their livelihoods.",
+   "why": "Local work linking livelihoods and ecosystem recovery, still in progress.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Cameroon",
+   "published": "2026-12-01T17:42:45Z",
+   "continent": "Africa",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Els fumadors de peix del Camerun i la restauració dels manglars avancen de la mà",
+     "summary": "Les dones de Londji, al Camerun, depenen dels manglars propers per obtenir la fusta amb què fumen el peix, i hi ha projectes de restauració en marxa per protegir tant el bosc com els seus mitjans de vida.",
+     "why": "Treball local que vincula els mitjans de vida amb la recuperació de l'ecosistema, encara en curs."
+    },
+    "fr": {
+     "title": "Fumage du poisson et restauration des mangroves vont de pair au Cameroun",
+     "summary": "À Londji, au Cameroun, les femmes dépendent des mangroves voisines pour le bois qui sert à fumer leur poisson, et des projets de restauration sont en cours pour protéger à la fois la forêt et leurs moyens de subsistance.",
+     "why": "Un travail local qui relie moyens de subsistance et restauration des écosystèmes, toujours en cours."
+    },
+    "ru": {
+     "title": "Коптильщицы рыбы в Камеруне и восстановление мангровых лесов идут рука об руку",
+     "summary": "Женщины из Лондджи, Камерун, зависят от соседних мангровых зарослей, откуда берут дрова для копчения рыбы, и сейчас идут проекты по восстановлению, которые защищают и лес, и их источники дохода.",
+     "why": "Местная работа, которая связывает источники дохода с восстановлением экосистемы; она пока продолжается."
+    }
+   }
+  },
+  {
+   "id": "mb-nepal-captive-elephants-welfare",
+   "title": "Nepal seeks better welfare for captive elephants and tigers",
+   "summary": "Nepal's conservation authorities are pursuing new partnerships to improve conditions for captive elephants and tigers, which currently face welfare problems.",
+   "why": "A step toward better animal care, with results still to come.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Nepal",
+   "published": "2026-12-01T13:46:37Z",
+   "continent": "Asia",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Nepal busca millorar el benestar dels elefants i dels tigres en captivitat",
+     "summary": "Les autoritats de conservació del Nepal impulsen noves associacions per millorar les condicions dels elefants i dels tigres en captivitat, que actualment tenen problemes de benestar.",
+     "why": "Un pas cap a una millor cura dels animals, amb resultats encara pendents."
+    },
+    "fr": {
+     "title": "Le Népal veut améliorer le bien-être des éléphants et des tigres en captivité",
+     "summary": "Les autorités chargées de la conservation au Népal nouent de nouveaux partenariats pour améliorer les conditions de vie des éléphants et des tigres en captivité, dont le bien-être est actuellement compromis.",
+     "why": "Un pas vers de meilleurs soins pour les animaux, dont les résultats restent à venir."
+    },
+    "ru": {
+     "title": "Непал стремится улучшить условия содержания пленных слонов и тигров",
+     "summary": "Природоохранные власти Непала налаживают новые партнёрства, чтобы улучшить условия содержания пленных слонов и тигров, у которых сейчас есть проблемы с благополучием.",
+     "why": "Шаг к лучшему уходу за животными, результаты которого ещё впереди."
+    }
+   }
+  },
+  {
+   "id": "sd-ice-reinforced-plant-crystals",
+   "title": "Plant-based crystals and a protein make ice far stronger",
+   "summary": "Researchers strengthened ice with plant-derived crystals and a designed protein, reporting far greater strength and energy absorption than plain ice, a possible low-impact building material.",
+   "why": "Interesting lab result, but still early and far from use.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-01T12:42:15Z",
+   "continent": "Global",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Cristalls d'origen vegetal i una proteïna fan el gel molt més resistent",
+     "summary": "Investigadors han reforçat el gel amb cristalls d'origen vegetal i una proteïna dissenyada, i informen d'una resistència i d'una capacitat d'absorció d'energia molt superiors a les del gel normal, cosa que el podria convertir en un material de construcció de baix impacte.",
+     "why": "Resultat de laboratori interessant, però encara incipient i lluny de la seva aplicació."
+    },
+    "fr": {
+     "title": "Des cristaux d'origine végétale et une protéine rendent la glace beaucoup plus résistante",
+     "summary": "Des chercheurs ont renforcé la glace avec des cristaux d'origine végétale et une protéine conçue, et rapportent une résistance et une capacité d'absorption d'énergie bien supérieures à celles de la glace ordinaire, ce qui en ferait un matériau de construction possible à faible impact.",
+     "why": "Résultat de laboratoire intéressant, mais encore préliminaire et loin d'une utilisation concrète."
+    },
+    "ru": {
+     "title": "Кристаллы растительного происхождения и белок делают лёд намного прочнее",
+     "summary": "Исследователи укрепили лёд кристаллами растительного происхождения и специально созданным белком; по их данным, прочность и способность поглощать энергию у такого льда значительно выше, чем у обычного, а значит, он может стать строительным материалом с низким воздействием на окружающую среду.",
+     "why": "Интересный результат лабораторных опытов, но исследование пока на ранней стадии и далеко от практического применения."
+    }
+   }
+  },
+  {
+   "id": "mb-peace-parks-grant-southern-africa",
+   "title": "$29.2 million grant backs local management of six southern African protected areas",
+   "summary": "The Peace Parks Foundation received a $29.2 million grant from the Rob Walton Foundation to strengthen local management of six key conservation areas in southern Africa.",
+   "why": "Significant funding for community-led conservation across several parks.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Southern Africa",
+   "published": "2026-12-01T10:21:57Z",
+   "continent": "Africa",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Una subvenció de 29,2 milions de dòlars reforça la gestió local de sis àrees protegides del sud d'Àfrica",
+     "summary": "La Peace Parks Foundation ha rebut una subvenció de 29,2 milions de dòlars de la Fundació Rob Walton per reforçar la gestió local de sis àrees de conservació clau del sud d'Àfrica.",
+     "why": "Un finançament important per a la conservació liderada per les comunitats en diversos parcs."
+    },
+    "fr": {
+     "title": "Une subvention de 29,2 millions de dollars soutient la gestion locale de six aires protégées d'Afrique australe",
+     "summary": "La Fondation Peace Parks a reçu une subvention de 29,2 millions de dollars de la Fondation Rob Walton pour renforcer la gestion locale de six grandes aires de conservation en Afrique australe.",
+     "why": "Un financement important pour une conservation menée par les communautés dans plusieurs parcs."
+    },
+    "ru": {
+     "title": "Грант в 29,2 млн долларов поддерживает местное управление шестью охраняемыми территориями юга Африки",
+     "summary": "Фонд Peace Parks получил грант в 29,2 млн долларов от Фонда Роба Уолтона, чтобы укрепить местное управление шестью ключевыми природоохранными территориями на юге Африки.",
+     "why": "Значительное финансирование природоохранной деятельности, которой руководят местные общины, в нескольких парках."
+    }
+   }
+  },
+  {
+   "id": "gr-south-us-heat-pump-savings",
+   "title": "Heat pumps could save Southern US households about $252 a year",
+   "summary": "A report estimates that roughly 7.85 million Southern US households could save about $252 a year by switching to heat pumps.",
+   "why": "Real household savings and lower emissions, but only an estimate.",
+   "source": "Grist",
+   "url": "https://grist.org/energy/switching-to-heat-pumps-could-save-southern-u-s-households-252-a-year/",
+   "score": 6,
+   "category": "Energy",
+   "region": "Southern USA",
+   "published": "2026-12-01T09:45:00Z",
+   "continent": "North America",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Les bombes de calor podrien estalviar uns 252 dòlars l'any a les llars del sud dels EUA",
+     "summary": "Un informe estima que unes 7,85 milions de llars del sud dels Estats Units podrien estalviar uns 252 dòlars l'any en passar a les bombes de calor.",
+     "why": "Estalvi real per a les llars i menys emissions, però només és una estimació."
+    },
+    "fr": {
+     "title": "Les pompes à chaleur pourraient faire économiser environ 252 dollars par an aux foyers du sud des États-Unis",
+     "summary": "Un rapport estime qu'environ 7,85 millions de foyers du sud des États-Unis pourraient économiser environ 252 dollars par an en passant aux pompes à chaleur.",
+     "why": "Des économies réelles pour les ménages et moins d'émissions, mais il ne s'agit que d'une estimation."
+    },
+    "ru": {
+     "title": "Тепловые насосы могли бы экономить домохозяйствам на юге США около 252 долларов в год",
+     "summary": "Согласно докладу, примерно 7,85 млн домохозяйств на юге США могли бы экономить около 252 долларов в год, перейдя на тепловые насосы.",
+     "why": "Реальная экономия для семей и меньше выбросов, но это лишь оценка."
+    }
+   }
+  },
+  {
+   "id": "mb-louisiana-oyster-reef-community",
+   "title": "Community projects are helping bring back lost oyster reefs",
+   "summary": "In Louisiana, the Pointe-au-Chien Tribe and a restoration coalition built a reef from recycled oyster shell, and 2026 surveys found it is thriving.",
+   "why": "Small local projects showing real recovery of a lost habitat.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Louisiana, USA",
+   "published": "2026-12-01T09:30:50Z",
+   "continent": "North America",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Projectes comunitaris ajuden a recuperar els esculls d'ostres perduts",
+     "summary": "A Louisiana, la tribu Pointe-au-Chien i una coalició de restauració van construir un escull amb conquilla d'ostra reciclada, i els estudis del 2026 han constatat que prospera.",
+     "why": "Petits projectes locals que mostren una recuperació real d'un hàbitat perdut."
+    },
+    "fr": {
+     "title": "Des projets communautaires contribuent à restaurer des récifs d'huîtres disparus",
+     "summary": "En Louisiane, la tribu Pointe-au-Chien et une coalition de restauration ont construit un récif à partir de coquilles d'huîtres recyclées, et les relevés de 2026 montrent qu'il prospère.",
+     "why": "De petits projets locaux qui montrent une véritable reconquête d'un habitat disparu."
+    },
+    "ru": {
+     "title": "Общинные проекты помогают возвращать утраченные устричные рифы",
+     "summary": "В Луизиане племя Пойнт-о-Шьен и коалиция по восстановлению построили риф из переработанных устричных раковин, а обследования 2026 года показали, что он процветает.",
+     "why": "Небольшие местные проекты, которые показывают реальное восстановление утраченной среды обитания."
+    }
+   }
+  },
+  {
+   "id": "mb-chile-darwins-rhea-rewilding",
+   "title": "Darwin's rheas return to Chile's Patagonia through women-led rewilding",
+   "summary": "A women-led team reintroduced more than a dozen Darwin's rheas into Patagonia National Park in 2026, and the wild population has grown to roughly 66 birds.",
+   "why": "A clear species recovery, though the population is still small.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Patagonia, Chile",
+   "published": "2026-12-01T08:41:24Z",
+   "continent": "South America",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Els ñandús de Darwin tornen a la Patagònia xilena gràcies a un projecte de renaturalització liderat per dones",
+     "summary": "Un equip liderat per dones va reintroduir més d'una dotzena d'ñandús de Darwin al Parc Nacional Patagonia el 2026, i la població salvatge ha crescut fins a unes 66 aus.",
+     "why": "Una recuperació clara de l'espècie, tot i que la població encara és petita."
+    },
+    "fr": {
+     "title": "Les nandous de Darwin reviennent en Patagonie chilienne grâce à un projet de réensauvagement mené par des femmes",
+     "summary": "Une équipe dirigée par des femmes a réintroduit plus d'une douzaine de nandous de Darwin dans le parc national de Patagonie en 2026, et la population sauvage compte désormais environ 66 oiseaux.",
+     "why": "Un net rétablissement de l'espèce, même si la population reste petite."
+    },
+    "ru": {
+     "title": "Нанду Дарвина возвращаются в Патагонию Чили благодаря проекту по ренатурализации, который ведут женщины",
+     "summary": "Команда, которую возглавляют женщины, в 2026 году выпустила в национальный парк «Патагония» более десятка нанду Дарвина, и численность диких птиц выросла примерно до 66.",
+     "why": "Заметное восстановление вида, хотя популяция пока невелика."
+    }
+   }
+  },
+  {
+   "id": "rtbc-india-heat-insurance",
+   "title": "Indian union launches heat insurance for informal women workers",
+   "summary": "SEWA, a union of informal women workers in India, now pays members cash when extreme heat lasts several days, so they can rest instead of risking their health to earn.",
+   "why": "Practical protection for vulnerable workers, though reach is still limited to members.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+   "score": 8,
+   "category": "Society",
+   "region": "India",
+   "published": "2026-12-01T08:00:51Z",
+   "continent": "Asia",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Un sindicat indi llança un segure contra la calor per a treballadores informals",
+     "summary": "SEWA, un sindicat de treballadores informals de l'Índia, ara paga als seus membres una quantitat en efectiu quan la calor extrema dura diversos dies, perquè puguin descansar en lloc de posar en risc la salut per guanyar-se la vida.",
+     "why": "Protecció pràctica per a treballadors vulnerables, tot i que l'abast encara es limita als membres."
+    },
+    "fr": {
+     "title": "Un syndicat indien lance une assurance contre la chaleur pour les travailleuses informelles",
+     "summary": "La SEWA, un syndicat de travailleuses informelles en Inde, verse désormais une somme d'argent à ses membres lorsque la chaleur extrême dure plusieurs jours, afin qu'elles puissent se reposer au lieu de risquer leur santé pour gagner leur vie.",
+     "why": "Une protection concrète pour des travailleurs vulnérables, mais sa portée reste limitée à ses membres."
+    },
+    "ru": {
+     "title": "Индийский профсоюз запускает страхование от жары для неформально занятых женщин",
+     "summary": "SEWA, профсоюз неформально занятых работниц Индии, теперь выплачивает членам союза деньги, когда сильная жара держится несколько дней, чтобы они могли отдыхать, а не рисковать здоровьем ради заработка.",
+     "why": "Практическая защита уязвимых работников, хотя её охват пока ограничен членами профсоюза."
+    }
+   }
+  },
+  {
+   "id": "mb-benin-zangbeto-mangroves",
+   "title": "Benin activists use Vodun tradition to protect mangroves",
+   "summary": "In the coastal town of Dado, environmental activists draw on the Vodun deity Zangbéto to help protect mangrove forests from logging.",
+   "why": "Culture-based conservation that engages the community.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Benin",
+   "published": "2026-12-01T07:23:29Z",
+   "continent": "Africa",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Activistes del Benín recorren a la tradició vodun per protegir els manglars",
+     "summary": "A la població costanera de Dado, activistes ambientals s'inspiren en la divinitat vodun Zangbéto per ajudar a protegir els boscos de manglars de la tala.",
+     "why": "Conservació basada en la cultura que implica la comunitat."
+    },
+    "fr": {
+     "title": "Au Bénin, des militants s'appuient sur la tradition vodoun pour protéger les mangroves",
+     "summary": "Dans la ville côtière de Dado, des militants écologistes s'appuient sur la divinité vodoun Zangbéto pour aider à protéger les forêts de mangroves contre l'exploitation forestière.",
+     "why": "Une conservation fondée sur la culture, qui mobilise la communauté."
+    },
+    "ru": {
+     "title": "Активисты в Бенине опираются на традицию вуду, чтобы защитить мангровые леса",
+     "summary": "В прибрежном городке Дадо экологические активисты обращаются к божеству вуду Зангбето, чтобы помочь защитить мангровые леса от вырубки.",
+     "why": "Природоохранная работа на основе культуры, которая вовлекает местное сообщество."
+    }
+   }
+  },
+  {
+   "id": "tbi-uttarakhand-hemp-homestay",
+   "title": "Couple builds solar-powered hempcrete homestay in Uttarakhand",
+   "summary": "Architects Namrata Kandwal and Gaurav Dixit built a sustainable Himalayan homestay with hempcrete walls and solar power through their GoHemp venture.",
+   "why": "A low-carbon building example on a small scale.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/startup/hemp-homes-sustainable-construction-gohemp-uttrakhand-startup-india-12819857",
+   "score": 6,
+   "category": "Environment",
+   "region": "Uttarakhand, India",
+   "published": "2026-12-01T06:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Una parella construeix un allotjament rural amb energia solar i formigó de cànem a Uttarakhand",
+     "summary": "Les arquitectes Namrata Kandwal i Gaurav Dixit han construït un allotjament rural sostenible a l'Himàlaia, amb parets de formigó de cànem i energia solar, a través de la seva iniciativa GoHemp.",
+     "why": "Un exemple de construcció de baix carboni a petita escala."
+    },
+    "fr": {
+     "title": "Un couple construit un gîte himalayen alimenté à l'énergie solaire, en béton de chanvre, dans l'Uttarakhand",
+     "summary": "Les architectes Namrata Kandwal et Gaurav Dixit ont construit un gîte himalayen durable aux murs en béton de chanvre et alimenté à l'énergie solaire, dans le cadre de leur entreprise GoHemp.",
+     "why": "Un exemple de construction à faible émission de carbone, à petite échelle."
+    },
+    "ru": {
+     "title": "Пара построила в Уттаракханде гостевой дом на солнечной энергии из конопляного бетона",
+     "summary": "Архитекторы Намрата Кандвал и Гаурав Дикшит построили в Гималаях устойчивый гостевой дом со стенами из конопляного бетона и солнечной энергетикой в рамках своего проекта GoHemp.",
+     "why": "Пример низкоуглеродного строительства в небольшом масштабе."
+    }
+   }
+  },
+  {
+   "id": "mb-australia-cultural-burning-desert",
+   "title": "Indigenous rangers use cultural burning to restore Australian desert",
+   "summary": "The Indigenous Desert Alliance's fire program uses about 885 rangers across 70 teams to carry out cultural burning and rehabilitate desert land.",
+   "why": "Large-scale Indigenous-led land care with measurable reach.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
+   "score": 8,
+   "category": "Environment",
+   "region": "Australia",
+   "published": "2026-12-01T03:47:18Z",
+   "continent": "Oceania",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Rangers indígenes usen la crema cultural per restaurar el desert australià",
+     "summary": "El programa de foc de la Indigenous Desert Alliance fa servir uns 885 rangers repartits en 70 equips per dur a terme la crema cultural i rehabilitar terres desèrtiques.",
+     "why": "Cura del territori a gran escala, liderada per indígenes, amb un abast mesurable."
+    },
+    "fr": {
+     "title": "Des rangers autochtones utilisent le brûlage culturel pour restaurer le désert australien",
+     "summary": "Le programme de feux de l'Indigenous Desert Alliance mobilise environ 885 rangers répartis en 70 équipes pour pratiquer le brûlage culturel et réhabiliter les terres désertiques.",
+     "why": "Une gestion des terres à grande échelle, menée par des autochtones, avec une portée mesurable."
+    },
+    "ru": {
+     "title": "Коренные рейнджеры используют культурное выжигание, чтобы восстанавливать австралийскую пустыню",
+     "summary": "Программа по контролю огня Indigenous Desert Alliance задействует около 885 рейнджеров в 70 командах, которые проводят культурное выжигание и восстанавливают пустынные земли.",
+     "why": "Масштабная работа по охране земель, которую ведут коренные жители, с измеримым охватом."
+    }
+   }
+  },
+  {
+   "id": "mb-neotropical-bat-diversity",
+   "title": "Study suggests many undescribed bat species in the tropical Americas",
+   "summary": "A Nature Communications study estimates 95 or more undescribed bat species among 435 known in the neotropics, which points to overlooked conservation needs.",
+   "why": "Discovery of hidden diversity, paired with a conservation warning.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
+   "score": 5,
+   "category": "Science",
+   "region": "Neotropics",
+   "published": "2026-11-30T21:57:19Z",
+   "continent": "South America",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi suggereix que hi ha moltes espècies de ratpenats encara no descrites a les Amèriques tropicals",
+     "summary": "Un estudi publicat a Nature Communications calcula que hi ha 95 espècies de ratpenats o més encara no descrites entre les 435 conegudes al neotròpic, cosa que apunta a necessitats de conservació que han passat desapercebudes.",
+     "why": "Descobriment de diversitat amagada, acompanyat d'un avís sobre la conservació."
+    },
+    "fr": {
+     "title": "Une étude suggère de nombreuses espèces de chauves-souris non décrites dans les Amériques tropicales",
+     "summary": "Une étude publiée dans Nature Communications estime à 95 au moins le nombre d'espèces de chauves-souris non décrites parmi les 435 connues dans la région néotropicale, ce qui révèle des besoins de conservation négligés.",
+     "why": "Découverte d'une diversité cachée, assortie d'une mise en garde pour la conservation."
+    },
+    "ru": {
+     "title": "Исследование указывает на множество неописанных видов летучих мышей в тропической Америке",
+     "summary": "Исследование в Nature Communications оценивает число неописанных видов летучих мышей в неотропиках не менее чем в 95 при 435 известных, что указывает на упущенные из виду природоохранные потребности.",
+     "why": "Открытие скрытого разнообразия в сочетании с предупреждением о необходимости охраны природы."
+    }
+   }
+  },
+  {
+   "id": "an-baobab-trees-replanted",
+   "title": "Five baobab trees saved from export are replanted in a nature reserve",
+   "summary": "Five baobab trees dug up for export were intercepted at the border and replanted in a nature reserve by the Baobab Foundation.",
+   "why": "A small but concrete rescue of ancient trees.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/11/30/five-baobab-trees-saved-from-export-replanted-in-nature-reserve/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Africa",
+   "published": "2026-11-30T15:31:00Z",
+   "continent": "Africa",
+   "added": "2026-12-02T05:12:58Z",
+   "i18n": {
+    "ca": {
+     "title": "Cinc baobabs salvats de l'exportació són replantats en una reserva natural",
+     "summary": "Cinc baobabs arrencats per a l'exportació van ser interceptats a la frontera i replantats en una reserva natural per la Baobab Foundation.",
+     "why": "Un rescat petit però concret d'arbres antics."
+    },
+    "fr": {
+     "title": "Cinq baobabs soustraits à l'exportation sont replantés dans une réserve naturelle",
+     "summary": "Cinq baobabs arrachés en vue d'être exportés ont été interceptés à la frontière, puis replantés dans une réserve naturelle par la Baobab Foundation.",
+     "why": "Un sauvetage modeste mais concret d'arbres anciens."
+    },
+    "ru": {
+     "title": "Пять баобабов, спасённых от вывоза, высажены заново в природном заповеднике",
+     "summary": "Пять баобабов, выкопанных на экспорт, были перехвачены на границе, а затем высажены заново в природном заповеднике силами фонда Baobab Foundation.",
+     "why": "Небольшое, но конкретное спасение древних деревьев."
+    }
+   }
+  },
   {
    "id": "rtbc-uber-drivers-evs",
    "title": "Uber drivers switch to electric vehicles as fuel prices climb",
@@ -3515,223 +3949,6 @@
      "title": "Группа женщин-фермеров из Карнатаки получила национальную премию за сохранение местных семян",
      "summary": "Группа взаимопомощи женщин-фермеров из Дхарвада получила национальную премию и десять лакхов рупий за сохранение более 250 местных сортов семян.",
      "why": "Сохраняет разнообразие культур и признаёт заслуги местных фермеров."
-    }
-   }
-  },
-  {
-   "id": "sd-giant-tortoise-jonathan-s-dna-offers-clues-to-slow",
-   "title": "Giant tortoise Jonathan's DNA offers clues to slower ageing",
-   "summary": "Researchers found 287 genetic variants in Jonathan, a 194-year-old giant tortoise, linked to DNA repair and other processes that may relate to longevity.",
-   "why": "Early genetic findings with no direct benefit for people yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261121221130.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-11-22T11:04:06Z",
-   "continent": "Global",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "L'ADN de la tortuga gegant Jonathan ofereix pistes sobre un envelliment més lent",
-     "summary": "Els investigadors han trobat 287 variants genètiques en Jonathan, una tortuga gegant de 194 anys, vinculades a la reparació de l'ADN i a altres processos que podrien tenir relació amb la longevitat.",
-     "why": "Primeres troballes genètiques sense benefici directe per a les persones, de moment."
-    },
-    "fr": {
-     "title": "L'ADN de la tortue géante Jonathan offre des pistes sur un vieillissement plus lent",
-     "summary": "Des chercheurs ont identifié 287 variants génétiques chez Jonathan, une tortue géante de 194 ans, liées à la réparation de l'ADN et à d'autres processus qui pourraient être associés à la longévité.",
-     "why": "Premières découvertes génétiques, sans bénéfice direct pour l'être humain pour l'instant."
-    },
-    "ru": {
-     "title": "ДНК гигантской черепахи Джонатана дает подсказки о замедлении старения",
-     "summary": "Исследователи обнаружили у Джонатана, гигантской черепахи в возрасте 194 лет, 287 генетических вариантов, связанных с репарацией ДНК и другими процессами, которые могут быть связаны с долголетием.",
-     "why": "Первые генетические данные без прямой пользы для людей на данный момент."
-    }
-   }
-  },
-  {
-   "id": "gnn-baxdrostat-may-cure-hormone-driven-high-blood-pressure",
-   "title": "Drug baxdrostat reverses hormone-driven high blood pressure in study",
-   "summary": "A study of the FDA-approved drug baxdrostat found it reversed high blood pressure caused by excess hormone production in patients with the condition.",
-   "why": "Promising results for a common, hard-to-treat condition, though from a single study.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
-   "score": 7,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-11-22T00:00:00Z",
-   "continent": "Global",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "El fàrmac baxdrostat revoca la hipertensió arterial d'origen hormonal en un estudi",
-     "summary": "Un estudi del fàrmac baxdrostat, aprovat per la FDA, va constatar que revertia la hipertensió arterial causada per una producció excessiva d'hormones en pacients amb aquesta afecció.",
-     "why": "Resultats prometedors per a una afecció comuna i difícil de tractar, tot i que procedeixen d'un únic estudi."
-    },
-    "fr": {
-     "title": "Le médicament baxdrostat inverse l'hypertension d'origine hormonale selon une étude",
-     "summary": "Une étude sur le baxdrostat, médicament approuvé par la FDA, montre qu'il inverse l'hypertension artérielle causée par une production excessive d'hormones chez les patients concernés.",
-     "why": "Résultats prometteurs pour une affection courante et difficile à traiter, mais issus d'une seule étude."
-    },
-    "ru": {
-     "title": "Препарат баксдростат обращает вспять гормональную артериальную гипертензию, показало исследование",
-     "summary": "Исследование одобренного FDA препарата баксдростат показало, что он обращает вспять артериальную гипертензию, вызванную избыточной выработкой гормонов, у пациентов с этим заболеванием.",
-     "why": "Обнадёживающие результаты для распространённого и трудно поддающегося лечению состояния, однако они получены в одном исследовании."
-    }
-   }
-  },
-  {
-   "id": "gnn-museum-built-in-childrens-hospital-new-orleans",
-   "title": "Children's Hospital of New Orleans opens museum inside the hospital",
-   "summary": "A young patient wanted a place for play and fresh air during treatment, and the hospital built a museum space for children to be distracted and enjoy time outdoors.",
-   "why": "A kind, local initiative that helps children in care.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
-   "score": 6,
-   "category": "Society",
-   "region": "New Orleans, USA",
-   "published": "2026-11-22T00:00:00Z",
-   "continent": "North America",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "L'Hospital Infantil de Nova Orleans obre un museu dins de l'hospital",
-     "summary": "Un jove pacient volia un lloc on jugar i respirar aire fresc durant el tractament, i l'hospital va construir un espai de museu perquè els infants es distreguin i gaudeixin del temps a l'aire lliure.",
-     "why": "Una iniciativa local i amable que ajuda els infants en tractament."
-    },
-    "fr": {
-     "title": "L'hôpital pour enfants de La Nouvelle-Orléans ouvre un musée en son sein",
-     "summary": "Un jeune patient souhaitait un lieu où jouer et prendre l'air pendant son traitement ; l'hôpital a donc aménagé un espace muséal où les enfants peuvent se distraire et profiter du plein air.",
-     "why": "Une initiative locale et bienveillante qui aide les enfants pris en charge."
-    },
-    "ru": {
-     "title": "Детская больница Нового Орлеана открыла музей внутри своего здания",
-     "summary": "Юному пациенту хотелось места для игр и свежего воздуха во время лечения, и больница создала музейное пространство, где дети могут отвлечься и проводить время на открытом воздухе.",
-     "why": "Добрая местная инициатива, которая помогает детям, находящимся на лечении."
-    }
-   }
-  },
-  {
-   "id": "tbi-assam-village-feeds-elephants-instead-of-chasing-them",
-   "title": "Assam village shifts from chasing elephants to feeding and mapping them",
-   "summary": "Residents of Hatikhuli village in Assam changed their approach to wild elephants, feeding them and mapping their movements rather than driving them away.",
-   "why": "A community-led approach to coexistence with wildlife.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/videos/tourism/300-elephants-one-village-an-extraordinary-idea-12832348",
-   "score": 7,
-   "category": "Animals",
-   "region": "Assam, India",
-   "published": "2026-11-22T00:00:00Z",
-   "continent": "Asia",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Un poble d'Assam deixa de perseguir els elefants i passa a alimentar-los i a cartografiar-los",
-     "summary": "Els habitants del poble de Hatikhuli, a Assam, van canviar la seva manera de tractar els elefants salvatges: els alimenten i en tracen els moviments, en lloc d'allunyar-los.",
-     "why": "Un enfocament liderat per la comunitat per conviure amb la fauna salvatge."
-    },
-    "fr": {
-     "title": "Un village d'Assam ne chasse plus les éléphants : il les nourrit et cartographie leurs déplacements",
-     "summary": "Les habitants du village de Hatikhuli, dans l'Assam, ont changé d'approche face aux éléphants sauvages : ils les nourrissent et cartographient leurs déplacements au lieu de les chasser.",
-     "why": "Une approche menée par la communauté pour cohabiter avec la faune sauvage."
-    },
-    "ru": {
-     "title": "Деревня в Ассаме перестала отгонять слонов и стала их подкармливать и отслеживать",
-     "summary": "Жители деревни Хатикхули в Ассаме изменили свой подход к диким слонам: вместо того чтобы отгонять их, они подкармливают животных и отслеживают их перемещения.",
-     "why": "Подход к сосуществованию с дикой природой, который реализует сама местная община."
-    }
-   }
-  },
-  {
-   "id": "tbi-iit-roorkee-creates-new-spring-in-uttarakhand-village",
-   "title": "IIT Roorkee team creates new spring to double village drinking water",
-   "summary": "Researchers from IIT Roorkee located underground water and created a new spring in Unchaun village, Uttarakhand, raising drinking water supply in the lean season.",
-   "why": "Tangible water access for a village, and a method others could copy.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/conservation/nature/iit-roorkee-new-spring-doubles-drinking-water-uttarakhand-village-12827613",
-   "score": 7,
-   "category": "Environment",
-   "region": "Uttarakhand, India",
-   "published": "2026-11-22T00:00:00Z",
-   "continent": "Asia",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Un equip de l'IIT Roorkee crea una nova font per duplicar l'aigua potable d'un poble d'Uttarakhand",
-     "summary": "Investigadors de l'IIT Roorkee van localitzar aigua subterrània i van crear una nova font al poble d'Unchaun, a Uttarakhand, cosa que ha augmentat el subministrament d'aigua potable en l'època de escassetat.",
-     "why": "Accés tangible a l'aigua per a un poble, i un mètode que altres podrien copiar."
-    },
-    "fr": {
-     "title": "Une équipe de l'IIT Roorkee crée une nouvelle source pour doubler l'eau potable d'un village de l'Uttarakhand",
-     "summary": "Des chercheurs de l'IIT Roorkee ont localisé des eaux souterraines et créé une nouvelle source dans le village d'Unchaun, dans l'Uttarakhand, ce qui augmente l'approvisionnement en eau potable en saison creuse.",
-     "why": "Un accès concret à l'eau pour un village, et une méthode que d'autres pourraient reproduire."
-    },
-    "ru": {
-     "title": "Команда IIT Roorkee создала новый родник, который удваивает запасы питьевой воды в деревне Уттаракханда",
-     "summary": "Исследователи из IIT Roorkee нашли подземные воды и создали новый родник в деревне Унчаун в штате Уттаракханд, что увеличило запасы питьевой воды в маловодный период.",
-     "why": "Реальный доступ деревни к воде и метод, который могут повторить и другие."
-    }
-   }
-  },
-  {
-   "id": "an-zimbabwean-author-cleared-of-using-ai-for-prize-story",
-   "title": "Zimbabwean author cleared of using AI to write prize-winning story",
-   "summary": "After a month-long investigation, Simbarashe Kundizeza's prize-winning entry was found to have been written by a human.",
-   "why": "A good outcome for one writer.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/22/zimbabwean-author-cleared-of-using-ai-to-write-prize-winning-story/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Zimbabwe",
-   "published": "2026-11-22T00:00:00Z",
-   "continent": "Africa",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Un autor zimbabwès queda exonerat d'haver usat IA per escriure un relat premiat",
-     "summary": "Després d'una investigació d'un mes, es va determinar que el relat premiat de Simbarashe Kundizeza va ser escrit per una persona.",
-     "why": "Un bon resultat per a un escriptor."
-    },
-    "fr": {
-     "title": "Un auteur zimbabwéen blanchi d'avoir utilisé l'IA pour écrire une nouvelle primée",
-     "summary": "Après une enquête d'un mois, il a été établi que la nouvelle primée de Simbarashe Kundizeza avait été écrite par un humain.",
-     "why": "Une bonne issue pour un écrivain."
-    },
-    "ru": {
-     "title": "Зимбабвийского автора оправдали в обвинении в использовании ИИ для написания премированного рассказа",
-     "summary": "После месячного расследования выяснилось, что премированное произведение Симбараше Кундизезы написано человеком.",
-     "why": "Хороший исход для одного писателя."
-    }
-   }
-  },
-  {
-   "id": "gnn-whale-breath-drone-genome",
-   "title": "Drone-collected whale breath yields a full genome",
-   "summary": "Researchers used a drone to gather exhaled breath from a whale and sequenced a complete genome from it, avoiding the need for invasive sampling.",
-   "why": "A non-invasive method that could make wildlife genetics research easier on animals.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/breath-of-whale-captured-via-drone-to-complete-genome-sequence/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-11-21T17:30:30Z",
-   "continent": "Global",
-   "added": "2026-11-22T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Un drone recull l'alè d'una balena i permet obtenir un genoma complet",
-     "summary": "Investigadors han fet servir un drone per recollir l'aire exhalat d'una balena i n'han seqüenciat un genoma complet, sense necessitat de fer mostrejos invasius.",
-     "why": "Un mètode no invasiu que podria facilitar la recerca genètica sobre la fauna salvatge sense perjudicar els animals."
-    },
-    "fr": {
-     "title": "Un drone recueille le souffle d'une baleine et permet de séquencer son génome complet",
-     "summary": "Des chercheurs ont utilisé un drone pour recueillir le souffle expiré d'une baleine et en ont séquencé un génome complet, sans recourir à un prélèvement invasif.",
-     "why": "Une méthode non invasive qui pourrait faciliter la recherche génétique sur la faune sauvage tout en ménageant les animaux."
-    },
-    "ru": {
-     "title": "Дрон собрал выдыхаемый китом воздух, и по нему удалось получить полный геном",
-     "summary": "Исследователи с помощью дрона собрали выдыхаемый китом воздух и секвенировали из него полный геном, что позволило обойтись без инвазивного забора проб.",
-     "why": "Неинвазивный метод, который может упростить генетические исследования диких животных и снизить нагрузку на них."
     }
    }
   }
