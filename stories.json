@@ -1,20 +1,361 @@
 {
- "updated": "2026-12-02T05:12:58Z",
+ "updated": "2026-12-03T05:12:59Z",
  "sources": [
+  "Positive News",
+  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
+  "Anthropocene Magazine",
   "Grist",
-  "Africanews",
-  "Positive News",
-  "Good News Network",
-  "Anthropocene Magazine"
+  "Africanews"
  ],
- "count": 127,
- "last_run": "run-20261202T0512Z.json",
- "note": "14 new, 42 skipped, 7 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 125,
+ "last_run": "run-20261203T0512Z.json",
+ "note": "15 new, 41 skipped, 17 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "mb-rising-cyanobacteria-blooms-in-northern",
+   "title": "Indigenous communities research growing algal blooms in northern lakes",
+   "summary": "Indigenous communities and researchers are studying a rise in potentially toxic blue-green algae blooms in northern lakes.",
+   "why": "Community-led monitoring is useful, though the blooms themselves are a growing problem.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/rising-cyanobacteria-blooms-in-northern-lakes-spur-research-by-indigenous-communities-researchers/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Northern Canada",
+   "published": "2026-12-02T17:04:16Z",
+   "continent": "North America",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Comunitats indígenes investiguen l'augment de les floracions d'algues en llacs del nord",
+     "summary": "Comunitats indígenes i investigadors estudien l'augment de floracions de cianobacteris, potencialment tòxiques, en llacs del nord.",
+     "why": "El seguiment liderat per les comunitats és útil, però les floracions són un problema creixent."
+    },
+    "fr": {
+     "title": "Des communautés autochtones étudient la prolifération d'algues dans les lacs du Nord",
+     "summary": "Des communautés autochtones et des chercheurs étudient la hausse des proliférations de cyanobactéries potentiellement toxiques dans les lacs du Nord.",
+     "why": "La surveillance menée par les communautés est utile, mais les proliférations constituent un problème croissant."
+    },
+    "ru": {
+     "title": "Коренные общины исследуют рост цветения синезелёных водорослей в северных озёрах",
+     "summary": "Коренные общины и исследователи изучают рост числа потенциально токсичного цветения синезелёных водорослей (цианобактерий) в северных озёрах.",
+     "why": "Мониторинг, который ведут сами общины, полезен, однако цветение представляет растущую проблему."
+    }
+   }
+  },
+  {
+   "id": "mb-in-colombia-s-guaviare-ecotourism-offers",
+   "title": "Colombia's Guaviare shifts from coca to ecotourism",
+   "summary": "A former coca-growing region of Colombia is turning to ecotourism around the Cerro Azul tepuy as an alternative to coca and conflict.",
+   "why": "Gives a post-conflict community a lasting livelihood that protects forest.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Guaviare, Colombia",
+   "published": "2026-12-02T14:41:24Z",
+   "continent": "South America",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Guaviare, a Colòmbia, passa de la coca a l'ecoturisme",
+     "summary": "Una antiga regió productora de coca de Colòmbia aposta per l'ecoturisme al voltant del tepuy Cerro Azul com a alternativa a la coca i al conflicte.",
+     "why": "Ofereix a una comunitat postconflicte un mitjà de vida duradora que protegeix el bosc."
+    },
+    "fr": {
+     "title": "Guaviare, en Colombie, délaisse la coca pour l'écotourisme",
+     "summary": "Une ancienne région de culture de coca de Colombie se tourne vers l'écotourisme autour du tepuy Cerro Azul, comme alternative à la coca et au conflit.",
+     "why": "Offre à une communauté de l'après-conflit des moyens de subsistance durables qui protègent la forêt."
+    },
+    "ru": {
+     "title": "Гуавьяре в Колумбии переходит от коки к экотуризму",
+     "summary": "Бывший регион выращивания коки в Колумбии обращается к экотуризму вокруг тепуя Серро-Асуль как к альтернативе коке и конфликту.",
+     "why": "Даёт общине постконфликтного периода устойчивый источник дохода, который защищает лес."
+    }
+   }
+  },
+  {
+   "id": "mb-in-guinea-bissau-saving-rice-fields-help",
+   "title": "Guinea-Bissau rice fields help sustain migratory bird habitat",
+   "summary": "Protecting rice fields in Guinea-Bissau helps sustain wetland habitat for thousands of wintering migratory birds, including declining black-tailed godwits.",
+   "why": "Farming and bird conservation support each other for a threatened species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Guinea-Bissau",
+   "published": "2026-12-02T12:33:07Z",
+   "continent": "Africa",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Els camps d'arròs de Guinea-Bissau ajuden a mantenir l'hàbitat d'aus migratòries",
+     "summary": "La protecció dels camps d'arròs de Guinea-Bissau ajuda a mantenir l'hàbitat humit de milers d'aus migratòries que hi passen l'hivern, com la limosa cuanegra, en declivi.",
+     "why": "L'agricultura i la conservació d'aus es donen suport mútuament per a una espècie amenaçada."
+    },
+    "fr": {
+     "title": "Les rizières de Guinée-Bissau contribuent à préserver l'habitat d'oiseaux migrateurs",
+     "summary": "La protection des rizières de Guinée-Bissau contribue à préserver l'habitat humide de milliers d'oiseaux migrateurs qui y hivernent, dont la barge à queue noire, espèce en déclin.",
+     "why": "L'agriculture et la conservation des oiseaux se soutiennent mutuellement pour une espèce menacée."
+    },
+    "ru": {
+     "title": "Рисовые поля Гвинеи-Бисау помогают сохранять места обитания перелётных птиц",
+     "summary": "Защита рисовых полей в Гвинее-Бисау помогает сохранять водно-болотные угодья, где зимуют тысячи перелётных птиц, в том числе сокращающийся большой веретенник.",
+     "why": "Сельское хозяйство и охрана птиц поддерживают друг друга ради защиты уязвимого вида."
+    }
+   }
+  },
+  {
+   "id": "pn-why-scientists-are-still-studying-thousa",
+   "title": "Study tracking people born in 1946 still yields insights after eight decades",
+   "summary": "Researchers are still following thousands of people born in Britain in 1946, an eight-decade study of lifelong health.",
+   "why": "A long-running study keeps yielding knowledge about ageing, but its direct benefit is gradual.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/why-scientists-are-still-studying-thousands-of-babies-born-in-1946/",
+   "score": 6,
+   "category": "Society",
+   "region": "United Kingdom",
+   "published": "2026-12-02T12:16:29Z",
+   "continent": "Europe",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi amb persones nascudes el 1946 continua aportant coneixements després de vuit dècades",
+     "summary": "Els investigadors continuen seguint milers de persones nascudes a Gran Bretanya el 1946, en un estudi de vuit dècades sobre la salut al llarg de la vida.",
+     "why": "Un estudi de llarga durada continua aportant coneixements sobre l'envelliment, però el seu benefici directe és gradual."
+    },
+    "fr": {
+     "title": "Une étude suivant des personnes nées en 1946 livre toujours des enseignements huit décennies plus tard",
+     "summary": "Des chercheurs suivent toujours des milliers de personnes nées en Grande-Bretagne en 1946, dans le cadre d'une étude de huit décennies sur la santé tout au long de la vie.",
+     "why": "Une étude de longue durée continue de produire des connaissances sur le vieillissement, mais son bénéfice direct est progressif."
+    },
+    "ru": {
+     "title": "Исследование людей, родившихся в 1946 году, через восемь десятилетий по-прежнему даёт новые выводы",
+     "summary": "Исследователи продолжают наблюдать за тысячами людей, родившихся в Британии в 1946 году, в рамках восьмидесятилетнего исследования здоровья на протяжении всей жизни.",
+     "why": "Долгосрочное исследование продолжает приносить знания о старении, однако его непосредственная польза проявляется постепенно."
+    }
+   }
+  },
+  {
+   "id": "sd-yale-scientists-develop-brain-computer-i",
+   "title": "Yale brain-computer interface lets users play video games by thought",
+   "summary": "Yale researchers built a brain-computer interface that let users control video games after less than an hour of training.",
+   "why": "Early-stage technology that could help people with paralysis in time.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Connecticut, USA",
+   "published": "2026-12-02T11:57:59Z",
+   "continent": "North America",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Una interfície cervell-ordinador de Yale permet jugar a videojocs amb el pensament",
+     "summary": "Investigadors de Yale han construït una interfície cervell-ordinador que ha permès als usuaris controlar videojocs després de menys d'una hora d'entrenament.",
+     "why": "Tecnologia en fase inicial que podria ajudar, amb el temps, persones amb paràlisi."
+    },
+    "fr": {
+     "title": "Une interface cerveau-machine de Yale permet de jouer à des jeux vidéo par la pensée",
+     "summary": "Des chercheurs de Yale ont mis au point une interface cerveau-machine permettant aux utilisateurs de contrôler des jeux vidéo après moins d'une heure d'entraînement.",
+     "why": "Technologie à un stade précoce qui pourrait, à terme, aider les personnes paralysées."
+    },
+    "ru": {
+     "title": "Интерфейс «мозг–компьютер» из Йеля позволяет играть в видеоигры силой мысли",
+     "summary": "Исследователи из Йельского университета создали интерфейс «мозг–компьютер», который позволил пользователям управлять видеоиграми после менее чем часа обучения.",
+     "why": "Технология на раннем этапе, которая со временем может помочь людям с параличом."
+    }
+   }
+  },
+  {
+   "id": "mb-bajau-return-to-traditional-freediving",
+   "title": "Bajau people return to traditional freediving",
+   "summary": "The Bajau people are returning to traditional freediving after a ban on air-compressor diving.",
+   "why": "Revives a cultural practice and a safer way of fishing for one community.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Indonesia",
+   "published": "2026-12-02T11:54:16Z",
+   "continent": "Asia",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Els bajau tornen a la pesca tradicional en apnea",
+     "summary": "El poble bajau torna a la pesca tradicional en apnea després de la prohibició de la immersió amb compressor d'aire.",
+     "why": "Recupera una pràctica cultural i una manera de pescar més segura per a una comunitat."
+    },
+    "fr": {
+     "title": "Les Bajau renouent avec la pêche traditionnelle en apnée",
+     "summary": "Le peuple bajau revient à la pêche traditionnelle en apnée, après l'interdiction de la plongée au compresseur d'air.",
+     "why": "Redonne vie à une pratique culturelle et à une façon de pêcher plus sûre pour une communauté."
+    },
+    "ru": {
+     "title": "Народ баджау возвращается к традиционному фридайвингу",
+     "summary": "Народ баджау возвращается к традиционному фридайвингу после запрета на погружения с помощью воздушного компрессора.",
+     "why": "Возрождает культурную традицию и более безопасный способ ловли рыбы для одной общины."
+    }
+   }
+  },
+  {
+   "id": "an-haiti-s-efforts-to-save-traditional-meta",
+   "title": "UNESCO recognises Haiti's cut-metal art tradition",
+   "summary": "UNESCO has recognised efforts to preserve fer découpé, Haiti's centuries-old cut-metal art tradition.",
+   "why": "International recognition supports a living craft and its artisans.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/02/haitis-efforts-to-save-traditional-metal-art-earns-unesco-recognition/",
+   "score": 7,
+   "category": "Culture",
+   "region": "Haiti",
+   "published": "2026-12-02T10:42:36Z",
+   "continent": "North America",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "La UNESCO reconeix la tradició haitiana del metall retallat",
+     "summary": "La UNESCO ha reconegut els esforços per preservar el fer découpé, la tradició centenària d'art de metall retallat d'Haití.",
+     "why": "El reconeixement internacional dona suport a un ofici viu i als seus artesans."
+    },
+    "fr": {
+     "title": "L'UNESCO reconnaît la tradition haïtienne de l'art du métal découpé",
+     "summary": "L'UNESCO a reconnu les efforts de sauvegarde du fer découpé, art haïtien séculaire du métal découpé.",
+     "why": "La reconnaissance internationale soutient un artisanat vivant et ceux qui le pratiquent."
+    },
+    "ru": {
+     "title": "ЮНЕСКО признала традицию гаитянского резного металла",
+     "summary": "ЮНЕСКО отметила усилия по сохранению «фер декупе» — многовековой гаитянской традиции резьбы по металлу.",
+     "why": "Международное признание поддерживает живое ремесло и его мастеров."
+    }
+   }
+  },
+  {
+   "id": "mb-jamaica-celebrates-milestone-in-effort-t",
+   "title": "Jamaican rock iguana recovery passes 1,000 releases",
+   "summary": "More than 1,000 Jamaican rock iguanas, once feared extinct, have now been released into the Hellshire Hills.",
+   "why": "A real recovery milestone for a critically endangered species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Jamaica",
+   "published": "2026-12-02T10:15:17Z",
+   "continent": "North America",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "La recuperació de la iguana de roca jamaicana supera les 1.000 alliberacions",
+     "summary": "Més de 1.000 iguanes de roca jamaicanes, que es temia que s'haguessin extingit, han estat alliberades a les Hellshire Hills.",
+     "why": "Una fita real en la recuperació d'una espècie en perill crític d'extinció."
+    },
+    "fr": {
+     "title": "La restauration de l'iguane de roche de la Jamaïque dépasse les 1 000 relâchers",
+     "summary": "Plus de 1 000 iguanes de roche jamaïcains, autrefois considérés comme éteints, ont été relâchés dans les Hellshire Hills.",
+     "why": "Une avancée réelle pour une espèce en danger critique d'extinction."
+    },
+    "ru": {
+     "title": "Восстановление ямайской скальной игуаны достигло 1000 выпущенных особей",
+     "summary": "Более 1000 ямайских скальных игуан, которых когда-то считали вымершими, выпущены в природу в горах Хеллшир-Хиллз.",
+     "why": "Реальный успех в восстановлении вида, находящегося под критической угрозой исчезновения."
+    }
+   }
+  },
+  {
+   "id": "an-un-marks-world-aids-day-with-call-for-im",
+   "title": "UN marks 30 years of HIV treatment progress on World AIDS Day",
+   "summary": "Leaders and scientists at the UN marked 30 years since a breakthrough in HIV treatment, calling for wider access to medicine.",
+   "why": "Treatment progress is real, but access remains unequal.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/02/un-marks-world-aids-day-with-call-for-improved-access-to-treatment/",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-02T09:11:53Z",
+   "continent": "Global",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "L'ONU commemora el Dia Mundial del Sida amb 30 anys de progrés en el tractament del VIH",
+     "summary": "Líders i científics de l'ONU han commemorat 30 anys des d'un avenç en el tractament del VIH i han reclamat un accés més ampli als medicaments.",
+     "why": "El progrés en el tractament és real, però l'accés continua sent desigual."
+    },
+    "fr": {
+     "title": "L'ONU marque 30 ans de progrès dans le traitement du VIH à l'occasion de la Journée mondiale de lutte contre le sida",
+     "summary": "Des dirigeants et des scientifiques de l'ONU ont célébré les 30 ans d'une avancée dans le traitement du VIH et appelé à un accès élargi aux médicaments.",
+     "why": "Les progrès du traitement sont réels, mais l'accès reste inégal."
+    },
+    "ru": {
+     "title": "ООН отмечает 30 лет прогресса в лечении ВИЧ в связи со Всемирным днём борьбы со СПИДом",
+     "summary": "Руководители и учёные ООН отметили 30 лет с момента прорыва в лечении ВИЧ и призвали расширить доступ к лекарствам.",
+     "why": "Прогресс в лечении реален, но доступ к нему остаётся неравным."
+    }
+   }
+  },
+  {
+   "id": "gr-electric-vehicles-are-now-outselling-gas",
+   "title": "Electric cars now outsell gasoline cars in Europe",
+   "summary": "Battery-electric cars have edged past gasoline-only cars in new EU sales over the latest period reported.",
+   "why": "A clear milestone in the shift away from fossil-fuelled transport.",
+   "source": "Grist",
+   "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
+   "score": 8,
+   "category": "Energy",
+   "region": "European Union",
+   "published": "2026-12-02T07:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Els cotxes elèctrics ja venen més que els de gasolina a Europa",
+     "summary": "Els cotxes totalment elèctrics han superat lleugerament els cotxes només de gasolina en les vendes noves a la UE del darrer període publicat.",
+     "why": "Una fita clara en el canvi cap al transport sense combustibles fòssils."
+    },
+    "fr": {
+     "title": "Les voitures électriques se vendent désormais plus que les voitures à essence en Europe",
+     "summary": "Les voitures électriques à batterie ont légèrement dépassé les voitures exclusivement à essence dans les ventes neuves de l'UE sur la dernière période publiée.",
+     "why": "Une étape nette dans la transition vers des transports sans énergies fossiles."
+    },
+    "ru": {
+     "title": "В Европе электромобили теперь продаются лучше автомобилей с бензиновыми двигателями",
+     "summary": "Электромобили на батарейках незначительно обогнали автомобили только с бензиновым двигателем по новым продажам в ЕС за последний опубликованный период.",
+     "why": "Явная веха на пути отказа от транспорта на ископаемом топливе."
+    }
+   }
+  },
+  {
+   "id": "tbi-5-years-hundreds-of-satellite-images-how",
+   "title": "Satellites track water hyacinth in Indian lakes over five years",
+   "summary": "Scientists used five years of satellite images to track water hyacinth across lakes in five Indian cities.",
+   "why": "Better monitoring can guide lake clean-up, though the weed remains a problem.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/conservation/nature/bengaluru-lakes-satellite-images-water-hyacinth-control-12858602",
+   "score": 6,
+   "category": "Environment",
+   "region": "Bengaluru, India",
+   "published": "2026-12-02T06:30:38Z",
+   "continent": "Asia",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Satèl·lits fan el seguiment de la jacint d'aigua en llacs indis durant cinc anys",
+     "summary": "Científics han utilitzat cinc anys d'imatges de satèl·lit per seguir la jacint d'aigua en llacs de cinc ciutats índies.",
+     "why": "Un millor seguiment pot orientar la neteja dels llacs, tot i que la planta continua sent un problema."
+    },
+    "fr": {
+     "title": "Des satellites suivent la jacinthe d'eau dans des lacs indiens pendant cinq ans",
+     "summary": "Des scientifiques ont utilisé cinq années d'images satellite pour suivre la jacinthe d'eau dans les lacs de cinq villes indiennes.",
+     "why": "Une meilleure surveillance peut guider le nettoyage des lacs, bien que la plante reste un problème."
+    },
+    "ru": {
+     "title": "Спутниковые снимки за пять лет помогли отследить водный гиацинт в озёрах Индии",
+     "summary": "Учёные использовали пятилетний архив спутниковых снимков, чтобы отследить водный гиацинт в озёрах пяти индийских городов.",
+     "why": "Лучший мониторинг может помочь в очистке озёр, однако сорняк по-прежнему остаётся проблемой."
+    }
+   }
+  },
   {
    "id": "tbi-kerala-tinkerhub-student-community",
    "title": "Kerala student community TinkerHub helps over 100,000 youth build tech projects",
@@ -47,6 +388,37 @@
    }
   },
   {
+   "id": "sd-scientists-grow-potatoes-in-simulated-mo",
+   "title": "Potatoes grown successfully in simulated Moon soil",
+   "summary": "Researchers grew potatoes in simulated lunar soil enriched with vermicompost; yields matched Earth soil and the tubers stayed nutritious.",
+   "why": "Promising for future space farming, but still a lab experiment.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-02T03:25:23Z",
+   "continent": "Global",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Patates cultivades amb èxit en sòl lunar simulat",
+     "summary": "Els investigadors han cultivat patates en sòl lunar simulat enriquit amb vermicompost; el rendiment ha estat igual que en sòl terrestre i els tubercles han conservat el valor nutritiu.",
+     "why": "Prometedor per a l'agricultura espacial del futur, però encara és un experiment de laboratori."
+    },
+    "fr": {
+     "title": "Des pommes de terre cultivées avec succès dans un sol lunaire simulé",
+     "summary": "Des chercheurs ont cultivé des pommes de terre dans un sol lunaire simulé enrichi de vermicompost ; les rendements étaient comparables à ceux d'un sol terrestre et les tubercules sont restés nutritifs.",
+     "why": "Prometteur pour l'agriculture spatiale future, mais il ne s'agit encore que d'une expérience de laboratoire."
+    },
+    "ru": {
+     "title": "Картофель успешно выращен в имитации лунного грунта",
+     "summary": "Исследователи вырастили картофель в имитации лунного грунта с добавлением вермикомпоста; урожайность была такой же, как в земельной почве, а клубни сохранили питательные свойства.",
+     "why": "Перспективно для будущего космического земледелия, но это пока лабораторный эксперимент."
+    }
+   }
+  },
+  {
    "id": "mb-cameroon-smoked-fish-mangroves",
    "title": "Cameroon fish smokers and mangrove restoration go hand in hand",
    "summary": "Women in Londji, Cameroon, rely on nearby mangroves for the wood that smokes their fish, and restoration projects are under way to protect both the forest and their livelihoods.",
@@ -74,6 +446,68 @@
      "title": "Коптильщицы рыбы в Камеруне и восстановление мангровых лесов идут рука об руку",
      "summary": "Женщины из Лондджи, Камерун, зависят от соседних мангровых зарослей, откуда берут дрова для копчения рыбы, и сейчас идут проекты по восстановлению, которые защищают и лес, и их источники дохода.",
      "why": "Местная работа, которая связывает источники дохода с восстановлением экосистемы; она пока продолжается."
+    }
+   }
+  },
+  {
+   "id": "an-mali-s-bamako-encounters-offer-a-differe",
+   "title": "Bamako photography biennale showcases 49 African and global artists",
+   "summary": "The 15th Bamako Encounters photography biennale features works by 49 artists from 26 countries.",
+   "why": "A cultural showcase for African photography.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/01/malis-bamako-encounters-offer-a-different-view-of-african-photography/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Mali",
+   "published": "2026-12-01T15:20:47Z",
+   "continent": "Africa",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "La biennal de fotografia de Bamako reuneix 49 artistes africans i internacionals",
+     "summary": "La 15a edició de la biennal de fotografia Bamako Encounters presenta obres de 49 artistes de 26 països.",
+     "why": "Un aparador cultural de la fotografia africana."
+    },
+    "fr": {
+     "title": "La biennale de photographie de Bamako présente 49 artistes africains et internationaux",
+     "summary": "La 15e édition des Rencontres de Bamako, biennale de photographie, présente des œuvres de 49 artistes issus de 26 pays.",
+     "why": "Une vitrine culturelle de la photographie africaine."
+    },
+    "ru": {
+     "title": "Фотобиеннале в Бамако представляет работы 49 африканских и зарубежных художников",
+     "summary": "В 15-й фотобиеннале «Бамако Энкаунтерс» представлены работы 49 художников из 26 стран.",
+     "why": "Культурная витрина африканской фотографии."
+    }
+   }
+  },
+  {
+   "id": "am-renewables-will-soon-make-more-power-tha",
+   "title": "Study finds surplus renewable power could be put to use in four ways",
+   "summary": "A modelling study of US wind and solar grids finds renewables will often produce more power than needed and suggests ways to use the surplus.",
+   "why": "Shows clean power growing fast, with a design challenge to solve.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/renewables-will-soon-make-more-power-than-we-need-here-are-at-least-4-ways-to-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=as-renewable-electricity-grows-so-does-a-surprising-challenge-too-much-power",
+   "score": 7,
+   "category": "Energy",
+   "region": "United States",
+   "published": "2026-12-01T14:00:42Z",
+   "continent": "North America",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi troba que l'energia renovable sobrant es podria aprofitar de quatre maneres",
+     "summary": "Un estudi de modelització de les xarxes eòliques i solars dels EUA conclou que les renovables sovint produiran més energia de la necessària i suggereix maneres d'aprofitar-ne l'excedent.",
+     "why": "Mostra que l'energia neta creix ràpidament, amb un repte de disseny per resoldre."
+    },
+    "fr": {
+     "title": "Une étude montre que l'excédent d'électricité renouvelable pourrait être utilisé de quatre façons",
+     "summary": "Une étude de modélisation des réseaux éoliens et solaires américains conclut que les énergies renouvelables produiront souvent plus d'électricité que nécessaire et propose des façons d'utiliser ce surplus.",
+     "why": "Montre que l'électricité propre progresse rapidement, avec un défi de conception à relever."
+    },
+    "ru": {
+     "title": "Исследование: избыток возобновляемой энергии можно использовать четырьмя способами",
+     "summary": "Модельное исследование энергосетей США на основе ветра и солнца показывает, что возобновляемые источники часто будут давать больше энергии, чем нужно, и предлагает способы использовать излишки.",
+     "why": "Показывает быстрый рост чистой энергетики и задачу по проектированию, которую предстоит решить."
     }
    }
   },
@@ -229,6 +663,37 @@
      "title": "Общинные проекты помогают возвращать утраченные устричные рифы",
      "summary": "В Луизиане племя Пойнт-о-Шьен и коалиция по восстановлению построили риф из переработанных устричных раковин, а обследования 2026 года показали, что он процветает.",
      "why": "Небольшие местные проекты, которые показывают реальное восстановление утраченной среды обитания."
+    }
+   }
+  },
+  {
+   "id": "an-volunteers-in-drc-receive-candidate-vacc",
+   "title": "Trial Ebola vaccine for Bundibugyo strain given to volunteers in DR Congo",
+   "summary": "Volunteers in Ituri province have begun receiving a trial vaccine against the Bundibugyo strain of Ebola.",
+   "why": "A trial step during a severe outbreak; effectiveness is not yet known.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/",
+   "score": 6,
+   "category": "Health",
+   "region": "DR Congo",
+   "published": "2026-12-01T09:28:46Z",
+   "continent": "Africa",
+   "added": "2026-12-03T05:12:59Z",
+   "i18n": {
+    "ca": {
+     "title": "Voluntaris de la RD del Congo reben una vacuna experimental contra la soca Bundibugyo de l'ebola",
+     "summary": "Voluntaris de la província d'Ituri han començat a rebre una vacuna experimental contra la soca Bundibugyo de l'ebola.",
+     "why": "Un pas d'assaig durant un brot greu; l'eficàcia encara no es coneix."
+    },
+    "fr": {
+     "title": "Des volontaires en RD Congo reçoivent un vaccin expérimental contre la souche Bundibugyo d'Ebola",
+     "summary": "Des volontaires de la province de l'Ituri ont commencé à recevoir un vaccin expérimental contre la souche Bundibugyo du virus Ebola.",
+     "why": "Une étape d'essai lors d'une épidémie grave ; l'efficacité n'est pas encore connue."
+    },
+    "ru": {
+     "title": "Добровольцам в ДР Конго введена экспериментальная вакцина от штамма Бундибугйо вируса эбола",
+     "summary": "Добровольцы в провинции Итури начали получать экспериментальную вакцину против штамма Бундибугйо вируса эбола.",
+     "why": "Этап испытаний во время тяжёлой вспышки; эффективность пока неизвестна."
     }
    }
   },
@@ -3422,533 +3887,6 @@
      "title": "Площадь мангровых лесов Китая более чем удвоилась в период с 1998 по 2020 год",
      "summary": "Исследователи сообщают, что площадь мангровых лесов Китая с 1998 по 2020 год более чем удвоилась, а птицы вернулись в восстановленную среду обитания.",
      "why": "Измеренное восстановление среды обитания, которое приносит пользу дикой природе и побережьям."
-    }
-   }
-  },
-  {
-   "id": "gnn-one-of-a-kind-refuge-to-200-000-walrus-protected-f",
-   "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
-   "summary": "Conservationists secured lasting protection for barrier islands off Point Lay, Alaska, where large numbers of Pacific walrus gather.",
-   "why": "Permanent protection of a key habitat for a large walrus population.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Alaska, USA",
-   "published": "2026-11-23T16:04:07Z",
-   "continent": "North America",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Un refugi únic per a 200.000 morses, protegit per sempre a Alaska",
-     "summary": "Els conservacionistes han aconseguit la protecció permanent de les illes barrera davant de Point Lay, a Alaska, on es reuneixen grans quantitats de morses del Pacífic.",
-     "why": "Protecció permanent d'un hàbitat clau per a una població gran de morses."
-    },
-    "fr": {
-     "title": "Un refuge unique pour 200 000 morses protégé à perpétuité en Alaska",
-     "summary": "Des associations de protection de la nature ont obtenu la protection durable des îles-barrières au large de Point Lay, en Alaska, où se rassemblent de grands nombres de morses du Pacifique.",
-     "why": "Protection permanente d'un habitat clé pour une grande population de morses."
-    },
-    "ru": {
-     "title": "Уникальное убежище для 200 000 моржей защищено навсегда на Аляске",
-     "summary": "Природоохранники добились долгосрочной защиты барьерных островов у Пойнт-Лей на Аляске, где собираются большие группы тихоокеанских моржей.",
-     "why": "Постоянная защита ключевой среды обитания крупной популяции моржей."
-    }
-   }
-  },
-  {
-   "id": "tbi-hyderabad-doctor-helps-cut-rare-disease-drug-cost",
-   "title": "Hyderabad Doctor Helps Cut Rare-Disease Drug Cost",
-   "summary": "A Hyderabad doctor helped cut the cost of a rare-disease drug from about Rs 9 crore to roughly Rs 2.5 crore.",
-   "why": "Lower drug costs could widen access for patients with a rare disease.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/web-stories/health-care/hyderabad-doctor-sivaranjani-santosh-rare-disease-medicine-children-india-12835512",
-   "score": 8,
-   "category": "Health",
-   "region": "Hyderabad, India",
-   "published": "2026-11-23T14:00:38Z",
-   "continent": "Asia",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Un metge de Hyderabad ajuda a reduir el cost d'un medicament per a una malaltia rara",
-     "summary": "Un metge de Hyderabad va ajudar a reduir el cost d'un medicament per a una malaltia rara d'uns Rs 9 crore a uns Rs 2,5 crore.",
-     "why": "La reducció del cost dels medicaments podria ampliar l'accés per als pacients amb una malaltia rara."
-    },
-    "fr": {
-     "title": "Une médecin de Hyderabad contribue à réduire le coût d'un médicament contre une maladie rare",
-     "summary": "Une médecin de Hyderabad a contribué à faire baisser le coût d'un médicament contre une maladie rare, de près de Rs 9 crore à environ Rs 2,5 crore.",
-     "why": "La baisse du prix des médicaments pourrait élargir l'accès aux soins pour les patients atteints d'une maladie rare."
-    },
-    "ru": {
-     "title": "Врач из Хайдарабада помогла снизить стоимость препарата для редкого заболевания",
-     "summary": "Врач из Хайдарабада помогла снизить стоимость препарата для лечения редкого заболевания с примерно Rs 9 crore до примерно Rs 2,5 crore.",
-     "why": "Снижение стоимости лекарств может расширить доступ пациентов с редким заболеванием к лечению."
-    }
-   }
-  },
-  {
-   "id": "an-south-african-township-turns-shipping-container-in",
-   "title": "South African township turns shipping container into sensory therapy room",
-   "summary": "Afrika Tikkun and Sensory-Space converted a recycled shipping container into a sensory therapy space for children in a township community.",
-   "why": "Low-cost therapy access for a community, at a small scale.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/23/south-african-township-turns-discarded-shipping-container-into-community-sensory-therapy-r/",
-   "score": 6,
-   "category": "Health",
-   "region": "South Africa",
-   "published": "2026-11-23T12:30:03Z",
-   "continent": "Africa",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Un barri de Sud-àfrica converteix un contenidor marítim en una sala de teràpia sensorial",
-     "summary": "Afrika Tikkun i Sensory-Space han transformat un contenidor marítim reciclat en un espai de teràpia sensorial per a infants d'una comunitat del barri.",
-     "why": "Accés a teràpia de baix cost per a una comunitat, a petita escala."
-    },
-    "fr": {
-     "title": "Une township sud-africaine transforme un conteneur maritime en salle de thérapie sensorielle",
-     "summary": "Afrika Tikkun et Sensory-Space ont transformé un conteneur maritime recyclé en espace de thérapie sensorielle pour les enfants d'une communauté de township.",
-     "why": "Un accès à une thérapie à bas coût pour une communauté, à petite échelle."
-    },
-    "ru": {
-     "title": "В южноафриканском посёлке грузовой контейнер превратили в комнату сенсорной терапии",
-     "summary": "Afrika Tikkun и Sensory-Space переоборудовали переработанный грузовой контейнер в пространство сенсорной терапии для детей из местного сообщества.",
-     "why": "Доступная по цене терапия для местного сообщества, пусть и в небольшом масштабе."
-    }
-   }
-  },
-  {
-   "id": "mb-south-korea-squid-warming-seas",
-   "title": "Warming seas could collapse South Korea's squid fishery by the 2040s",
-   "summary": "A study from Pukyong National University projects that rising ocean temperatures could cause South Korea's iconic squid fishery to collapse by the 2040s.",
-   "why": "A warning about climate impacts on fisheries and livelihoods.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/warming-seas-threaten-south-koreas-iconic-squid-fishery-with-collapse-by-2040s/",
-   "score": 3,
-   "category": "Environment",
-   "region": "South Korea",
-   "published": "2026-11-23T12:02:44Z",
-   "continent": "Asia",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "L'escalfament dels mars podria fer col·lapsar la pesca de calamar de Corea del Sud de cara als anys 2040",
-     "summary": "Un estudi de la Universitat Nacional de Pukyong preveu que l'augment de la temperatura de l'oceà podria fer col·lapsar la icònica pesca de calamar de Corea del Sud abans dels anys 2040.",
-     "why": "Advertència sobre els impactes del canvi climàtic en la pesca i en els mitjans de vida."
-    },
-    "fr": {
-     "title": "Le réchauffement des mers pourrait faire s'effondrer la pêche au calmar de Corée du Sud d'ici les années 2040",
-     "summary": "Une étude de l'université nationale de Pukyong prévoit que la hausse des températures océaniques pourrait entraîner l'effondrement, d'ici les années 2040, de la pêche au calmar, emblématique en Corée du Sud.",
-     "why": "Un avertissement sur les effets du changement climatique sur la pêche et les moyens de subsistance."
-    },
-    "ru": {
-     "title": "Потепление морей может к 2040-м годам привести к краху промысла кальмаров в Южной Корее",
-     "summary": "По прогнозу исследования Национального университета Пукён, рост температуры океана может привести к краху знаменитого промысла кальмаров в Южной Корее к 2040-м годам.",
-     "why": "Предупреждение о последствиях изменения климата для рыболовства и средств к существованию."
-    }
-   }
-  },
-  {
-   "id": "mb-zambia-farm-food-waste-loop",
-   "title": "Zambian farm closes its food-waste loop while supplying airline meals",
-   "summary": "Loctaguna Organics, an agroecology farm near Lusaka, supplies produce to airline catering and recycles its food waste back into farming.",
-   "why": "Practical circular-farming model, still a single business.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/from-farm-to-airline-plates-a-zambia-farm-closes-its-food-waste-loop/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Zambia",
-   "published": "2026-11-23T11:50:31Z",
-   "continent": "Africa",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una granja de Zàmbia tanca el cicle dels residus alimentaris mentre subministra menjar per a aerolínies",
-     "summary": "Loctaguna Organics, una granja agroecològica als voltants de Lusaka, subministra productes al servei de càtering d'aerolínies i reutilitza els seus residus alimentaris per a l'agricultura.",
-     "why": "Model pràctic d'agricultura circular, encara que es tracta d'una sola empresa."
-    },
-    "fr": {
-     "title": "Une ferme zambienne boucle le cycle de ses déchets alimentaires tout en fournissant des repas aux compagnies aériennes",
-     "summary": "Loctaguna Organics, une ferme agroécologique près de Lusaka, fournit des produits au service de restauration des compagnies aériennes et recycle ses déchets alimentaires dans l'agriculture.",
-     "why": "Modèle pratique d'agriculture circulaire, mais qui reste celui d'une seule entreprise."
-    },
-    "ru": {
-     "title": "Ферма в Замбии замыкает цикл пищевых отходов, одновременно поставляя продукты для бортового питания авиакомпаний",
-     "summary": "Loctaguna Organics, агроэкологическая ферма недалеко от Лусаки, поставляет продукцию для бортового питания авиакомпаний и возвращает свои пищевые отходы в сельскохозяйственное производство.",
-     "why": "Практичная модель циркулярного сельского хозяйства, но пока это один бизнес."
-    }
-   }
-  },
-  {
-   "id": "mb-wolves-help-spread-wild-blueberries-us-study-finds",
-   "title": "Wolves help spread wild blueberries, US study finds",
-   "summary": "Blueberry seeds that passed through wolves sprouted faster and more often than seeds taken straight from the fruit, suggesting wolves aid plant dispersal.",
-   "why": "Research showing a benefit of predators for ecosystems, though a small study.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/wolves-help-wild-blueberries-grow-us-study-finds/",
-   "score": 6,
-   "category": "Science",
-   "region": "USA",
-   "published": "2026-11-23T10:57:42Z",
-   "continent": "North America",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi dels EUA conclou que els llops ajuden a dispersar els nabius silvestres",
-     "summary": "Les llavors de nabiu que han passat per l'aparell digestiu dels llops han germinat més ràpid i en més proporció que les llavors extretes directament del fruit, cosa que suggereix que els llops ajuden a dispersar la planta.",
-     "why": "Investigació que mostra un benefici dels depredadors per als ecosistemes, tot i que és un estudi petit."
-    },
-    "fr": {
-     "title": "Les loups contribuent à la dispersion des myrtilles sauvages, selon une étude américaine",
-     "summary": "Les graines de myrtille ayant transité par des loups ont germé plus vite et plus souvent que celles prélevées directement sur le fruit, ce qui laisse penser que les loups favorisent la dispersion des plantes.",
-     "why": "Une recherche qui montre un bénéfice des prédateurs pour les écosystèmes, bien qu'il s'agisse d'une petite étude."
-    },
-    "ru": {
-     "title": "Волки помогают распространять дикую чернику, показало исследование из США",
-     "summary": "Семена черники, прошедшие через волков, прорастали быстрее и чаще, чем семена, взятые непосредственно из ягод, что говорит о роли волков в распространении растений.",
-     "why": "Исследование, показывающее пользу хищников для экосистем, хотя оно небольшое."
-    }
-   }
-  },
-  {
-   "id": "tbi-kerala-researchers-rescue-27-000-orchids-from-tree",
-   "title": "Kerala researchers rescue 27,000 orchids from trees marked for felling",
-   "summary": "Researchers in Kozhikode relocated 27,324 native orchids from roadside trees due to be cut, and 71% of the plants survived.",
-   "why": "A practical rescue with a high survival rate for native plants.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/conservation/nature/kerala-orchid-conservation-road-development-rescue-relocation-12834195",
-   "score": 7,
-   "category": "Environment",
-   "region": "Kozhikode, Kerala, India",
-   "published": "2026-11-23T10:55:40Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors de Kerala salven 27.000 orquídies d'arbres marcats per ser talats",
-     "summary": "Investigadors de Kozhikode han traslladat 27.324 orquídies autòctones d'arbres de vora carretera que havien de ser talats, i el 71% de les plantes han sobreviscut.",
-     "why": "Un rescat pràctic amb una alta taxa de supervivència per a plantes autòctones."
-    },
-    "fr": {
-     "title": "Des chercheurs du Kerala sauvent 27 000 orchidées d'arbres voués à l'abattage",
-     "summary": "Des chercheurs de Kozhikode ont déplacé 27 324 orchidées indigènes depuis des arbres en bordure de route destinés à être abattus, et 71 % des plantes ont survécu.",
-     "why": "Un sauvetage concret, avec un taux de survie élevé pour des plantes indigènes."
-    },
-    "ru": {
-     "title": "Исследователи из Кералы спасли 27 000 орхидей с деревьев, обреченных на вырубку",
-     "summary": "Исследователи из Кожикоде перенесли 27 324 местные орхидеи с придорожных деревьев, которые должны были срубить, и 71% растений выжили.",
-     "why": "Практичное спасение с высоким уровнем выживаемости для местных растений."
-    }
-   }
-  },
-  {
-   "id": "an-cairo-honey-festival",
-   "title": "Cairo honey festival showcases Egypt's beekeeping industry",
-   "summary": "The ninth annual honey festival in Cairo ran from 19 to 22 November and highlighted Egypt's honey bee industry.",
-   "why": "A pleasant cultural and farming event.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/23/cairos-honey-festival-showcases-egyptian-honey-bee-industry/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Egypt",
-   "published": "2026-11-23T10:50:33Z",
-   "continent": "Africa",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "El festival de la mel del Caire mostra la indústria apícola d'Egipte",
-     "summary": "La novena edició anual del festival de la mel del Caire es va celebrar del 19 al 22 de novembre i va destacar la indústria de l'abella de la mel d'Egipte.",
-     "why": "Un esdeveniment cultural i agrícola agradable."
-    },
-    "fr": {
-     "title": "Le festival du miel du Caire met en valeur l'apiculture égyptienne",
-     "summary": "La neuvième édition annuelle du festival du miel du Caire s'est tenue du 19 au 22 novembre et a mis en lumière la filière apicole égyptienne.",
-     "why": "Un événement culturel et agricole agréable."
-    },
-    "ru": {
-     "title": "Фестиваль меда в Каире демонстрирует пчеловодческую отрасль Египта",
-     "summary": "Девятый ежегодный фестиваль меда в Каире прошел с 19 по 22 ноября и показал отрасль медоносной пчелы в Египте.",
-     "why": "Приятное культурное и сельскохозяйственное мероприятие."
-    }
-   }
-  },
-  {
-   "id": "gr-solar-and-wind-together-ember",
-   "title": "Ember report: pairing wind with solar and batteries is most effective",
-   "summary": "An Ember report finds that combining wind with solar and batteries works better for the grid than relying on either source alone.",
-   "why": "Useful evidence for clean energy planning.",
-   "source": "Grist",
-   "url": "https://grist.org/energy/the-world-doesnt-need-solar-or-wind-it-needs-solar-and-wind/",
-   "score": 7,
-   "category": "Energy",
-   "region": "Global",
-   "published": "2026-11-23T09:45:00Z",
-   "continent": "Global",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Informe d'Ember: combinar eòlica, solar i bateries és el més eficaç",
-     "summary": "Un informe d'Ember conclou que combinar l'energia eòlica amb la solar i les bateries funciona millor per a la xarxa elèctrica que confiar en una sola d'aquestes fonts.",
-     "why": "Evidència útil per a la planificació de l'energia neta."
-    },
-    "fr": {
-     "title": "Rapport Ember : associer éolien, solaire et batteries est la solution la plus efficace",
-     "summary": "Un rapport d'Ember constate que combiner l'éolien avec le solaire et les batteries est plus performant pour le réseau que de dépendre d'une seule de ces sources.",
-     "why": "Données utiles pour la planification des énergies propres."
-    },
-    "ru": {
-     "title": "Отчет Ember: наиболее эффективно сочетать ветер с солнечной энергией и накопителями",
-     "summary": "В отчете Ember говорится, что сочетание ветровой энергии с солнечной и накопителями работает для энергосети лучше, чем опора на какой-либо один из этих источников.",
-     "why": "Полезные данные для планирования чистой энергетики."
-    }
-   }
-  },
-  {
-   "id": "pn-song-written-by-people-touched-by-terminal-illness",
-   "title": "Song written by people touched by terminal illness is performed at Welsh hospice",
-   "summary": "A song inspired by experiences of terminal illness, written by people affected by it, was performed for the first time at a hospice in Wales.",
-   "why": "A creative project that gives comfort to a small community.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/lifestyle/arts/song-of-hope-written-by-people-touched-by-terminal-illness-gets-its-debut/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Wales, UK",
-   "published": "2026-11-23T09:42:37Z",
-   "continent": "Europe",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Una cançó escrita per persones afectades per malalties terminals s'interpreta en un hospici de Gal·les",
-     "summary": "Una cançó inspirada en experiències de malaltia terminal, escrita per persones afectades per aquesta malaltia, s'ha interpretat per primera vegada en un hospici de Gal·les.",
-     "why": "Un projecte creatiu que dona consol a una petita comunitat."
-    },
-    "fr": {
-     "title": "Une chanson écrite par des personnes touchées par une maladie incurable interprétée dans un hospice gallois",
-     "summary": "Une chanson inspirée par l'expérience de la maladie en phase terminale, écrite par des personnes concernées, a été interprétée pour la première fois dans un hospice du pays de Galles.",
-     "why": "Un projet créatif qui apporte du réconfort à une petite communauté."
-    },
-    "ru": {
-     "title": "Песня, написанная людьми, столкнувшимися с неизлечимой болезнью, впервые исполнена в хосписе в Уэльсе",
-     "summary": "Песня, вдохновлённая опытом неизлечимой болезни и написанная людьми, которых она затронула, впервые прозвучала в хосписе в Уэльсе.",
-     "why": "Творческий проект, который приносит утешение небольшому сообществу."
-    }
-   }
-  },
-  {
-   "id": "tbi-indian-built-surgical-robot-used-in-beating-heart",
-   "title": "Indian-Built Surgical Robot Used in Beating-Heart Bypass",
-   "summary": "Surgeons at Medanta Hospital performed a beating-heart bypass using an Indian-built surgical robot with five robotic arms.",
-   "why": "A domestic medical technology advance, with benefit so far limited to a few hospitals.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/videos/health/two-surgeons-five-robotic-arms-a-surgical-robot-built-in-india-12836072",
-   "score": 6,
-   "category": "Health",
-   "region": "India",
-   "published": "2026-11-23T09:32:52Z",
-   "continent": "Asia",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Un robot quirúrgic fabricat a l'Índia s'utilitza en un bypass a cor batent",
-     "summary": "Cirurgians de l'hospital Medanta van fer un bypass a cor batent amb un robot quirúrgic fabricat a l'Índia, que té cinc braços robòtics.",
-     "why": "Un avenç tecnològic mèdic nacional, amb un benefici fins ara limitat a uns quants hospitals."
-    },
-    "fr": {
-     "title": "Un robot chirurgical de conception indienne utilisé pour un pontage sur cœur battant",
-     "summary": "Des chirurgiens de l'hôpital Medanta ont réalisé un pontage sur cœur battant à l'aide d'un robot chirurgical conçu en Inde, doté de cinq bras robotisés.",
-     "why": "Une avancée technologique médicale nationale, dont le bénéfice se limite pour l'instant à quelques hôpitaux."
-    },
-    "ru": {
-     "title": "Хирургический робот индийской разработки использован при шунтировании работающего сердца",
-     "summary": "Хирурги больницы Medanta провели шунтирование работающего сердца с помощью хирургического робота индийской разработки, имеющего пять роботизированных манипуляторов.",
-     "why": "Отечественный прогресс в медицинских технологиях, пока его польза ограничивается несколькими больницами."
-    }
-   }
-  },
-  {
-   "id": "tbi-eurasian-otters-once-hunted-for-fur-return-to-kash",
-   "title": "Eurasian otters, once hunted for fur, return to Kashmir",
-   "summary": "A new study documents recent sightings and field evidence of Eurasian otters reappearing in Kashmir after decades of hunting for their fur.",
-   "why": "A recovering species, though the study mostly documents presence rather than numbers.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/eurasian-otters-return-kashmir-new-study-sightings-conservation-12833741",
-   "score": 7,
-   "category": "Animals",
-   "region": "Kashmir, India",
-   "published": "2026-11-23T09:27:49Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Les llúdries eurasiàtiques, caçades antigament pel pelatge, tornen a Caixmir",
-     "summary": "Un nou estudi documenta observacions recents i proves de camp de llúdries eurasiàtiques que tornen a aparèixer a Caixmir després de dècades de caça per al seu pelatge.",
-     "why": "Una espècie que es recupera, tot i que l'estudi documenta sobretot la presència i no els nombres."
-    },
-    "fr": {
-     "title": "Les loutres eurasiennes, autrefois chassées pour leur fourrure, reviennent au Cachemire",
-     "summary": "Une nouvelle étude documente des observations récentes et des indices de terrain attestant le retour des loutres eurasiennes au Cachemire, après des décennies de chasse pour leur fourrure.",
-     "why": "Une espèce en voie de rétablissement, bien que l'étude documente surtout la présence plutôt que les effectifs."
-    },
-    "ru": {
-     "title": "Речные выдры, которых когда-то охотились ради меха, возвращаются в Кашмир",
-     "summary": "Новое исследование фиксирует недавние наблюдения и полевые данные о возвращении евразийских выдр в Кашмир после десятилетий охоты на них ради меха.",
-     "why": "Вид восстанавливается, однако исследование в основном фиксирует присутствие, а не численность."
-    }
-   }
-  },
-  {
-   "id": "rtbc-spanish-city-that-restricted-cars-in-1999-shows-th",
-   "title": "Spanish city that restricted cars in 1999 shows the results",
-   "summary": "Pontevedra, Spain, has limited car traffic in its centre since 1999, which has led to cleaner air and a more pleasant city for residents.",
-   "why": "A long-running example that car-free centres work for residents.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
-   "score": 7,
-   "category": "Society",
-   "region": "Pontevedra, Spain",
-   "published": "2026-11-23T08:00:33Z",
-   "continent": "Europe",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "La ciutat espanyola que va restringir els cotxes el 1999 mostra els resultats",
-     "summary": "Pontevedra, a Espanya, ha limitat el trànsit de cotxes al centre des del 1999, cosa que ha millorat la qualitat de l'aire i ha fet la ciutat més agradable per als residents.",
-     "why": "Un exemple de llarga durada que els centres sense cotxes funcionen per als residents."
-    },
-    "fr": {
-     "title": "Une ville espagnole qui a restreint la circulation automobile en 1999 montre les résultats",
-     "summary": "Pontevedra, en Espagne, limite la circulation automobile dans son centre depuis 1999, ce qui a amélioré la qualité de l'air et rendu la ville plus agréable pour ses habitants.",
-     "why": "Un exemple de longue date montrant que les centres sans voitures profitent aux habitants."
-    },
-    "ru": {
-     "title": "Испанский город, ограничивший движение автомобилей в 1999 году, показывает результаты",
-     "summary": "Понтеведра в Испании ограничивает движение автомобилей в центре города с 1999 года, что привело к улучшению качества воздуха и сделало город комфортнее для жителей.",
-     "why": "Давний пример того, что центры без автомобилей работают на благо жителей."
-    }
-   }
-  },
-  {
-   "id": "tbi-two-delhi-students-turn-classroom-fans-into-air-pu",
-   "title": "Two Delhi students turn classroom fans into air purifiers",
-   "summary": "Two Delhi teenagers designed a filter costing about 140 rupees that fits over ordinary school fans, cleaning the air for around 200 pupils.",
-   "why": "A cheap, local fix for polluted classrooms, though small in scale.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/innovation/project-vayu-delhi-school-fan-air-purifiers-12827138",
-   "score": 6,
-   "category": "Environment",
-   "region": "Delhi, India",
-   "published": "2026-11-23T06:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Dos estudiants de Delhi converteixen els ventiladors de les aules en purificadors d'aire",
-     "summary": "Dos adolescents de Delhi han dissenyat un filtre que costa uns 140 rupies i que s'acobla als ventiladors normals de les escoles, i que neteja l'aire per a uns 200 alumnes.",
-     "why": "Una solució barata i local per a aules contaminades, tot i que a petita escala."
-    },
-    "fr": {
-     "title": "Deux élèves de Delhi transforment les ventilateurs de classe en purificateurs d'air",
-     "summary": "Deux adolescents de Delhi ont conçu un filtre coûtant environ 140 roupies, qui se fixe sur les ventilateurs ordinaires des écoles et purifie l'air pour environ 200 élèves.",
-     "why": "Une solution locale et bon marché pour des salles de classe polluées, bien qu'à petite échelle."
-    },
-    "ru": {
-     "title": "Два ученика из Дели превращают классные вентиляторы в очистители воздуха",
-     "summary": "Два подростка из Дели разработали фильтр стоимостью около 140 рупий, который устанавливается на обычные школьные вентиляторы и очищает воздух примерно для 200 учеников.",
-     "why": "Дешёвое местное решение для загрязнённых классов, хотя и небольшого масштаба."
-    }
-   }
-  },
-  {
-   "id": "mb-otters-seen-regularly-in-kuala-lumpur-raise-hopes-",
-   "title": "Otters seen regularly in Kuala Lumpur raise hopes for river recovery",
-   "summary": "Smooth-coated otters are regularly seen in parts of Kuala Lumpur, including the Klang River, which conservationists take as a sign that urban waterways are improving.",
-   "why": "Wildlife returning to a city river is a modest but encouraging sign.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/kuala-lumpur-otters-raise-river-clean-up-hopes/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Kuala Lumpur, Malaysia",
-   "published": "2026-11-23T02:53:11Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Les llúdries vistes amb regularitat a Kuala Lumpur alimenten les esperances de recuperació del riu",
-     "summary": "Les llúdries de pelatge llis es veuen amb regularitat en diverses zones de Kuala Lumpur, com el riu Klang, cosa que els conservacionistes consideren un signe que les vies fluvials urbanes estan millorant.",
-     "why": "El retorn de la fauna a un riu urbà és un senyal modest però encoratjador."
-    },
-    "fr": {
-     "title": "Des loutres observées régulièrement à Kuala Lumpur font espérer une renaissance de la rivière",
-     "summary": "Des loutres à poil lisse sont régulièrement observées dans certains secteurs de Kuala Lumpur, notamment sur la rivière Klang, ce que les défenseurs de la nature considèrent comme un signe d'amélioration des cours d'eau urbains.",
-     "why": "Le retour de la faune dans une rivière urbaine est un signe modeste mais encourageant."
-    },
-    "ru": {
-     "title": "Выдры, регулярно появляющиеся в Куала-Лумпуре, вселяют надежду на восстановление реки",
-     "summary": "Гладкошёрстные выдры регулярно встречаются в отдельных районах Куала-Лумпура, в том числе на реке Кланг, что природоохранники считают признаком улучшения состояния городских водотоков.",
-     "why": "Возвращение диких животных в городскую реку — скромный, но обнадёживающий признак."
-    }
-   }
-  },
-  {
-   "id": "gnn-thumb-joint-replacement-offered-for-severe-arthrit",
-   "title": "Thumb joint replacement offered for severe arthritis",
-   "summary": "A ball-and-socket thumb implant replaces the trapezium bone at the base of the thumb, treating severe arthritis much as hip or shoulder replacements do.",
-   "why": "A new surgical option for a painful, common condition, though still limited to severe cases.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement/",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-11-23T01:55:12Z",
-   "continent": "Global",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Ofereixen la pròtesi de l'articulació del polze per a l'artrosi greu",
-     "summary": "Un implant de polze d'esfera i cavitat substitueix l'os trapezi, a la base del polze, i tracta l'artrosi greu de manera similar a com ho fan les pròtesis de maluc o d'espatlla.",
-     "why": "Una nova opció quirúrgica per a una afecció dolorosa i comuna, tot i que encara es limita als casos greus."
-    },
-    "fr": {
-     "title": "Une prothèse de l'articulation du pouce proposée pour l'arthrose sévère",
-     "summary": "Un implant du pouce à rotule et cupule remplace l'os trapèze, à la base du pouce, et traite l'arthrose sévère à la manière des prothèses de hanche ou d'épaule.",
-     "why": "Une nouvelle option chirurgicale pour une affection douloureuse et fréquente, mais qui reste limitée aux cas graves."
-    },
-    "ru": {
-     "title": "Предлагается протезирование сустава большого пальца при тяжёлом артрозе",
-     "summary": "Шаровидно-суставной имплант большого пальца заменяет трапециевидную кость у основания пальца и лечит тяжёлый артроз так же, как протезирование тазобедренного или плечевого сустава.",
-     "why": "Новый хирургический вариант для болезненного и распространённого состояния, хотя он пока ограничен тяжёлыми случаями."
-    }
-   }
-  },
-  {
-   "id": "tbi-dharwad-women-farmers-win-award-for-desi-seed-conservati",
-   "title": "Karnataka women's group wins national award for saving indigenous seeds",
-   "summary": "A self-help group of women farmers in Dharwad won a national award and ten lakh rupees for conserving more than 250 indigenous seed varieties.",
-   "why": "Protects crop diversity and recognises local farmers.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/conservation/nature/dharwad-women-farmers-indigenous-seed-conservation-award-12827412",
-   "score": 7,
-   "category": "Environment",
-   "region": "Dharwad, Karnataka, India",
-   "published": "2026-11-23T00:00:00Z",
-   "continent": "Asia",
-   "added": "2026-11-23T05:13:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Un grup de dones pageses de Karnataka guanya un premi nacional per conservar llavors autòctones",
-     "summary": "Un grup d'autoajuda de dones pageses de Dharwad va guanyar un premi nacional i deu lakh de rupies per conservar més de 250 varietats de llavors autòctones.",
-     "why": "Protegeix la diversitat de cultius i reconeix els pagesos locals."
-    },
-    "fr": {
-     "title": "Un groupe de femmes agricultrices du Karnataka remporte un prix national pour la sauvegarde de semences indigènes",
-     "summary": "Un groupe d'entraide de femmes agricultrices de Dharwad a remporté un prix national et dix lakhs de roupies pour la conservation de plus de 250 variétés de semences indigènes.",
-     "why": "Protège la diversité des cultures et reconnaît le travail des agriculteurs locaux."
-    },
-    "ru": {
-     "title": "Группа женщин-фермеров из Карнатаки получила национальную премию за сохранение местных семян",
-     "summary": "Группа взаимопомощи женщин-фермеров из Дхарвада получила национальную премию и десять лакхов рупий за сохранение более 250 местных сортов семян.",
-     "why": "Сохраняет разнообразие культур и признаёт заслуги местных фермеров."
     }
    }
   }
