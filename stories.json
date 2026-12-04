@@ -1,20 +1,423 @@
 {
- "updated": "2026-12-03T05:12:59Z",
+ "updated": "2026-12-04T05:12:33Z",
  "sources": [
   "Positive News",
-  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Anthropocene Magazine",
   "Grist",
-  "Africanews"
+  "Africanews",
+  "Good News Network"
  ],
- "count": 125,
- "last_run": "run-20261203T0512Z.json",
- "note": "15 new, 41 skipped, 17 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 134,
+ "last_run": "run-20261204T0512Z.json",
+ "note": "14 new, 44 skipped, 5 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-documentary-follows-a-himalayan-village-that-honor",
+   "title": "Documentary follows a Himalayan village that honors hornbills",
+   "summary": "Two filmmakers spent 2.5 years documenting a Darjeeling-hills village that treats Rufous-necked Hornbills as ancestors.",
+   "why": "Cultural and wildlife conservation story, local in scale.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/culture/himalayan-village-hornbills-ancestors-wildlife-documentary-12860399",
+   "score": 6,
+   "category": "Culture",
+   "region": "Darjeeling, India",
+   "published": "2026-12-04T04:04:54Z",
+   "continent": "Asia",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Un documental segueix un poble de l'Himàlaia que honora els calaus com a avantpassats",
+     "summary": "Dues cineastes van dedicar 2,5 anys a documentar un poble de les colines de Darjeeling que considera els calaus de coll rogenc com a avantpassats.",
+     "why": "Una història de conservació cultural i de fauna, d'abast local."
+    },
+    "fr": {
+     "title": "Un documentaire suit un village de l'Himalaya qui honore les calaos",
+     "summary": "Deux cinéastes ont passé deux ans et demi à filmer un village des collines de Darjeeling qui considère les calaos à cou roux comme des ancêtres.",
+     "why": "Une histoire de conservation culturelle et faunique, d'une portée locale."
+    },
+    "ru": {
+     "title": "Документальный фильм о деревне в Гималаях, которая почитает рыжешейных калао",
+     "summary": "Двое кинематографистов провели два с половиной года, снимая деревню в холмах Дарджилинга, которая считает рыжешейных калао своими предками.",
+     "why": "История культурной и природоохранной направленности, местного масштаба."
+    }
+   }
+  },
+  {
+   "id": "mb-namibian-group-rescues-fur-seals-tangled-in-fishin",
+   "title": "Namibian group rescues fur seals tangled in fishing gear",
+   "summary": "Ocean Conservation Namibia rescues Cape fur seals, especially pups, that become entangled in fishing gear.",
+   "why": "Direct rescues save animals, though the threat persists.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Namibia",
+   "published": "2026-12-03T15:41:05Z",
+   "continent": "Africa",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Un grup de Namíbia rescata otàries enredades en artes de pesca",
+     "summary": "Ocean Conservation Namibia rescata otàries del Cap, sobretot cries, que queden enredades en artes de pesca.",
+     "why": "Els rescats directes salven animals, però l'amenaça persisteix."
+    },
+    "fr": {
+     "title": "Un groupe namibien sauve des otaries à fourrure prises dans des engins de pêche",
+     "summary": "Ocean Conservation Namibia secourt des otaries du Cap, surtout des petits, qui se retrouvent emmêlés dans des engins de pêche.",
+     "why": "Les sauvetages directs sauvent des animaux, mais la menace persiste."
+    },
+    "ru": {
+     "title": "Намибийская группа спасает капских котиков, запутавшихся в рыболовных снастях",
+     "summary": "Ocean Conservation Namibia спасает капских котиков, особенно детёнышей, которые запутываются в рыболовных снастях.",
+     "why": "Прямое спасение животных помогает, но угроза сохраняется."
+    }
+   }
+  },
+  {
+   "id": "mb-smuggled-spider-tailed-vipers-released-in-iran",
+   "title": "Smuggled spider-tailed vipers released in Iran",
+   "summary": "Ten spider-tailed horned vipers seized at Tehran airport were released in Iran's Ilam province after weeks of care.",
+   "why": "Rare animals rescued, but a small group.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Ilam, Iran",
+   "published": "2026-12-03T15:35:14Z",
+   "continent": "Asia",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Vípers de cua d'aranya contrabandejades alliberades a l'Iran",
+     "summary": "Deu vípers cornudes de cua d'aranya confiscades a l'aeroport de Teheran han estat alliberades a la província iraniana d'Ilam després de setmanes de cures.",
+     "why": "Animals rars rescatats, però en un grup petit."
+    },
+    "fr": {
+     "title": "Des vipères à queue d'araignée passées en contrebande relâchées en Iran",
+     "summary": "Dix vipères cornues à queue d'araignée saisies à l'aéroport de Téhéran ont été relâchées dans la province d'Ilam, en Iran, après plusieurs semaines de soins.",
+     "why": "Des animaux rares sauvés, mais un petit groupe."
+    },
+    "ru": {
+     "title": "Контрабандные паукохвостые рогатые гадюки выпущены на волю в Иране",
+     "summary": "Десять паукохвостых рогатых гадюк, изъятых в аэропорту Тегерана, выпустили на волю в иранской провинции Илам после нескольких недель ухода.",
+     "why": "Редкие животные спасены, но группа небольшая."
+    }
+   }
+  },
+  {
+   "id": "mb-camera-trap-study-across-13-countries-tracks-the-j",
+   "title": "Camera-trap study across 13 countries tracks the jaguarundi",
+   "summary": "The jaguarundi was uplisted to near threatened on the IUCN Red List, and a wide camera-trap study is guiding efforts to protect it.",
+   "why": "Better data, but the species' status is worsening.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Latin America",
+   "published": "2026-12-03T12:47:26Z",
+   "continent": "South America",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi amb trampes fotogràfiques en 13 països fa el seguiment del jaguarundi",
+     "summary": "El jaguarundi ha estat reclassificat com a gairebé amenaçat a la Llista Vermella de la UICN, i un ampli estudi amb trampes fotogràfiques guia els esforços per protegir-lo.",
+     "why": "Més bones dades, però l'estat de l'espècie empitjora."
+    },
+    "fr": {
+     "title": "Une étude par pièges photographiques dans 13 pays suit le jaguarondi",
+     "summary": "Le jaguarondi a été reclassé comme « quasi menacé » sur la Liste rouge de l'UICN, et une vaste étude par pièges photographiques guide les efforts pour le protéger.",
+     "why": "De meilleures données, mais la situation de l'espèce s'aggrave."
+    },
+    "ru": {
+     "title": "Исследование с фотоловушками в 13 странах отслеживает ягуарунди",
+     "summary": "Ягуарунди был переклассифицирован в категорию «близкий к уязвимому положению» в Красном списке МСОП, а масштабное исследование с фотоловушками помогает организовать защиту вида.",
+     "why": "Больше данных, но положение вида ухудшается."
+    }
+   }
+  },
+  {
+   "id": "tbi-scientist-describes-two-new-moth-species-in-assam",
+   "title": "Scientist describes two new moth species in Assam",
+   "summary": "A researcher described two previously unknown micro-moth species from the area around Hollongapar Gibbon Sanctuary.",
+   "why": "Adds to biodiversity knowledge.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/new-moth-species-assam-hollongapar-sanctuary-12863613",
+   "score": 6,
+   "category": "Science",
+   "region": "Assam, India",
+   "published": "2026-12-03T12:30:00Z",
+   "continent": "Asia",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Es descriuen dues noves espècies de microarnes a Assam",
+     "summary": "Un investigador ha descrit dues espècies de microarnes fins ara desconegudes de la zona del Hollongapar Gibbon Sanctuary.",
+     "why": "Amplia el coneixement sobre la biodiversitat."
+    },
+    "fr": {
+     "title": "Deux nouvelles espèces de micro-papillons de nuit décrites dans l'Assam",
+     "summary": "Un chercheur a décrit deux espèces de micro-papillons de nuit jusqu'alors inconnues, dans les environs du sanctuaire de gibbons de Hollongapar.",
+     "why": "Enrichit les connaissances sur la biodiversité."
+    },
+    "ru": {
+     "title": "Учёный описал два новых вида мотыльков в Ассаме",
+     "summary": "Исследователь описал два ранее неизвестных вида микромоли из окрестностей заповедника Холлонгапар Гиббон.",
+     "why": "Дополняет знания о биоразнообразии."
+    }
+   }
+  },
+  {
+   "id": "mb-photography-and-ai-track-humpback-whale-recovery-o",
+   "title": "Photography and AI track humpback whale recovery off Rio",
+   "summary": "Researchers in Rio de Janeiro photograph whale tails and log sightings to document the species' comeback.",
+   "why": "Good sign of recovery plus useful monitoring tools.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Rio de Janeiro, Brazil",
+   "published": "2026-12-03T11:47:29Z",
+   "continent": "South America",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "La fotografia i la IA fan el seguiment de la recuperació de les balenes jorobades davant de Rio",
+     "summary": "Investigadors de Rio de Janeiro fotografien les cues de les balenes i registren els avistaments per documentar-ne la recuperació.",
+     "why": "Bon signe de recuperació i eines de seguiment útils."
+    },
+    "fr": {
+     "title": "Photographie et IA suivent le rétablissement des baleines à bosse au large de Rio",
+     "summary": "Des chercheurs de Rio de Janeiro photographient les queues des baleines et consignent les observations pour documenter le retour de l'espèce.",
+     "why": "Bon signe de rétablissement et outils de suivi utiles."
+    },
+    "ru": {
+     "title": "Фотография и ИИ отслеживают восстановление горбатых китов у берегов Рио",
+     "summary": "Исследователи из Рио-де-Жанейро фотографируют хвосты китов и ведут учёт наблюдений, документируя возвращение вида.",
+     "why": "Хороший признак восстановления и полезные инструменты мониторинга."
+    }
+   }
+  },
+  {
+   "id": "an-palestinian-sesame-bread-added-to-unesco-heritage",
+   "title": "Palestinian sesame bread added to UNESCO heritage list",
+   "summary": "A traditional Palestinian sesame bread was added to UNESCO's Intangible Cultural Heritage list.",
+   "why": "Cultural recognition with symbolic value.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/traditional-palestinian-sesame-bread-recognised-by-unesco/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Palestine",
+   "published": "2026-12-03T11:05:25Z",
+   "continent": "Asia",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "El pa palestí de sèsam s'afegeix a la llista de patrimoni de la UNESCO",
+     "summary": "Un pa tradicional palestí de sèsam ha estat inclòs a la llista del Patrimoni Cultural Immaterial de la UNESCO.",
+     "why": "Reconeixement cultural amb valor simbòlic."
+    },
+    "fr": {
+     "title": "Le pain palestinien au sésame inscrit au patrimoine de l'UNESCO",
+     "summary": "Un pain traditionnel palestinien au sésame a été inscrit sur la liste du patrimoine culturel immatériel de l'UNESCO.",
+     "why": "Une reconnaissance culturelle à la valeur symbolique."
+    },
+    "ru": {
+     "title": "Палестинский кунжутный хлеб включён в список нематериального наследия ЮНЕСКО",
+     "summary": "Традиционный палестинский кунжутный хлеб включён в Список нематериального культурного наследия ЮНЕСКО.",
+     "why": "Культурное признание с символическим значением."
+    }
+   }
+  },
+  {
+   "id": "tbi-india-enters-undp-s-high-human-development-categor",
+   "title": "India enters UNDP's high human development category",
+   "summary": "The UNDP Human Development Report 2026 places India in the high human development category for the first time in 35 years.",
+   "why": "Broad progress for a very large population.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/governance/india-human-development-index-ranking-high-category-undp-2026-12862209",
+   "score": 7,
+   "category": "Society",
+   "region": "India",
+   "published": "2026-12-03T11:00:31Z",
+   "continent": "Asia",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "L'Índia entra a la categoria de desenvolupament humà alt del PNUD",
+     "summary": "L'Informe sobre Desenvolupament Humà 2026 del PNUD situa l'Índia a la categoria de desenvolupament humà alt per primera vegada en 35 anys.",
+     "why": "Progrés ampli per a una població molt nombrosa."
+    },
+    "fr": {
+     "title": "L'Inde entre dans la catégorie du développement humain élevé du PNUD",
+     "summary": "Le Rapport sur le développement humain 2026 du PNUD place l'Inde dans la catégorie du développement humain élevé pour la première fois depuis 35 ans.",
+     "why": "Progrès global pour une population très nombreuse."
+    },
+    "ru": {
+     "title": "Индия переходит в категорию высокого человеческого развития ПРООН",
+     "summary": "Доклад ПРООН о человеческом развитии за 2026 год впервые за 35 лет относит Индию к категории высокого человеческого развития.",
+     "why": "Широкий прогресс для очень многочисленного населения."
+    }
+   }
+  },
+  {
+   "id": "an-haiti-s-main-hospital-opens-new-extension-after-tw",
+   "title": "Haiti's main hospital opens new extension after two years",
+   "summary": "Haiti's largest public hospital reopened a new extension after being closed for two years amid gang violence.",
+   "why": "Restores care for many, in a fragile setting.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/new-extension-of-haitis-main-hospital-opens-in-triumph-against-gangs/",
+   "score": 7,
+   "category": "Health",
+   "region": "Haiti",
+   "published": "2026-12-03T10:20:21Z",
+   "continent": "North America",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "L'hospital principal d'Haití obre una nova ampliació després de dos anys",
+     "summary": "L'hospital públic més gran d'Haití ha reobert una nova ampliació després d'haver estat tancat durant dos anys enmig de la violència de les bandes.",
+     "why": "Restableix l'atenció per a molta gent, en un context fràgil."
+    },
+    "fr": {
+     "title": "L'hôpital principal d'Haïti rouvre une nouvelle extension après deux ans",
+     "summary": "Le plus grand hôpital public d'Haïti a rouvert une nouvelle extension après deux années de fermeture, en pleine violence des gangs.",
+     "why": "Rétablit des soins pour de nombreuses personnes, dans un contexte fragile."
+    },
+    "ru": {
+     "title": "Главная больница Гаити открыла новый корпус после двухлетнего перерыва",
+     "summary": "Крупнейшая государственная больница Гаити вновь открыла новый корпус, который был закрыт два года из-за насилия банд.",
+     "why": "Возвращает медицинскую помощь многим людям в непростых условиях."
+    }
+   }
+  },
+  {
+   "id": "mb-peruvian-diving-petrel-recovers-300-fold-on-choros",
+   "title": "Peruvian diving petrel recovers 300-fold on Choros Island",
+   "summary": "The petrel's breeding population on Chile's Choros Island grew from about 300 pairs in 1980 to a far larger colony after decades of protection.",
+   "why": "A major long-term conservation recovery.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Choros Island, Chile",
+   "published": "2026-12-03T09:53:11Z",
+   "continent": "South America",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "El petrel bussejador peruà es recupera 300 vegades a l'illa de Choros",
+     "summary": "La població reproductora del petrel a l'illa de Choros, a Xile, va passar d'unes 300 parelles el 1980 a una colònia molt més gran després de dècades de protecció.",
+     "why": "Una recuperació important i de llarg termini en conservació."
+    },
+    "fr": {
+     "title": "Le pétrel plongeur péruvien se rétablit d'un facteur 300 sur l'île de Choros",
+     "summary": "La population nicheuse du pétrel sur l'île de Choros, au Chili, est passée d'environ 300 couples en 1980 à une colonie bien plus importante après des décennies de protection.",
+     "why": "Un important rétablissement à long terme pour la conservation."
+    },
+    "ru": {
+     "title": "Перуанский ныряющий буревестник восстановился в 300 раз на острове Чорос",
+     "summary": "Численность гнездящихся пар этой птицы на чилийском острове Чорос выросла с примерно 300 пар в 1980 году до значительно большей колонии после десятилетий охраны.",
+     "why": "Крупное долгосрочное восстановление популяции в рамках охраны природы."
+    }
+   }
+  },
+  {
+   "id": "mb-study-values-oyster-reefs-at-up-to-12-trillion-a-y",
+   "title": "Study values oyster reefs at up to $12 trillion a year",
+   "summary": "A modeling study estimates that oyster reefs provide up to $12 trillion annually in ecosystem services such as coastal protection and water filtering.",
+   "why": "Useful case for protecting reefs, but an estimate.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/often-overlooked-oyster-reefs-offer-12-trillion-in-ecosystem-benefits-study-says/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-03T09:36:12Z",
+   "continent": "Global",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi valora els esculls d'ostres en fins a 12 bilions de dòlars anuals",
+     "summary": "Un estudi de modelització estima que els esculls d'ostres aporten fins a 12 bilions de dòlars anuals en serveis ecosistèmics, com la protecció costanera i la filtració de l'aigua.",
+     "why": "Un argument útil per protegir els esculls, però es tracta d'una estimació."
+    },
+    "fr": {
+     "title": "Une étude évalue les récifs d'huîtres jusqu'à 12 000 milliards de dollars par an",
+     "summary": "Une étude de modélisation estime que les récifs d'huîtres fournissent jusqu'à 12 000 milliards de dollars par an en services écosystémiques, comme la protection du littoral et la filtration de l'eau.",
+     "why": "Un argument utile pour protéger les récifs, mais il s'agit d'une estimation."
+    },
+    "ru": {
+     "title": "Исследование оценивает устричные рифы до 12 триллионов долларов в год",
+     "summary": "Модельное исследование оценивает, что устричные рифы дают до 12 триллионов долларов в год в виде экосистемных услуг, таких как защита побережья и очистка воды.",
+     "why": "Весомый довод в пользу защиты рифов, но это оценка."
+    }
+   }
+  },
+  {
+   "id": "pn-irish-artist-brings-a-mobile-printing-press-to-pal",
+   "title": "Irish artist brings a mobile printing press to palliative care wards",
+   "summary": "An Irish artist is taking a mobile printing press into hospital wards so palliative care patients can express themselves through print.",
+   "why": "Meaningful comfort for patients, though local in scale.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/lifestyle/body-mind/the-artist-helping-palliative-care-patients-find-their-voice/",
+   "score": 6,
+   "category": "Health",
+   "region": "Ireland",
+   "published": "2026-12-03T09:07:16Z",
+   "continent": "Europe",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Una artista irlandesa porta una premsa d'impressió mòbil a les unitats de cures pal·liatives",
+     "summary": "Una artista irlandesa porta una premsa d'impressió mòbil a les sales d'hospital perquè els pacients de cures pal·liatives puguin expressar-se a través de la impressió.",
+     "why": "Un consol significatiu per als pacients, tot i que d'abast local."
+    },
+    "fr": {
+     "title": "Une artiste irlandaise amène une presse d'impression mobile dans les services de soins palliatifs",
+     "summary": "Une artiste irlandaise fait entrer une presse d'impression mobile dans les salles d'hôpital afin que les patients en soins palliatifs puissent s'exprimer par l'impression.",
+     "why": "Un réconfort appréciable pour les patients, bien que d'une portée locale."
+    },
+    "ru": {
+     "title": "Ирландская художница привозит мобильный печатный станок в паллиативные отделения",
+     "summary": "Ирландская художница везёт мобильный печатный станок в больничные палаты, чтобы пациенты паллиативной помощи могли выражать себя через печать.",
+     "why": "Ощутимая поддержка для пациентов, хотя и в локальном масштабе."
+    }
+   }
+  },
+  {
+   "id": "rtbc-seahorse-spotted-in-restored-seagrass-in-the-gulf",
+   "title": "Seahorse spotted in restored seagrass in the Gulf of Naples",
+   "summary": "Researchers in Italy's Gaiola Underwater Park found a long-snouted seahorse among restored Posidonia seagrass meadows.",
+   "why": "Habitat restoration is bringing wildlife back.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Naples, Italy",
+   "published": "2026-12-03T08:00:37Z",
+   "continent": "Europe",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Un cavallet de mar observat en praderies de posidònia restaurades al golf de Nàpols",
+     "summary": "Investigadors del Parc Subaquàtic de Gaiola, a Itàlia, han trobat un cavallet de mar de musell llarg entre praderies de posidònia restaurades.",
+     "why": "La restauració de l'hàbitat fa tornar la fauna."
+    },
+    "fr": {
+     "title": "Un hippocampe repéré dans des herbiers de posidonies restaurés dans le golfe de Naples",
+     "summary": "Des chercheurs du parc sous-marin de Gaiola, en Italie, ont trouvé un hippocampe à long museau parmi des prairies de posidonies restaurées.",
+     "why": "La restauration des habitats fait revenir la faune."
+    },
+    "ru": {
+     "title": "Морского конька обнаружили на восстановленных посидониевых лугах в Неаполитанском заливе",
+     "summary": "Исследователи из подводного парка Гаиола в Италии нашли длиннорылого морского конька среди восстановленных лугов посидонии.",
+     "why": "Восстановление среды обитания возвращает дикую природу."
+    }
+   }
+  },
   {
    "id": "mb-rising-cyanobacteria-blooms-in-northern",
    "title": "Indigenous communities research growing algal blooms in northern lakes",
@@ -291,6 +694,37 @@
      "title": "ООН отмечает 30 лет прогресса в лечении ВИЧ в связи со Всемирным днём борьбы со СПИДом",
      "summary": "Руководители и учёные ООН отметили 30 лет с момента прорыва в лечении ВИЧ и призвали расширить доступ к лекарствам.",
      "why": "Прогресс в лечении реален, но доступ к нему остаётся неравным."
+    }
+   }
+  },
+  {
+   "id": "an-thomas-bach-launches-athletes-for-peace-foundation",
+   "title": "Thomas Bach launches Athletes for Peace foundation in South Africa",
+   "summary": "The former IOC president launched a foundation using sport, culture and education to support young people from conflict areas.",
+   "why": "Promising initiative, still early.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/02/ex-ioc-chief-launches-athletes-for-peace-foundation-in-south-africa/",
+   "score": 6,
+   "category": "Society",
+   "region": "South Africa",
+   "published": "2026-12-02T07:41:53Z",
+   "continent": "Africa",
+   "added": "2026-12-04T05:12:33Z",
+   "i18n": {
+    "ca": {
+     "title": "Thomas Bach llança a Sud-àfrica la fundació Athletes for Peace",
+     "summary": "L'antic president del COI ha llançat una fundació que fa servir l'esport, la cultura i l'educació per donar suport a joves de zones de conflicte.",
+     "why": "Iniciativa prometedora, però encara incipient."
+    },
+    "fr": {
+     "title": "Thomas Bach lance en Afrique du Sud la fondation Athletes for Peace",
+     "summary": "L'ancien président du CIO a lancé une fondation qui utilise le sport, la culture et l'éducation pour soutenir les jeunes issus de zones de conflit.",
+     "why": "Initiative prometteuse, mais encore à ses débuts."
+    },
+    "ru": {
+     "title": "Томас Бах запускает в ЮАР фонд Athletes for Peace",
+     "summary": "Бывший президент МОК запустил фонд, который использует спорт, культуру и образование для поддержки молодёжи из зон конфликтов.",
+     "why": "Перспективная инициатива, но пока на раннем этапе."
     }
    }
   },
@@ -3732,161 +4166,6 @@
      "title": "В штате Юта на месте бывшего завода Geneva Steel строится удобный для пешеходов город с развитым общественным транспортом",
      "summary": "Utah City в Винъярде строится на месте бывшего завода Geneva Steel при поддержке государственных льгот, однако вопросы о стоимости проекта остаются.",
      "why": "Перспективная городская застройка, но стоимость и результаты остаются неопределёнными."
-    }
-   }
-  },
-  {
-   "id": "tbi-india-tb-deaths-fall-38-percent",
-   "title": "India records a 38% drop in tuberculosis deaths",
-   "summary": "Citing the WHO Global Tuberculosis Report 2026, India has seen tuberculosis deaths fall 38%, which the article attributes to public health efforts.",
-   "why": "Large national health gain affecting many lives.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/health-care/india-tb-deaths-decline-screening-treatment-support-12836495",
-   "score": 8,
-   "category": "Health",
-   "region": "India",
-   "published": "2026-11-24T07:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "L'Índia registra un descens del 38% en les morts per tuberculosi",
-     "summary": "Segons l'Informe mundial sobre la tuberculosi 2026 de l'OMS, a l'Índia les morts per tuberculosi han baixat un 38%, cosa que l'article atribueix als esforços de salut pública.",
-     "why": "Gran millora sanitària a escala nacional que afecta moltes vides."
-    },
-    "fr": {
-     "title": "L'Inde enregistre une baisse de 38 % des décès dus à la tuberculose",
-     "summary": "Selon le Rapport mondial de l'OMS sur la tuberculose 2026, les décès liés à la tuberculose ont baissé de 38 % en Inde, une évolution que l'article attribue aux efforts de santé publique.",
-     "why": "Un progrès sanitaire national important, qui touche de nombreuses vies."
-    },
-    "ru": {
-     "title": "В Индии число смертей от туберкулеза сократилось на 38%",
-     "summary": "Со ссылкой на Глобальный доклад ВОЗ о туберкулезе за 2026 год статья сообщает, что число смертей от туберкулеза в Индии сократилось на 38%, и связывает это с усилиями в области общественного здравоохранения.",
-     "why": "Крупное национальное достижение в здравоохранении, затрагивающее многие жизни."
-    }
-   }
-  },
-  {
-   "id": "mb-bush-dogs-camera-trap-study",
-   "title": "25-year camera-trap study records rare bush dogs across seven countries",
-   "summary": "A 25-year camera-trap study across seven South American countries found bush dogs are far rarer than jaguars, giving new data on the elusive species.",
-   "why": "Useful monitoring data, but it confirms the species is scarce.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/bush-dogs-are-very-rare-youre-100x-more-likely-to-see-a-jaguar/",
-   "score": 5,
-   "category": "Animals",
-   "region": "South America",
-   "published": "2026-11-24T06:08:50Z",
-   "continent": "South America",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi de 25 anys amb càmeres trampa registra gossos vinagre, molt rars, a set països",
-     "summary": "Un estudi de 25 anys amb càmeres trampa a set països sud-americans ha constatat que els gossos vinagre són molt més rars que els jaguars, i aporta noves dades sobre aquesta espècie esquiva.",
-     "why": "Dades de seguiment útils, però confirma que l'espècie és escassa."
-    },
-    "fr": {
-     "title": "Un suivi de 25 ans par pièges photographiques recense des chiens des buissons, rares, dans sept pays",
-     "summary": "Un suivi de 25 ans par pièges photographiques réalisé dans sept pays d'Amérique du Sud révèle que les chiens des buissons sont bien plus rares que les jaguars, apportant de nouvelles données sur cette espèce insaisissable.",
-     "why": "Données de suivi utiles, mais qui confirment que l'espèce est rare."
-    },
-    "ru": {
-     "title": "25-летнее исследование с фотоловушками зафиксировало редких лесных собак в семи странах",
-     "summary": "В ходе 25-летнего исследования с фотоловушками в семи странах Южной Америки выяснилось, что лесные собаки встречаются гораздо реже ягуаров, и это дает новые данные о труднодоступном виде.",
-     "why": "Полезные данные мониторинга, но они подтверждают, что вид редок."
-    }
-   }
-  },
-  {
-   "id": "tbi-mumbai-network-turns-used-clothes-into-income-for-",
-   "title": "Mumbai network turns used clothes into income for workers",
-   "summary": "The Textile Waste Innovation Network collects used clothes in Mumbai and routes them to reuse and recycling, creating income while keeping textiles out of landfill.",
-   "why": "A community-level recycling model that also supports livelihoods.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/sustainability/mumbai-bhandiwalas-waghari-workers-textile-waste-management-twin-vikram-shahi-social-entrepreneur-12834828",
-   "score": 6,
-   "category": "Environment",
-   "region": "Mumbai, India",
-   "published": "2026-11-24T04:07:05Z",
-   "continent": "Asia",
-   "added": "2026-11-24T05:14:12Z",
-   "i18n": {
-    "ca": {
-     "title": "Una xarxa de Mumbai converteix la roba usada en ingressos per als treballadors",
-     "summary": "La Textile Waste Innovation Network recull roba usada a Mumbai i la destina a la reutilització i al reciclatge, cosa que genera ingressos i evita que els teixits acabin als abocadors.",
-     "why": "Un model de reciclatge a escala comunitària que també dona suport als mitjans de vida."
-    },
-    "fr": {
-     "title": "Un réseau de Mumbai transforme les vêtements usagés en revenus pour les travailleurs",
-     "summary": "Le Textile Waste Innovation Network collecte les vêtements usagés à Mumbai et les oriente vers la réutilisation et le recyclage, ce qui crée des revenus tout en évitant que les textiles finissent en décharge.",
-     "why": "Un modèle de recyclage à l'échelle communautaire qui soutient aussi les moyens de subsistance."
-    },
-    "ru": {
-     "title": "Сеть из Мумбаи превращает старую одежду в доход для работников",
-     "summary": "Textile Waste Innovation Network собирает старую одежду в Мумбаи и направляет её на повторное использование и переработку, создавая доходы и не допуская попадания текстиля на свалки.",
-     "why": "Модель переработки на уровне сообщества, которая также поддерживает средства к существованию."
-    }
-   }
-  },
-  {
-   "id": "mb-amazon-drought-floating-clinics",
-   "title": "Longer droughts threaten floating health clinics on Amazon rivers",
-   "summary": "Extended drought is turning Amazon river channels to mud, cutting off floating clinics that bring health care to remote communities.",
-   "why": "Climate-driven drought is limiting health access for river communities.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/longer-droughts-dry-amazon-waterways-and-threaten-floating-health-clinics/",
-   "score": 3,
-   "category": "Health",
-   "region": "Amazon, Brazil",
-   "published": "2026-11-23T19:00:50Z",
-   "continent": "South America",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Les sequeres més llargues amenacen les clíniques flotants als rius de l'Amazònia",
-     "summary": "La sequera prolongada està convertint els canals dels rius amazònics en fang i deixa aïllades les clíniques flotants que porten atenció sanitària a comunitats remotes.",
-     "why": "La sequera provocada pel clima limita l'accés a la sanitat de les comunitats fluvials."
-    },
-    "fr": {
-     "title": "Des sécheresses plus longues menacent les cliniques flottantes sur les fleuves amazoniens",
-     "summary": "La sécheresse prolongée transforme les chenaux des fleuves amazoniens en boue et isole les cliniques flottantes qui apportent des soins de santé à des communautés isolées.",
-     "why": "La sécheresse liée au climat limite l'accès aux soins pour les communautés riveraines."
-    },
-    "ru": {
-     "title": "Более длительные засухи угрожают плавучим медицинским пунктам на реках Амазонки",
-     "summary": "Затяжная засуха превращает русла амазонских рек в грязь и отрезает плавучие клиники, которые несут медицинскую помощь отдаленным общинам.",
-     "why": "Засуха, вызванная климатом, ограничивает доступ к медицинской помощи для речных общин."
-    }
-   }
-  },
-  {
-   "id": "mb-china-mangroves-rebound",
-   "title": "China's mangrove cover more than doubled between 1998 and 2020",
-   "summary": "Researchers report that China's mangroves more than doubled in area from 1998 to 2020, and birds have returned to the restored habitat.",
-   "why": "Measured habitat recovery benefiting wildlife and coasts.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/chinas-mangroves-have-bounced-back-birds-have-returned-too/",
-   "score": 7,
-   "category": "Environment",
-   "region": "China",
-   "published": "2026-11-23T18:57:25Z",
-   "continent": "Asia",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "La superfície de manglars de la Xina més que es va duplicar entre el 1998 i el 2020",
-     "summary": "Investigadors informen que els manglars de la Xina van més que duplicar la seva superfície entre el 1998 i el 2020, i els ocells han tornat a l'hàbitat restaurat.",
-     "why": "Recuperació d'un hàbitat mesurada que beneficia la fauna i les costes."
-    },
-    "fr": {
-     "title": "La superficie de mangroves de Chine a plus que doublé entre 1998 et 2020",
-     "summary": "Des chercheurs indiquent que les mangroves de Chine ont plus que doublé de superficie entre 1998 et 2020, et que les oiseaux sont revenus dans l'habitat restauré.",
-     "why": "Une restauration d'habitat mesurée, bénéfique pour la faune et le littoral."
-    },
-    "ru": {
-     "title": "Площадь мангровых лесов Китая более чем удвоилась в период с 1998 по 2020 год",
-     "summary": "Исследователи сообщают, что площадь мангровых лесов Китая с 1998 по 2020 год более чем удвоилась, а птицы вернулись в восстановленную среду обитания.",
-     "why": "Измеренное восстановление среды обитания, которое приносит пользу дикой природе и побережьям."
     }
    }
   }
