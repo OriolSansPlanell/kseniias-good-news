@@ -1,20 +1,299 @@
 {
- "updated": "2026-12-04T05:12:33Z",
+ "updated": "2026-12-05T05:12:17Z",
  "sources": [
   "Positive News",
+  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Anthropocene Magazine",
   "Grist",
-  "Africanews",
-  "Good News Network"
+  "Africanews"
  ],
  "count": 134,
- "last_run": "run-20261204T0512Z.json",
- "note": "14 new, 44 skipped, 5 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "last_run": "run-20261205T0512Z.json",
+ "note": "15 new, 43 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "mb-renewables-keep-growing-despite-talks",
+   "title": "Renewable power keeps growing worldwide",
+   "summary": "Wind and solar electricity have grown sharply over the past decade and continue to expand, even after the latest UN climate talks ended without agreement.",
+   "why": "Steady real-world growth in clean power, though talks stalled.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+   "score": 7,
+   "category": "Energy",
+   "region": "Global",
+   "published": "2026-12-04T20:51:28Z",
+   "continent": "Global",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "L'energia renovable continua creixent arreu del món",
+     "summary": "L'electricitat eòlica i solar ha crescut amb força durant l'última dècada i continua expandint-se, fins i tot després que les darreres negociacions climàtiques de l'ONU acabessin sense acord.",
+     "why": "Creixement constant de l'energia neta sobre el terreny, tot i que les negociacions s'han estancat."
+    },
+    "fr": {
+     "title": "L'énergie renouvelable continue de progresser dans le monde",
+     "summary": "La production d'électricité éolienne et solaire a fortement augmenté au cours de la dernière décennie et continue de croître, même après la fin sans accord des dernières négociations climatiques de l'ONU.",
+     "why": "Croissance constante de l'énergie propre sur le terrain, malgré le blocage des négociations."
+    },
+    "ru": {
+     "title": "Производство возобновляемой энергии во всём мире продолжает расти",
+     "summary": "Выработка электроэнергии из ветра и солнца за последнее десятилетие резко выросла и продолжает расти, несмотря на то что последние климатические переговоры ООН завершились без соглашения.",
+     "why": "Устойчивый реальный рост чистой энергетики, хотя переговоры зашли в тупик."
+    }
+   }
+  },
+  {
+   "id": "mb-great-desert-skink-indigenous-conservation",
+   "title": "Indigenous-led conservation protects Australia's great desert skink",
+   "summary": "The vulnerable great desert skink, which lives in family groups in shared burrows, is finding protection through conservation led by Indigenous communities in Australia.",
+   "why": "Community-led protection helps a vulnerable species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Australia",
+   "published": "2026-12-04T16:35:30Z",
+   "continent": "Oceania",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Una conservació liderada per comunitats indígenes protegeix l'escinc gran del desert d'Austràlia",
+     "summary": "L'escinc gran del desert, una espècie vulnerable que viu en grups familiars en caus compartits, està guanyant protecció gràcies a la conservació liderada per comunitats indígenes d'Austràlia.",
+     "why": "La protecció impulsada per la comunitat ajuda una espècie vulnerable."
+    },
+    "fr": {
+     "title": "Une conservation menée par des peuples autochtones protège le grand scinque du désert australien",
+     "summary": "Le grand scinque du désert, espèce vulnérable qui vit en groupes familiaux dans des terriers partagés, bénéficie d'une protection grâce à une conservation menée par des communautés autochtones en Australie.",
+     "why": "La protection portée par la communauté aide une espèce vulnérable."
+    },
+    "ru": {
+     "title": "Охрана, организованная коренными народами, защищает большого пустынного сцинка Австралии",
+     "summary": "Уязвимый большой пустынный сцинк, который живёт семейными группами в общих норах, получает защиту благодаря природоохранным программам, которые ведут коренные общины Австралии.",
+     "why": "Защита, организованная местными сообществами, помогает уязвимому виду."
+    }
+   }
+  },
+  {
+   "id": "mb-secretary-bird-chicks-chester-zoo",
+   "title": "Five endangered secretary bird chicks hatch at Chester Zoo",
+   "summary": "Chester Zoo in the UK has hatched five secretary bird chicks for the first time, a boost for a highly endangered species from Africa.",
+   "why": "A first breeding success for an endangered species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Chester, UK",
+   "published": "2026-12-04T16:02:29Z",
+   "continent": "Europe",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Cinc polls d'ocell secretari eclosionen al zoo de Chester",
+     "summary": "El zoo de Chester, al Regne Unit, ha fet eclosionar per primera vegada cinc polls d'ocell secretari, un impuls per a una espècie africana molt amenaçada.",
+     "why": "Un primer èxit reproductor d'una espècie amenaçada."
+    },
+    "fr": {
+     "title": "Cinq poussins de messager sagittaire, espèce menacée, éclosent au zoo de Chester",
+     "summary": "Le zoo de Chester, au Royaume-Uni, a fait éclore pour la première fois cinq poussins de messager sagittaire, une bonne nouvelle pour cette espèce africaine fortement menacée.",
+     "why": "Une première réussite de reproduction pour une espèce en danger."
+    },
+    "ru": {
+     "title": "В зоопарке Честер вылупились пять птенцов секретарской птицы, находящейся под угрозой исчезновения",
+     "summary": "Зоопарк Честер в Великобритании впервые вывел пять птенцов секретарской птицы, что стало важным успехом для сильно сократившегося африканского вида.",
+     "why": "Первый успех в размножении вида, находящегося под угрозой исчезновения."
+    }
+   }
+  },
+  {
+   "id": "tbi-ahmedabad-free-public-libraries",
+   "title": "Two friends build 13 free public libraries in Ahmedabad",
+   "summary": "Two friends in Ahmedabad have set up 13 free public libraries using a simple take-a-book, leave-a-book exchange model.",
+   "why": "A grassroots effort widening access to books.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/web-stories/young-achievers/ahmedabad-free-public-libraries-your-reading-circle-heet-doshi-om-thakkar-gujarat-12863608",
+   "score": 7,
+   "category": "Society",
+   "region": "Ahmedabad, India",
+   "published": "2026-12-04T14:00:37Z",
+   "continent": "Asia",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Dos amics creen 13 biblioteques públiques gratuïtes a Ahmedabad",
+     "summary": "Dos amics d'Ahmedabad han posat en marxa 13 biblioteques públiques gratuïtes basades en un senzill sistema d'intercanvi: en prens un llibre i en deixes un.",
+     "why": "Una iniciativa de base que amplia l'accés als llibres."
+    },
+    "fr": {
+     "title": "Deux amis créent 13 bibliothèques publiques gratuites à Ahmedabad",
+     "summary": "Deux amis d'Ahmedabad ont mis en place 13 bibliothèques publiques gratuites selon un modèle d'échange simple : on prend un livre, on en laisse un.",
+     "why": "Une initiative citoyenne qui élargit l'accès aux livres."
+    },
+    "ru": {
+     "title": "Два друга создали 13 бесплатных общественных библиотек в Ахмедабаде",
+     "summary": "Два друга из Ахмедабада открыли 13 бесплатных общественных библиотек по простой схеме обмена: взял книгу, оставил книгу.",
+     "why": "Инициатива снизу, которая расширяет доступ к книгам."
+    }
+   }
+  },
+  {
+   "id": "am-plant-based-meat-replace-beef",
+   "title": "Replacing beef with plant-based meat gives the biggest climate gain",
+   "summary": "A global model found that replacing ruminant meat with plant-based alternatives cuts emissions about twice as much as replacing other meats.",
+   "why": "Useful guidance, but a modelling result, not a change yet.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/for-plant-based-meat-replacing-beef-not-all-meat-may-be-the-climate-sweet-spot/?utm_source=rss&utm_medium=rss&utm_campaign=for-plant-based-meat-replacing-beef-not-all-meat-may-be-the-climate-sweet-spot",
+   "score": 5,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-04T13:00:56Z",
+   "continent": "Global",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Substituir la vedella per carn vegetal és el que més beneficia el clima",
+     "summary": "Un model global ha conclòs que substituir la carn de remugants per alternatives vegetals redueix les emissions unes dues vegades més que substituir altres tipus de carn.",
+     "why": "Orientació útil, però es tracta d'un resultat de modelització, no d'un canvi ja produït."
+    },
+    "fr": {
+     "title": "Remplacer le bœuf par de la viande végétale offre le plus grand gain climatique",
+     "summary": "Un modèle mondial révèle que remplacer la viande de ruminants par des alternatives végétales réduit les émissions environ deux fois plus que le remplacement d'autres viandes.",
+     "why": "Conseil utile, mais il s'agit d'un résultat de modélisation, pas encore d'un changement effectif."
+    },
+    "ru": {
+     "title": "Замена говядины растительным мясом даёт наибольшую пользу для климата",
+     "summary": "Глобальная модель показала, что замена мяса жвачных растительными альтернативами сокращает выбросы примерно вдвое сильнее, чем замена других видов мяса.",
+     "why": "Полезная рекомендация, но это результат моделирования, а не уже произошедшее изменение."
+    }
+   }
+  },
+  {
+   "id": "tbi-hyderabad-stepwells-art-festival",
+   "title": "Hyderabad stepwells become venues for a 40-day art festival",
+   "summary": "Baoli Art Sangam is turning Hyderabad's historic stepwells and heritage sites into spaces for art and music over 40 days.",
+   "why": "Gives heritage sites new life for the community.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/baoli-art-sangam-hyderabad-stepwell-art-festival-12866135",
+   "score": 6,
+   "category": "Culture",
+   "region": "Hyderabad, India",
+   "published": "2026-12-04T11:30:00Z",
+   "continent": "Asia",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Els pous escalonats d'Hyderabad acullen un festival d'art de 40 dies",
+     "summary": "Baoli Art Sangam converteix els pous escalonats històrics i els llocs patrimonials d'Hyderabad en espais d'art i música durant 40 dies.",
+     "why": "Dona nova vida als llocs patrimonials per a la comunitat."
+    },
+    "fr": {
+     "title": "Les puits à gradins d'Hyderabad accueillent un festival d'art de 40 jours",
+     "summary": "Baoli Art Sangam transforme les puits à gradins historiques et les sites patrimoniaux d'Hyderabad en espaces d'art et de musique pendant 40 jours.",
+     "why": "Redonne vie aux sites patrimoniaux pour la communauté."
+    },
+    "ru": {
+     "title": "Ступенчатые колодцы Хайдарабада становятся площадками 40-дневного фестиваля искусств",
+     "summary": "Фестиваль Baoli Art Sangam на 40 дней превращает исторические ступенчатые колодцы и объекты наследия Хайдарабада в пространства для искусства и музыки.",
+     "why": "Даёт новую жизнь объектам наследия для местного сообщества."
+    }
+   }
+  },
+  {
+   "id": "mb-model-ecocide-law-latin-america",
+   "title": "Coalition launches model ecocide law for Latin America",
+   "summary": "A coalition has published a Model Ecocide Law for Latin America, a ready-to-adapt legal framework meant to help countries criminalize severe environmental destruction.",
+   "why": "A useful tool, but no country has adopted it yet.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/new-legal-model-aims-to-get-the-crime-of-ecocide-on-the-statute-books-in-latin-america/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Latin America",
+   "published": "2026-12-04T10:00:15Z",
+   "continent": "South America",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Una coalició presenta una llei model contra l'ecocidi per a Amèrica Llatina",
+     "summary": "Una coalició ha publicat una llei model d'ecocidi per a Amèrica Llatina, un marc jurídic llest per adaptar-se i pensat per ajudar els països a criminalitzar la destrucció ambiental greu.",
+     "why": "Una eina útil, però cap país no l'ha adoptat encara."
+    },
+    "fr": {
+     "title": "Une coalition lance une loi type sur l'écocide pour l'Amérique latine",
+     "summary": "Une coalition a publié une loi type sur l'écocide pour l'Amérique latine, un cadre juridique prêt à être adapté, destiné à aider les pays à criminaliser les destructions environnementales graves.",
+     "why": "Un outil utile, mais aucun pays ne l'a encore adopté."
+    },
+    "ru": {
+     "title": "Коалиция представила типовой закон об экоциде для Латинской Америки",
+     "summary": "Коалиция опубликовала типовой закон об экоциде для Латинской Америки: готовую к адаптации правовую основу, которая поможет странам криминализировать серьёзное разрушение окружающей среды.",
+     "why": "Полезный инструмент, но пока ни одна страна его не приняла."
+    }
+   }
+  },
+  {
+   "id": "sd-bone-building-switch-osteoporosis",
+   "title": "Experimental compound targets a bone-building switch for osteoporosis",
+   "summary": "Scientists identified a molecular switch that promotes bone formation and limits breakdown, and an experimental compound acting on it is being studied as a possible osteoporosis treatment.",
+   "why": "Promising but still early-stage research.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-04T07:36:17Z",
+   "continent": "Global",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Un compost experimental actua sobre un interruptor que afavoreix la formació d'os en l'osteoporosi",
+     "summary": "Els científics han identificat un interruptor molecular que promou la formació d'os i limita la seva destrucció. S'està estudiant un compost experimental que actua sobre aquest interruptor com a possible tractament de l'osteoporosi.",
+     "why": "Recerca prometedora, però encara en una fase molt inicial."
+    },
+    "fr": {
+     "title": "Un composé expérimental cible un interrupteur de formation osseuse contre l'ostéoporose",
+     "summary": "Des scientifiques ont identifié un interrupteur moléculaire qui favorise la formation osseuse et limite sa dégradation. Un composé expérimental agissant sur ce mécanisme est étudié comme traitement possible de l'ostéoporose.",
+     "why": "Recherche prometteuse, mais encore à un stade précoce."
+    },
+    "ru": {
+     "title": "Экспериментальное соединение воздействует на молекулярный переключатель, стимулирующий образование кости при остеопорозе",
+     "summary": "Учёные обнаружили молекулярный переключатель, который стимулирует образование костной ткани и ограничивает её разрушение. Экспериментальное соединение, действующее на этот переключатель, изучается как возможное средство лечения остеопороза.",
+     "why": "Перспективное, но пока находящееся на ранней стадии исследование."
+    }
+   }
+  },
+  {
+   "id": "sd-gorillas-living-ladder-electric-fence",
+   "title": "Two gorillas stack up as a living ladder to reach food",
+   "summary": "Two female gorillas repeatedly worked together, one acting as a platform for the other, to reach food that neither could get alone behind an electric fence.",
+   "why": "A charming sign of animal problem-solving, with limited wider impact.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+   "score": 6,
+   "category": "Animals",
+   "region": "Global",
+   "published": "2026-12-04T04:21:49Z",
+   "continent": "Global",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Dues goril·les s'apilen com una escala viva per arribar al menjar",
+     "summary": "Dues goril·les femelles van treballar juntes de manera repetida: una feia de plataforma per a l'altra per arribar a menjar que cap de les dues no podia aconseguir sola darrere d'una tanca elèctrica.",
+     "why": "Un exemple encantador de resolució de problemes en animals, amb un impacte més ampli limitat."
+    },
+    "fr": {
+     "title": "Deux gorilles se superposent pour former une échelle vivante et atteindre de la nourriture",
+     "summary": "Deux femelles gorilles ont coopéré à plusieurs reprises, l'une servant de plateforme à l'autre, pour atteindre de la nourriture qu'aucune des deux ne pouvait obtenir seule derrière une clôture électrique.",
+     "why": "Un bel exemple de résolution de problèmes chez les animaux, à portée plus large limitée."
+    },
+    "ru": {
+     "title": "Две гориллы выстраиваются живой лестницей, чтобы добраться до еды",
+     "summary": "Две самки горилл неоднократно действовали сообща: одна становилась платформой для другой, чтобы добраться до еды, которую ни одна из них не могла получить в одиночку за электрическим забором.",
+     "why": "Трогательный пример решения задач животными, с ограниченным более широким значением."
+    }
+   }
+  },
   {
    "id": "tbi-documentary-follows-a-himalayan-village-that-honor",
    "title": "Documentary follows a Himalayan village that honors hornbills",
@@ -43,6 +322,37 @@
      "title": "Документальный фильм о деревне в Гималаях, которая почитает рыжешейных калао",
      "summary": "Двое кинематографистов провели два с половиной года, снимая деревню в холмах Дарджилинга, которая считает рыжешейных калао своими предками.",
      "why": "История культурной и природоохранной направленности, местного масштаба."
+    }
+   }
+  },
+  {
+   "id": "mb-snow-leopard-red-list-vulnerable",
+   "title": "Snow leopard stays listed as vulnerable on the IUCN Red List",
+   "summary": "An updated IUCN assessment keeps the snow leopard classified as vulnerable, with roughly 6,100 mature individuals estimated, so the species is not yet in more serious danger.",
+   "why": "Mixed: not worsening, but still at risk.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/snow-leopards-remain-vulnerable-to-extinction-experts-say/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Central Asia",
+   "published": "2026-12-03T16:18:12Z",
+   "continent": "Asia",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "El lleopard de les neus continua catalogat com a vulnerable a la Llista Vermella de la UICN",
+     "summary": "Una avaluació actualitzada de la UICN manté el lleopard de les neus classificat com a vulnerable, amb unes 6.100 unitats adultes estimades, de manera que l'espècie encara no està en un perill més greu.",
+     "why": "Situació mixta: no empitjora, però continua en risc."
+    },
+    "fr": {
+     "title": "Le léopard des neiges reste classé comme vulnérable sur la Liste rouge de l'UICN",
+     "summary": "Une évaluation actualisée de l'UICN maintient le léopard des neiges dans la catégorie « vulnérable », avec environ 6 100 individus adultes estimés, de sorte que l'espèce n'est pas encore menacée plus gravement.",
+     "why": "Situation mitigée : elle ne se dégrade pas, mais reste menacée."
+    },
+    "ru": {
+     "title": "Снежный барс остаётся в категории «уязвимый» в Красном списке МСОП",
+     "summary": "Обновлённая оценка МСОП сохраняет снежного барса в категории «уязвимый»: по оценкам, насчитывается около 6100 взрослых особей, поэтому вид пока не находится в более серьёзной опасности.",
+     "why": "Неоднозначно: положение не ухудшается, но вид по-прежнему находится под угрозой."
     }
    }
   },
@@ -105,6 +415,130 @@
      "title": "Контрабандные паукохвостые рогатые гадюки выпущены на волю в Иране",
      "summary": "Десять паукохвостых рогатых гадюк, изъятых в аэропорту Тегерана, выпустили на волю в иранской провинции Илам после нескольких недель ухода.",
      "why": "Редкие животные спасены, но группа небольшая."
+    }
+   }
+  },
+  {
+   "id": "an-pieter-coetze-100m-backstroke-world-record",
+   "title": "Pieter Coetze breaks the short-course 100m backstroke world record",
+   "summary": "South African swimmer Pieter Coetze became the first man to swim the short-course 100m backstroke in under 48 seconds.",
+   "why": "A sporting landmark celebrated across the country.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/south-african-swimmer-pieter-coetze-breaks-100m-backstroke-world-record/",
+   "score": 6,
+   "category": "Culture",
+   "region": "South Africa",
+   "published": "2026-12-03T14:31:56Z",
+   "continent": "Africa",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Pieter Coetze bat el rècord mundial de 100 m d'esquena en piscina curta",
+     "summary": "El nedador sud-africà Pieter Coetze ha estat el primer home que ha nedat els 100 m d'esquena en piscina curta en menys de 48 segons.",
+     "why": "Una fita esportiva celebrada a tot el país."
+    },
+    "fr": {
+     "title": "Pieter Coetze bat le record du monde du 100 m dos en petit bassin",
+     "summary": "Le nageur sud-africain Pieter Coetze est devenu le premier homme à nager le 100 m dos en petit bassin en moins de 48 secondes.",
+     "why": "Un exploit sportif salué dans tout le pays."
+    },
+    "ru": {
+     "title": "Питер Коэтци побил мировой рекорд на 100 м на спине на короткой воде",
+     "summary": "Южноафриканский пловец Питер Коэтци стал первым мужчиной, проплывшим 100 м на спине на короткой воде менее чем за 48 секунд.",
+     "why": "Спортивная веха, которую отмечает вся страна."
+    }
+   }
+  },
+  {
+   "id": "an-la-scala-otello-drops-blackface",
+   "title": "La Scala drops blackface for Otello for the first time",
+   "summary": "Milan's La Scala will not stage the title role of Verdi's Otello in blackface for the first time in its history.",
+   "why": "A cultural change that makes opera more inclusive.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/milans-la-scala-production-of-otello-drops-blackface/",
+   "score": 7,
+   "category": "Culture",
+   "region": "Italy",
+   "published": "2026-12-03T13:50:25Z",
+   "continent": "Europe",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "La Scala deixa de fer servir el blackface a l'Otel·lo per primera vegada",
+     "summary": "El Teatre alla Scala de Milà no representarà el paper protagonista de l'Otel·lo de Verdi amb blackface, per primera vegada en la seva història.",
+     "why": "Un canvi cultural que fa l'òpera més inclusiva."
+    },
+    "fr": {
+     "title": "La Scala renonce au blackface pour Otello pour la première fois",
+     "summary": "La Scala de Milan ne présentera pas le rôle-titre de l'Otello de Verdi en blackface, une première dans l'histoire de la maison.",
+     "why": "Une évolution culturelle qui rend l'opéra plus inclusif."
+    },
+    "ru": {
+     "title": "Ла Скала впервые отказалась от блэкфейса в «Отелло»",
+     "summary": "Миланский театр «Ла Скала» впервые в своей истории не будет ставить заглавную партию в опере Верди «Отелло» в блэкфейсе.",
+     "why": "Культурный сдвиг, который делает оперу более инклюзивной."
+    }
+   }
+  },
+  {
+   "id": "an-peshawar-zoo-white-lion-cubs",
+   "title": "Two white lion cubs delight visitors at Peshawar Zoo",
+   "summary": "Two two-month-old white lion brothers at Peshawar Zoo in northwestern Pakistan have been filmed wrestling and following their keepers.",
+   "why": "A small, cheerful animal story.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/pakistan-two-rare-white-lion-cubs-steal-the-show-at-peshawar-zoo/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Pakistan",
+   "published": "2026-12-03T13:38:10Z",
+   "continent": "Asia",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Dos cadells de lleó blanc encanten els visitants del zoo de Peshawar",
+     "summary": "Dos germans de lleó blanc de dos mesos, al zoo de Peshawar, al nord-oest del Pakistan, han estat filmats barallant-se i seguint els seus cuidadors.",
+     "why": "Una història petita i alegre sobre animals."
+    },
+    "fr": {
+     "title": "Deux lionceaux blancs ravissent les visiteurs du zoo de Peshawar",
+     "summary": "Deux frères lionceaux blancs âgés de deux mois, au zoo de Peshawar, dans le nord-ouest du Pakistan, ont été filmés en train de se chamailler et de suivre leurs soigneurs.",
+     "why": "Une histoire animalière petite et joyeuse."
+    },
+    "ru": {
+     "title": "Два белых львёнка радуют посетителей зоопарка Пешавара",
+     "summary": "Два двухмесячных белых львёнка-брата в зоопарке Пешавара на северо-западе Пакистана сняты на видео: они борются друг с другом и следуют за смотрителями.",
+     "why": "Небольшая, но радостная история о животных."
+    }
+   }
+  },
+  {
+   "id": "am-suitcase-sized-seawater-hydrogen",
+   "title": "Suitcase-sized machine makes hydrogen fuel from seawater",
+   "summary": "Carnegie Mellon researchers built a compact prototype that desalinates seawater by vaporization and feeds the result into hydrogen production.",
+   "why": "Early prototype, not yet proven at scale.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/this-suitcase-sized-machine-turns-seawater-into-hydrogen-fuel/?utm_source=rss&utm_medium=rss&utm_campaign=suitcase-sized-device-produces-hydrogen-from-saltwater",
+   "score": 5,
+   "category": "Energy",
+   "region": "United States",
+   "published": "2026-12-03T13:00:25Z",
+   "continent": "North America",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Una màquina de la mida d'una maleta produeix hidrogen com a combustible a partir d'aigua de mar",
+     "summary": "Investigadors de la Universitat Carnegie Mellon han construït un prototip compacte que dessalinitza l'aigua de mar per vaporització i n'utilitza el resultat per produir hidrogen.",
+     "why": "Prototip inicial, encara no demostrat a gran escala."
+    },
+    "fr": {
+     "title": "Une machine de la taille d'une valise produit du carburant hydrogène à partir d'eau de mer",
+     "summary": "Des chercheurs de Carnegie Mellon ont mis au point un prototype compact qui dessale l'eau de mer par vaporisation et utilise le résultat pour produire de l'hydrogène.",
+     "why": "Prototype précoce, pas encore validé à grande échelle."
+    },
+    "ru": {
+     "title": "Машина размером с чемодан получает водородное топливо из морской воды",
+     "summary": "Исследователи Университета Карнеги — Меллон создали компактный прототип, который опресняет морскую воду испарением и использует полученный результат для производства водорода.",
+     "why": "Ранний прототип, ещё не проверенный в масштабе."
     }
    }
   },
@@ -384,6 +818,37 @@
      "title": "Ирландская художница привозит мобильный печатный станок в паллиативные отделения",
      "summary": "Ирландская художница везёт мобильный печатный станок в больничные палаты, чтобы пациенты паллиативной помощи могли выражать себя через печать.",
      "why": "Ощутимая поддержка для пациентов, хотя и в локальном масштабе."
+    }
+   }
+  },
+  {
+   "id": "an-ethiopia-lifts-reporter-suspension",
+   "title": "Ethiopia lifts suspension of independent newspaper The Reporter",
+   "summary": "Ethiopian authorities lifted a month-long suspension of the independent newspaper The Reporter.",
+   "why": "A step for press freedom, though the suspension should not have happened.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/02/ethiopia-lifts-month-long-suspension-of-independent-newspaper-the-reporter/",
+   "score": 6,
+   "category": "Society",
+   "region": "Ethiopia",
+   "published": "2026-12-03T09:02:25Z",
+   "continent": "Africa",
+   "added": "2026-12-05T05:12:17Z",
+   "i18n": {
+    "ca": {
+     "title": "Etiòpia aixeca la suspensió del diari independent The Reporter",
+     "summary": "Les autoritats etíops han aixecat la suspensió d'un mes del diari independent The Reporter.",
+     "why": "Un pas en favor de la llibertat de premsa, tot i que la suspensió no hauria d'haver existit."
+    },
+    "fr": {
+     "title": "L'Éthiopie lève la suspension du journal indépendant The Reporter",
+     "summary": "Les autorités éthiopiennes ont levé la suspension d'un mois qui frappait le journal indépendant The Reporter.",
+     "why": "Un pas pour la liberté de la presse, bien que la suspension n'aurait pas dû avoir lieu."
+    },
+    "ru": {
+     "title": "Эфиопия сняла приостановку работы независимой газеты The Reporter",
+     "summary": "Власти Эфиопии сняли месячную приостановку работы независимой газеты The Reporter.",
+     "why": "Шаг в защиту свободы прессы, хотя приостановки не должно было быть."
     }
    }
   },
@@ -3701,471 +4166,6 @@
      "title": "Физики удержали антивещество в ловушке без стенок",
      "summary": "Физики поймали и охладили позитрон в ловушке без стенок — это шаг к изучению того, почему во Вселенной материи больше, чем антивещества.",
      "why": "Прогресс в фундаментальной физике без практической пользы в ближайшей перспективе."
-    }
-   }
-  },
-  {
-   "id": "mb-otters-return-to-kuala-lumpur-s-klang-river",
-   "title": "Otters Return to Kuala Lumpur's Klang River",
-   "summary": "Smooth-coated otters are increasingly seen along Kuala Lumpur's Klang River, raising hopes for the health of the city's waterway.",
-   "why": "Wildlife returning signals a recovering urban river.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/otters-raise-hope-for-kuala-lumpurs-river/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Kuala Lumpur, Malaysia",
-   "published": "2026-11-25T09:03:10Z",
-   "continent": "Asia",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Les llúdries tornen al riu Klang de Kuala Lumpur",
-     "summary": "Les llúdries de pelatge llis es veuen cada cop més al llarg del riu Klang de Kuala Lumpur, cosa que fa concebre esperances per a la salut de la via fluvial de la ciutat.",
-     "why": "El retorn de la fauna indica la recuperació d'un riu urbà."
-    },
-    "fr": {
-     "title": "Les loutres reviennent dans la rivière Klang à Kuala Lumpur",
-     "summary": "Les loutres à poil lisse sont de plus en plus souvent observées le long de la rivière Klang à Kuala Lumpur, ce qui suscite l'espoir pour la santé du cours d'eau de la ville.",
-     "why": "Le retour de la faune signale la restauration d'une rivière urbaine."
-    },
-    "ru": {
-     "title": "Выдры возвращаются в реку Кланг в Куала-Лумпуре",
-     "summary": "Гладкие выдры всё чаще встречаются вдоль реки Кланг в Куала-Лумпуре, что вселяет надежду на улучшение состояния водного объекта города.",
-     "why": "Возвращение диких животных свидетельствует о восстановлении городской реки."
-    }
-   }
-  },
-  {
-   "id": "tbi-ladakh-village-night-water-guard",
-   "title": "Ladakh village shares irrigation water through household rotas",
-   "summary": "Families in Phey village in Ladakh take turns guarding water at night so that every farmer receives a fair share for irrigation.",
-   "why": "Local cooperation that secures water for a whole village.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/governance/phey-ladakh-water-lord-household-rota-cattle-jail-12838106",
-   "score": 7,
-   "category": "Society",
-   "region": "Ladakh, India",
-   "published": "2026-11-25T04:39:10Z",
-   "continent": "Asia",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un poble de Ladakh reparteix l'aigua de reg mitjançant torns entre les famílies",
-     "summary": "Les famílies del poble de Phey, a Ladakh, fan torns per vigilar l'aigua de nit, de manera que cada agricultor rep una part justa per al reg.",
-     "why": "Cooperació local que garanteix l'aigua per a tot un poble."
-    },
-    "fr": {
-     "title": "Dans un village du Ladakh, l'eau d'irrigation est partagée grâce à des tours de garde entre familles",
-     "summary": "Les familles du village de Phey, au Ladakh, se relaient pour surveiller l'eau la nuit afin que chaque agriculteur reçoive une part équitable pour l'irrigation.",
-     "why": "Une coopération locale qui assure l'eau de tout un village."
-    },
-    "ru": {
-     "title": "Деревня в Ладакхе делит оросительную воду по домашним графикам",
-     "summary": "Семьи деревни Фей в Ладакхе по очереди ночью охраняют воду, чтобы каждый фермер получал справедливую долю для орошения.",
-     "why": "Местное сотрудничество, которое обеспечивает водой целую деревню."
-    }
-   }
-  },
-  {
-   "id": "mb-study-species-reduced-to-50-animals-can-recover-us",
-   "title": "Study: Species Reduced to 50 Animals Can Recover, Usually With Help",
-   "summary": "A study of 141 bird and mammal species that fell to 50 or fewer individuals found 61% recovered, though few did so without conservation help.",
-   "why": "Recovery is possible but usually depends on human help.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/species-down-to-the-last-50-animals-can-recover-but-rarely-without-help/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-11-25T00:17:59Z",
-   "continent": "Global",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Estudi: les espècies reduïdes a 50 animals poden recuperar-se, normalment amb ajuda",
-     "summary": "Un estudi de 141 espècies d'aus i mamífers que han caigut fins a 50 individus o menys ha constatat que el 61 % es va recuperar, tot i que poques ho van fer sense ajuda de la conservació.",
-     "why": "La recuperació és possible, però normalment depèn de l'ajuda humana."
-    },
-    "fr": {
-     "title": "Étude : les espèces réduites à 50 animaux peuvent se rétablir, en général avec de l'aide",
-     "summary": "Une étude portant sur 141 espèces d'oiseaux et de mammifères tombées à 50 individus ou moins a révélé que 61 % se sont rétablies, mais peu d'entre elles sans aide à la conservation.",
-     "why": "Le rétablissement est possible, mais il dépend généralement de l'intervention humaine."
-    },
-    "ru": {
-     "title": "Исследование: виды, сокращённые до 50 особей, могут восстановиться, но обычно с помощью человека",
-     "summary": "Исследование 141 вида птиц и млекопитающих, численность которых упала до 50 или меньше особей, показало, что 61% восстановились, однако лишь немногие сделали это без помощи в области охраны природы.",
-     "why": "Восстановление возможно, но обычно зависит от помощи человека."
-    }
-   }
-  },
-  {
-   "id": "sd-nasal-mrna-treatment-improves-memory-in-aging-mice",
-   "title": "Nasal mRNA Treatment Improves Memory in Aging Mice",
-   "summary": "An mRNA-based nasal treatment boosted a brain-protective protein and restored memory in aging mice with Alzheimer's-like changes.",
-   "why": "Promising results in mice only; human benefit is unproven.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-11-24T23:31:52Z",
-   "continent": "Global",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Un tractament nasal amb ARNm millora la memòria en ratolins envellits",
-     "summary": "Un tractament nasal basat en ARNm va augmentar una proteïna protectora del cervell i va restaurar la memòria en ratolins envellits amb canvis semblants als de l'Alzheimer.",
-     "why": "Resultats prometedors només en ratolins; el benefici per als humans no està demostrat."
-    },
-    "fr": {
-     "title": "Un traitement nasal à base d'ARNm améliore la mémoire de souris âgées",
-     "summary": "Un traitement nasal à base d'ARNm a accru une protéine protectrice du cerveau et restauré la mémoire chez des souris âgées présentant des modifications semblables à celles de la maladie d'Alzheimer.",
-     "why": "Résultats prometteurs chez la souris uniquement ; le bénéfice pour l'humain n'est pas démontré."
-    },
-    "ru": {
-     "title": "Назальная мРНК-терапия улучшает память у старых мышей",
-     "summary": "Назальный препарат на основе мРНК повысил уровень белка, защищающего мозг, и восстановил память у стареющих мышей с изменениями, похожими на болезнь Альцгеймера.",
-     "why": "Обнадёживающие результаты только на мышах; польза для человека не доказана."
-    }
-   }
-  },
-  {
-   "id": "gnn-wolbachia-mosquitoes-brazil",
-   "title": "Trial in Brazil links Wolbachia mosquito releases to 68% fewer viral infections",
-   "summary": "A four-year trial releasing mosquitoes carrying Wolbachia bacteria in Brazil was linked to a 68% lower risk of mosquito-borne viral infections.",
-   "why": "Large real-world result that could protect many people from dengue-type diseases.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
-   "score": 8,
-   "category": "Health",
-   "region": "Brazil",
-   "published": "2026-11-24T20:29:57Z",
-   "continent": "South America",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un assaig al Brasil relaciona l'alliberament de mosquits amb Wolbachia amb un 68% menys d'infeccions víriques",
-     "summary": "Un assaig de quatre anys en què es van alliberar mosquits portadors del bacteri Wolbachia al Brasil es va relacionar amb un risc un 68% més baix d'infeccions víriques transmeses per mosquits.",
-     "why": "Resultat important en condicions reals que podria protegir moltes persones de malalties tipus dengue."
-    },
-    "fr": {
-     "title": "Un essai au Brésil associe la diffusion de moustiques porteurs de Wolbachia à 68 % d'infections virales en moins",
-     "summary": "Un essai de quatre ans consistant à relâcher au Brésil des moustiques porteurs de la bactérie Wolbachia a été associé à un risque inférieur de 68 % d'infections virales transmises par les moustiques.",
-     "why": "Résultat important en conditions réelles, qui pourrait protéger de nombreuses personnes contre des maladies de type dengue."
-    },
-    "ru": {
-     "title": "Испытание в Бразилии связало выпуск комаров с Wolbachia со снижением вирусных инфекций на 68%",
-     "summary": "Четырехлетнее испытание, в ходе которого в Бразилии выпускали комаров с бактериями Wolbachia, было связано со снижением риска вирусных инфекций, передаваемых комарами, на 68%.",
-     "why": "Крупный результат в реальных условиях, который может защитить многих людей от заболеваний типа денге."
-    }
-   }
-  },
-  {
-   "id": "gnn-instrument-bird-feeders",
-   "title": "Retired teacher turns scrapped musical instruments into bird feeders",
-   "summary": "A retired teacher on Prince Edward Island repurposes discarded instruments as bird feeders, keeping them out of landfill and helping garden birds.",
-   "why": "Charming small-scale reuse with little wider impact.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/",
-   "score": 5,
-   "category": "Animals",
-   "region": "Prince Edward Island, Canada",
-   "published": "2026-11-24T16:30:36Z",
-   "continent": "North America",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Una professora jubilada converteix instruments musicals retirats en menjadors per a ocells",
-     "summary": "Una professora jubilada de l'illa del Príncep Eduard, al Canadà, reutilitza instruments musicals descartats com a menjadors per a ocells, evitant que acabin a l'abocador i ajudant els ocells dels jardins.",
-     "why": "Reutilització encantadora a petita escala, amb poc impacte més ampli."
-    },
-    "fr": {
-     "title": "Une enseignante à la retraite transforme des instruments de musique mis au rebut en mangeoires pour oiseaux",
-     "summary": "Une enseignante à la retraite de l'Île-du-Prince-Édouard réutilise des instruments de musique abandonnés comme mangeoires pour oiseaux, ce qui les soustrait à la décharge et vient en aide aux oiseaux des jardins.",
-     "why": "Une réutilisation charmante à petite échelle, à l'impact plus large limité."
-    },
-    "ru": {
-     "title": "Учительница на пенсии превращает списанные музыкальные инструменты в кормушки для птиц",
-     "summary": "Учительница на пенсии с острова Принца Эдуарда использует выброшенные музыкальные инструменты как кормушки для птиц. Так инструменты не попадают на свалку, а садовые птицы получают помощь.",
-     "why": "Вдохновляющее повторное использование в небольшом масштабе, с ограниченным влиянием за его пределами."
-    }
-   }
-  },
-  {
-   "id": "mb-indigenous-women-plant-native-trees-to-restore-wat",
-   "title": "Indigenous Women Plant Native Trees to Restore Water Sources in Bolivia",
-   "summary": "Indigenous women in Bolivia's Tunari range are planting native Polylepis trees to restore forests and the water sources they protect.",
-   "why": "Community-led restoration protects local water supplies.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/in-the-bolivian-andes-indigenous-women-plant-native-trees-to-restore-water-sources/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Bolivia",
-   "published": "2026-11-24T15:14:40Z",
-   "continent": "South America",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Dones indígenes planten arbres natius per restaurar fonts d'aigua a Bolívia",
-     "summary": "Dones indígenes de la serralada del Tunari, a Bolívia, planten arbres natius del gènere Polylepis per restaurar els boscos i les fonts d'aigua que protegeixen.",
-     "why": "La restauració liderada per la comunitat protegeix els subministraments d'aigua locals."
-    },
-    "fr": {
-     "title": "Des femmes autochtones plantent des arbres natifs pour restaurer les sources d'eau en Bolivie",
-     "summary": "Des femmes autochtones de la chaîne du Tunari, en Bolivie, plantent des Polylepis, arbres natifs, pour restaurer les forêts et les sources d'eau qu'elles protègent.",
-     "why": "La restauration menée par la communauté protège les approvisionnements en eau locaux."
-    },
-    "ru": {
-     "title": "Женщины коренных народов высаживают местные деревья для восстановления водных источников в Боливии",
-     "summary": "Женщины коренных народов в горах Тунари (Боливия) высаживают местные деревья полилепис, чтобы восстановить леса и водные источники, которые они защищают.",
-     "why": "Восстановление, инициированное местным сообществом, защищает местные запасы воды."
-    }
-   }
-  },
-  {
-   "id": "tbi-uttarakhand-women-forest-revival",
-   "title": "Women in an Uttarakhand village revive 28 acres of barren land as forest",
-   "summary": "Women in Manar village, led by Bhagirathi Devi, restored a degraded patch of land into forest and report no forest fires in over 20 years.",
-   "why": "Community-led restoration with lasting results.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/conservation/nature/uttarakhand-women-community-forest-restoration-fire-prevention-12838354",
-   "score": 7,
-   "category": "Environment",
-   "region": "Uttarakhand, India",
-   "published": "2026-11-24T14:50:37Z",
-   "continent": "Asia",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Dones d'un poble d'Uttarakhand converteixen en bosc 28 acres de terra erma",
-     "summary": "Les dones del poble de Manar, liderades per Bhagirathi Devi, han restaurat una zona degradada i l'han convertit en bosc, i asseguren que no hi ha hagut incendis forestals en més de 20 anys.",
-     "why": "Restauració liderada per la comunitat amb resultats duradors."
-    },
-    "fr": {
-     "title": "Des femmes d'un village de l'Uttarakhand transforment 28 acres de terres arides en forêt",
-     "summary": "Les femmes du village de Manar, menées par Bhagirathi Devi, ont transformé une parcelle dégradée en forêt et signalent l'absence d'incendies de forêt depuis plus de 20 ans.",
-     "why": "Restauration menée par la communauté, aux résultats durables."
-    },
-    "ru": {
-     "title": "Женщины одной из деревень штата Уттаракханд превратили 28 акров бесплодной земли в лес",
-     "summary": "Женщины деревни Манар под руководством Бхагиратхи Деви восстановили деградировавший участок земли в лес и сообщают, что лесных пожаров там не было более 20 лет.",
-     "why": "Восстановление природы под руководством общины с устойчивыми результатами."
-    }
-   }
-  },
-  {
-   "id": "tbi-schoolgirl-designs-solar-powered-ironing-cart-in-i",
-   "title": "Schoolgirl Designs Solar-Powered Ironing Cart in India",
-   "summary": "A schoolgirl designed a solar-powered ironing cart after seeing a street ironing vendor discard charcoal.",
-   "why": "A small, practical clean-energy idea that helps street workers.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/vinisha-umashankar-solar-powered-ironing-cart-charcoal-iron-history-12838368",
-   "score": 6,
-   "category": "Energy",
-   "region": "India",
-   "published": "2026-11-24T14:12:53Z",
-   "continent": "Asia",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Una escolar dissenya un carro de planxar amb energia solar a l'Índia",
-     "summary": "Una escolar va dissenyar un carro de planxar amb energia solar després de veure com un venedor ambulant de planxa llençava el carbó.",
-     "why": "Una idea petita i pràctica d'energia neta que ajuda els treballadors del carrer."
-    },
-    "fr": {
-     "title": "Une écolière conçoit un chariot à repasser solaire en Inde",
-     "summary": "Une écolière a conçu un chariot à repasser fonctionnant à l'énergie solaire après avoir vu un vendeur ambulant de repassage jeter du charbon de bois.",
-     "why": "Une idée énergétique propre, petite et pratique, qui aide les travailleurs de rue."
-    },
-    "ru": {
-     "title": "Школьница придумала тележку для глажки на солнечной энергии в Индии",
-     "summary": "Школьница разработала тележку для глажки на солнечной энергии после того, как увидела, как уличный продавец-гладильщик выбрасывает древесный уголь.",
-     "why": "Небольшая, практичная идея чистой энергетики, которая помогает уличным работникам."
-    }
-   }
-  },
-  {
-   "id": "am-study-finds-route-to-net-zero-matters-as-much-as-d",
-   "title": "Study Finds Route to Net Zero Matters as Much as Destination",
-   "summary": "A life-cycle analysis of 24 climate mitigation pathways found the route taken to net zero matters as much as the end goal.",
-   "why": "Useful research guidance, though no action has been taken yet.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/11/the-path-to-net-zero-matters-as-much-as-the-destination-scientists-say/?utm_source=rss&utm_medium=rss&utm_campaign=whats-the-best-pathway-to-a-net-zero-future",
-   "score": 5,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-11-24T14:00:19Z",
-   "continent": "Global",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi conclou que el camí cap a zero emissions netes és tan important com la meta",
-     "summary": "Una anàlisi del cicle de vida de 24 vies de mitigació climàtica ha conclòs que el camí escollit per arribar a zero emissions netes és tan important com l'objectiu final.",
-     "why": "Orientació de recerca útil, però encara no s'ha pres cap mesura."
-    },
-    "fr": {
-     "title": "Une étude montre que la voie vers la neutralité carbone compte autant que l'objectif",
-     "summary": "Une analyse de cycle de vie portant sur 24 trajectoires d'atténuation du changement climatique montre que la voie suivie pour atteindre la neutralité carbone compte autant que le but final.",
-     "why": "Conseil de recherche utile, mais aucune mesure n'a encore été prise."
-    },
-    "ru": {
-     "title": "Исследование: путь к нулевым выбросам так же важен, как и конечная цель",
-     "summary": "Анализ жизненного цикла 24 путей смягчения последствий изменения климата показал, что путь к нулевым чистым выбросам так же важен, как и конечная цель.",
-     "why": "Полезные рекомендации для исследований, хотя никаких действий пока не предпринято."
-    }
-   }
-  },
-  {
-   "id": "tbi-surat-student-groundwater-tool",
-   "title": "Surat student builds machine-learning tool to track India's groundwater",
-   "summary": "Student Dheyay Shah built JALAAKAR, a machine-learning tool that uses data to better understand India's vanishing groundwater.",
-   "why": "Promising youth innovation, not yet proven at scale.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/innovation/surat-student-ai-groundwater-prediction-dheyay-shah-winner-vivo-ignite-2026-winner-12826809",
-   "score": 6,
-   "category": "Science",
-   "region": "Surat, India",
-   "published": "2026-11-24T12:55:47Z",
-   "continent": "Asia",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudiant de Surat crea una eina d'aprenentatge automàtic per fer el seguiment de les aigües subterrànies de l'Índia",
-     "summary": "L'estudiant Dheyay Shah ha creat JALAAKAR, una eina d'aprenentatge automàtic que utilitza dades per entendre millor les aigües subterrànies de l'Índia, que s'estan esgotant.",
-     "why": "Innovació juvenil prometedora, encara no provada a gran escala."
-    },
-    "fr": {
-     "title": "Un étudiant de Surat conçoit un outil d'apprentissage automatique pour suivre les nappes phréatiques indiennes",
-     "summary": "L'étudiant Dheyay Shah a conçu JALAAKAR, un outil d'apprentissage automatique qui exploite des données pour mieux comprendre la raréfaction des nappes phréatiques indiennes.",
-     "why": "Innovation prometteuse portée par un jeune, mais pas encore éprouvée à grande échelle."
-    },
-    "ru": {
-     "title": "Студент из Сурата создал инструмент машинного обучения для отслеживания грунтовых вод Индии",
-     "summary": "Студент Дхейе Шах создал JALAAKAR, инструмент машинного обучения, который использует данные для лучшего понимания исчезающих грунтовых вод Индии.",
-     "why": "Перспективная инновация молодого исследователя, которая пока не доказала свою эффективность в масштабе."
-    }
-   }
-  },
-  {
-   "id": "gnn-micronesia-coconut-tuition",
-   "title": "Micronesian school accepts coconuts in place of tuition fees",
-   "summary": "Faith Christian Academy in the Federated States of Micronesia lets families pay school costs with coconuts, so every islander can afford an education.",
-   "why": "Helps one community keep children in school, though the scale is local.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
-   "score": 6,
-   "category": "Society",
-   "region": "Micronesia",
-   "published": "2026-11-24T12:30:30Z",
-   "continent": "Oceania",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una escola de Micronèsia accepta cocos en lloc de la matrícula",
-     "summary": "La Faith Christian Academy, als Estats Federats de Micronèsia, permet que les famílies paguin les despeses escolars amb cocos, perquè tots els habitants de les illes puguin permetre's una educació.",
-     "why": "Ajuda una comunitat a mantenir els infants a l'escola, encara que l'abast sigui local."
-    },
-    "fr": {
-     "title": "Une école de Micronésie accepte les noix de coco en paiement des frais de scolarité",
-     "summary": "La Faith Christian Academy, dans les États fédérés de Micronésie, permet aux familles de régler les frais scolaires en noix de coco, afin que chaque habitant des îles puisse se permettre une éducation.",
-     "why": "Aide une communauté à garder les enfants à l'école, même si la portée reste locale."
-    },
-    "ru": {
-     "title": "Школа в Микронезии принимает кокосы вместо платы за обучение",
-     "summary": "Школа Faith Christian Academy в Федеративных Штатах Микронезии позволяет семьям оплачивать школьные расходы кокосами, чтобы каждый житель островов мог позволить себе образование.",
-     "why": "Помогает одной общине удерживать детей в школе, хотя масштаб местный."
-    }
-   }
-  },
-  {
-   "id": "tbi-bhavani-jamakkalam-weavers-wages",
-   "title": "Young entrepreneur pays Tamil Nadu weavers up to 35% more to sustain craft",
-   "summary": "A 26-year-old entrepreneur pays Bhavani Jamakkalam weavers up to 35% more to keep the 300-year-old Tamil Nadu craft alive.",
-   "why": "Better pay supports a heritage craft and its artisans.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/bhavani-jamakkalam-tamil-nadu-weaving-varsha-sivakumar-12838063",
-   "score": 6,
-   "category": "Culture",
-   "region": "Tamil Nadu, India",
-   "published": "2026-11-24T12:08:23Z",
-   "continent": "Asia",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una jove emprenedora paga als teixidors de Bhavani Jamakkalam fins a un 35% més per mantenir l'ofici",
-     "summary": "Una emprenedora de 26 anys paga als teixidors de Bhavani Jamakkalam fins a un 35% més per mantenir viu aquest ofici artesà de Tamil Nadu, que té 300 anys.",
-     "why": "Millors salaris donen suport a un ofici patrimonial i als seus artesans."
-    },
-    "fr": {
-     "title": "Une jeune entrepreneuse paie jusqu'à 35 % de plus les tisserands de Bhavani Jamakkalam pour préserver leur art",
-     "summary": "Une entrepreneuse de 26 ans verse jusqu'à 35 % de plus aux tisserands de Bhavani Jamakkalam pour faire vivre cet artisanat tamoul vieux de 300 ans.",
-     "why": "De meilleurs salaires soutiennent un artisanat patrimonial et ceux qui le pratiquent."
-    },
-    "ru": {
-     "title": "Молодая предпринимательница платит ткачам из Бхавани Джамаккалам на 35% больше, чтобы сохранить ремесло",
-     "summary": "26-летняя предпринимательница платит ткачам из Бхавани Джамаккалам до 35% больше, чтобы сохранить 300-летнее ремесло штата Тамил Наду.",
-     "why": "Более высокая оплата поддерживает традиционное ремесло и его мастеров."
-    }
-   }
-  },
-  {
-   "id": "mb-kiwi-return-wellington",
-   "title": "Wild kiwi live in the Wellington hills again after 150 years",
-   "summary": "Māori-led conservation work has brought wild kiwi back to the hills around Wellington for the first time in about 150 years.",
-   "why": "A clear species recovery led by the local community.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Wellington, New Zealand",
-   "published": "2026-11-24T11:19:50Z",
-   "continent": "Oceania",
-   "added": "2026-11-25T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els kiwis salvatges tornen a viure als turons de Wellington després de 150 anys",
-     "summary": "Un projecte de conservació liderat per maoris ha fet tornar els kiwis salvatges als turons de Wellington per primera vegada en uns 150 anys.",
-     "why": "Una recuperació clara d'una espècie, liderada per la comunitat local."
-    },
-    "fr": {
-     "title": "Des kiwis sauvages vivent à nouveau dans les collines de Wellington après 150 ans",
-     "summary": "Des travaux de conservation menés par des Māoris ont permis le retour de kiwis sauvages dans les collines autour de Wellington, pour la première fois depuis environ 150 ans.",
-     "why": "Un net rétablissement d'une espèce, mené par la communauté locale."
-    },
-    "ru": {
-     "title": "Дикие киви снова живут на холмах Веллингтона спустя 150 лет",
-     "summary": "Природоохранная работа под руководством маори вернула диких киви на холмы вокруг Веллингтона впервые примерно за 150 лет.",
-     "why": "Явное восстановление вида под руководством местного сообщества."
-    }
-   }
-  },
-  {
-   "id": "gr-utah-city-walkable-development-vineyard",
-   "title": "Walkable, transit-oriented city rises on former steel site in Utah",
-   "summary": "Utah City in Vineyard is being built on the old Geneva Steel site with public incentives, though cost concerns remain.",
-   "why": "Promising urban design, but costs and outcomes are uncertain.",
-   "source": "Grist",
-   "url": "https://grist.org/cities/utah-city-walkable-growing-vineyard/",
-   "score": 5,
-   "category": "Society",
-   "region": "Utah, United States",
-   "published": "2026-11-24T09:45:00Z",
-   "continent": "North America",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Es construeix a Utah una ciutat accessible a peu i orientada al transport públic en una antiga siderúrgia",
-     "summary": "Utah City, a Vineyard, s'està construint a l'antic emplaçament de Geneva Steel amb incentius públics, tot i que encara hi ha dubtes sobre els costos.",
-     "why": "Disseny urbà prometedor, però els costos i els resultats són incerts."
-    },
-    "fr": {
-     "title": "Une ville accessible à pied et orientée vers les transports en commun prend forme sur un ancien site sidérurgique de l'Utah",
-     "summary": "Utah City, à Vineyard, est en construction sur l'ancien site de Geneva Steel grâce à des incitations publiques, mais les inquiétudes sur les coûts persistent.",
-     "why": "Conception urbaine prometteuse, mais les coûts et les résultats restent incertains."
-    },
-    "ru": {
-     "title": "В штате Юта на месте бывшего завода Geneva Steel строится удобный для пешеходов город с развитым общественным транспортом",
-     "summary": "Utah City в Винъярде строится на месте бывшего завода Geneva Steel при поддержке государственных льгот, однако вопросы о стоимости проекта остаются.",
-     "why": "Перспективная городская застройка, но стоимость и результаты остаются неопределёнными."
     }
    }
   }
