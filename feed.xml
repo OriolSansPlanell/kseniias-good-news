@@ -5,7 +5,37 @@
     <link>https://oriolsansplanell.github.io/kseniias-good-news/</link>
     <description>Positive news from several sources, scored 0-10 for goodness and refreshed every six hours.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:12:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:12:26 +0000</lastBuildDate>
+    <item>
+      <title>Review of 139 trials ranks non-drug options for knee arthritis pain [7/10]</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261202040559.htm</link>
+      <guid isPermaLink="false">sd-knee-arthritis-trials-review</guid>
+      <pubDate>Sat, 05 Dec 2026 17:50:11 +0000</pubDate>
+      <category>Health</category>
+      <category>Global</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
+      <description>A review of 139 clinical trials covering nearly 10,000 patients found knee braces, hydrotherapy and exercise among the most promising non-drug treatments for knee arthritis pain. (Goodness 7/10: Practical, drug-free options for a very common condition.)</description>
+    </item>
+    <item>
+      <title>Purple fences in South Africa challenge disability stigma [6/10]</title>
+      <link>http://www.africanews.com/2026/12/05/bright-purple-fences-in-south-africa-help-push-against-disability-stigma/</link>
+      <guid isPermaLink="false">an-purple-fences-south-africa-disability</guid>
+      <pubDate>Sat, 05 Dec 2026 13:02:35 +0000</pubDate>
+      <category>Society</category>
+      <category>Africa</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
+      <description>A community campaign in South Africa uses bright purple fencing as a visible symbol against stigma and discrimination towards people with disabilities. (Goodness 6/10: Local awareness effort with symbolic but real community value.)</description>
+    </item>
+    <item>
+      <title>Giant wetas released to rebuild wild populations in New Zealand [8/10]</title>
+      <link>https://www.sciencedaily.com/releases/2026/11/261130075024.htm</link>
+      <guid isPermaLink="false">sd-giant-weta-recovery-new-zealand</guid>
+      <pubDate>Fri, 04 Dec 2026 22:35:33 +0000</pubDate>
+      <category>Animals</category>
+      <category>Oceania</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
+      <description>Conservationists in New Zealand have released over 11,000 giant wetas, one of the world's largest insects, establishing new wild populations. (Goodness 8/10: Concrete recovery of a threatened species through breeding and release.)</description>
+    </item>
     <item>
       <title>Renewable power keeps growing worldwide [7/10]</title>
       <link>https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/</link>
@@ -15,6 +45,26 @@
       <category>Global</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
       <description>Wind and solar electricity have grown sharply over the past decade and continue to expand, even after the latest UN climate talks ended without agreement. (Goodness 7/10: Steady real-world growth in clean power, though talks stalled.)</description>
+    </item>
+    <item>
+      <title>Seychelles named UN Champion of the Earth for marine conservation [8/10]</title>
+      <link>http://www.africanews.com/2026/12/04/environment-seychelles-wins-un-award-for-marine-conservation/</link>
+      <guid isPermaLink="false">an-seychelles-champion-of-the-earth-marine</guid>
+      <pubDate>Fri, 04 Dec 2026 20:19:38 +0000</pubDate>
+      <category>Environment</category>
+      <category>Africa</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
+      <description>The UN Environment Programme honoured Seychelles as a Champion of the Earth for its leadership in marine conservation. (Goodness 8/10: Recognition of lasting ocean protection by a small nation.)</description>
+    </item>
+    <item>
+      <title>Blue suckers in Montana's Missouri River found to live over 130 years [6/10]</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261201200715.htm</link>
+      <guid isPermaLink="false">sd-blue-suckers-missouri-river-130-years</guid>
+      <pubDate>Fri, 04 Dec 2026 17:53:21 +0000</pubDate>
+      <category>Animals</category>
+      <category>North America</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
+      <description>Researchers found that blue suckers in Montana's Missouri River can live more than 130 years, among the longest-lived fish in North America. (Goodness 6/10: Surprising find that signals long-lived, resilient fish populations.)</description>
     </item>
     <item>
       <title>Indigenous-led conservation protects Australia's great desert skink [7/10]</title>
@@ -65,6 +115,16 @@
       <category>South America</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
       <description>A coalition has published a Model Ecocide Law for Latin America, a ready-to-adapt legal framework meant to help countries criminalize severe environmental destruction. (Goodness 6/10: A useful tool, but no country has adopted it yet.)</description>
+    </item>
+    <item>
+      <title>Nebraska group and London startup pursue small community goals [6/10]</title>
+      <link>https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/</link>
+      <guid isPermaLink="false">rtbc-nebraska-london-community-resolutions</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:11 +0000</pubDate>
+      <category>Society</category>
+      <category>North America</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Reasons to be Cheerful</source>
+      <description>A Nebraska group sets small, low-cost goals to improve its community, while a London startup gives discarded Christmas items a second life. (Goodness 6/10: Small local initiatives with modest but real community benefit.)</description>
     </item>
     <item>
       <title>Two gorillas stack up as a living ladder to reach food [6/10]</title>
@@ -145,6 +205,16 @@
       <category>Asia</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
       <description>A researcher described two previously unknown micro-moth species from the area around Hollongapar Gibbon Sanctuary. (Goodness 6/10: Adds to biodiversity knowledge.)</description>
+    </item>
+    <item>
+      <title>Hakimi and Chainga named African players of the year [6/10]</title>
+      <link>http://www.africanews.com/2026/12/03/pix-of-the-day-3rd-december-2026-achraf-hakimi-wins-mens-african-player-of-the-year-award/</link>
+      <guid isPermaLink="false">an-caf-awards-hakimi-chainga</guid>
+      <pubDate>Thu, 03 Dec 2026 11:56:31 +0000</pubDate>
+      <category>Culture</category>
+      <category>Africa</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
+      <description>Morocco's Achraf Hakimi and Malawi's Temwa Chainga were named the men's and women's African players of the year at the CAF awards. (Goodness 6/10: Celebration of sporting achievement across the continent.)</description>
     </item>
     <item>
       <title>Photography and AI track humpback whale recovery off Rio [7/10]</title>
@@ -535,76 +605,6 @@
       <category>Global</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
       <description>Researchers formally described the Indian bramble shark, a deep-sea species living several hundred metres down in the Indian Ocean. (Goodness 6/10: Discovery adds to knowledge of ocean biodiversity.)</description>
-    </item>
-    <item>
-      <title>The 2026 Atlantic hurricane season was unusually quiet [6/10]</title>
-      <link>https://grist.org/extreme-weather/why-this-atlantic-hurricane-season-was-utterly-bonkers-in-a-good-way/</link>
-      <guid isPermaLink="false">gr-quiet-atlantic-hurricane-season</guid>
-      <pubDate>Mon, 30 Nov 2026 09:30:00 +0000</pubDate>
-      <category>Environment</category>
-      <category>North America</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Grist</source>
-      <description>Only one hurricane formed this Atlantic season, far below average, largely because of weather patterns linked to El Niño. (Goodness 6/10: Fewer storms meant less harm, though the cause is natural variation.)</description>
-    </item>
-    <item>
-      <title>Thai scientists use drones and satellites to help protect dugongs [7/10]</title>
-      <link>https://news.mongabay.com/2026/11/from-sky-to-seabed-thai-scientists-harness-drones-and-satellites-to-help-save-dugong-population/</link>
-      <guid isPermaLink="false">mb-thai-dugong-drones-satellites</guid>
-      <pubDate>Mon, 30 Nov 2026 09:14:38 +0000</pubDate>
-      <category>Animals</category>
-      <category>Asia</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
-      <description>A university study off Koh Libong combines drones, satellite imagery and ground surveys to monitor and help save the local dugong population. (Goodness 7/10: New monitoring tools support protection of a threatened species.)</description>
-    </item>
-    <item>
-      <title>Indian startup builds rooftop air purifiers for vehicles [6/10]</title>
-      <link>https://thebetterindia.com/startup/vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental-solutions-startup-12852354</link>
-      <guid isPermaLink="false">tbi-aerobos-rooftop-air-purifier</guid>
-      <pubDate>Mon, 30 Nov 2026 06:32:53 +0000</pubDate>
-      <category>Environment</category>
-      <category>Asia</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
-      <description>Aerobos Environment Solutions has developed a unit that filters air as a bus or vehicle moves, aiming to help clean city air. (Goodness 6/10: Practical clean-air idea, but still at an early stage.)</description>
-    </item>
-    <item>
-      <title>Five new miniature horned frog species found in the Indian Himalayas [7/10]</title>
-      <link>https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/</link>
-      <guid isPermaLink="false">mb-five-new-frogs-arunachal</guid>
-      <pubDate>Mon, 30 Nov 2026 05:55:20 +0000</pubDate>
-      <category>Animals</category>
-      <category>Asia</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
-      <description>Field surveys in Arunachal Pradesh between 2021 and 2025 turned up five new species of miniature horned frogs. (Goodness 7/10: New species discoveries show the region's biodiversity and support protection.)</description>
-    </item>
-    <item>
-      <title>Teacher from Kerala brings readers' support to a remote Arunachal school [6/10]</title>
-      <link>https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095</link>
-      <guid isPermaLink="false">tbi-teacher-ali-asqar-arunachal</guid>
-      <pubDate>Mon, 30 Nov 2026 05:48:32 +0000</pubDate>
-      <category>Society</category>
-      <category>Asia</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
-      <description>Teacher Ali Asqar moved to a remote school in Shi-Yomi district near the India-China border, and reader donations then helped improve it. (Goodness 6/10: Benefits a small community of children directly.)</description>
-    </item>
-    <item>
-      <title>Devils Hole pupfish population doubles [7/10]</title>
-      <link>https://news.mongabay.com/short-article/2026/11/devils-hole-pupfish-population-doubles-but-remains-historically-low/</link>
-      <guid isPermaLink="false">mb-devils-hole-pupfish-doubles</guid>
-      <pubDate>Mon, 30 Nov 2026 05:07:19 +0000</pubDate>
-      <category>Animals</category>
-      <category>North America</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
-      <description>The US National Park Service counted 137 critically endangered Devils Hole pupfish in October, roughly twice the previous count, though numbers remain historically low. (Goodness 7/10: A clear recovery for a critically endangered fish, still at low numbers.)</description>
-    </item>
-    <item>
-      <title>Adivasi woman brings mental health support to villages in Jharkhand [7/10]</title>
-      <link>https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968</link>
-      <guid isPermaLink="false">tbi-sumitra-gagrai-mental-health</guid>
-      <pubDate>Mon, 30 Nov 2026 02:30:37 +0000</pubDate>
-      <category>Health</category>
-      <category>Asia</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
-      <description>Sumitra Gagrai, a community health worker from the Ho Adivasi community, extends mental health services to villagers through the organisation Ekjut. (Goodness 7/10: Community-led care reaching many people in rural areas.)</description>
     </item>
   </channel>
 </rss>

@@ -1,20 +1,206 @@
 {
- "updated": "2026-12-05T05:12:17Z",
+ "updated": "2026-12-06T05:12:26Z",
  "sources": [
-  "Positive News",
-  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Anthropocene Magazine",
   "Grist",
-  "Africanews"
+  "Africanews",
+  "Positive News",
+  "Good News Network"
  ],
  "count": 134,
- "last_run": "run-20261205T0512Z.json",
- "note": "15 new, 43 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "last_run": "run-20261206T0512Z.json",
+ "note": "15 new, 44 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "sd-knee-arthritis-trials-review",
+   "title": "Review of 139 trials ranks non-drug options for knee arthritis pain",
+   "summary": "A review of 139 clinical trials covering nearly 10,000 patients found knee braces, hydrotherapy and exercise among the most promising non-drug treatments for knee arthritis pain.",
+   "why": "Practical, drug-free options for a very common condition.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+   "score": 7,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-05T17:50:11Z",
+   "continent": "Global",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Una revisió de 139 assaigs classifica les opcions sense medicaments per al dolor d'artrosi de genoll",
+     "summary": "Una revisió de 139 assaigs clínics, que abasten gairebé 10.000 pacients, ha trobat que les genolleres, la hidroteràpia i l'exercici es compten entre els tractaments sense medicaments més prometedors per al dolor d'artrosi de genoll.",
+     "why": "Opcions pràctiques i sense medicaments per a una afecció molt comuna."
+    },
+    "fr": {
+     "title": "Une revue de 139 essais classe les options non médicamenteuses contre la douleur de l'arthrose du genou",
+     "summary": "Une revue de 139 essais cliniques portant sur près de 10 000 patients a révélé que les genouillères, l'hydrothérapie et l'exercice figurent parmi les traitements non médicamenteux les plus prometteurs contre la douleur de l'arthrose du genou.",
+     "why": "Des options pratiques et sans médicament pour une affection très répandue."
+    },
+    "ru": {
+     "title": "Обзор 139 исследований ранжирует немедикаментозные способы облегчения боли при артрозе коленного сустава",
+     "summary": "Обзор 139 клинических исследований с участием почти 10 000 пациентов показал, что наиболее перспективными немедикаментозными методами лечения боли при артрозе коленного сустава являются коленные бандажи, гидротерапия и упражнения.",
+     "why": "Практичные варианты без лекарств для очень распространённого заболевания."
+    }
+   }
+  },
+  {
+   "id": "an-purple-fences-south-africa-disability",
+   "title": "Purple fences in South Africa challenge disability stigma",
+   "summary": "A community campaign in South Africa uses bright purple fencing as a visible symbol against stigma and discrimination towards people with disabilities.",
+   "why": "Local awareness effort with symbolic but real community value.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/05/bright-purple-fences-in-south-africa-help-push-against-disability-stigma/",
+   "score": 6,
+   "category": "Society",
+   "region": "South Africa",
+   "published": "2026-12-05T13:02:35Z",
+   "continent": "Africa",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Les tanques morades de Sud-àfrica desafien l'estigma cap a la discapacitat",
+     "summary": "Una campanya comunitària a Sud-àfrica utilitza tanques de color morat intens com a símbol visible contra l'estigma i la discriminació envers les persones amb discapacitat.",
+     "why": "Iniciativa local de sensibilització amb un valor simbòlic però real per a la comunitat."
+    },
+    "fr": {
+     "title": "En Afrique du Sud, des clôtures violettes luttent contre la stigmatisation du handicap",
+     "summary": "Une campagne communautaire menée en Afrique du Sud utilise des clôtures d'un violet vif comme symbole visible de lutte contre la stigmatisation et la discrimination envers les personnes handicapées.",
+     "why": "Action locale de sensibilisation, à la valeur symbolique mais réelle pour la communauté."
+    },
+    "ru": {
+     "title": "Фиолетовые заборы в ЮАР противостоят стигматизации людей с инвалидностью",
+     "summary": "Общественная кампания в ЮАР использует яркие фиолетовые заборы как видимый символ борьбы со стигмой и дискриминацией в отношении людей с инвалидностью.",
+     "why": "Местная просветительская инициатива с символическим, но реальным значением для общества."
+    }
+   }
+  },
+  {
+   "id": "sd-ivory-bird-figurines-german-cave",
+   "title": "Two 40,000-year-old ivory bird figurines found in German cave",
+   "summary": "Archaeologists found two bird figurines carved from mammoth ivory about 40,000 years ago in a cave in Germany, named a find of the year.",
+   "why": "Interesting archaeological discovery, not directly about wellbeing.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+   "score": 5,
+   "category": "Culture",
+   "region": "Germany",
+   "published": "2026-12-05T05:21:30Z",
+   "continent": "Europe",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Es troben dues figuretes d'ocell d'ivori de 40.000 anys en una cova alemanya",
+     "summary": "Arqueòlegs han trobat en una cova d'Alemanya dues figuretes d'ocell tallades en ivori de mamut fa uns 40.000 anys, una troballa que ha estat designada descoberta de l'any.",
+     "why": "Descobriment arqueològic interessant, no directament relacionat amb el benestar."
+    },
+    "fr": {
+     "title": "Deux figurines d'oiseaux en ivoire vieilles de 40 000 ans découvertes dans une grotte allemande",
+     "summary": "Des archéologues ont découvert dans une grotte d'Allemagne deux figurines d'oiseaux sculptées dans de l'ivoire de mammouth il y a environ 40 000 ans ; cette trouvaille a été désignée découverte de l'année.",
+     "why": "Découverte archéologique intéressante, sans lien direct avec le bien-être."
+    },
+    "ru": {
+     "title": "В немецкой пещере найдены две фигурки птиц из слоновой кости возрастом 40 000 лет",
+     "summary": "Археологи обнаружили в пещере в Германии две фигурки птиц, вырезанные из мамонтовой кости около 40 000 лет назад. Находка признана открытием года.",
+     "why": "Интересное археологическое открытие, не связанное напрямую с благополучием людей."
+    }
+   }
+  },
+  {
+   "id": "sd-homo-erectus-rainforest-southern-china",
+   "title": "Homo erectus lived in tropical rainforest in southern China, teeth suggest",
+   "summary": "Fossilised teeth indicate that Homo erectus lived in dense tropical rainforests in southern China hundreds of thousands of years ago.",
+   "why": "Interesting science that revises human history.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "China",
+   "published": "2026-12-04T23:23:46Z",
+   "continent": "Asia",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Les dents suggereixen que l'Homo erectus vivia en una selva tropical del sud de la Xina",
+     "summary": "Les dents fossilitzades indiquen que l'Homo erectus va viure en densos boscos tropicals del sud de la Xina fa centenars de milers d'anys.",
+     "why": "Ciència interessant que revisa la història humana."
+    },
+    "fr": {
+     "title": "Les dents suggèrent qu'Homo erectus vivait dans une forêt tropicale du sud de la Chine",
+     "summary": "Des dents fossilisées indiquent qu'Homo erectus vivait dans de denses forêts tropicales du sud de la Chine il y a plusieurs centaines de milliers d'années.",
+     "why": "Science intéressante qui révise l'histoire de l'humanité."
+    },
+    "ru": {
+     "title": "Зубы указывают, что Homo erectus жил в тропических лесах на юге Китая",
+     "summary": "Окаменелые зубы свидетельствуют о том, что Homo erectus обитал в густых тропических лесах на юге Китая сотни тысяч лет назад.",
+     "why": "Интересное научное открытие, пересматривающее историю человечества."
+    }
+   }
+  },
+  {
+   "id": "sd-chemistry-rule-cheaper-fuel-cells",
+   "title": "Chemical principle may help make fuel cells cheaper",
+   "summary": "Researchers identified a chemical principle explaining why pairs of atoms can outperform single atoms in energy conversion, which could lower fuel cell costs.",
+   "why": "Early lab-stage insight, with benefits still to be shown.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+   "score": 5,
+   "category": "Energy",
+   "region": "Global",
+   "published": "2026-12-04T23:09:11Z",
+   "continent": "Global",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Un principi químic podria ajudar a abaratir les piles de combustible",
+     "summary": "Investigadors han identificat un principi químic que explica per què parells d'àtoms poden superar els àtoms individuals en la conversió d'energia, cosa que podria reduir el cost de les piles de combustible.",
+     "why": "Idea incipient a escala de laboratori, els beneficis encara s'han de demostrar."
+    },
+    "fr": {
+     "title": "Un principe chimique pourrait aider à réduire le coût des piles à combustible",
+     "summary": "Des chercheurs ont identifié un principe chimique expliquant pourquoi des paires d'atomes peuvent surpasser des atomes isolés dans la conversion d'énergie, ce qui pourrait faire baisser le coût des piles à combustible.",
+     "why": "Résultat encore au stade du laboratoire, dont les bénéfices restent à démontrer."
+    },
+    "ru": {
+     "title": "Химический принцип может помочь удешевить топливные элементы",
+     "summary": "Исследователи выявили химический принцип, объясняющий, почему пары атомов могут превосходить одиночные атомы в преобразовании энергии, что может снизить стоимость топливных элементов.",
+     "why": "Ранний результат на уровне лабораторных исследований, выгоды ещё предстоит показать."
+    }
+   }
+  },
+  {
+   "id": "sd-giant-weta-recovery-new-zealand",
+   "title": "Giant wetas released to rebuild wild populations in New Zealand",
+   "summary": "Conservationists in New Zealand have released over 11,000 giant wetas, one of the world's largest insects, establishing new wild populations.",
+   "why": "Concrete recovery of a threatened species through breeding and release.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "score": 8,
+   "category": "Animals",
+   "region": "New Zealand",
+   "published": "2026-12-04T22:35:33Z",
+   "continent": "Oceania",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "S'alliberen weta gegants per reconstruir les poblacions salvatges a Nova Zelanda",
+     "summary": "Els conservacionistes de Nova Zelanda han alliberat més de 11.000 weta gegants, un dels insectes més grans del món, i han establert noves poblacions salvatges.",
+     "why": "Recuperació concreta d'una espècie amenaçada mitjançant la cria i l'alliberament."
+    },
+    "fr": {
+     "title": "Des wetas géants relâchés pour reconstituer les populations sauvages en Nouvelle-Zélande",
+     "summary": "Des conservationnistes néo-zélandais ont relâché plus de 11 000 wetas géants, l'un des plus grands insectes du monde, établissant ainsi de nouvelles populations sauvages.",
+     "why": "Rétablissement concret d'une espèce menacée grâce à l'élevage et au relâchement."
+    },
+    "ru": {
+     "title": "Гигантских вет выпустили на волю в Новой Зеландии для восстановления диких популяций",
+     "summary": "Природоохранники Новой Зеландии выпустили более 11 000 гигантских вет, одних из крупнейших насекомых в мире, и создали новые дикие популяции.",
+     "why": "Реальное восстановление угрожаемого вида благодаря разведению и выпуску в природу."
+    }
+   }
+  },
   {
    "id": "mb-renewables-keep-growing-despite-talks",
    "title": "Renewable power keeps growing worldwide",
@@ -43,6 +229,68 @@
      "title": "Производство возобновляемой энергии во всём мире продолжает расти",
      "summary": "Выработка электроэнергии из ветра и солнца за последнее десятилетие резко выросла и продолжает расти, несмотря на то что последние климатические переговоры ООН завершились без соглашения.",
      "why": "Устойчивый реальный рост чистой энергетики, хотя переговоры зашли в тупик."
+    }
+   }
+  },
+  {
+   "id": "an-seychelles-champion-of-the-earth-marine",
+   "title": "Seychelles named UN Champion of the Earth for marine conservation",
+   "summary": "The UN Environment Programme honoured Seychelles as a Champion of the Earth for its leadership in marine conservation.",
+   "why": "Recognition of lasting ocean protection by a small nation.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/04/environment-seychelles-wins-un-award-for-marine-conservation/",
+   "score": 8,
+   "category": "Environment",
+   "region": "Seychelles",
+   "published": "2026-12-04T20:19:38Z",
+   "continent": "Africa",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Les Seychelles reben el títol de Campiones de la Terra de l'ONU per la conservació marina",
+     "summary": "El Programa de les Nacions Unides per al Medi Ambient ha distingit les Seychelles com a Campiones de la Terra pel seu lideratge en la conservació marina.",
+     "why": "Reconeixement de la protecció duradora dels oceans per part d'un petit estat."
+    },
+    "fr": {
+     "title": "Les Seychelles distinguées Champion de la Terre de l'ONU pour la conservation marine",
+     "summary": "Le Programme des Nations unies pour l'environnement a honoré les Seychelles en leur décernant le titre de Champion de la Terre pour leur leadership en matière de conservation marine.",
+     "why": "Reconnaissance de la protection durable des océans par un petit pays."
+    },
+    "ru": {
+     "title": "Сейшельские Острова удостоены звания «Чемпион Земли» ООН за охрану морской среды",
+     "summary": "Программа ООН по окружающей среде отметила Сейшельские Острова званием «Чемпион Земли» за лидерство в сохранении морской среды.",
+     "why": "Признание долговременной защиты океана небольшой страной."
+    }
+   }
+  },
+  {
+   "id": "sd-blue-suckers-missouri-river-130-years",
+   "title": "Blue suckers in Montana's Missouri River found to live over 130 years",
+   "summary": "Researchers found that blue suckers in Montana's Missouri River can live more than 130 years, among the longest-lived fish in North America.",
+   "why": "Surprising find that signals long-lived, resilient fish populations.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+   "score": 6,
+   "category": "Animals",
+   "region": "Montana, USA",
+   "published": "2026-12-04T17:53:21Z",
+   "continent": "North America",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Es comprova que els peixos blue sucker del riu Missouri, a Montana, poden viure més de 130 anys",
+     "summary": "Investigadors han descobert que els blue sucker del riu Missouri, a Montana, poden viure més de 130 anys, cosa que els situa entre els peixos amb més esperança de vida d'Amèrica del Nord.",
+     "why": "Descobriment sorprenent que indica poblacions de peixos longeus i resistents."
+    },
+    "fr": {
+     "title": "Des blue suckers du fleuve Missouri, dans le Montana, peuvent vivre plus de 130 ans",
+     "summary": "Des chercheurs ont découvert que les blue suckers du fleuve Missouri, dans le Montana, peuvent vivre plus de 130 ans, ce qui en fait l'un des poissons les plus longévifs d'Amérique du Nord.",
+     "why": "Découverte surprenante, signe de populations de poissons longévives et résistantes."
+    },
+    "ru": {
+     "title": "Голубые сосуны из реки Миссури в Монтане могут жить более 130 лет",
+     "summary": "Исследователи установили, что голубые сосуны из реки Миссури в штате Монтана могут жить более 130 лет, что делает их одними из самых долгоживущих рыб Северной Америки.",
+     "why": "Неожиданное открытие, указывающее на долгоживущие и устойчивые популяции рыб."
     }
    }
   },
@@ -202,6 +450,37 @@
    }
   },
   {
+   "id": "an-edmundo-gonzalez-returns-venezuela",
+   "title": "Edmundo Gonzalez returns to Venezuela after 27 months in exile",
+   "summary": "Opposition leader Edmundo Gonzalez returned to Venezuela after 27 months in Spain and was welcomed by crowds of supporters.",
+   "why": "Hopeful for supporters, but the political outcome is uncertain.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
+   "score": 5,
+   "category": "Society",
+   "region": "Venezuela",
+   "published": "2026-12-04T10:20:23Z",
+   "continent": "South America",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Edmundo González torna a Veneçuela després de 27 mesos a l'exili",
+     "summary": "El líder de l'oposició Edmundo González ha tornat a Veneçuela després de 27 mesos a Espanya, i ha estat rebut per multituds de simpatitzants.",
+     "why": "Esperançador per als seguidors, però el resultat polític és incert."
+    },
+    "fr": {
+     "title": "Edmundo González rentre au Venezuela après 27 mois d'exil",
+     "summary": "Le dirigeant de l'opposition Edmundo González est rentré au Venezuela après 27 mois passés en Espagne, accueilli par des foules de partisans.",
+     "why": "Motif d'espoir pour ses partisans, mais l'issue politique reste incertaine."
+    },
+    "ru": {
+     "title": "Эдмундо Гонсалес вернулся в Венесуэлу после 27 месяцев изгнания",
+     "summary": "Лидер оппозиции Эдмундо Гонсалес вернулся в Венесуэлу после 27 месяцев в Испании; его встретили толпы сторонников.",
+     "why": "Вселяет надежду сторонникам, но политический исход остаётся неопределённым."
+    }
+   }
+  },
+  {
    "id": "mb-model-ecocide-law-latin-america",
    "title": "Coalition launches model ecocide law for Latin America",
    "summary": "A coalition has published a Model Ecocide Law for Latin America, a ready-to-adapt legal framework meant to help countries criminalize severe environmental destruction.",
@@ -229,6 +508,37 @@
      "title": "Коалиция представила типовой закон об экоциде для Латинской Америки",
      "summary": "Коалиция опубликовала типовой закон об экоциде для Латинской Америки: готовую к адаптации правовую основу, которая поможет странам криминализировать серьёзное разрушение окружающей среды.",
      "why": "Полезный инструмент, но пока ни одна страна его не приняла."
+    }
+   }
+  },
+  {
+   "id": "rtbc-nebraska-london-community-resolutions",
+   "title": "Nebraska group and London startup pursue small community goals",
+   "summary": "A Nebraska group sets small, low-cost goals to improve its community, while a London startup gives discarded Christmas items a second life.",
+   "why": "Small local initiatives with modest but real community benefit.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+   "score": 6,
+   "category": "Society",
+   "region": "Nebraska, USA",
+   "published": "2026-12-04T08:00:11Z",
+   "continent": "North America",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Un grup de Nebraska i una startup de Londres persegueixen petites metes comunitàries",
+     "summary": "Un grup de Nebraska es fixa metes petites i de baix cost per millorar la seva comunitat, mentre que una startup de Londres dona una segona vida als articles de Nadal que s'han descartat.",
+     "why": "Petites iniciatives locals amb un benefici comunitari modest però real."
+    },
+    "fr": {
+     "title": "Un groupe du Nebraska et une start-up londonienne poursuivent de petits objectifs communautaires",
+     "summary": "Un groupe du Nebraska se fixe de petits objectifs peu coûteux pour améliorer sa communauté, tandis qu'une start-up londonienne donne une seconde vie aux articles de Noël mis au rebut.",
+     "why": "De petites initiatives locales aux retombées modestes mais réelles pour la communauté."
+    },
+    "ru": {
+     "title": "Группа из Небраски и лондонский стартап ставят перед собой небольшие общественные цели",
+     "summary": "Группа из Небраски ставит себе небольшие и недорогие цели по улучшению жизни в своём сообществе, а лондонский стартап даёт вторую жизнь выброшенным рождественским украшениям.",
+     "why": "Небольшие местные инициативы, приносящие скромную, но реальную пользу сообществу."
     }
    }
   },
@@ -322,6 +632,68 @@
      "title": "Документальный фильм о деревне в Гималаях, которая почитает рыжешейных калао",
      "summary": "Двое кинематографистов провели два с половиной года, снимая деревню в холмах Дарджилинга, которая считает рыжешейных калао своими предками.",
      "why": "История культурной и природоохранной направленности, местного масштаба."
+    }
+   }
+  },
+  {
+   "id": "mb-sacred-forests-30x30-study",
+   "title": "Study asks whether sacred forests could count toward 30x30 targets",
+   "summary": "A review tests whether sacred forests protected by communities could count as other effective area-based conservation measures toward the global 30x30 goal.",
+   "why": "Could widen protection, but it is a proposal under review.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-03T22:51:23Z",
+   "continent": "Global",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi analitza si els boscos sagrats podrien comptar cap als objectius 30x30",
+     "summary": "Una revisió analitza si els boscos sagrats protegits per comunitats podrien comptar com a altres mesures efectives de conservació basades en àrees cap a l'objectiu global 30x30.",
+     "why": "Podria ampliar la protecció, però es tracta d'una proposta en revisió."
+    },
+    "fr": {
+     "title": "Une étude examine si les forêts sacrées pourraient compter dans les objectifs 30x30",
+     "summary": "Une revue examine si les forêts sacrées protégées par les communautés pourraient être comptabilisées comme d'autres mesures efficaces de conservation par zone dans le cadre de l'objectif mondial 30x30.",
+     "why": "Pourrait élargir la protection, mais il s'agit d'une proposition encore à l'étude."
+    },
+    "ru": {
+     "title": "Исследование выясняет, могут ли священные леса засчитываться в цели 30х30",
+     "summary": "В обзоре проверяется, могут ли священные леса, находящиеся под защитой общин, учитываться как другие эффективные меры сохранения территорий в рамках глобальной цели 30х30.",
+     "why": "Может расширить охрану природы, но это предложение, находящееся на рассмотрении."
+    }
+   }
+  },
+  {
+   "id": "an-senegal-navy-rescues-1350-migrants",
+   "title": "Senegal navy rescues 1,350 migrants from nine boats",
+   "summary": "Senegal's navy reported rescuing 1,350 people from nine vessels between November 24 and December 2.",
+   "why": "Lives saved, though it reflects a continuing dangerous crisis.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/senegal-navy-rescues-1350-migrants-from-nine-boats/",
+   "score": 5,
+   "category": "Society",
+   "region": "Senegal",
+   "published": "2026-12-03T18:48:48Z",
+   "continent": "Africa",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "La marina senegalesa rescata 1.350 migrants de nou embarcacions",
+     "summary": "La marina del Senegal ha informat que va rescatar 1.350 persones de nou vaixells entre el 24 de novembre i el 2 de desembre.",
+     "why": "Vides salvades, tot i que reflecteix una crisi perillosa que continua."
+    },
+    "fr": {
+     "title": "La marine sénégalaise secourt 1 350 migrants à bord de neuf embarcations",
+     "summary": "La marine sénégalaise a annoncé avoir secouru 1 350 personnes à bord de neuf embarcations entre le 24 novembre et le 2 décembre.",
+     "why": "Des vies sauvées, même si cela reflète une crise dangereuse qui se poursuit."
+    },
+    "ru": {
+     "title": "ВМС Сенегала спасли 1350 мигрантов с девяти лодок",
+     "summary": "ВМС Сенегала сообщили о спасении 1350 человек с девяти судов в период с 24 ноября по 2 декабря.",
+     "why": "Спасены жизни, хотя это отражает продолжающийся опасный кризис."
     }
    }
   },
@@ -605,6 +977,37 @@
    }
   },
   {
+   "id": "an-caf-awards-hakimi-chainga",
+   "title": "Hakimi and Chainga named African players of the year",
+   "summary": "Morocco's Achraf Hakimi and Malawi's Temwa Chainga were named the men's and women's African players of the year at the CAF awards.",
+   "why": "Celebration of sporting achievement across the continent.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/pix-of-the-day-3rd-december-2026-achraf-hakimi-wins-mens-african-player-of-the-year-award/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Morocco and Malawi",
+   "published": "2026-12-03T11:56:31Z",
+   "continent": "Africa",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Hakimi i Chainga, escollits millors jugadors africans de l'any",
+     "summary": "Achraf Hakimi, del Marroc, i Temwa Chainga, de Malawi, han estat nomenats millor jugador i millor jugadora africans de l'any en els premis de la CAF.",
+     "why": "Reconeixement de l'èxit esportiu arreu del continent."
+    },
+    "fr": {
+     "title": "Hakimi et Chainga élus meilleurs joueurs africains de l'année",
+     "summary": "Le Marocain Achraf Hakimi et la Malawienne Temwa Chainga ont été désignés meilleur joueur et meilleure joueuse africains de l'année lors des trophées de la CAF.",
+     "why": "Célébration de la réussite sportive sur l'ensemble du continent."
+    },
+    "ru": {
+     "title": "Хакими и Чайнга признаны лучшими футболистами Африки",
+     "summary": "Марокканец Ашраф Хакими и малавийка Темва Чайнга признаны лучшим футболистом и лучшей футболисткой Африки на церемонии наград CAF.",
+     "why": "Празднование спортивных достижений на всём континенте."
+    }
+   }
+  },
+  {
    "id": "mb-photography-and-ai-track-humpback-whale-recovery-o",
    "title": "Photography and AI track humpback whale recovery off Rio",
    "summary": "Researchers in Rio de Janeiro photograph whale tails and log sightings to document the species' comeback.",
@@ -880,6 +1283,68 @@
      "title": "Морского конька обнаружили на восстановленных посидониевых лугах в Неаполитанском заливе",
      "summary": "Исследователи из подводного парка Гаиола в Италии нашли длиннорылого морского конька среди восстановленных лугов посидонии.",
      "why": "Восстановление среды обитания возвращает дикую природу."
+    }
+   }
+  },
+  {
+   "id": "mb-dutch-airport-seizes-vallarta-mud-turtles",
+   "title": "Dutch authorities seize 26 critically endangered turtles at Schiphol",
+   "summary": "Dutch authorities seized 26 critically endangered Vallarta mud turtles from a passenger's luggage at Schiphol airport, about 10% of the species' population.",
+   "why": "Wildlife trafficking was stopped, though the species remains at risk.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/26-rare-turtles-representing-10-of-species-population-seized-at-dutch-airport/",
+   "score": 5,
+   "category": "Animals",
+   "region": "Netherlands",
+   "published": "2026-12-03T04:19:06Z",
+   "continent": "Europe",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Les autoritats neerlandeses confisquen 26 tortugues en perill crític d'extinció a Schiphol",
+     "summary": "Les autoritats neerlandeses han confiscat 26 tortugues de fang de Vallarta, una espècie en perill crític d'extinció, de l'equipatge d'un passatger a l'aeroport de Schiphol, cosa que equival a uns 10% de la població de l'espècie.",
+     "why": "S'ha aturat un cas de tràfic de fauna, tot i que l'espècie continua en risc."
+    },
+    "fr": {
+     "title": "Les autorités néerlandaises saisissent 26 tortues en danger critique à Schiphol",
+     "summary": "Les autorités néerlandaises ont saisi 26 tortues fangeuses de Vallarta, espèce en danger critique d'extinction, dans les bagages d'un passager à l'aéroport de Schiphol, soit environ 10 % de la population de l'espèce.",
+     "why": "Un trafic d'espèces sauvages a été interrompu, mais l'espèce reste menacée."
+    },
+    "ru": {
+     "title": "Власти Нидерландов изъяли в аэропорту Схипхол 26 черепах, находящихся на грани исчезновения",
+     "summary": "Власти Нидерландов изъяли из багажа пассажира в аэропорту Схипхол 26 грязевых черепах из Вальярты, находящихся под критической угрозой исчезновения, что составляет около 10% популяции этого вида.",
+     "why": "Незаконная торговля дикими животными пресечена, однако вид по-прежнему находится под угрозой."
+    }
+   }
+  },
+  {
+   "id": "mb-kashmir-weather-monitoring-cloudbursts",
+   "title": "Better weather monitoring could limit cloudburst damage in Kashmir",
+   "summary": "After a cloudburst flooded homes, roads and a school in Budgam district, experts say improved weather monitoring could reduce future damage.",
+   "why": "A useful warning with a practical remedy, but damage already occurred.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-kashmir-better-weather-monitoring-could-help-mitigate-cloudburst-damage/",
+   "score": 4,
+   "category": "Environment",
+   "region": "Kashmir, India",
+   "published": "2026-12-02T23:32:41Z",
+   "continent": "Asia",
+   "added": "2026-12-06T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Una millor vigilància meteorològica podria limitar els danys dels ruixats torrencials a Caixmir",
+     "summary": "Després que un ruixat torrencial inundés cases, carreteres i una escola al districte de Budgam, experts afirmen que una millor vigilància meteorològica podria reduir els danys futurs.",
+     "why": "Un avís útil amb una solució pràctica, però els danys ja s'han produït."
+    },
+    "fr": {
+     "title": "Une meilleure surveillance météorologique pourrait limiter les dégâts des trombes d'eau au Cachemire",
+     "summary": "Après qu'une trombe d'eau a inondé des habitations, des routes et une école dans le district de Budgam, des experts estiment qu'une meilleure surveillance météorologique pourrait réduire les dégâts futurs.",
+     "why": "Un avertissement utile assorti d'une solution concrète, mais les dégâts sont déjà survenus."
+    },
+    "ru": {
+     "title": "Улучшение метеонаблюдения может ограничить ущерб от ливней в Кашмире",
+     "summary": "После ливня, затопившего дома, дороги и школу в округе Будгам, эксперты заявили, что совершенствование метеонаблюдения может помочь уменьшить ущерб в будущем.",
+     "why": "Полезное предупреждение с практичным решением, но ущерб уже нанесён."
     }
    }
   },
@@ -3701,471 +4166,6 @@
      "title": "Женщины-фермеры выращивают исчезающие гималайские лекарственные растения",
      "summary": "Женщины в Уттаракханде выращивают находящиеся под угрозой исчезновения высокогорные растения, такие как кутки, что снижает чрезмерный сбор в альпийских лугах.",
      "why": "Охрана природы под руководством общин, которая также поддерживает источники дохода."
-    }
-   }
-  },
-  {
-   "id": "tbi-ujani-deccan-mahseer-release",
-   "title": "One million Deccan Mahseer released into Ujani reservoir",
-   "summary": "BNHS with Cipla Foundation and Tata Power released 10 lakh native fish as part of a ten-year effort to restore the once-rare species.",
-   "why": "Large long-term restoration effort for a threatened fish.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/deccan-mahseer-conservation-ujani-reservoir-fish-restoration-12833875",
-   "score": 7,
-   "category": "Animals",
-   "region": "Maharashtra, India",
-   "published": "2026-11-26T06:13:59Z",
-   "continent": "Asia",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Un milió de mahseers del Deccan alliberats al pantà d'Ujani",
-     "summary": "La BNHS, amb la Cipla Foundation i Tata Power, ha alliberat un milió de peixos autòctons com a part d'un esforç de deu anys per restaurar aquesta espècie, que abans era molt rara.",
-     "why": "Un gran esforç de restauració a llarg termini per a un peix amenaçat."
-    },
-    "fr": {
-     "title": "Un million de mahseers du Deccan relâchés dans le réservoir d'Ujani",
-     "summary": "La BNHS, avec la Cipla Foundation et Tata Power, a relâché un million de poissons indigènes dans le cadre d'un effort de dix ans pour restaurer cette espèce autrefois rare.",
-     "why": "Un vaste effort de restauration à long terme pour un poisson menacé."
-    },
-    "ru": {
-     "title": "Миллион махсиров Деккана выпущен в водохранилище Уджани",
-     "summary": "BNHS совместно с Cipla Foundation и Tata Power выпустила миллион местных рыб в рамках десятилетней программы по восстановлению этого когда-то редкого вида.",
-     "why": "Масштабные долгосрочные усилия по восстановлению вида рыбы, находящегося под угрозой."
-    }
-   }
-  },
-  {
-   "id": "sd-brine-pools-red-sea-floor-microbial-life",
-   "title": "Salty, oxygen-free brine pools on the Red Sea floor host microbial life",
-   "summary": "Researchers found very salty, oxygen-free brine pools deep under the Red Sea that nonetheless support microbial life.",
-   "why": "Interesting discovery with no direct benefit yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Red Sea",
-   "published": "2026-11-26T02:42:37Z",
-   "continent": "Global",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Els bassins de salmorra sense oxigen del fons del mar Roig acullen vida microbiana",
-     "summary": "Investigadors han trobat bassins de salmorra molt salada i sense oxigen a gran profunditat sota el mar Roig, que, tot i així, sostenen vida microbiana.",
-     "why": "Descobriment interessant, però encara sense benefici directe."
-    },
-    "fr": {
-     "title": "Des bassins de saumure salée et sans oxygène au fond de la mer Rouge abritent de la vie microbienne",
-     "summary": "Des chercheurs ont découvert, à grande profondeur sous la mer Rouge, des bassins de saumure très salée et dépourvus d'oxygène qui abritent néanmoins une vie microbienne.",
-     "why": "Découverte intéressante, sans avantage direct pour l'instant."
-    },
-    "ru": {
-     "title": "Солёные бассейны рассола без кислорода на дне Красного моря населены микроорганизмами",
-     "summary": "Учёные обнаружили глубоко под Красным морем очень солёные бассейны рассола без кислорода, в которых, тем не менее, существует микробная жизнь.",
-     "why": "Интересное открытие, но пока без прямой пользы."
-    }
-   }
-  },
-  {
-   "id": "mb-terrapin-guardians-terengganu-malaysia",
-   "title": "Former egg collectors now guard Malaysia's endangered river terrapin nests",
-   "summary": "In Terengganu, ex-egg collectors patrol riverbanks as Terrapin Guardians, having incubated 13,224 eggs and released over 8,200 hatchlings.",
-   "why": "Measurable recovery effort for a critically endangered species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/the-night-watchmen-guarding-malaysias-critically-endangered-river-terrapins/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Terengganu, Malaysia",
-   "published": "2026-11-26T02:00:42Z",
-   "continent": "Asia",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Antics recol·lectors d'ous vigilen ara els nius de les tortugues de riu en perill de Malàisia",
-     "summary": "A Terengganu, antics recol·lectors d'ous patrullen les ribes dels rius com a Terrapin Guardians, després d'incubar 13.224 ous i alliberar més de 8.200 cries.",
-     "why": "Esforç de recuperació mesurable per a una espècie en perill crític."
-    },
-    "fr": {
-     "title": "D'anciens ramasseurs d'œufs veillent désormais sur les nids des tortues fluviales menacées de Malaisie",
-     "summary": "À Terengganu, d'anciens ramasseurs d'œufs patrouillent sur les berges en tant que « Terrapin Guardians ». Ils ont incubé 13 224 œufs et relâché plus de 8 200 jeunes tortues.",
-     "why": "Effort de restauration mesurable pour une espèce en danger critique."
-    },
-    "ru": {
-     "title": "Бывшие собиратели яиц теперь охраняют гнёзда исчезающих речных черепах Малайзии",
-     "summary": "В Тренгану бывшие сборщики яиц патрулируют берега рек в качестве Terrapin Guardians: они инкубировали 13 224 яйца и выпустили более 8 200 детёнышей.",
-     "why": "Поддающиеся измерению усилия по восстановлению вида, которому грозит критическая опасность исчезновения."
-    }
-   }
-  },
-  {
-   "id": "mb-lula-recognizes-raoni-indigenous-territory",
-   "title": "Lula recognizes Indigenous territory of Chief Raoni's peoples",
-   "summary": "Brazil's president signed an order recognizing the Mebêngôkre and Yudjá peoples' permanent right to the 362,000-hectare Kapôt Nhĩnore territory; further steps remain.",
-   "why": "Significant land-rights step, but formal recognition is not complete.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/brazils-president-lula-moves-to-recognize-chief-raonis-indigenous-land/",
-   "score": 7,
-   "category": "Society",
-   "region": "Brazil",
-   "published": "2026-11-25T21:26:23Z",
-   "continent": "South America",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Lula reconeix el territori indígena dels pobles del cap Raoni",
-     "summary": "El president del Brasil ha signat un decret pel qual reconeix el dret permanent dels pobles mebêngôkre i yudjá sobre el territori Kapôt Nhĩnore, de 362.000 hectàrees; encara queden passos per fer.",
-     "why": "Pas important en drets sobre la terra, però el reconeixement formal no és complet."
-    },
-    "fr": {
-     "title": "Lula reconnaît le territoire autochtone des peuples du chef Raoni",
-     "summary": "Le président brésilien a signé un décret reconnaissant le droit permanent des peuples mebêngôkre et yudjá sur le territoire de Kapôt Nhĩnore, d'une superficie de 362 000 hectares ; d'autres étapes restent à franchir.",
-     "why": "Avancée significative pour les droits fonciers, mais la reconnaissance formelle n'est pas achevée."
-    },
-    "ru": {
-     "title": "Лула признал территорию коренных народов вождя Рауни",
-     "summary": "Президент Бразилии подписал указ, признающий за народами mebêngôkre и yudjá постоянное право на территорию Kapôt Nhĩnore площадью 362 000 гектаров; впереди ещё несколько шагов.",
-     "why": "Значимый шаг в сфере земельных прав, однако формальное признание ещё не завершено."
-    }
-   }
-  },
-  {
-   "id": "gnn-stolen-romanesque-virgin-recovered-navarre",
-   "title": "Stolen 13th-century Virgin carving recovered after nearly 50 years",
-   "summary": "Detectives have recovered a Romanesque Virgin Mary sculpture stolen in 1979 from a church in Navarre, Spain.",
-   "why": "A lost heritage object returns home, a local rather than broad benefit.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Navarre, Spain",
-   "published": "2026-11-25T19:30:55Z",
-   "continent": "Europe",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Recuperada una talla de la Mare de Déu del segle XIII robada fa gairebé 50 anys",
-     "summary": "Els detectius han recuperat una escultura romànica de la Mare de Déu robada el 1979 d'una església de Navarra (Espanya).",
-     "why": "Un objecte patrimonial perdut torna a casa, un benefici més local que general."
-    },
-    "fr": {
-     "title": "Une statue de la Vierge du XIIIe siècle volée il y a près de cinquante ans retrouvée",
-     "summary": "Des enquêteurs ont retrouvé une sculpture romane de la Vierge Marie, volée en 1979 dans une église de Navarre, en Espagne.",
-     "why": "Un objet du patrimoine perdu retrouve sa place d'origine, un bénéfice local plutôt que large."
-    },
-    "ru": {
-     "title": "Похищенная скульптура Девы Марии XIII века найдена спустя почти 50 лет",
-     "summary": "Детективам удалось найти романскую скульптуру Девы Марии, похищенную в 1979 году из церкви в Наварре (Испания).",
-     "why": "Утраченный объект культурного наследия возвращается домой; польза скорее местная, чем широкая."
-    }
-   }
-  },
-  {
-   "id": "am-seabirds-fitted-with-sensors-to-monitor-the-ocean",
-   "title": "Seabirds Fitted With Sensors to Monitor the Ocean",
-   "summary": "Researchers fitted seabirds with audio recorders and tracking devices to monitor activity across the ocean.",
-   "why": "Animal-borne sensors can improve ocean monitoring with low impact.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/11/the-oceans-newest-surveillance-network-has-feathers/?utm_source=rss&utm_medium=rss&utm_campaign=the-oceans-newest-surveillance-network-has-feathers",
-   "score": 6,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-11-25T19:00:00Z",
-   "continent": "Global",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Ocells marins equipats amb sensors per vigilar l'oceà",
-     "summary": "Investigadors han equipat ocells marins amb enregistradors d'àudio i dispositius de seguiment per controlar l'activitat a tot l'oceà.",
-     "why": "Els sensors instal·lats en animals poden millorar la vigilància oceànica amb un impacte baix."
-    },
-    "fr": {
-     "title": "Des oiseaux de mer équipés de capteurs pour surveiller l'océan",
-     "summary": "Des chercheurs ont équipé des oiseaux de mer d'enregistreurs audio et de dispositifs de suivi pour observer l'activité à travers l'océan.",
-     "why": "Les capteurs fixés aux animaux peuvent améliorer la surveillance des océans avec un faible impact."
-    },
-    "ru": {
-     "title": "Морских птиц оснастили датчиками для мониторинга океана",
-     "summary": "Исследователи оснастили морских птиц аудиорегистраторами и устройствами слежения, чтобы отслеживать активность по всему океану.",
-     "why": "Датчики, установленные на животных, могут улучшить мониторинг океана при слабом воздействии на них."
-    }
-   }
-  },
-  {
-   "id": "gr-michigan-pauses-permits-to-replace-line-5-oil-pipe",
-   "title": "Michigan pauses permits to replace Line 5 oil pipeline",
-   "summary": "Governor Gretchen Whitmer paused pending state permits for replacing the Line 5 pipeline under the Straits of Mackinac.",
-   "why": "A pause, not a final decision, but welcomed by those worried about spills.",
-   "source": "Grist",
-   "url": "https://grist.org/energy/michigan-line-5-permit-pause-straits-of-mackinac-oil-pipeline/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Michigan, USA",
-   "published": "2026-11-25T17:52:27Z",
-   "continent": "North America",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Michigan suspèn els permisos per substituir l'oleoducte Line 5",
-     "summary": "La governadora Gretchen Whitmer ha paralitzat els permisos estatals pendents per substituir la canonada de la Line 5 sota l'estret de Mackinac.",
-     "why": "Una pausa, no una decisió definitiva, però ben acollida per qui està preocupat pels vessaments."
-    },
-    "fr": {
-     "title": "Le Michigan suspend les autorisations pour remplacer l'oléoduc Line 5",
-     "summary": "La gouverneure Gretchen Whitmer a suspendu les autorisations étatiques en attente pour remplacer la canalisation Line 5 sous le détroit de Mackinac.",
-     "why": "Une pause, et non une décision définitive, mais saluée par ceux qui craignent les déversements."
-    },
-    "ru": {
-     "title": "Мичиган приостановил выдачу разрешений на замену нефтепровода Line 5",
-     "summary": "Губернатор Гретхен Уитмер приостановила рассмотрение государственных разрешений на замену трубопровода Line 5 под проливом Макино.",
-     "why": "Это пауза, а не окончательное решение, но её приветствуют те, кто опасается разливов."
-    }
-   }
-  },
-  {
-   "id": "mb-iccat-atlantic-shark-finning-rules",
-   "title": "Atlantic nations adopt new shark finning rules",
-   "summary": "ICCAT members agreed a compromise that could require sharks to keep fins naturally attached by 2029 or 2030, with temporary exceptions for frozen catch.",
-   "why": "Progress for sharks, though weaker than conservationists wanted.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/nations-hail-new-shark-finning-rules-in-the-atlantic-conservationists-say-japan-blocked-better-ones/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Atlantic Ocean",
-   "published": "2026-11-25T17:52:18Z",
-   "continent": "Global",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Els països de l'Atlàntic adopten noves normes sobre l'aleteig de taurons",
-     "summary": "Els membres de la ICCAT han acordat un compromís que podria obligar a mantenir les aletes dels taurons unides de manera natural el 2029 o el 2030, amb excepcions temporals per a la captura congelada.",
-     "why": "Progrés per als taurons, tot i que és més feble del que volien els conservacionistes."
-    },
-    "fr": {
-     "title": "Les nations de l'Atlantique adoptent de nouvelles règles sur l'ablation des ailerons de requins",
-     "summary": "Les membres de l'ICCAT ont convenu d'un compromis qui pourrait imposer de garder les ailerons des requins naturellement attachés d'ici 2029 ou 2030, avec des exceptions temporaires pour les prises congelées.",
-     "why": "Progrès pour les requins, bien que plus faible que ce que souhaitaient les défenseurs de la conservation."
-    },
-    "ru": {
-     "title": "Страны Атлантики приняли новые правила против удаления плавников у акул",
-     "summary": "Члены ICCAT достигли компромисса, который может обязать сохранять плавники акул естественно прикреплёнными к телу к 2029 или 2030 году, с временными исключениями для замороженного улова.",
-     "why": "Прогресс для акул, однако он слабее, чем хотели защитники природы."
-    }
-   }
-  },
-  {
-   "id": "an-rabat-festival-showcases-african-and-middle-easter",
-   "title": "Rabat Festival Showcases African and Middle Eastern Musicians",
-   "summary": "The 13th Visa For Music festival in Rabat presented 28 live showcases by African and Middle Eastern musicians.",
-   "why": "A cultural event connecting musicians across regions.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/25/moroccan-festival-celebrates-african-and-middle-eastern-musicians/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Morocco",
-   "published": "2026-11-25T17:10:16Z",
-   "continent": "Africa",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Un festival de Rabat presenta músics africans i d'Orient Mitjà",
-     "summary": "El 13è festival Visa For Music de Rabat va presentar 28 actuacions en directe de músics africans i d'Orient Mitjà.",
-     "why": "Un esdeveniment cultural que connecta músics de diferents regions."
-    },
-    "fr": {
-     "title": "Un festival à Rabat met en lumière des musiciens africains et moyen-orientaux",
-     "summary": "La 13e édition du festival Visa For Music, à Rabat, a proposé 28 showcases en direct de musiciens africains et moyen-orientaux.",
-     "why": "Un événement culturel qui relie des musiciens de différentes régions."
-    },
-    "ru": {
-     "title": "На фестивале в Рабате выступили музыканты из Африки и Ближнего Востока",
-     "summary": "На 13-м фестивале Visa For Music в Рабате прошли 28 концертных показов музыкантов из Африки и Ближнего Востока.",
-     "why": "Культурное событие, объединяющее музыкантов из разных регионов."
-    }
-   }
-  },
-  {
-   "id": "gnn-roman-glass-found-in-xiongnu-noble-s-tomb-in-mongo",
-   "title": "Roman Glass Found in Xiongnu Noble's Tomb in Mongolia",
-   "summary": "Excavation of a Xiongnu elite tomb in Mongolia uncovered objects that originated in Classical Rome, showing Silk Road links.",
-   "why": "An archaeological find that adds to historical knowledge.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Mongolia",
-   "published": "2026-11-25T16:30:05Z",
-   "continent": "Asia",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Vidre romà trobat a la tomba d'un noble xiongnu a Mongòlia",
-     "summary": "L'excavació d'una tomba d'elit xiongnu a Mongòlia ha descobert objectes originaris de la Roma clàssica, que mostren vincles amb la Ruta de la Seda.",
-     "why": "Una troballa arqueològica que amplia el coneixement històric."
-    },
-    "fr": {
-     "title": "Du verre romain découvert dans la tombe d'un noble xiongnu en Mongolie",
-     "summary": "La fouille d'une tombe d'élite xiongnu en Mongolie a mis au jour des objets originaires de la Rome classique, témoignant des liens de la route de la Soie.",
-     "why": "Une découverte archéologique qui enrichit les connaissances historiques."
-    },
-    "ru": {
-     "title": "Римское стекло найдено в гробнице знатного хунну в Монголии",
-     "summary": "Раскопки элитной гробницы хунну в Монголии обнаружили предметы античного Рима, что свидетельствует о связях по Великому шёлковому пути.",
-     "why": "Археологическая находка, которая дополняет исторические знания."
-    }
-   }
-  },
-  {
-   "id": "gnn-autos-for-love-cars",
-   "title": "Texas couple refurbishes donated cars and gives them to neighbours in need",
-   "summary": "An auto-repair couple in Texas repairs donated vehicles and hands them to neighbours who lack transport, helping people reach work and appointments.",
-   "why": "Direct, local help, though limited in scale.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
-   "score": 6,
-   "category": "Society",
-   "region": "Texas, USA",
-   "published": "2026-11-25T14:00:36Z",
-   "continent": "North America",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Una parella de Texas restaura cotxes donats i els regala a veïns necessitats",
-     "summary": "Una parella que regenta un taller de reparació d'automòbils a Texas arregla vehicles donats i els lliura a veïns que no tenen transport, perquè puguin anar a la feina i a les cites mèdiques.",
-     "why": "Ajuda directa i local, tot i que d'abast limitat."
-    },
-    "fr": {
-     "title": "Un couple du Texas remet en état des voitures données et les offre à des voisins dans le besoin",
-     "summary": "Ce couple de mécaniciens du Texas répare des véhicules donnés et les remet à des voisins qui n'ont pas de moyen de transport, leur permettant de se rendre au travail et à leurs rendez-vous.",
-     "why": "Une aide directe et locale, mais à petite échelle."
-    },
-    "ru": {
-     "title": "Супружеская пара из Техаса ремонтирует подаренные автомобили и передаёт их нуждающимся соседям",
-     "summary": "Супруги, владеющие автомастерской в Техасе, ремонтируют пожертвованные автомобили и передают их соседям, у которых нет транспорта, помогая им добираться на работу и на приёмы к врачу.",
-     "why": "Прямая помощь на местном уровне, хотя и ограниченного масштаба."
-    }
-   }
-  },
-  {
-   "id": "gnn-land-returned-to-native-american-ownership-in-mass",
-   "title": "Land Returned to Native American Ownership in Massachusetts",
-   "summary": "The Nature Conservancy has transferred about 126 acres of salt marsh and habitat in Eastham, Massachusetts, to Native American ownership and care.",
-   "why": "Land return gives Indigenous stewards a coastal habitat, though it is a small parcel.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Massachusetts, USA",
-   "published": "2026-11-25T12:59:08Z",
-   "continent": "North America",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Terres retornades a la propietat dels nadius americans a Massachusetts",
-     "summary": "The Nature Conservancy ha transferit unes 126 acres de maresma salabrosa i hàbitat a Eastham (Massachusetts) a la propietat i la cura de nadius americans.",
-     "why": "El retorn de terres dona a les custòdies indígenes un hàbitat costaner, tot i que es tracta d'una parcel·la petita."
-    },
-    "fr": {
-     "title": "Des terres restituées à la propriété amérindienne dans le Massachusetts",
-     "summary": "The Nature Conservancy a transféré environ 126 acres de marais salants et d'habitats à Eastham, dans le Massachusetts, à la propriété et à la gestion d'Amérindiens.",
-     "why": "La restitution de ces terres offre aux gardiens autochtones un habitat côtier, bien qu'il s'agisse d'une petite parcelle."
-    },
-    "ru": {
-     "title": "Земля возвращена в собственность коренных американцев в Массачусетсе",
-     "summary": "Организация The Nature Conservancy передала около 126 акров солончаковых болот и среды обитания в Иствеме (штат Массачусетс) в собственность и под опеку коренных американцев.",
-     "why": "Возвращение земли даёт коренным хранителям прибрежную среду обитания, хотя участок небольшой."
-    }
-   }
-  },
-  {
-   "id": "pn-global-seed-vault-in-the-arctic-safeguards-crop-di",
-   "title": "Global Seed Vault in the Arctic Safeguards Crop Diversity",
-   "summary": "More than a million seed samples are stored in the Global Seed Vault in the Norwegian Arctic to support future food systems.",
-   "why": "A long-term safeguard for food crops, though it is a storage effort rather than a new gain.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/society/tomorrow-takes-time-the-global-seed-vault/",
-   "score": 6,
-   "category": "Society",
-   "region": "Svalbard, Norway",
-   "published": "2026-11-25T11:47:25Z",
-   "continent": "Europe",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "El Banc Mundial de Llavors de l'Àrtic salvaguarda la diversitat de cultius",
-     "summary": "Més d'un milió de mostres de llavors s'emmagatzemen al Banc Mundial de Llavors de l'Àrtic noruec per donar suport als sistemes alimentaris del futur.",
-     "why": "Una salvaguarda a llarg termini per als cultius alimentaris, tot i que es tracta d'un esforç d'emmagatzematge més que d'un avenç nou."
-    },
-    "fr": {
-     "title": "La Réserve mondiale de semences de l'Arctique préserve la diversité des cultures",
-     "summary": "Plus d'un million d'échantillons de semences sont conservés dans la Réserve mondiale de semences du Svalbard, dans l'Arctique norvégien, pour soutenir les systèmes alimentaires de demain.",
-     "why": "Une protection à long terme des cultures alimentaires, bien qu'il s'agisse d'un effort de conservation plutôt que d'un gain nouveau."
-    },
-    "ru": {
-     "title": "Глобальное семенохранилище в Арктике сохраняет разнообразие культур",
-     "summary": "Более миллиона образцов семян хранятся в Глобальном семенохранилище в норвежской Арктике для поддержки будущих систем продовольствия.",
-     "why": "Долгосрочная защита продовольственных культур, хотя это скорее работа по хранению, а не новое достижение."
-    }
-   }
-  },
-  {
-   "id": "sd-euclid-telescope-discovers-a-new-comet",
-   "title": "Euclid Telescope Discovers a New Comet",
-   "summary": "ESA's Euclid space telescope has found its first previously unknown comet while surveying the sky for dark matter.",
-   "why": "Interesting discovery with limited direct benefit.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-11-25T10:35:04Z",
-   "continent": "Global",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "El telescopi Euclid descobreix un nou cometa",
-     "summary": "El telescopi espacial Euclid de l'ESA ha trobat el seu primer cometa fins ara desconegut mentre estudiava el cel en la recerca de matèria fosca.",
-     "why": "Descobriment interessant amb benefici directe limitat."
-    },
-    "fr": {
-     "title": "Le télescope Euclid découvre une nouvelle comète",
-     "summary": "Le télescope spatial Euclid de l'ESA a découvert sa première comète jusqu'alors inconnue lors de l'étude du ciel à la recherche de matière noire.",
-     "why": "Découverte intéressante, à l'utilité directe limitée."
-    },
-    "ru": {
-     "title": "Телескоп «Евклид» открыл новую комету",
-     "summary": "Космический телескоп «Евклид» Европейского космического агентства обнаружил первую ранее неизвестную комету во время обзора неба в поисках тёмной материи.",
-     "why": "Интересное открытие с ограниченной непосредственной пользой."
-    }
-   }
-  },
-  {
-   "id": "sd-physicists-trap-antimatter-in-a-wall-free-trap",
-   "title": "Physicists Trap Antimatter in a Wall-Free Trap",
-   "summary": "Physicists trapped and cooled a positron in a wall-free trap, a step toward studying why matter outweighs antimatter in the universe.",
-   "why": "Basic physics progress with no near-term practical benefit.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-11-25T10:06:22Z",
-   "continent": "Global",
-   "added": "2026-11-26T05:14:43Z",
-   "i18n": {
-    "ca": {
-     "title": "Físics atrapen antimatèria en una trampa sense parets",
-     "summary": "Físics han atrapat i refredat un positró en una trampa sense parets, un pas cap a l'estudi de per què hi ha més matèria que antimatèria a l'univers.",
-     "why": "Avenç en física bàsica sense benefici pràctic a curt termini."
-    },
-    "fr": {
-     "title": "Des physiciens piègent l'antimatière dans un piège sans parois",
-     "summary": "Des physiciens ont piégé et refroidi un positon dans un piège sans parois, une étape vers l'étude de la raison pour laquelle la matière l'emporte sur l'antimatière dans l'univers.",
-     "why": "Progrès en physique fondamentale, sans bénéfice pratique immédiat."
-    },
-    "ru": {
-     "title": "Физики удержали антивещество в ловушке без стенок",
-     "summary": "Физики поймали и охладили позитрон в ловушке без стенок — это шаг к изучению того, почему во Вселенной материи больше, чем антивещества.",
-     "why": "Прогресс в фундаментальной физике без практической пользы в ближайшей перспективе."
     }
    }
   }
