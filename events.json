@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:08:11Z",
+ "updated": "2026-12-07T08:29:01Z",
  "events": [
   {
    "id": "christmas-markets-2026",
@@ -30,104 +30,6 @@
    }
   },
   {
-   "id": "advent-2026",
-   "date": "2026-11-29",
-   "category": "Culture",
-   "importance": 3,
-   "title": "First Sunday of Advent",
-   "summary": "The countdown to Christmas begins. Families light the first of four candles on an Advent wreath, and Advent calendars with a little surprise for each day come out.",
-   "where": "Christian countries, especially Europe",
-   "link": "https://en.wikipedia.org/wiki/Advent",
-   "i18n": {
-    "ca": {
-     "title": "Primer diumenge d'Advent",
-     "summary": "Comença el compte enrere fins a Nadal. Les famílies encenen la primera de les quatre espelmes de la corona d'Advent i surten els calendaris d'Advent, amb una petita sorpresa per a cada dia.",
-     "where": "Països cristians, sobretot Europa"
-    },
-    "fr": {
-     "title": "Premier dimanche de l'Avent",
-     "summary": "Le compte à rebours jusqu'à Noël commence. Les familles allument la première des quatre bougies de la couronne de l'Avent, et les calendriers de l'Avent, avec une petite surprise par jour, font leur apparition.",
-     "where": "Pays chrétiens, surtout en Europe"
-    },
-    "ru": {
-     "title": "Первое воскресенье Адвента",
-     "summary": "Начинается обратный отсчёт до Рождества. Семьи зажигают первую из четырёх свечей на рождественском венке, а дети достают адвент-календари с маленьким сюрпризом на каждый день.",
-     "where": "Христианские страны, прежде всего Европа"
-    }
-   }
-  },
-  {
-   "id": "st-andrews-day-2026",
-   "date": "2026-11-30",
-   "category": "Culture",
-   "importance": 2,
-   "title": "St Andrew's Day",
-   "summary": "Scotland celebrates its patron saint with ceilidh dancing, music and Scottish food. In Poland and Romania, St Andrew's Eve is a night of playful folk fortune-telling.",
-   "where": "Scotland, Romania and Poland",
-   "link": "https://en.wikipedia.org/wiki/Saint_Andrew%27s_Day",
-   "i18n": {
-    "ca": {
-     "title": "Sant Andreu",
-     "summary": "Escòcia celebra el seu patró amb balls de ceilidh, música i menjar escocès. A Polònia i Romania, la vigília de Sant Andreu és una nit d'endevinacions populars i jocs.",
-     "where": "Escòcia, Romania i Polònia"
-    },
-    "fr": {
-     "title": "La Saint-André",
-     "summary": "L'Écosse fête son saint patron avec des bals ceilidh, de la musique et de la cuisine écossaise. En Pologne et en Roumanie, la veille de la Saint-André est une nuit de divinations populaires et ludiques.",
-     "where": "Écosse, Roumanie et Pologne"
-    },
-    "ru": {
-     "title": "День святого Андрея",
-     "summary": "Шотландия чествует своего покровителя танцами кейли, музыкой и национальной кухней. В Польше и Румынии канун Андреева дня — вечер весёлых народных гаданий.",
-     "where": "Шотландия, Румыния и Польша"
-    }
-   }
-  },
-  {
-   "id": "hera-didymos-2026",
-   "date": "2026-11",
-   "category": "Space",
-   "title": "Hera reaches the Didymos asteroids",
-   "summary": "ESA's planetary-defence probe arrives at the asteroid pair that NASA's DART hit in 2022, to measure how well the nudge worked.",
-   "link": "https://www.esa.int/Space_Safety/Hera/ESA_s_Hera_targets_early_arrival_at_Didymos_asteroids",
-   "i18n": {
-    "ca": {
-     "title": "Hera arriba als asteroides Dídim",
-     "summary": "La sonda de defensa planetària de l'ESA arriba a la parella d'asteroides que DART, de la NASA, va impactar el 2022, per mesurar l'efecte de la desviació."
-    },
-    "fr": {
-     "title": "Hera arrive aux astéroïdes Didymos",
-     "summary": "La sonde de défense planétaire de l'ESA atteint le couple d'astéroïdes percuté par DART (NASA) en 2022, pour mesurer l'effet de la déviation."
-    },
-    "ru": {
-     "title": "Hera прибывает к астероидам Дидим",
-     "summary": "Зонд ЕКА по планетарной защите достигает пары астероидов, в которую в 2022 году врезался DART (NASA), чтобы оценить результат отклонения."
-    }
-   }
-  },
-  {
-   "id": "giving-tuesday-2026",
-   "date": "2026-12-01",
-   "category": "Society",
-   "title": "Giving Tuesday",
-   "summary": "A global day of generosity when people give time, money and kindness to causes they care about.",
-   "link": "https://www.givingtuesday.org",
-   "i18n": {
-    "ca": {
-     "title": "Giving Tuesday",
-     "summary": "Un dia mundial de generositat en què la gent dona temps, diners i amabilitat a les causes que estima."
-    },
-    "fr": {
-     "title": "Giving Tuesday",
-     "summary": "Une journée mondiale de générosité où chacun donne du temps, de l'argent et de la bienveillance aux causes qui lui tiennent à cœur."
-    },
-    "ru": {
-     "title": "Giving Tuesday",
-     "summary": "Всемирный день щедрости: люди дарят время, деньги и доброту тем, что им дорого."
-    }
-   }
-  },
-  {
    "id": "hornbill-festival-2026",
    "date": "2026-12-01",
    "end": "2026-12-10",
@@ -152,56 +54,6 @@
      "title": "Фестиваль Хорнбилл",
      "summary": "«Фестиваль фестивалей» Нагаленда на десять дней собирает все племена нага в этнодеревне Кисама: танцы, песни, ремёсла, традиционные игры и национальная кухня.",
      "where": "Нагаленд, Индия"
-    }
-   }
-  },
-  {
-   "id": "chichibu-night-festival-2026",
-   "date": "2026-12-02",
-   "end": "2026-12-03",
-   "category": "Culture",
-   "importance": 2,
-   "title": "Chichibu Night Festival",
-   "summary": "One of Japan's three great float festivals: towering floats covered in lanterns are hauled through town to drums and flutes, under a big winter fireworks display.",
-   "where": "Chichibu, Japan",
-   "link": "https://en.wikipedia.org/wiki/Chichibu_Night_Festival",
-   "i18n": {
-    "ca": {
-     "title": "Festival nocturn de Chichibu",
-     "summary": "Un dels tres grans festivals de carrosses del Japó: enormes carrosses cobertes de fanalets recorren la ciutat al so de tambors i flautes, sota un gran espectacle de focs artificials d'hivern.",
-     "where": "Chichibu, Japó"
-    },
-    "fr": {
-     "title": "Fête nocturne de Chichibu",
-     "summary": "L'une des trois grandes fêtes de chars du Japon : d'immenses chars couverts de lanternes sont tirés à travers la ville au son des tambours et des flûtes, sous un grand feu d'artifice d'hiver.",
-     "where": "Chichibu, Japon"
-    },
-    "ru": {
-     "title": "Ночной фестиваль Титибу",
-     "summary": "Один из трёх великих фестивалей повозок Японии: огромные платформы с фонарями везут по городу под барабаны и флейты, а в небе — большой зимний салют.",
-     "where": "Титибу, Япония"
-    }
-   }
-  },
-  {
-   "id": "disability-day-2026",
-   "date": "2026-12-03",
-   "category": "Society",
-   "title": "International Day of Persons with Disabilities",
-   "summary": "A UN day for the rights and inclusion of the more than one billion people living with a disability.",
-   "link": "https://www.un.org/en/observances/day-of-persons-with-disabilities",
-   "i18n": {
-    "ca": {
-     "title": "Dia Internacional de les Persones amb Discapacitat",
-     "summary": "Un dia de l'ONU pels drets i la inclusió de les més de mil milions de persones que viuen amb una discapacitat."
-    },
-    "fr": {
-     "title": "Journée internationale des personnes handicapées",
-     "summary": "Une journée de l'ONU pour les droits et l'inclusion de plus d'un milliard de personnes vivant avec un handicap."
-    },
-    "ru": {
-     "title": "Международный день людей с инвалидностью",
-     "summary": "День ООН, посвящённый правам и инклюзии более миллиарда людей с инвалидностью."
     }
    }
   },
@@ -2997,7 +2849,171 @@
      "where": "Финляндия"
     }
    }
+  },
+  {
+   "id": "omizutori-2027",
+   "date": "2027-03-01",
+   "end": "2027-03-14",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Omizutori fire festival at Todai-ji temple",
+   "summary": "Monks run along the temple veranda carrying huge flaming torches that rain sparks on the crowd, believed to bring good luck, before a dawn water-drawing rite welcomes spring.",
+   "where": "Nara, Japan",
+   "link": "https://narashikanko.or.jp/en/event/shunietodaiji/",
+   "i18n": {
+    "ca": {
+     "title": "Festival del foc Omizutori al temple Todai-ji",
+     "summary": "Els monjos corren per la balconada del temple amb enormes torxes enceses que escampen guspires sobre el públic, considerades de bona sort, abans d'un ritu d'extracció d'aigua a l'alba que dona la benvinguda a la primavera.",
+     "where": "Nara, Japó"
+    },
+    "fr": {
+     "title": "Fête du feu Omizutori au temple Todai-ji",
+     "summary": "Des moines courent sur la véranda du temple avec d'énormes torches enflammées qui font pleuvoir des étincelles sur la foule, censées porter chance, avant un rite de puisage de l'eau à l'aube qui accueille le printemps.",
+     "where": "Nara, Japon"
+    },
+    "ru": {
+     "title": "Праздник огня Омидзутори в храме Тодай-дзи",
+     "summary": "Монахи бегут по веранде храма с огромными пылающими факелами, осыпающими толпу искрами на удачу, а на рассвете проходит обряд черпания воды, встречающий весну.",
+     "where": "Нара, Япония"
+    }
+   }
+  },
+  {
+   "id": "baba-marta-2027",
+   "date": "2027-03-01",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Baba Marta and Martenitsa welcome spring",
+   "summary": "People swap red-and-white woven tassels called martenitsi, pin them to clothes and later tie them to blossoming trees, wishing each other health and a gentle spring.",
+   "where": "Bulgaria, Romania, Moldova, North Macedonia",
+   "link": "https://en.wikipedia.org/wiki/Baba_Marta",
+   "i18n": {
+    "ca": {
+     "title": "Baba Marta i la martenitsa donen la benvinguda a la primavera",
+     "summary": "La gent s'intercanvia borles teixides vermelles i blanques, les martenitsi, se les posa a la roba i després les lliga als arbres florits, desitjant-se salut i una primavera suau.",
+     "where": "Bulgària, Romania, Moldàvia, Macedònia del Nord"
+    },
+    "fr": {
+     "title": "Baba Marta et la martenitsa accueillent le printemps",
+     "summary": "On s'offre des glands tissés rouges et blancs, les martenitsi, qu'on épingle aux vêtements puis qu'on accroche aux arbres en fleurs, en se souhaitant santé et printemps clément.",
+     "where": "Bulgarie, Roumanie, Moldavie, Macédoine du Nord"
+    },
+    "ru": {
+     "title": "Баба Марта и мартеница встречают весну",
+     "summary": "Люди дарят друг другу красно-белые плетёные кисточки мартеницы, носят их на одежде, а потом вешают на цветущие деревья, желая здоровья и мягкой весны.",
+     "where": "Болгария, Румыния, Молдавия, Северная Македония"
+    }
+   }
+  },
+  {
+   "id": "adwa-victory-day-2027",
+   "date": "2027-03-02",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Adwa Victory Day parades in Ethiopia",
+   "summary": "Ethiopians gather in Addis Ababa and Adwa for parades, music and traditional dress, marking the 1896 victory that kept the country independent.",
+   "where": "Ethiopia",
+   "link": "https://www.officeholidays.com/holidays/ethiopia/victory-of-adwa",
+   "i18n": {
+    "ca": {
+     "title": "Desfilades del Dia de la Victòria d'Adwa a Etiòpia",
+     "summary": "Els etíops es reuneixen a Addis Abeba i Adwa per veure desfilades, música i vestits tradicionals, commemorant la victòria de 1896 que va mantenir el país independent.",
+     "where": "Etiòpia"
+    },
+    "fr": {
+     "title": "Défilés de la Journée de la victoire d'Adwa en Éthiopie",
+     "summary": "Les Éthiopiens se rassemblent à Addis-Abeba et à Adwa pour des défilés, de la musique et des tenues traditionnelles, célébrant la victoire de 1896 qui a préservé l'indépendance du pays.",
+     "where": "Éthiopie"
+    },
+    "ru": {
+     "title": "Парады в День победы при Адуа в Эфиопии",
+     "summary": "Эфиопы собираются в Аддис-Абебе и Адуа на парады с музыкой и в национальных нарядах, отмечая победу 1896 года, сохранившую независимость страны.",
+     "where": "Эфиопия"
+    }
+   }
+  },
+  {
+   "id": "hina-matsuri-2027",
+   "date": "2027-03-03",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Hina Matsuri, Japan's doll festival",
+   "summary": "Families display tiered sets of imperial court dolls, eat pink-and-green hishi mochi and chirashi sushi, and drink sweet amazake, wishing girls health and happiness.",
+   "where": "Japan",
+   "link": "https://www.nippon.com/en/features/jg00031/hinamatsuri-japan%E2%80%99s-doll-festival.html",
+   "i18n": {
+    "ca": {
+     "title": "Hina Matsuri, la festa de les nines del Japó",
+     "summary": "Les famílies exposen conjunts de nines de la cort imperial en grades, mengen hishi mochi rosa i verd i chirashi sushi, i beuen amazake dolç, desitjant salut i felicitat a les nenes.",
+     "where": "Japó"
+    },
+    "fr": {
+     "title": "Hina Matsuri, la fête des poupées au Japon",
+     "summary": "Les familles exposent des poupées de la cour impériale sur des étagères, mangent des hishi mochi rose et vert et des chirashi sushi, et boivent de l'amazake sucré pour souhaiter santé et bonheur aux filles.",
+     "where": "Japon"
+    },
+    "ru": {
+     "title": "Хина-мацури, японский праздник кукол",
+     "summary": "Семьи выставляют ярусные наборы кукол императорского двора, едят розово-зелёные хиси-мочи и тираси-суси, пьют сладкое амадзакэ, желая девочкам здоровья и счастья.",
+     "where": "Япония"
+    }
+   }
+  },
+  {
+   "id": "maha-shivaratri-2027",
+   "date": "2027-03-06",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Maha Shivaratri, the great night of Shiva",
+   "summary": "Devotees fast, bathe in rivers, keep all-night vigils with chanting and bells, and offer milk, bael leaves and flowers at Shiva temples lit with lamps.",
+   "where": "India, Nepal, Sri Lanka, Mauritius",
+   "link": "https://www.drikpanchang.com/festivals/maha-shivaratri/maha-shivaratri-date-time.html",
+   "i18n": {
+    "ca": {
+     "title": "Maha Shivaratri, la gran nit de Xiva",
+     "summary": "Els devots dejunen, es banyen als rius, vetllen tota la nit amb cants i campanes, i ofereixen llet, fulles de bael i flors als temples de Xiva il·luminats amb llànties.",
+     "where": "Índia, Nepal, Sri Lanka, Maurici"
+    },
+    "fr": {
+     "title": "Maha Shivaratri, la grande nuit de Shiva",
+     "summary": "Les fidèles jeûnent, se baignent dans les rivières, veillent toute la nuit avec chants et cloches, et offrent lait, feuilles de bilva et fleurs dans les temples de Shiva éclairés de lampes.",
+     "where": "Inde, Népal, Sri Lanka, Maurice"
+    },
+    "ru": {
+     "title": "Маха-шиваратри, великая ночь Шивы",
+     "summary": "Верующие постятся, омываются в реках, всю ночь бдят с пением и звоном колоколов и приносят молоко, листья билвы и цветы в освещённые лампами храмы Шивы.",
+     "where": "Индия, Непал, Шри-Ланка, Маврикий"
+    }
+   }
+  },
+  {
+   "id": "vasaloppet-2027",
+   "date": "2027-03-07",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Vasaloppet, the great Swedish ski race",
+   "summary": "Thousands of skiers glide 90 km from Sälen to Mora in a beloved winter tradition, fuelled by blueberry soup and cheered on by crowds along the route.",
+   "where": "Dalarna, Sweden",
+   "link": "https://vasaloppet.se/en/",
+   "i18n": {
+    "ca": {
+     "title": "Vasaloppet, la gran cursa d'esquí sueca",
+     "summary": "Milers d'esquiadors llisquen 90 km de Sälen a Mora en una estimada tradició hivernal, amb sopa de nabius i animats pel públic al llarg del recorregut.",
+     "where": "Dalarna, Suècia"
+    },
+    "fr": {
+     "title": "Vasaloppet, la grande course de ski suédoise",
+     "summary": "Des milliers de skieurs glissent sur 90 km de Sälen à Mora dans une tradition hivernale chérie, ravitaillés à la soupe de myrtilles et encouragés par la foule.",
+     "where": "Dalarna, Suède"
+    },
+    "ru": {
+     "title": "Васалоппет, большая шведская лыжная гонка",
+     "summary": "Тысячи лыжников проходят 90 км от Сэлена до Моры в любимой зимней традиции, подкрепляясь черничным супом под ободряющие крики зрителей.",
+     "where": "Даларна, Швеция"
+    }
+   }
   }
  ],
- "source_file": "events-20261123T0653Z.json"
+ "source_file": "events-20261123T0653Z.json",
+ "changes_through": "calendar-20261207T0653Z.json"
 }

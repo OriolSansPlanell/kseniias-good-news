@@ -1,20 +1,206 @@
 {
- "updated": "2026-12-06T05:12:26Z",
+ "updated": "2026-12-07T05:13:14Z",
  "sources": [
+  "Positive News",
+  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Anthropocene Magazine",
   "Grist",
-  "Africanews",
-  "Positive News",
-  "Good News Network"
+  "Africanews"
  ],
- "count": 134,
- "last_run": "run-20261206T0512Z.json",
- "note": "15 new, 44 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 129,
+ "last_run": "run-20261207T0513Z.json",
+ "note": "14 new, 44 skipped, 19 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "sd-one-in-five-cancers-shared-weakness",
+   "title": "Researchers identify a protein weakness shared by cancers with a common mutation",
+   "summary": "A protein reshapes DNA structure in cancers carrying a common mutation. Removing it reversed those effects in animal models, pointing to a possible new treatment target.",
+   "why": "Promising but still preclinical, tested only in animals.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-06T12:31:54Z",
+   "continent": "Global",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors identifiquen una debilitat proteica compartida pels càncers amb una mutació habitual",
+     "summary": "Una proteïna remodela l'estructura de l'ADN en càncers que porten una mutació habitual. L'eliminació d'aquesta proteïna va revertir aquests efectes en models animals, cosa que apunta a una possible nova diana terapèutica.",
+     "why": "Prometedor, però encara en fase preclínica i només provat en animals."
+    },
+    "fr": {
+     "title": "Des chercheurs identifient une faiblesse protéique commune aux cancers porteurs d'une mutation courante",
+     "summary": "Une protéine remodèle la structure de l'ADN dans les cancers porteurs d'une mutation courante. Sa suppression a inversé ces effets dans des modèles animaux, ce qui ouvre la voie à une nouvelle cible thérapeutique possible.",
+     "why": "Prometteur, mais encore au stade préclinique et testé uniquement sur des animaux."
+    },
+    "ru": {
+     "title": "Учёные выявили белковую уязвимость, общую для раков с распространённой мутацией",
+     "summary": "Белок изменяет структуру ДНК в раковых клетках, несущих распространённую мутацию. Его удаление обратило эти эффекты в опытах на животных, что указывает на возможную новую мишень для лечения.",
+     "why": "Перспективно, но пока на доклинической стадии и проверено только на животных."
+    }
+   }
+  },
+  {
+   "id": "an-gambia-marble-voting-system",
+   "title": "Gambians take pride in their marble voting system",
+   "summary": "Voters in The Gambia drop marbles into coloured buckets matched to each candidate, and a bell rings for each vote, in a method used in Saturday's election.",
+   "why": "A distinctive, accessible voting tradition.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/06/theres-merit-to-the-marble-gambians-proud-of-unique-voting-system/",
+   "score": 5,
+   "category": "Society",
+   "region": "The Gambia",
+   "published": "2026-12-06T11:16:04Z",
+   "continent": "Africa",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els gambians estan orgullosos del seu sistema de votació amb boles",
+     "summary": "Als votants de Gàmbia els toca deixar anar boles en cubells de colors que corresponen a cada candidat, i una campana sona per a cada vot, en un mètode que s'ha fet servir a les eleccions de dissabte.",
+     "why": "Una tradició electoral distintiva i accessible."
+    },
+    "fr": {
+     "title": "Les Gambiens sont fiers de leur système de vote aux billes",
+     "summary": "Les électeurs gambiens déposent des billes dans des seaux de couleur associés à chaque candidat, et une cloche retentit à chaque vote, selon une méthode utilisée lors du scrutin de samedi.",
+     "why": "Une tradition électorale singulière et accessible."
+    },
+    "ru": {
+     "title": "Гамбийцы гордятся своей системой голосования с помощью шариков",
+     "summary": "Избиратели в Гамбии опускают шарики в цветные ведёрки, соответствующие каждому кандидату, а при каждом голосе звенит колокольчик. Этот метод использовался на субботних выборах.",
+     "why": "Самобытная и доступная избирательная традиция."
+    }
+   }
+  },
+  {
+   "id": "tbi-bhopal-plastic-free-wedding",
+   "title": "Bhopal couple hosts 300 wedding guests without single-use plastic",
+   "summary": "Ashish Garg and Neha Singhal used reusable utensils and seed-ball favours to hold a low-waste wedding in Bhopal, and share their ideas for others.",
+   "why": "A small but replicable example of low-waste celebrations.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/sustainable-wedding-ideas-bhopal-couple-india-12866845",
+   "score": 6,
+   "category": "Environment",
+   "region": "Bhopal, India",
+   "published": "2026-12-06T07:45:37Z",
+   "continent": "Asia",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Una parella de Bhopal convida 300 convidats a la boda sense plàstic d'un sol ús",
+     "summary": "Ashish Garg i Neha Singhal van fer servir coberts reutilitzables i detalls de boles de llavors per celebrar una boda de pocs residus a Bhopal, i comparteixen les seves idees perquè altres les puguin aplicar.",
+     "why": "Un exemple petit però replicable de celebracions amb pocs residus."
+    },
+    "fr": {
+     "title": "Un couple de Bhopal accueille 300 invités à son mariage sans plastique à usage unique",
+     "summary": "Ashish Garg et Neha Singhal ont utilisé des couverts réutilisables et des petits cadeaux en boules de graines pour organiser un mariage peu générateur de déchets à Bhopal, et partagent leurs idées pour d'autres.",
+     "why": "Un exemple modeste mais reproductible de célébrations à faible impact."
+    },
+    "ru": {
+     "title": "Пара из Бхопала принимает 300 гостей на свадьбе без одноразового пластика",
+     "summary": "Ашиш Гарг и Неха Сингхал использовали многоразовые приборы и сувениры в виде семенных шариков, чтобы провести свадьбу с минимумом отходов в Бхопале, и делятся своими идеями с другими.",
+     "why": "Небольшой, но повторяемый пример свадеб с минимумом отходов."
+    }
+   }
+  },
+  {
+   "id": "tbi-nagaland-flatfenders-jeeps",
+   "title": "Nagaland club restores World War II jeeps and records war memories",
+   "summary": "The Nagaland Flatfenders Club restores vintage jeeps and records the memories of elderly residents who lived through the Battle of Kohima.",
+   "why": "Preserves local history and living memory.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/culture/nagaland-flatfenders-club-world-war-jeeps-12866970",
+   "score": 6,
+   "category": "Culture",
+   "region": "Nagaland, India",
+   "published": "2026-12-06T06:44:21Z",
+   "continent": "Asia",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un club de Nagaland restaura jeeps de la Segona Guerra Mundial i recull records de la guerra",
+     "summary": "El Nagaland Flatfenders Club restaura jeeps antics i recull els records dels residents grans que van viure la batalla de Kohima.",
+     "why": "Conserva la història local i la memòria viva."
+    },
+    "fr": {
+     "title": "Un club du Nagaland restaure des jeeps de la Seconde Guerre mondiale et recueille les souvenirs de guerre",
+     "summary": "Le Nagaland Flatfenders Club restaure des jeeps anciennes et recueille les souvenirs des habitants âgés qui ont vécu la bataille de Kohima.",
+     "why": "Préserve l'histoire locale et la mémoire vivante."
+    },
+    "ru": {
+     "title": "Клуб из Нагаленда восстанавливает джипы времён Второй мировой и записывает воспоминания о войне",
+     "summary": "Клуб Nagaland Flatfenders восстанавливает старинные джипы и записывает воспоминания пожилых жителей, переживших битву при Кохиме.",
+     "why": "Сохраняет местную историю и живую память."
+    }
+   }
+  },
+  {
+   "id": "sd-exercise-matches-nap-memory",
+   "title": "Short workout may match a nap for restoring memory after poor sleep",
+   "summary": "After a sleepless night, 20 minutes of exercise and a 90-minute nap each improved memory test performance by about 22%, through different brain mechanisms.",
+   "why": "A practical, low-cost finding, though from a small experiment.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-06T04:19:35Z",
+   "continent": "Global",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un exercici breu podria igualar una migdiada per recuperar la memòria després d'una mala nit de son",
+     "summary": "Després d'una nit sense dormir, 20 minuts d'exercici i una migdiada de 90 minuts van millorar, cadascun, el rendiment en proves de memòria en un 22 % aproximadament, mitjançant mecanismes cerebrals diferents.",
+     "why": "Un resultat pràctic i de baix cost, tot i que procedeix d'un experiment petit."
+    },
+    "fr": {
+     "title": "Un court entraînement pourrait égaler une sieste pour restaurer la mémoire après une mauvaise nuit",
+     "summary": "Après une nuit blanche, 20 minutes d'exercice et une sieste de 90 minutes ont chacune amélioré d'environ 22 % les performances aux tests de mémoire, par des mécanismes cérébraux différents.",
+     "why": "Un résultat pratique et peu coûteux, bien que issu d'une petite expérience."
+    },
+    "ru": {
+     "title": "Короткая тренировка может заменить дневной сон для восстановления памяти после плохой ночи",
+     "summary": "После бессонной ночи 20 минут физической нагрузки и 90-минутный сон по отдельности улучшили результаты тестов на память примерно на 22 % за счёт разных механизмов мозга.",
+     "why": "Практичный и недорогой вывод, хотя он получен в небольшом эксперименте."
+    }
+   }
+  },
+  {
+   "id": "sd-fusion-turbulence-drop-theory",
+   "title": "Theory explains sudden turbulence drop in fusion plasma",
+   "summary": "EPFL researchers propose how plasma flows and magnetic fields combine to cause a sudden fall in turbulence above a heating threshold, which could help fusion reactors confine heat.",
+   "why": "A theoretical step for fusion energy, far from a working power plant.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+   "score": 5,
+   "category": "Energy",
+   "region": "Switzerland",
+   "published": "2026-12-05T21:29:51Z",
+   "continent": "Europe",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Una teoria explica la caiguda sobtada de la turbulència en el plasma de fusió",
+     "summary": "Investigadors de l'EPFL proposen com els fluxos de plasma i els camps magnètics es combinen per provocar una caiguda sobtada de la turbulència per sobre d'un llindar d'escalfament, cosa que podria ajudar els reactors de fusió a confinar la calor.",
+     "why": "Un pas teòric per a l'energia de fusió, lluny d'una central elèctrica en funcionament."
+    },
+    "fr": {
+     "title": "Une théorie explique la chute soudaine de la turbulence dans un plasma de fusion",
+     "summary": "Des chercheurs de l'EPFL proposent comment les écoulements du plasma et les champs magnétiques se combinent pour provoquer une baisse soudaine de la turbulence au-delà d'un seuil de chauffage, ce qui pourrait aider les réacteurs à fusion à confiner la chaleur.",
+     "why": "Une avancée théorique pour l'énergie de fusion, encore loin d'une centrale en fonctionnement."
+    },
+    "ru": {
+     "title": "Теория объясняет внезапное падение турбулентности в термоядерной плазме",
+     "summary": "Исследователи из EPFL предлагают объяснение того, как потоки плазмы и магнитные поля совместно вызывают резкое снижение турбулентности выше порога нагрева, что может помочь термоядерным реакторам удерживать тепло.",
+     "why": "Теоретический шаг для термоядерной энергетики, которая пока далека от работающей электростанции."
+    }
+   }
+  },
   {
    "id": "sd-knee-arthritis-trials-review",
    "title": "Review of 139 trials ranks non-drug options for knee arthritis pain",
@@ -47,6 +233,37 @@
    }
   },
   {
+   "id": "gr-us-permitting-reform-transmission-lines",
+   "title": "New US permitting law aims to speed up power line construction",
+   "summary": "A permitting reform law is meant to accelerate high-voltage transmission construction, which could help connect more clean energy to the grid.",
+   "why": "Could ease a major grid bottleneck, but results depend on delivery.",
+   "source": "Grist",
+   "url": "https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/",
+   "score": 6,
+   "category": "Energy",
+   "region": "United States",
+   "published": "2026-12-05T14:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Una nova llei dels EUA sobre permisos vol accelerar la construcció de línies elèctriques",
+     "summary": "Una llei de reforma dels permisos pretén accelerar la construcció de línies de transport d'alta tensió, cosa que podria ajudar a connectar més energia neta a la xarxa.",
+     "why": "Podria alleujar un gran coll d'ampolla de la xarxa, però els resultats dependran de l'execució."
+    },
+    "fr": {
+     "title": "Une nouvelle loi américaine sur les autorisations vise à accélérer la construction de lignes électriques",
+     "summary": "Une loi de réforme des autorisations doit accélérer la construction de lignes de transport à haute tension, ce qui pourrait faciliter le raccordement d'une énergie plus propre au réseau.",
+     "why": "Pourrait lever un grand goulot d'étranglement du réseau, mais les résultats dépendront de la mise en œuvre."
+    },
+    "ru": {
+     "title": "Новый закон США о разрешениях призван ускорить строительство линий электропередачи",
+     "summary": "Закон о реформе разрешительных процедур должен ускорить строительство высоковольтных линий передачи, что может помочь подключить к сети больше чистой энергии.",
+     "why": "Может снять серьёзное узкое место электросетей, но результаты будут зависеть от реализации."
+    }
+   }
+  },
+  {
    "id": "an-purple-fences-south-africa-disability",
    "title": "Purple fences in South Africa challenge disability stigma",
    "summary": "A community campaign in South Africa uses bright purple fencing as a visible symbol against stigma and discrimination towards people with disabilities.",
@@ -74,6 +291,37 @@
      "title": "Фиолетовые заборы в ЮАР противостоят стигматизации людей с инвалидностью",
      "summary": "Общественная кампания в ЮАР использует яркие фиолетовые заборы как видимый символ борьбы со стигмой и дискриминацией в отношении людей с инвалидностью.",
      "why": "Местная просветительская инициатива с символическим, но реальным значением для общества."
+    }
+   }
+  },
+  {
+   "id": "an-stockholm-nobel-week-lights",
+   "title": "Stockholm's Nobel Week Lights marks 125 years of the Nobel Prize",
+   "summary": "Nineteen light installations across Stockholm landmarks celebrate the 125th anniversary of the Nobel Prize, combining art, science and technology.",
+   "why": "A cultural celebration with local appeal.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Sweden",
+   "published": "2026-12-05T08:15:10Z",
+   "continent": "Europe",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Nobel Week Lights d'Estocolm celebra els 125 anys del Premi Nobel",
+     "summary": "Dinou instal·lacions lumíniques en punts emblemàtics d'Estocolm celebren el 125è aniversari del Premi Nobel, combinant art, ciència i tecnologia.",
+     "why": "Una celebració cultural amb atractiu local."
+    },
+    "fr": {
+     "title": "Nobel Week Lights à Stockholm célèbre les 125 ans du prix Nobel",
+     "summary": "Dix-neuf installations lumineuses dans des lieux emblématiques de Stockholm célèbrent le 125e anniversaire du prix Nobel, en associant art, science et technologie.",
+     "why": "Une célébration culturelle qui intéresse particulièrement la population locale."
+    },
+    "ru": {
+     "title": "Nobel Week Lights в Стокгольме отмечает 125 лет Нобелевской премии",
+     "summary": "Девятнадцать световых инсталляций у знаковых мест Стокгольма отмечают 125-летие Нобелевской премии, объединяя искусство, науку и технологии.",
+     "why": "Культурное празднование, которое интересно местным жителям."
     }
    }
   },
@@ -202,6 +450,37 @@
    }
   },
   {
+   "id": "an-south-africa-union-buildings-unesco",
+   "title": "South Africa's Union Buildings receive UNESCO World Heritage plaque",
+   "summary": "The Union Buildings in Pretoria received a UNESCO World Heritage plaque, recognising the site's role in the country's struggle for freedom and democracy.",
+   "why": "Recognition of cultural heritage that benefits the country.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/04/south-africas-union-buildings-receive-unesco-heritage-recognition/",
+   "score": 6,
+   "category": "Culture",
+   "region": "South Africa",
+   "published": "2026-12-04T20:57:39Z",
+   "continent": "Africa",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els Union Buildings de Sud-àfrica reben una placa de patrimoni mundial de la UNESCO",
+     "summary": "Els Union Buildings de Pretòria han rebut una placa de patrimoni mundial de la UNESCO, que reconeix el paper del lloc en la lluita del país per la llibertat i la democràcia.",
+     "why": "Reconeixement del patrimoni cultural que beneficia el país."
+    },
+    "fr": {
+     "title": "Les Union Buildings d'Afrique du Sud reçoivent une plaque du patrimoine mondial de l'UNESCO",
+     "summary": "Les Union Buildings de Pretoria ont reçu une plaque du patrimoine mondial de l'UNESCO, qui reconnaît le rôle du site dans la lutte du pays pour la liberté et la démocratie.",
+     "why": "Reconnaissance d'un patrimoine culturel bénéfique pour le pays."
+    },
+    "ru": {
+     "title": "Здание Union Buildings в ЮАР получило табличку объекта всемирного наследия ЮНЕСКО",
+     "summary": "Здание Union Buildings в Претории получило табличку объекта всемирного наследия ЮНЕСКО, которая отмечает роль этого места в борьбе страны за свободу и демократию.",
+     "why": "Признание культурного наследия, которое приносит пользу стране."
+    }
+   }
+  },
+  {
    "id": "mb-renewables-keep-growing-despite-talks",
    "title": "Renewable power keeps growing worldwide",
    "summary": "Wind and solar electricity have grown sharply over the past decade and continue to expand, even after the latest UN climate talks ended without agreement.",
@@ -295,6 +574,37 @@
    }
   },
   {
+   "id": "mb-seabird-chicks-plastic-lord-howe",
+   "title": "Seabird chicks that eat plastic are less likely to return to breed",
+   "summary": "Researchers on Lord Howe Island found that sable shearwater chicks that ingested plastic were less likely to return to the colony to breed.",
+   "why": "Useful evidence of plastic harm, which can support action.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+   "score": 3,
+   "category": "Animals",
+   "region": "Lord Howe Island, Australia",
+   "published": "2026-12-04T16:53:20Z",
+   "continent": "Oceania",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els pollets d'aus marines que mengen plàstic tenen menys probabilitats de tornar a criar",
+     "summary": "Investigadors de Lord Howe Island han constatat que els pollets de sable shearwater que han ingerit plàstic tenen menys probabilitats de tornar a la colònia per criar.",
+     "why": "Proves útils del dany que causa el plàstic, que poden ajudar a impulsar mesures."
+    },
+    "fr": {
+     "title": "Les poussins d'oiseaux de mer qui mangent du plastique sont moins susceptibles de revenir se reproduire",
+     "summary": "Des chercheurs de Lord Howe Island ont constaté que les poussins de sable shearwater ayant ingéré du plastique étaient moins susceptibles de revenir à la colonie pour se reproduire.",
+     "why": "Des preuves utiles des dégâts du plastique, susceptibles d'appuyer l'action."
+    },
+    "ru": {
+     "title": "Птенцы морских птиц, которые едят пластик, реже возвращаются на гнездовья для размножения",
+     "summary": "Исследователи с острова Лорд-Хау выяснили, что птенцы sable shearwater, проглотившие пластик, реже возвращались в колонию для размножения.",
+     "why": "Полезные доказательства вреда пластика, которые могут подтолкнуть к действиям."
+    }
+   }
+  },
+  {
    "id": "mb-great-desert-skink-indigenous-conservation",
    "title": "Indigenous-led conservation protects Australia's great desert skink",
    "summary": "The vulnerable great desert skink, which lives in family groups in shared burrows, is finding protection through conservation led by Indigenous communities in Australia.",
@@ -353,6 +663,68 @@
      "title": "В зоопарке Честер вылупились пять птенцов секретарской птицы, находящейся под угрозой исчезновения",
      "summary": "Зоопарк Честер в Великобритании впервые вывел пять птенцов секретарской птицы, что стало важным успехом для сильно сократившегося африканского вида.",
      "why": "Первый успех в размножении вида, находящегося под угрозой исчезновения."
+    }
+   }
+  },
+  {
+   "id": "an-sydney-bondi-hanukkah-lights",
+   "title": "Sydney marks Hanukkah with 6,200 handmade lights at Bondi Beach",
+   "summary": "About 6,200 handmade lights lit Bondi Beach on the first night of Hanukkah, honouring victims of last year's attack.",
+   "why": "A community act of remembrance and solidarity.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims/",
+   "score": 5,
+   "category": "Society",
+   "region": "Sydney, Australia",
+   "published": "2026-12-04T15:51:02Z",
+   "continent": "Oceania",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Sydney celebra Hanukkah amb 6.200 llums fetes a mà a la platja de Bondi",
+     "summary": "Unes 6.200 llums fetes a mà il·luminaren la platja de Bondi la primera nit de Hanukkah, en homenatge a les víctimes de l'atac de l'any passat.",
+     "why": "Un acte comunitari de record i solidaritat."
+    },
+    "fr": {
+     "title": "Sydney célèbre Hanouka avec 6 200 lumières artisanales à Bondi Beach",
+     "summary": "Quelque 6 200 lumières artisanales ont illuminé la plage de Bondi la première nuit de Hanouka, en hommage aux victimes de l'attaque de l'an dernier.",
+     "why": "Un geste communautaire de mémoire et de solidarité."
+    },
+    "ru": {
+     "title": "Сидней отмечает Хануку 6 200 самодельными огнями на пляже Бонди",
+     "summary": "Около 6 200 самодельных огней зажглись на пляже Бонди в первую ночь Хануки в память о жертвах прошлогоднего нападения.",
+     "why": "Общинный акт памяти и солидарности."
+    }
+   }
+  },
+  {
+   "id": "mb-sri-lanka-elephant-social-networks",
+   "title": "Sri Lankan elephant social groups are fracturing, study finds",
+   "summary": "A 12-year study in Udawalawe National Park found that the loss of adult females has split larger elephant groups, which researchers see as a warning sign.",
+   "why": "A concerning trend, but the research gives managers useful guidance.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
+   "score": 3,
+   "category": "Animals",
+   "region": "Sri Lanka",
+   "published": "2026-12-04T15:33:59Z",
+   "continent": "Asia",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi constata que els grups socials dels elefants de Sri Lanka es fragmenten",
+     "summary": "Un estudi de dotze anys al parc nacional d'Udawalawe ha constatat que la pèrdua de femelles adultes ha dividit els grups d'elefants més grans, cosa que els investigadors consideren un senyal d'alerta.",
+     "why": "Una tendència preocupant, però la recerca ofereix orientacions útils als gestors."
+    },
+    "fr": {
+     "title": "Les groupes sociaux des éléphants du Sri Lanka se fragmentent, selon une étude",
+     "summary": "Une étude de douze ans menée dans le parc national d'Udawalawe a montré que la disparition des femelles adultes a scindé les plus grands groupes d'éléphants, ce que les chercheurs considèrent comme un signal d'alerte.",
+     "why": "Une tendance préoccupante, mais la recherche fournit aux gestionnaires des orientations utiles."
+    },
+    "ru": {
+     "title": "Социальные группы слонов Шри-Ланки распадаются, показало исследование",
+     "summary": "Двенадцатилетнее исследование в национальном парке Удавалаве показало, что потеря взрослых самок раскололо крупные группы слонов, что учёные расценивают как тревожный сигнал.",
+     "why": "Тревожная тенденция, но исследование даёт управляющим полезные рекомендации."
     }
    }
   },
@@ -574,6 +946,37 @@
    }
   },
   {
+   "id": "mb-west-africa-vultures-decline",
+   "title": "West Africa's vultures have declined sharply, with calls for protection",
+   "summary": "Some vulture populations in West Africa have fallen by as much as 97% since the 1980s, driven partly by demand for body parts. Conservationists argue the birds deserve stronger protection.",
+   "why": "A serious warning, though it raises attention to the problem.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/",
+   "score": 3,
+   "category": "Animals",
+   "region": "West Africa",
+   "published": "2026-12-04T06:41:46Z",
+   "continent": "Africa",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els voltors de l'Àfrica occidental han disminuït molt, i es demana protegir-los",
+     "summary": "Algunes poblacions de voltors a l'Àfrica occidental han caigut fins a un 97 % des dels anys vuitanta, en part per la demanda de parts del seu cos. Els conservacionistes defensen que les aus mereixen una protecció més gran.",
+     "why": "Un avís greu, tot i que ajuda a posar el problema en primer pla."
+    },
+    "fr": {
+     "title": "Les vautours d'Afrique de l'Ouest ont fortement décliné, et des voix réclament leur protection",
+     "summary": "Certaines populations de vautours d'Afrique de l'Ouest ont chuté de 97 % depuis les années 1980, en partie à cause de la demande en parties de leur corps. Les défenseurs de la nature estiment que ces oiseaux méritent une protection renforcée.",
+     "why": "Un avertissement sérieux, qui attire toutefois l'attention sur le problème."
+    },
+    "ru": {
+     "title": "Численность грифов в Западной Африке резко сократилась, природоохранники призывают к защите",
+     "summary": "Некоторые популяции грифов в Западной Африке с 1980-х годов сократились до 97 %, отчасти из-за спроса на части их тел. Природоохранники считают, что птицы заслуживают более строгой защиты.",
+     "why": "Серьёзное предупреждение, которое привлекает внимание к проблеме."
+    }
+   }
+  },
+  {
    "id": "sd-gorillas-living-ladder-electric-fence",
    "title": "Two gorillas stack up as a living ladder to reach food",
    "summary": "Two female gorillas repeatedly worked together, one acting as a platform for the other, to reach food that neither could get alone behind an electric fence.",
@@ -756,6 +1159,37 @@
      "title": "Намибийская группа спасает капских котиков, запутавшихся в рыболовных снастях",
      "summary": "Ocean Conservation Namibia спасает капских котиков, особенно детёнышей, которые запутываются в рыболовных снастях.",
      "why": "Прямое спасение животных помогает, но угроза сохраняется."
+    }
+   }
+  },
+  {
+   "id": "an-ai-african-exporters-trade-rules",
+   "title": "AI tool helps African exporters follow trade rules",
+   "summary": "The International Trade Centre is using AI to track regulatory changes for exporters, and women in Somalia can now use jewellery as loan collateral.",
+   "why": "Practical support for small traders, though early in rollout.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
+   "score": 6,
+   "category": "Society",
+   "region": "Africa",
+   "published": "2026-12-03T15:36:56Z",
+   "continent": "Africa",
+   "added": "2026-12-07T05:13:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Una eina d'IA ajuda els exportadors africans a seguir les normes comercials",
+     "summary": "El Centre de Comerç Internacional fa servir la IA per seguir els canvis normatius per als exportadors, i les dones de Somàlia ja poden fer servir joies com a garantia de préstecs.",
+     "why": "Suport pràctic per als petits comerciants, tot i que encara es troba en una fase inicial d'implantació."
+    },
+    "fr": {
+     "title": "Un outil d'IA aide les exportateurs africains à respecter les règles commerciales",
+     "summary": "Le Centre du commerce international utilise l'IA pour suivre les évolutions réglementaires à l'intention des exportateurs, et les femmes en Somalie peuvent désormais utiliser leurs bijoux comme garantie de prêt.",
+     "why": "Un soutien concret aux petits commerçants, bien que son déploiement en soit à ses débuts."
+    },
+    "ru": {
+     "title": "ИИ-инструмент помогает африканским экспортёрам соблюдать торговые правила",
+     "summary": "Международный торговый центр использует ИИ для отслеживания изменений в регулировании для экспортёров, а женщины в Сомали теперь могут использовать украшения в качестве залога по кредитам.",
+     "why": "Практическая поддержка мелких торговцев, хотя внедрение только начинается."
     }
    }
   },
@@ -3577,595 +4011,6 @@
      "title": "Футбольный турнир помог 30 деревням Нагаленда договориться о запрете охоты на панголинов",
      "summary": "Инициативы общин в Нагаленде, Манипуре и Гуджарате, включая турнир, объединивший 30 деревень, защищают панголинов от охоты.",
      "why": "Защита сильно страдающего от браконьерства вида, инициированная самими общинами."
-    }
-   }
-  },
-  {
-   "id": "rtbc-ladakh-snow-leopard-corrals",
-   "title": "Ladakh communities and conservationists reduce conflict with snow leopards",
-   "summary": "Predator-proof livestock corrals and homestays in Ladakh help villagers live alongside snow leopards and earn income from conservation.",
-   "why": "Community-led coexistence benefits people and a vulnerable species.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Ladakh, India",
-   "published": "2026-11-27T08:00:59Z",
-   "continent": "Asia",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Comunitats de Ladakh i conservacionistes redueixen els conflictes amb els lleopards de les neus",
-     "summary": "Corrals per al bestiar a prova de depredadors i allotjaments rurals a Ladakh ajuden els vilatans a conviure amb els lleopards de les neus i a obtenir ingressos de la conservació.",
-     "why": "La convivència impulsada per la comunitat beneficia les persones i una espècie vulnerable."
-    },
-    "fr": {
-     "title": "Des communautés et des défenseurs de la nature du Ladakh réduisent les conflits avec les léopards des neiges",
-     "summary": "Des enclos à bétail à l'épreuve des prédateurs et des gîtes d'accueil au Ladakh aident les villageois à cohabiter avec les léopards des neiges et leur permettent de tirer un revenu de la conservation.",
-     "why": "La coexistence portée par la communauté profite aux habitants comme à une espèce vulnérable."
-    },
-    "ru": {
-     "title": "Общины и природоохранники Ладакха снижают конфликты со снежными барсами",
-     "summary": "Загоны для скота, защищённые от хищников, и гостевые дома в Ладакхе помогают жителям деревень жить рядом со снежными барсами и получать доход от природоохранной деятельности.",
-     "why": "Сосуществование, основанное на инициативах общин, приносит пользу и людям, и уязвимому виду."
-    }
-   }
-  },
-  {
-   "id": "mb-liberia-women-rangers-nimba",
-   "title": "Women rangers help protect East Nimba Nature Reserve in Liberia",
-   "summary": "A small group of women rangers patrols the reserve; only 17 of Liberia's 143 rangers are women.",
-   "why": "Positive profile, though women remain a small minority.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/meet-the-few-liberian-women-rangers-in-a-race-to-protect-wildlife-and-forests/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Liberia",
-   "published": "2026-11-27T08:00:23Z",
-   "continent": "Africa",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Guardaparques dones protegeixen la reserva natural d'East Nimba, a Libèria",
-     "summary": "Un petit grup de guardaparques dones patrulla la reserva; només 17 dels 143 guardaparques de Libèria són dones.",
-     "why": "Un perfil positiu, tot i que les dones continuen sent una minoria petita."
-    },
-    "fr": {
-     "title": "Des femmes gardes forestières protègent la réserve naturelle d'East Nimba au Liberia",
-     "summary": "Un petit groupe de femmes gardes forestières patrouille dans la réserve ; seuls 17 des 143 gardes du Liberia sont des femmes.",
-     "why": "Un portrait positif, même si les femmes restent une petite minorité."
-    },
-    "ru": {
-     "title": "Женщины-рейнджеры помогают охранять природный заповедник Восточный Нимба в Либерии",
-     "summary": "Небольшая группа женщин-рейнджеров патрулирует заповедник; из 143 рейнджеров Либерии женщин только 17.",
-     "why": "Позитивный сюжет, хотя женщины по-прежнему составляют небольшое меньшинство."
-    }
-   }
-  },
-  {
-   "id": "tbi-codeyoung-students-learn-phones",
-   "title": "Three lakh Indian students learn to code on their phones",
-   "summary": "A visual story shows students across India learning to code on smartphones through an online platform.",
-   "why": "Wider access to skills, from a company-led story.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/web-stories/technology/coding-on-smartphones-codeyogi-edtech-india-12844947",
-   "score": 6,
-   "category": "Society",
-   "region": "India",
-   "published": "2026-11-27T07:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Tres-cents mil estudiants indis aprenen a programar des del mòbil",
-     "summary": "Una història visual mostra estudiants de tota l'Índia que aprenen a programar amb el smartphone a través d'una plataforma en línia.",
-     "why": "Més accés a competències, en una història explicada des d'una empresa."
-    },
-    "fr": {
-     "title": "Trois cent mille élèves indiens apprennent à coder sur leur téléphone",
-     "summary": "Un récit visuel montre des élèves de toute l'Inde apprenant à coder sur smartphone grâce à une plateforme en ligne.",
-     "why": "Un accès élargi aux compétences, dans un récit publié par une entreprise."
-    },
-    "ru": {
-     "title": "Триста тысяч индийских школьников учатся программировать на телефонах",
-     "summary": "Визуальный материал показывает школьников из разных регионов Индии, которые учатся программировать на смартфонах с помощью онлайн-платформы.",
-     "why": "Расширение доступа к навыкам, сюжет подготовлен компанией."
-    }
-   }
-  },
-  {
-   "id": "mb-sri-lanka-elephant-task-force",
-   "title": "Sri Lanka sets up military-backed task force to protect rare tuskers",
-   "summary": "After a well-known tusker died from a gunshot wound, Sri Lanka launched a task force, though experts urge caution about the approach.",
-   "why": "Protective step with doubts about its design.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/sri-lanka-deploys-elephant-army-to-protect-rare-tuskers-but-experts-urge-caution/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Sri Lanka",
-   "published": "2026-11-27T04:43:37Z",
-   "continent": "Asia",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Sri Lanka crea una força especial amb suport militar per protegir els elefants amb ullals rars",
-     "summary": "Després que un elefant amb ullals molt conegut morís per una ferida de bala, Sri Lanka ha posat en marxa una força especial, tot i que els experts demanen cautela amb l'enfocament.",
-     "why": "Pas protector amb dubtes sobre el seu disseny."
-    },
-    "fr": {
-     "title": "Le Sri Lanka crée une force spéciale soutenue par l'armée pour protéger les rares éléphants à défenses",
-     "summary": "Après la mort d'un éléphant à défenses bien connu, tué par une blessure par balle, le Sri Lanka a lancé une cellule spéciale, mais des experts appellent à la prudence quant à cette approche.",
-     "why": "Mesure de protection qui suscite des doutes sur sa conception."
-    },
-    "ru": {
-     "title": "Шри-Ланка создаёт целевую группу при поддержке военных для защиты редких слонов с крупными бивнями",
-     "summary": "После гибели известного слона с крупными бивнями от огнестрельного ранения Шри-Ланка создала целевую группу, однако эксперты призывают с осторожностью отнестись к такому подходу.",
-     "why": "Защитная мера, но её устройство вызывает сомнения."
-    }
-   }
-  },
-  {
-   "id": "sd-genetic-data-hint-at-a-hidden-extinction-crisis-in",
-   "title": "Genetic data hint at a hidden extinction crisis in the deep ocean",
-   "summary": "More than a decade of genetic data from five deep-sea fish and shrimp species suggests populations are declining, a risk that has gone largely unseen.",
-   "why": "A useful warning, not good news in itself.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
-   "score": 3,
-   "category": "Environment",
-   "region": "Deep ocean",
-   "published": "2026-11-27T01:55:42Z",
-   "continent": "Global",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Les dades genètiques apunten a una crisi d'extinció oculta a les profunditats oceàniques",
-     "summary": "Més d'una dècada de dades genètiques de cinc espècies de peixos i gambes d'aigües profundes suggereix que les poblacions estan disminuint, un risc que gairebé no s'ha detectat.",
-     "why": "Un avís útil, però no és una bona notícia en si mateixa."
-    },
-    "fr": {
-     "title": "Des données génétiques laissent présager une crise d'extinction cachée dans les grands fonds marins",
-     "summary": "Plus de dix ans de données génétiques portant sur cinq espèces de poissons et de crevettes des grands fonds suggèrent un déclin des populations, un risque largement passé inaperçu.",
-     "why": "Un avertissement utile, mais pas une bonne nouvelle en soi."
-    },
-    "ru": {
-     "title": "Генетические данные указывают на скрытый кризис вымирания в глубоководных районах океана",
-     "summary": "Более десяти лет генетических данных по пяти видам глубоководных рыб и креветок свидетельствуют о сокращении популяций — риск, который в основном оставался незамеченным.",
-     "why": "Полезное предупреждение, но само по себе не хорошая новость."
-    }
-   }
-  },
-  {
-   "id": "mb-drc-community-forests-growth",
-   "title": "Community forest titles in DR Congo rise from eight to over 350",
-   "summary": "Congolese community forest concessions have grown sharply since 2017, giving local people a stake in conservation, though funding hurdles remain.",
-   "why": "Real progress for local forest management, with obstacles left.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/community-forests-offer-hope-for-conservation-in-drc-but-major-hurdles-remain/",
-   "score": 6,
-   "category": "Environment",
-   "region": "DR Congo",
-   "published": "2026-11-26T21:30:06Z",
-   "continent": "Africa",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Els títols de boscos comunitaris a la RD del Congo passen de vuit a més de 350",
-     "summary": "Les concessions de boscos comunitaris congolesos han crescut molt des del 2017, cosa que dona a la població local un paper en la conservació, tot i que encara hi ha obstacles en el finançament.",
-     "why": "Progrés real en la gestió forestal local, amb obstacles pendents."
-    },
-    "fr": {
-     "title": "Les titres de forêts communautaires en RD Congo passent de huit à plus de 350",
-     "summary": "Les concessions de forêts communautaires congolaises ont fortement augmenté depuis 2017, donnant aux populations locales un rôle dans la conservation, même si des difficultés de financement subsistent.",
-     "why": "Un réel progrès dans la gestion locale des forêts, mais des obstacles subsistent."
-    },
-    "ru": {
-     "title": "Число общинных лесных прав в ДР Конго выросло с восьми до более чем 350",
-     "summary": "Концессии общинных лесов в Конго значительно выросли с 2017 года, что даёт местным жителям роль в сохранении природы, однако проблемы с финансированием остаются.",
-     "why": "Реальный прогресс в местном управлении лесами, но остаются препятствия."
-    }
-   }
-  },
-  {
-   "id": "pn-brothers-push-for-covid-style-briefings-on-climate",
-   "title": "Brothers push for Covid-style briefings on climate",
-   "summary": "A grassroots campaign in the UK is asking for the climate crisis to get the same national briefings as the pandemic, and the idea is now spreading to other countries.",
-   "why": "Citizen-led, still early, but growing internationally.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/society/the-brothers-bringing-covid-style-emergency-briefings-to-the-climate-crisis/",
-   "score": 6,
-   "category": "Society",
-   "region": "United Kingdom",
-   "published": "2026-11-26T15:33:04Z",
-   "continent": "Europe",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els germans reclamen sessions informatives d'estil Covid sobre el clima",
-     "summary": "Una campanya ciutadana al Regne Unit demana que la crisi climàtica tingui les mateixes sessions informatives nacionals que la pandèmia, i la idea s'està estenent a altres països.",
-     "why": "Iniciativa ciutadana, encara incipient, però en creixement internacional."
-    },
-    "fr": {
-     "title": "Des frères réclament des points d'information sur le climat à la manière de ceux sur le Covid",
-     "summary": "Une campagne citoyenne au Royaume-Uni demande que la crise climatique bénéficie des mêmes points d'information nationaux que la pandémie, et l'idée gagne d'autres pays.",
-     "why": "Initiative citoyenne, encore au début, mais en progression à l'international."
-    },
-    "ru": {
-     "title": "Братья добиваются брифингов о климате в духе ковидных",
-     "summary": "Низовая кампания в Великобритании требует, чтобы климатическому кризису уделялось такое же внимание в национальных брифингах, как и пандемии, и эта идея распространяется на другие страны.",
-     "why": "Инициатива снизу, пока на раннем этапе, но набирает международную поддержку."
-    }
-   }
-  },
-  {
-   "id": "an-guinea-orders-large-clean-up-of-rubbish-in-conakry",
-   "title": "Guinea orders large clean-up of rubbish in Conakry",
-   "summary": "Garbage has piled up in Conakry's streets since a dangerous landfill was closed months ago, and authorities have ordered a major clean-up operation.",
-   "why": "Positive response to a public health problem; results still to be seen.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/26/guinea-order-massive-clean-up-operation-of-dumped-rubbish-in-conakry/",
-   "score": 5,
-   "category": "Society",
-   "region": "Guinea",
-   "published": "2026-11-26T14:08:45Z",
-   "continent": "Africa",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Guinea ordena una gran neteja d'escombraries a Conakry",
-     "summary": "Les escombraries s'han acumulat als carrers de Conakry des que fa mesos es va tancar un perillós abocador, i les autoritats han ordenat una operació de neteja a gran escala.",
-     "why": "Resposta positiva a un problema de salut pública; els resultats encara s'han de veure."
-    },
-    "fr": {
-     "title": "La Guinée ordonne un vaste nettoyage des déchets à Conakry",
-     "summary": "Les ordures s'accumulent dans les rues de Conakry depuis la fermeture, il y a quelques mois, d'une décharge dangereuse, et les autorités ont ordonné une opération de nettoyage majeure.",
-     "why": "Réponse positive à un problème de santé publique ; les résultats restent à voir."
-    },
-    "ru": {
-     "title": "Гвинея распорядилась провести масштабную уборку мусора в Конакри",
-     "summary": "Мусор скапливается на улицах Конакри с тех пор, как несколько месяцев назад была закрыта опасная свалка, и власти распорядились провести масштабную операцию по уборке.",
-     "why": "Позитивная реакция на проблему общественного здравоохранения; результаты ещё предстоит увидеть."
-    }
-   }
-  },
-  {
-   "id": "gnn-infant-brain-cancer-free-after-st-jude-referral",
-   "title": "Infant with aggressive brain cancer recovers after referral to St. Jude",
-   "summary": "A baby given weeks to live is now cancer-free after her case reached a hospital that had just completed a study on her tumour type.",
-   "why": "Full recovery for one child, though the result depends on specialist access.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-   "score": 7,
-   "category": "Health",
-   "region": "United States",
-   "published": "2026-11-26T14:00:54Z",
-   "continent": "North America",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Un nadó amb un càncer cerebral agressiu es recupera després de ser derivat a St. Jude",
-     "summary": "Una nadona a qui li donaven unes setmanes de vida ara està lliure de càncer, després que el seu cas arribés a un hospital que acabava de completar un estudi sobre el tipus de tumor que tenia.",
-     "why": "Recuperació completa d'una nena, tot i que el resultat depèn de l'accés a especialistes."
-    },
-    "fr": {
-     "title": "Un nourrisson atteint d'un cancer cérébral agressif guérit après son orientation vers St. Jude",
-     "summary": "Une petite fille à qui il ne restait que quelques semaines à vivre est aujourd'hui sans cancer, après que son cas a été pris en charge par un hôpital qui venait de terminer une étude sur le type de tumeur dont elle souffrait.",
-     "why": "Guérison complète pour une enfant, même si le résultat dépend de l'accès à des spécialistes."
-    },
-    "ru": {
-     "title": "Младенец с агрессивной опухолью мозга выздоровел после направления в St. Jude",
-     "summary": "Девочке, которой врачи давали несколько недель жизни, теперь диагноз рака не подтверждается. Её случай попал в больницу, которая только что завершила исследование опухоли такого типа.",
-     "why": "Полное выздоровление одного ребёнка, но результат зависит от доступа к профильным специалистам."
-    }
-   }
-  },
-  {
-   "id": "tbi-matter-party-fabric-decor",
-   "title": "Bengaluru startup rents party decor made from waste fabric",
-   "summary": "Matter Party rents reusable party decorations made from post-consumer textile waste, diverting fabric from landfill.",
-   "why": "Small but practical waste-reduction business.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/startup/reusable-birthday-party-decorations-textile-waste-bengaluru-startup-matter-party-12843776",
-   "score": 6,
-   "category": "Environment",
-   "region": "Bengaluru, India",
-   "published": "2026-11-26T13:54:50Z",
-   "continent": "Asia",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Una startup de Bengaluru lloga decoració per a festes feta amb residus tèxtils",
-     "summary": "Matter Party lloga decoracions reutilitzables per a festes fetes amb residus tèxtils posconsum, i així desvia tela de l'abocador.",
-     "why": "Negoci petit però pràctic per reduir residus."
-    },
-    "fr": {
-     "title": "Une start-up de Bangalore loue des décorations de fête fabriquées à partir de chutes textiles",
-     "summary": "Matter Party loue des décorations de fête réutilisables fabriquées à partir de déchets textiles post-consommation, évitant ainsi que ces tissus ne finissent en décharge.",
-     "why": "Une entreprise modeste mais concrète de réduction des déchets."
-    },
-    "ru": {
-     "title": "Стартап из Бенгалуру сдаёт в аренду праздничный декор из текстильных отходов",
-     "summary": "Matter Party сдаёт в аренду многоразовые праздничные украшения из текстильных отходов после потребления, не давая ткани попадать на свалку.",
-     "why": "Небольшой, но практичный бизнес по сокращению отходов."
-    }
-   }
-  },
-  {
-   "id": "gnn-texans-volunteer-on-farms-to-fund-scholarships-for",
-   "title": "Texans volunteer on farms to fund scholarships for local students",
-   "summary": "Residents of a Texas community give their labour on farms that are not their own, and the money raised pays for high school graduates' college scholarships. The 15-year tradition has paid out about $3 million.",
-   "why": "A lasting community model that has helped many students.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
-   "score": 7,
-   "category": "Society",
-   "region": "Texas, USA",
-   "published": "2026-11-26T12:30:16Z",
-   "continent": "North America",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Veïns de Texas fan de voluntaris en granges per finançar beques per a estudiants locals",
-     "summary": "Els residents d'una comunitat de Texas treballen sense cobrar en granges que no són seves, i els diners recaptats paguen beques universitàries per als graduats de secundària. La tradició, de 15 anys, ha repartit uns 3 milions de dòlars.",
-     "why": "Un model comunitari durador que ha ajudat molts estudiants."
-    },
-    "fr": {
-     "title": "Des Texans travaillent bénévolement dans des fermes pour financer des bourses pour les étudiants locaux",
-     "summary": "Des habitants d'une communauté du Texas donnent leur travail dans des fermes qui ne leur appartiennent pas, et l'argent récolté finance les bourses d'études supérieures des jeunes diplômés du secondaire. Cette tradition, vieille de 15 ans, a déjà versé environ 3 millions de dollars.",
-     "why": "Un modèle communautaire durable qui a aidé de nombreux étudiants."
-    },
-    "ru": {
-     "title": "Жители Техаса работают волонтёрами на фермах, чтобы финансировать стипендии местным студентам",
-     "summary": "Жители одного из техасских сообществ безвозмездно трудятся на чужих фермах, а собранные деньги идут на стипендии для выпускников средних школ, которые поступают в колледж. Традиции 15 лет, за это время выплачено около 3 миллионов долларов.",
-     "why": "Устойчивая модель жизни сообщества, которая помогла многим студентам."
-    }
-   }
-  },
-  {
-   "id": "an-biovac-african-vaccine-production-facility",
-   "title": "Biovac plans larger African vaccine production by 2028",
-   "summary": "South Africa's Biovac says a new facility aims to substantially increase vaccine production in Africa by the end of 2028.",
-   "why": "Could improve vaccine access, but not yet delivered.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/26/pix-of-the-day-26th-november-2026-south-africas-biovac-bets-on-african-vaccine-production/",
-   "score": 7,
-   "category": "Health",
-   "region": "South Africa",
-   "published": "2026-11-26T12:11:52Z",
-   "continent": "Africa",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Biovac preveu ampliar la producció de vacunes a Àfrica abans del 2028",
-     "summary": "Biovac, de Sud-àfrica, afirma que una nova instal·lació té com a objectiu augmentar de manera substancial la producció de vacunes a Àfrica abans de finals del 2028.",
-     "why": "Podria millorar l'accés a les vacunes, però encara no s'ha materialitzat."
-    },
-    "fr": {
-     "title": "Biovac prévoit d'accroître la production de vaccins en Afrique d'ici 2028",
-     "summary": "Biovac, en Afrique du Sud, affirme qu'une nouvelle installation vise à augmenter de manière substantielle la production de vaccins en Afrique d'ici fin 2028.",
-     "why": "Pourrait améliorer l'accès aux vaccins, mais cela n'est pas encore réalisé."
-    },
-    "ru": {
-     "title": "Biovac планирует увеличить производство вакцин в Африке к 2028 году",
-     "summary": "Biovac из ЮАР заявляет, что новый производственный объект должен существенно увеличить выпуск вакцин в Африке к концу 2028 года.",
-     "why": "Может улучшить доступ к вакцинам, но пока не реализовано."
-    }
-   }
-  },
-  {
-   "id": "an-sierra-leone-maternal-mortality-decline",
-   "title": "Sierra Leone's maternal mortality falls steeply over 20 years",
-   "summary": "Maternal deaths have fallen considerably over two decades, though unofficial fees, mistrust and poor infrastructure still hinder care.",
-   "why": "Real progress for many lives, with challenges remaining.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/26/sierra-leone-steep-decline-in-maternal-mortality-but-challenges-remain/",
-   "score": 8,
-   "category": "Health",
-   "region": "Sierra Leone",
-   "published": "2026-11-26T11:53:21Z",
-   "continent": "Africa",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "La mortalitat materna a Sierra Leone es redueix de manera notable en 20 anys",
-     "summary": "Les morts maternes han baixat considerablement en dues dècades, però els pagaments no oficials, la desconfiança i la mala infraestructura continuen dificultant l'atenció sanitària.",
-     "why": "Progrés real per a moltes vides, amb reptes encara pendents."
-    },
-    "fr": {
-     "title": "La mortalité maternelle a fortement reculé en vingt ans en Sierra Leone",
-     "summary": "Les décès maternels ont considérablement diminué en deux décennies, mais les frais non officiels, la méfiance et les infrastructures défaillantes entravent encore les soins.",
-     "why": "Progrès réel pour de nombreuses vies, mais des défis demeurent."
-    },
-    "ru": {
-     "title": "Материнская смертность в Сьерра-Леоне резко снизилась за 20 лет",
-     "summary": "За два десятилетия число материнских смертей заметно сократилось, однако неофициальные платежи, недоверие и слабая инфраструктура по-прежнему затрудняют оказание медицинской помощи.",
-     "why": "Реальный прогресс для многих жизней, но проблемы сохраняются."
-    }
-   }
-  },
-  {
-   "id": "tbi-india-wins-visitors-lion-venice-biennale-2026",
-   "title": "India's Venice Biennale exhibition wins Visitors' Lion",
-   "summary": "India's exhibition, made by five artists using materials such as bamboo and thread, won the public-voted Visitors' Lion for Best National Participation.",
-   "why": "Cultural recognition for artists and a country.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/indian-artists-winner-venice-biennale-exhibition-2026-12843418",
-   "score": 6,
-   "category": "Culture",
-   "region": "India",
-   "published": "2026-11-26T11:36:53Z",
-   "continent": "Asia",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "L'exposició de l'Índia a la Biennal de Venècia guanya el Lleó dels Visitants",
-     "summary": "L'exposició de l'Índia, obra de cinc artistes que han fet servir materials com el bambú i el fil, ha guanyat el Lleó dels Visitants a la millor participació nacional, votat pel públic.",
-     "why": "Reconeixement cultural per als artistes i per al país."
-    },
-    "fr": {
-     "title": "L'exposition indienne à la Biennale de Venise remporte le Lion des visiteurs",
-     "summary": "L'exposition indienne, réalisée par cinq artistes à partir de matériaux tels que le bambou et le fil, a remporté le Lion des visiteurs, décerné par le public, dans la catégorie de la meilleure participation nationale.",
-     "why": "Reconnaissance culturelle pour les artistes et pour le pays."
-    },
-    "ru": {
-     "title": "Индийская экспозиция на Венецианской биеннале получила Львиный приз зрителей",
-     "summary": "Экспозиция Индии, созданная пятью художниками с использованием таких материалов, как бамбук и нити, получила Львиный приз зрителей за лучшее национальное участие по результатам голосования публики.",
-     "why": "Культурное признание для художников и страны."
-    }
-   }
-  },
-  {
-   "id": "sd-nullarbor-trenches-buried-caves-collapse",
-   "title": "Nullarbor trenches explained as collapsing buried caves",
-   "summary": "Scientists attribute shallow trenches on Australia's Nullarbor Plain to buried cave systems collapsing slowly over millions of years.",
-   "why": "Neutral geological finding with possible planetary-science use.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Nullarbor Plain, Australia",
-   "published": "2026-11-26T11:06:15Z",
-   "continent": "Oceania",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Les rases del Nullarbor s'expliquen per l'enfonsament lent de coves soterrades",
-     "summary": "Els científics atribueixen les rases poc profundes de la plana de Nullarbor, a Austràlia, a sistemes de coves soterrades que s'enfonsen lentament al llarg de milions d'anys.",
-     "why": "Descobriment geològic neutral, amb possible utilitat en la ciència planetària."
-    },
-    "fr": {
-     "title": "Les tranchées du Nullarbor expliquées par l'effondrement lent de grottes enfouies",
-     "summary": "Des scientifiques attribuent les tranchées peu profondes de la plaine de Nullarbor, en Australie, à l'effondrement lent, sur des millions d'années, de réseaux de grottes enfouies.",
-     "why": "Constat géologique neutre, susceptible d'être utile aux sciences planétaires."
-    },
-    "ru": {
-     "title": "Траншеи на равнине Налларбор объяснили обрушением погребённых пещер",
-     "summary": "Учёные связывают неглубокие траншеи на австралийской равнине Налларбор с медленным обрушением погребённых пещерных систем, которое длилось миллионы лет.",
-     "why": "Нейтральное геологическое открытие, которое может быть полезно для планетологии."
-    }
-   }
-  },
-  {
-   "id": "mb-relearning-to-live-with-wolves-europe",
-   "title": "Wolves rebound in Europe as protections are weakened",
-   "summary": "Strict protections let gray wolves recover in parts of Europe, causing conflict with livestock farmers; the EU recently weakened those protections.",
-   "why": "Species recovery mixed with rising conflict and weaker protection.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/relearning-how-to-live-with-wolves-in-europe/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Europe",
-   "published": "2026-11-26T10:55:19Z",
-   "continent": "Europe",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Els llops es recuperen a Europa mentre es debiliten les proteccions",
-     "summary": "Les proteccions estrictes han permès que els llops grisos es recuperin en algunes zones d'Europa, cosa que ha generat conflictes amb els ramaders; la UE ha debilitat recentment aquestes proteccions.",
-     "why": "Recuperació d'una espècie combinada amb més conflictes i menys protecció."
-    },
-    "fr": {
-     "title": "Les loups reprennent du terrain en Europe alors que leur protection s'affaiblit",
-     "summary": "Des protections strictes ont permis aux loups gris de se rétablir dans certaines régions d'Europe, ce qui provoque des conflits avec les éleveurs ; l'UE a récemment affaibli ces protections.",
-     "why": "Retour d'une espèce, mais avec des conflits en hausse et une protection moindre."
-    },
-    "ru": {
-     "title": "Волки восстанавливают численность в Европе, пока защита ослабевает",
-     "summary": "Строгие меры защиты позволили серым волкам восстановить численность в некоторых районах Европы, что приводит к конфликтам с владельцами скота; ЕС недавно ослабил эти меры.",
-     "why": "Восстановление вида сочетается с ростом конфликтов и ослаблением защиты."
-    }
-   }
-  },
-  {
-   "id": "tbi-arunachal-horned-frogs-new",
-   "title": "Scientists describe five new horned frog species in Arunachal Pradesh",
-   "summary": "Researchers from the University of Delhi and Harvard identified five new horned frog species in northeast India.",
-   "why": "New species add to knowledge, though discovery alone does not protect them.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/new-frog-species-eastern-himalayas-research-delhi-university-harvard-arunachal-pradesh-12826972",
-   "score": 6,
-   "category": "Science",
-   "region": "Arunachal Pradesh, India",
-   "published": "2026-11-26T08:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Científics descriuen cinc noves espècies de granotes banyudes a Arunachal Pradesh",
-     "summary": "Investigadors de la Universitat de Delhi i de Harvard han identificat cinc noves espècies de granotes banyudes al nord-est de l'Índia.",
-     "why": "Les noves espècies amplien el coneixement, però el descobriment per si sol no les protegeix."
-    },
-    "fr": {
-     "title": "Des scientifiques décrivent cinq nouvelles espèces de grenouilles cornues en Arunachal Pradesh",
-     "summary": "Des chercheurs de l'Université de Delhi et de Harvard ont identifié cinq nouvelles espèces de grenouilles cornues dans le nord-est de l'Inde.",
-     "why": "De nouvelles espèces enrichissent les connaissances, mais leur découverte ne suffit pas à les protéger."
-    },
-    "ru": {
-     "title": "Учёные описали пять новых видов рогатых лягушек в Аруначал-Прадеше",
-     "summary": "Исследователи из Делийского университета и Гарварда выявили пять новых видов рогатых лягушек на северо-востоке Индии.",
-     "why": "Новые виды расширяют знания, однако одно лишь открытие не защищает их."
-    }
-   }
-  },
-  {
-   "id": "rtbc-portland-urban-gleaners-rescued-food-meals",
-   "title": "Portland nonprofit turns rescued food into prepared meals",
-   "summary": "Urban Gleaners rescues food before it is wasted and cooks donated ingredients into meals for hungry residents in Portland.",
-   "why": "Cuts food waste and feeds people locally.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-   "score": 7,
-   "category": "Society",
-   "region": "Portland, United States",
-   "published": "2026-11-26T08:00:37Z",
-   "continent": "North America",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Una entitat sense ànim de lucre de Portland converteix aliments rescatats en menjars preparats",
-     "summary": "Urban Gleaners rescata aliments abans que es malgastin i cuina els ingredients donats per fer menjars per als residents de Portland que passen gana.",
-     "why": "Redueix el malbaratament d'aliments i alimenta la gent a escala local."
-    },
-    "fr": {
-     "title": "Une association à but non lucratif de Portland transforme les aliments récupérés en repas préparés",
-     "summary": "Urban Gleaners récupère les aliments avant qu'ils ne soient gaspillés et cuisine les ingrédients donnés pour préparer des repas destinés aux habitants de Portland dans le besoin.",
-     "why": "Réduit le gaspillage alimentaire et nourrit les habitants à l'échelle locale."
-    },
-    "ru": {
-     "title": "Некоммерческая организация из Портленда превращает спасённые продукты в готовые блюда",
-     "summary": "Urban Gleaners спасает продукты до того, как они будут выброшены, и готовит из пожертвованных ингредиентов блюда для нуждающихся жителей Портленда.",
-     "why": "Сокращает пищевые отходы и кормит людей на местном уровне."
-    }
-   }
-  },
-  {
-   "id": "mb-uttarakhand-women-revive-himalayan-medicinal-plants",
-   "title": "Women farmers cultivate endangered Himalayan medicinal plants",
-   "summary": "Women in Uttarakhand are growing endangered high-altitude plants such as kutki, easing overharvesting in alpine meadows.",
-   "why": "Community-led conservation that also supports livelihoods.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/how-uttarakhands-women-farmers-are-reviving-endangered-himalayan-medicinal-plants/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Uttarakhand, India",
-   "published": "2026-11-26T08:00:13Z",
-   "continent": "Asia",
-   "added": "2026-11-27T05:13:50Z",
-   "i18n": {
-    "ca": {
-     "title": "Pageses cultiven plantes medicinals himalaienes en perill d'extinció",
-     "summary": "Les dones d'Uttarakhand cultiven plantes d'alta muntanya en perill, com la kutki, cosa que alleuja la sobrecollita als prats alpins.",
-     "why": "Conservació liderada per la comunitat que també dona suport als ingressos."
-    },
-    "fr": {
-     "title": "Des agricultrices cultivent des plantes médicinales himalayennes menacées",
-     "summary": "Dans l'Uttarakhand, des femmes cultivent des plantes d'altitude menacées, comme le kutki, ce qui réduit la surexploitation dans les prairies alpines.",
-     "why": "Conservation menée par la communauté, qui soutient aussi les moyens de subsistance."
-    },
-    "ru": {
-     "title": "Женщины-фермеры выращивают исчезающие гималайские лекарственные растения",
-     "summary": "Женщины в Уттаракханде выращивают находящиеся под угрозой исчезновения высокогорные растения, такие как кутки, что снижает чрезмерный сбор в альпийских лугах.",
-     "why": "Охрана природы под руководством общин, которая также поддерживает источники дохода."
     }
    }
   }
