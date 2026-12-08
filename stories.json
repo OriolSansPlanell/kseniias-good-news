@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:13:14Z",
+ "updated": "2026-12-08T05:14:24Z",
  "sources": [
   "Positive News",
   "Good News Network",
@@ -11,10 +11,413 @@
   "Grist",
   "Africanews"
  ],
- "count": 129,
- "last_run": "run-20261207T0513Z.json",
- "note": "14 new, 44 skipped, 19 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 128,
+ "last_run": "run-20261208T0514Z.json",
+ "note": "14 new, 38 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "mb-wolves-longevity-indigenous-coexistence",
+   "title": "Study suggests wolves that coexist with Indigenous groups may live longer",
+   "summary": "A study reports an 11-year-old wolf in coastal British Columbia, well beyond the typical lifespan, and discusses what older wolves may mean for pack roles.",
+   "why": "An interesting but preliminary signal on wolf longevity.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
+   "score": 5,
+   "category": "Animals",
+   "region": "British Columbia, Canada",
+   "published": "2026-12-07T21:42:41Z",
+   "continent": "North America",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi suggereix que els llops que conviuen amb pobles indígenes podrien viure més",
+     "summary": "Un estudi descriu un llop d'11 anys trobat a la costa de la Colúmbia Britànica, molt per sobre de l'esperança de vida habitual, i analitza què poden significar els exemplars grans per als grups.",
+     "why": "Un senyal interessant sobre la longevitat, però encara preliminar."
+    },
+    "fr": {
+     "title": "Une étude suggère que les loups vivant avec des peuples autochtones pourraient vivre plus longtemps",
+     "summary": "Une étude fait état d'un loup de 11 ans trouvé sur la côte de la Colombie-Britannique, bien au-delà de l'espérance de vie habituelle, et examine le rôle des individus âgés dans les meutes.",
+     "why": "Un signal intéressant sur la longévité, mais encore préliminaire."
+    },
+    "ru": {
+     "title": "Исследование показывает, что волки, живущие рядом с коренными народами, могут жить дольше",
+     "summary": "В исследовании описан 11-летний волк, найденный на побережье Британской Колумбии, что намного превышает обычную продолжительность жизни. Авторы рассматривают роль старых волков в стаях.",
+     "why": "Интересный, но пока предварительный сигнал о долголетии волков."
+    }
+   }
+  },
+  {
+   "id": "mb-bougainville-mine-self-governance",
+   "title": "Bougainville mine reopening floated to fund self-governance",
+   "summary": "Papua New Guinea's parliament voted against ratifying Bougainville's 2019 independence referendum result. Regional leaders hope reopening the Panguna copper mine could fund self-governance.",
+   "why": "A setback for independence, with a contested plan to fund autonomy.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance/",
+   "score": 4,
+   "category": "Society",
+   "region": "Bougainville, Papua New Guinea",
+   "published": "2026-12-07T15:04:27Z",
+   "continent": "Oceania",
+   "added": "2026-12-08T05:14:24Z",
+   "i18n": {
+    "ca": {
+     "title": "Es planteja reobrir la mina de Bougainville per finançar l'autogovern",
+     "summary": "El parlament de Papua Nova Guinea ha votat en contra de ratificar el resultat del referèndum d'independència de Bougainville del 2019. Els líders regionals esperen que reobrir la mina de coure de Panguna pugui finançar l'autogovern.",
+     "why": "Un revés per a la independència, amb un pla polèmic per finançar l'autonomia."
+    },
+    "fr": {
+     "title": "La réouverture de la mine de Bougainville envisagée pour financer l'autonomie",
+     "summary": "Le parlement de Papouasie-Nouvelle-Guinée a voté contre la ratification du résultat du référendum d'indépendance de Bougainville de 2019. Les dirigeants régionaux espèrent que la réouverture de la mine de cuivre de Panguna financera l'autonomie.",
+     "why": "Un revers pour l'indépendance, avec un projet controversé pour financer l'autonomie."
+    },
+    "ru": {
+     "title": "Возобновление работы рудника на Бугенвиле может финансировать самоуправление",
+     "summary": "Парламент Папуа — Новой Гвинеи проголосовал против ратификации результатов референдума о независимости Бугенвиля 2019 года. Региональные лидеры надеются, что возобновление работы медного рудника Пангуна позволит финансировать самоуправление.",
+     "why": "Удар по независимости и спорный план финансирования автономии."
+    }
+   }
+  },
+  {
+   "id": "tbi-goa-crochet-wedding-tradition",
+   "title": "Goan crochet wedding tradition kept alive by older women",
+   "summary": "Goan crochet, passed from mothers to daughters for wedding collections, is now mostly practised by older women. Goa has applied for a Geographical Indication tag for the craft.",
+   "why": "Cultural heritage being kept alive and pursued for formal recognition.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/culture/goan-crochet-craft-wedding-tradition-gi-tag-12874123",
+   "score": 6,
+   "category": "Culture",
+   "region": "Goa, India",
+   "published": "2026-12-07T15:00:37Z",
+   "continent": "Asia",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "La tradició del ganxet goanès de casament es manté viva gràcies a dones grans",
+     "summary": "El ganxet de Goa, que es transmet de mares a filles per a col·leccions de casament, és practicat avui sobretot per dones grans. Goa ha sol·licitat una indicació geogràfica per a aquesta artesania.",
+     "why": "Un patrimoni cultural que es manté viu i que busca el reconeixement formal."
+    },
+    "fr": {
+     "title": "La tradition du crochet goanais pour les mariages perpétuée par des femmes âgées",
+     "summary": "Le crochet de Goa, transmis des mères aux filles pour les trousseaux de mariage, est aujourd'hui pratiqué surtout par des femmes âgées. Goa a demandé une indication géographique pour cet artisanat.",
+     "why": "Un patrimoine culturel qui reste vivant et cherche une reconnaissance officielle."
+    },
+    "ru": {
+     "title": "Гоанское вязание крючком для свадеб сохраняют пожилые женщины",
+     "summary": "Гоанское вязание крючком, которое передаётся от матерей к дочерям для свадебных наборов, сегодня чаще всего практикуют пожилые женщины. Штат Гоа подал заявку на географическое указание для этого ремесла.",
+     "why": "Культурное наследие, которое сохраняется и добивается официального признания."
+    }
+   }
+  },
+  {
+   "id": "mb-peru-condor-chick-gps",
+   "title": "First wild Andean condor in Peru fitted with GPS while still in its nest",
+   "summary": "A chick named Uchuy became the first wild condor in Peru to receive a satellite GPS transmitter in its nest, so researchers can track its first flight and threats.",
+   "why": "A useful conservation first that will reveal threats to a rare bird.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/first-gps-tracked-baby-condor/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Peru",
+   "published": "2026-12-07T11:49:44Z",
+   "continent": "South America",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Primer cóndor andí salvatge del Perú equipat amb GPS encara al nap",
+     "summary": "Un poll anomenat Uchuy va ser el primer cóndor salvatge del Perú que va rebre un transmissor GPS per satèl·lit encara al nap, per seguir el seu primer vol i les amenaces.",
+     "why": "Una primícia útil per a la conservació que permetrà detectar amenaces per a un ocell rar."
+    },
+    "fr": {
+     "title": "Premier condor des Andes sauvage du Pérou équipé d'un GPS alors qu'il était encore au nid",
+     "summary": "Un poussin nommé Uchuy est devenu le premier condor sauvage du Pérou à recevoir un émetteur GPS par satellite dans son nid, afin de suivre son premier vol et les menaces qui pèsent sur lui.",
+     "why": "Une avancée utile pour la conservation qui permettra de repérer les menaces pesant sur un oiseau rare."
+    },
+    "ru": {
+     "title": "Первого дикого андского кондора в Перу оснастили GPS-передатчиком прямо в гнезде",
+     "summary": "Птенец по имени Учуй стал первым диким кондором в Перу, получившим спутниковый GPS-передатчик ещё в гнезде. Это позволит отслеживать его первый полёт и угрозы.",
+     "why": "Полезная природоохранная новинка, которая поможет выявлять угрозы для редкой птицы."
+    }
+   }
+  },
+  {
+   "id": "tbi-gujarat-anganwadi-industrial-waste",
+   "title": "Gujarat village centre built from factory waste sees rising attendance",
+   "summary": "GreenBanana's Project Patang built an Anganwadi in Vansda, Gujarat, using composite materials made from industrial waste. Attendance reportedly rose after the centre opened.",
+   "why": "A useful local model that cuts waste and improves a public service.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029",
+   "score": 7,
+   "category": "Environment",
+   "region": "Gujarat, India",
+   "published": "2026-12-07T11:35:00Z",
+   "continent": "Asia",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Un centre de poble construït amb residus industrials a Gujarat veu créixer l'assistència",
+     "summary": "El Projecte Patang de GreenBanana va construir un Anganwadi a Vansda, Gujarat, amb materials compostos fets de residus industrials. Segons els informes, l'assistència va augmentar després de l'obertura del centre.",
+     "why": "Un model local útil que redueix residus i millora un servei públic."
+    },
+    "fr": {
+     "title": "Un centre villageois construit avec des déchets industriels au Gujarat voit sa fréquentation augmenter",
+     "summary": "Le projet Patang de GreenBanana a construit un Anganwadi à Vansda, au Gujarat, avec des matériaux composites fabriqués à partir de déchets industriels. La fréquentation aurait augmenté après l'ouverture du centre.",
+     "why": "Un modèle local utile qui réduit les déchets et améliore un service public."
+    },
+    "ru": {
+     "title": "Сельский центр, построенный из промышленных отходов в Гуджарате, стал посещаться чаще",
+     "summary": "Проект Patang компании GreenBanana построил детский центр Anganwadi в Ванде, штат Гуджарат, из композитных материалов, изготовленных из промышленных отходов. Сообщается, что после открытия центра посещаемость выросла.",
+     "why": "Полезная местная модель, которая сокращает отходы и улучшает государственную услугу."
+    }
+   }
+  },
+  {
+   "id": "an-ukraine-facial-prostheses-rehabilitation",
+   "title": "Facial prostheses help injured soldiers and civilians in Ukraine rebuild their lives",
+   "summary": "A specialist at Lviv's UNBROKEN National Rehabilitation Centre makes individually crafted facial prostheses for injured soldiers and civilians.",
+   "why": "Practical rehabilitation that restores dignity for people hurt in the war.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives/",
+   "score": 6,
+   "category": "Health",
+   "region": "Ukraine",
+   "published": "2026-12-07T11:03:43Z",
+   "continent": "Europe",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Pròtesis facials ajuden soldats i civils ferits a Ucraïna a refer la seva vida",
+     "summary": "Un especialista del Centre Nacional de Rehabilitació UNBROKEN de Lviv fabrica pròtesis facials fetes a mida per a soldats i civils ferits.",
+     "why": "Rehabilitació pràctica que retorna la dignitat a persones ferides per la guerra."
+    },
+    "fr": {
+     "title": "Des prothèses faciales aident les soldats et civils blessés en Ukraine à reconstruire leur vie",
+     "summary": "Un spécialiste du centre national de réadaptation UNBROKEN de Lviv fabrique des prothèses faciales sur mesure pour des soldats et des civils blessés.",
+     "why": "Une réadaptation concrète qui redonne sa dignité aux personnes blessées par la guerre."
+    },
+    "ru": {
+     "title": "Лицевые протезы помогают раненым военным и гражданским на Украине вернуться к жизни",
+     "summary": "Специалист Национального реабилитационного центра UNBROKEN во Львове изготавливает индивидуальные лицевые протезы для раненых военных и гражданских.",
+     "why": "Практическая реабилитация, которая возвращает достоинство людям, пострадавшим на войне."
+    }
+   }
+  },
+  {
+   "id": "tbi-charpai-sarai-food-wrappers-art",
+   "title": "Designer turns food wrappers into art with charpai weavers",
+   "summary": "Designer Ayush Kasliwal and artisans created Charpai Sarai, an installation of handwoven panels made from recycled food wrappers. It is on show at Purana Qila during India Biennale 2026.",
+   "why": "Recycling and artisan collaboration brought to a major art event.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/charpai-sarai-india-biennale-food-wrappers-12873608",
+   "score": 6,
+   "category": "Culture",
+   "region": "Delhi, India",
+   "published": "2026-12-07T09:44:18Z",
+   "continent": "Asia",
+   "added": "2026-12-08T05:14:24Z",
+   "i18n": {
+    "ca": {
+     "title": "Un dissenyador converteix envoltoris d'aliments en art amb teixidors de charpai",
+     "summary": "El dissenyador Ayush Kasliwal i artesans han creat Charpai Sarai, una instal·lació de panells teixits a mà amb envoltoris reciclats. Es pot veure a Purana Qila durant la Biennal de l'Índia 2026.",
+     "why": "Reciclatge i col·laboració artesanal en un gran esdeveniment artístic."
+    },
+    "fr": {
+     "title": "Un designer transforme des emballages alimentaires en art avec des tisserands de charpai",
+     "summary": "Le designer Ayush Kasliwal et des artisans ont créé Charpai Sarai, une installation de panneaux tissés à la main à partir d'emballages alimentaires recyclés. Elle est présentée à Purana Qila pendant la Biennale de l'Inde 2026.",
+     "why": "Recyclage et collaboration artisanale dans un grand événement artistique."
+    },
+    "ru": {
+     "title": "Дизайнер превращает упаковку от еды в искусство вместе с ткачами чарпаев",
+     "summary": "Дизайнер Аюш Касливал и мастера создали инсталляцию «Charpai Sarai» из вручную тканых панелей из переработанной упаковки. Работа выставлена в Пурана-Кила во время Биеннале Индии 2026.",
+     "why": "Переработка отходов и совместная работа с ремесленниками на крупном арт-событии."
+    }
+   }
+  },
+  {
+   "id": "sd-diamonds-quantum-sensors",
+   "title": "Stretching diamond changes the light from its defects in a predictable way",
+   "summary": "Stretching or compressing diamond changes the light emitted by its tiny defects predictably, which could make them useful quantum sensors.",
+   "why": "Basic physics with a plausible sensing application, still at an early stage.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-07T09:43:30Z",
+   "continent": "Global",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Estirar un diamant canvia de manera previsible la llum emesa pels seus defectes",
+     "summary": "Estirar o comprimir el diamant canvia de manera previsible la llum que emeten els seus petits defectes, cosa que podria fer-los útils com a sensors quàntics.",
+     "why": "Física bàsica amb una possible aplicació en sensors, encara en fase inicial."
+    },
+    "fr": {
+     "title": "Étirer le diamant modifie de façon prévisible la lumière émise par ses défauts",
+     "summary": "Étirer ou comprimer le diamant change de façon prévisible la lumière émise par ses minuscules défauts, ce qui pourrait en faire des capteurs quantiques utiles.",
+     "why": "Physique fondamentale avec une application possible en détection, encore au stade précoce."
+    },
+    "ru": {
+     "title": "Растяжение алмаза предсказуемо меняет свет, излучаемый его дефектами",
+     "summary": "Растяжение или сжатие алмаза предсказуемо меняет свет, который излучают его крошечные дефекты, что может сделать их полезными квантовыми датчиками.",
+     "why": "Фундаментальная физика с возможным применением в датчиках, пока на раннем этапе."
+    }
+   }
+  },
+  {
+   "id": "an-morocco-zamane-festival-ahidous",
+   "title": "Morocco's Zamane festival celebrates the Amazigh Ahidous song tradition",
+   "summary": "The fifth M'Hamid El Ghizlane festival features more than 150 musicians performing Ahidous, an orally transmitted Amazigh tradition.",
+   "why": "A living heritage celebrated by a large gathering of musicians.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/06/moroccos-zamane-festival-celebrates-ahidous-song-an-amazigh-heritage/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Morocco",
+   "published": "2026-12-07T08:53:11Z",
+   "continent": "Africa",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "El festival Zamane del Marroc celebra la cançó amazic Ahidous",
+     "summary": "El cinquè festival M'Hamid El Ghizlane reuneix més de 150 músics que interpreten Ahidous, una tradició amazic transmesa oralment.",
+     "why": "Patrimoni viu celebrat per una gran trobada de músics."
+    },
+    "fr": {
+     "title": "Le festival Zamane au Maroc célèbre le chant amazigh Ahidous",
+     "summary": "Le cinquième festival M'Hamid El Ghizlane réunit plus de 150 musiciens qui interprètent l'Ahidous, une tradition amazighe transmise oralement.",
+     "why": "Un patrimoine vivant célébré par un grand rassemblement de musiciens."
+    },
+    "ru": {
+     "title": "Фестиваль Zamane в Марокко посвящён амазигской песне Ахидус",
+     "summary": "На пятом фестивале M'Hamid El Ghizlane выступают более 150 музыкантов, исполняющих ахидус, устную амазигскую традицию.",
+     "why": "Живое наследие, отмеченное масштабным собранием музыкантов."
+    }
+   }
+  },
+  {
+   "id": "rtbc-uzbekistan-translating-books",
+   "title": "Uzbekistan translates classic and scientific books for young readers",
+   "summary": "The 1000KITOB project translates and distributes classic and scientific books into Uzbek, aiming for 1,000 titles for young readers.",
+   "why": "Broad, lasting cultural benefit for a national readership.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+   "score": 7,
+   "category": "Culture",
+   "region": "Uzbekistan",
+   "published": "2026-12-07T08:00:40Z",
+   "continent": "Asia",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "L'Uzbekistan tradueix llibres clàssics i científics per a joves lectors",
+     "summary": "El projecte 1000KITOB tradueix i distribueix a l'uzbek llibres clàssics i científics, amb l'objectiu d'assolir 1.000 títols per a joves lectors.",
+     "why": "Un benefici cultural ampli i duradora per a un públic nacional."
+    },
+    "fr": {
+     "title": "L'Ouzbékistan traduit des livres classiques et scientifiques pour les jeunes lecteurs",
+     "summary": "Le projet 1000KITOB traduit et diffuse en ouzbek des livres classiques et scientifiques, avec l'objectif d'atteindre 1 000 titres pour les jeunes lecteurs.",
+     "why": "Un bénéfice culturel large et durable pour un public national."
+    },
+    "ru": {
+     "title": "Узбекистан переводит классические и научные книги для юных читателей",
+     "summary": "Проект 1000KITOB переводит и распространяет на узбекском языке классические и научные книги, стремясь к 1000 названиям для юных читателей.",
+     "why": "Широкая и долгосрочная культурная польза для всей национальной аудитории."
+    }
+   }
+  },
+  {
+   "id": "mb-indonesia-river-dolphins-decline",
+   "title": "Irrawaddy dolphin numbers in Indonesia's Mahakam River fell by a quarter, study finds",
+   "summary": "A study of 18 years of observations found the Mahakam River dolphin population fell by about a quarter between 2005 and 2023. It names shipping and fishing as threats.",
+   "why": "Mixed news: a steep decline, with some signs that conservation may help.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Mahakam River, Borneo, Indonesia",
+   "published": "2026-12-07T07:00:31Z",
+   "continent": "Asia",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "El nombre de dofins irrawaddy del riu Mahakam, a Borneo, ha caigut una quarta part, segons un estudi",
+     "summary": "Un estudi de 18 anys d'observacions va trobar que la població de dofins del Mahakam va disminuir aproximadament una quarta part entre el 2005 i el 2023. Assenyala el trànsit fluvial i la pesca com a amenaces.",
+     "why": "Notícia mixta: un descens fort, amb indicis que les mesures de conservació poden ajudar."
+    },
+    "fr": {
+     "title": "Les dauphins de l'Irrawaddy de la rivière Mahakam, à Bornéo, ont diminué d'un quart, selon une étude",
+     "summary": "Une étude de 18 ans d'observations montre que la population de dauphins de la rivière Mahakam a baissé d'environ un quart entre 2005 et 2023. Le trafic fluvial et la pêche figurent parmi les menaces.",
+     "why": "Information mitigée : un fort déclin, avec des signes que la conservation peut aider."
+    },
+    "ru": {
+     "title": "Численность дельфинов иравади в реке Махакам на Борнео сократилась на четверть, но охрана может помочь",
+     "summary": "Исследование 18 лет наблюдений показало, что популяция дельфинов в реке Махакам снизилась примерно на четверть в период с 2005 по 2023 год. Угрозами названы судоходство и рыбный промысел.",
+     "why": "Смешанные новости: резкое сокращение, но есть признаки того, что охрана может помочь."
+    }
+   }
+  },
+  {
+   "id": "mb-thailand-mining-chemicals-export-ban",
+   "title": "Thailand bans export of four mining chemicals after pollution from Myanmar",
+   "summary": "Thailand announced an export ban on four chemicals used in rare earth mining, covering 15 districts bordering Myanmar, after pollution in shared rivers.",
+   "why": "A policy response to transboundary pollution, though the underlying problem continues.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Thailand-Myanmar border",
+   "published": "2026-12-07T03:07:11Z",
+   "continent": "Asia",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Tailàndia prohibeix l'exportació de quatre productes químics de la mineria després de la contaminació de Myanmar",
+     "summary": "Tailàndia ha anunciat la prohibició d'exportar quatre productes químics usats en la mineria de terres rares, que afecta 15 districtes fronterers amb Myanmar, per la contaminació dels rius compartits.",
+     "why": "Una resposta política a la contaminació transfronterera, tot i que el problema de fons continua."
+    },
+    "fr": {
+     "title": "La Thaïlande interdit l'exportation de quatre produits chimiques miniers après la pollution venue de Birmanie",
+     "summary": "La Thaïlande a annoncé l'interdiction d'exporter quatre produits chimiques utilisés dans l'extraction de terres rares, dans 15 districts frontaliers de la Birmanie, après la pollution de rivières partagées.",
+     "why": "Une réponse politique à la pollution transfrontalière, même si le problème de fond persiste."
+    },
+    "ru": {
+     "title": "Таиланд запретил экспорт четырёх химикатов для добычи редкоземельных металлов из-за загрязнения из Мьянмы",
+     "summary": "Таиланд объявил запрет на экспорт четырёх химикатов, используемых при добыче редкоземельных металлов, в 15 районах на границе с Мьянмой из-за загрязнения общих рек.",
+     "why": "Политический ответ на трансграничное загрязнение, хотя сама проблема сохраняется."
+    }
+   }
+  },
+  {
+   "id": "sd-cancer-drug-undruggable-mutation",
+   "title": "New drug shrinks tumors in patients with a previously undruggable mutation",
+   "summary": "An experimental drug shrank tumors in a substantial share of previously treated pancreatic and lung cancer patients and was generally well tolerated. Larger trials are still needed.",
+   "why": "Promising response in patients, but still an early trial.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-06T18:04:33Z",
+   "continent": "Global",
+   "added": "2026-12-08T05:13:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Un nou fàrmac redueix tumors en pacients amb una mutació fins ara considerada intractable",
+     "summary": "Un fàrmac experimental va reduir tumors en una part important de pacients amb càncer de pàncrees i de pulmó que ja havien rebut tractament, i en general va ser ben tolerat. Calen assajos més grans.",
+     "why": "Resposta prometedora en pacients, però encara és un assaig precoç."
+    },
+    "fr": {
+     "title": "Un nouveau médicament réduit des tumeurs liées à une mutation jusqu'ici jugée inaccessible",
+     "summary": "Un médicament expérimental a réduit des tumeurs chez une part importante de patients atteints de cancers du pancréas et du poumon déjà traités, et il a été globalement bien toléré. De plus grands essais sont nécessaires.",
+     "why": "Réponse prometteuse chez les patients, mais il s'agit encore d'un essai précoce."
+    },
+    "ru": {
+     "title": "Новый препарат уменьшает опухоли при мутации, ранее считавшейся неподдающейся лечению",
+     "summary": "Экспериментальный препарат уменьшил опухоли у значительной части пациентов с раком поджелудочной железы и лёгких, которые уже получали лечение, и в целом хорошо переносился. Нужны более крупные испытания.",
+     "why": "Многообещающий результат у пациентов, но это пока ранние испытания."
+    }
+   }
+  },
   {
    "id": "sd-one-in-five-cancers-shared-weakness",
    "title": "Researchers identify a protein weakness shared by cancers with a common mutation",
@@ -787,6 +1190,37 @@
      "title": "Замена говядины растительным мясом даёт наибольшую пользу для климата",
      "summary": "Глобальная модель показала, что замена мяса жвачных растительными альтернативами сокращает выбросы примерно вдвое сильнее, чем замена других видов мяса.",
      "why": "Полезная рекомендация, но это результат моделирования, а не уже произошедшее изменение."
+    }
+   }
+  },
+  {
+   "id": "am-replacing-beef-plant-based-emissions",
+   "title": "Replacing beef may cut farm emissions most",
+   "summary": "A Nature Food modelling study suggests swapping ruminant meat for plant-based alternatives captures much of the emissions benefit, with smaller nutritional costs than replacing all livestock foods.",
+   "why": "Model-based finding that targeted swaps could cut emissions with fewer trade-offs.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/for-plant-based-meat-replacing-beef-not-all-meat-may-be-the-climate-sweet-spot/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-04T13:00:56Z",
+   "continent": "Global",
+   "added": "2026-12-08T05:14:24Z",
+   "i18n": {
+    "ca": {
+     "title": "Substituir la carn de vaca podria reduir més les emissions agrícoles",
+     "summary": "Un estudi de modelització publicat a Nature Food suggereix que substituir la carn de remugants per alternatives vegetals aconsegueix gran part del benefici d'emissions, amb menys costos nutricionals que substituir tots els aliments d'origen animal.",
+     "why": "Un model que indica que substitucions dirigides podrien reduir emissions amb menys compensacions."
+    },
+    "fr": {
+     "title": "Remplacer le bœuf pourrait réduire davantage les émissions agricoles",
+     "summary": "Une étude de modélisation publiée dans Nature Food suggère que remplacer la viande de ruminants par des alternatives végétales permet de réaliser une grande partie du gain en émissions, avec des coûts nutritionnels plus faibles que le remplacement de tous les aliments d'origine animale.",
+     "why": "Un modèle indiquant que des substitutions ciblées pourraient réduire les émissions avec moins de compromis."
+    },
+    "ru": {
+     "title": "Замена говядины может сильнее всего сократить выбросы сельского хозяйства",
+     "summary": "Модельное исследование в Nature Food показывает, что замена мяса жвачных растительными альтернативами дает большую часть выгоды по выбросам, с меньшими потерями в питательности, чем замена всех продуктов животного происхождения.",
+     "why": "Результаты моделирования: точечные замены могут сократить выбросы с меньшими компромиссами."
     }
    }
   },
@@ -3546,471 +3980,6 @@
      "title": "Нагаленд провёл общегосударственную уборку перед фестивалем Хорнбилл",
      "summary": "13 ноября магазины закрылись, а жители присоединились к общегосударственной уборке, чтобы привести в порядок общественные пространства перед фестивалем Хорнбилл.",
      "why": "Хорошая общественная инициатива, но ограниченная по масштабу."
-    }
-   }
-  },
-  {
-   "id": "sd-endangered-leatherback-turtles-nest-on-ecuador-s-c",
-   "title": "Endangered leatherback turtles nest on Ecuador's cooler coast",
-   "summary": "Leatherback turtles, whose population has fallen by over 90%, are nesting in record numbers along Ecuador's cooler coast, with promising hatch rates.",
-   "why": "Hopeful sign for a critically threatened species, though the population remains small.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-   "score": 7,
-   "category": "Animals",
-   "region": "Ecuador",
-   "published": "2026-11-28T04:03:17Z",
-   "continent": "South America",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Les tortugues baula en perill niuen a la costa més freda de l'Equador",
-     "summary": "Les tortugues baula, la població de les quals ha caigut més d'un 90%, niuen en nombres rècord a la costa més freda de l'Equador, amb taxes d'eclosió prometedores.",
-     "why": "Senyal esperançador per a una espècie amenaçada de manera crítica, tot i que la població continua sent petita."
-    },
-    "fr": {
-     "title": "Des tortues luth menacées pondent sur la côte plus fraîche de l'Équateur",
-     "summary": "Les tortues luth, dont la population a chuté de plus de 90 %, nichent en nombre record sur la côte plus fraîche de l'Équateur, avec des taux d'éclosion prometteurs.",
-     "why": "Signe encourageant pour une espèce en danger critique, même si la population reste faible."
-    },
-    "ru": {
-     "title": "Исчезающие кожистые черепахи откладывают яйца на прохладном побережье Эквадора",
-     "summary": "Кожистые черепахи, численность которых сократилась более чем на 90%, рекордными темпами откладывают яйца на более прохладном побережье Эквадора, и уровень вылупления яиц обнадёживает.",
-     "why": "Обнадёживающий признак для критически угрожаемого вида, хотя популяция остаётся малочисленной."
-    }
-   }
-  },
-  {
-   "id": "sd-webb-telescope-finds-a-nearly-pristine-galaxy-from",
-   "title": "Webb telescope finds a nearly pristine galaxy from 13 billion years ago",
-   "summary": "The James Webb Space Telescope spotted a very primitive galaxy that may hold traces of the universe's first stars.",
-   "why": "Interesting discovery with no direct benefit yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-11-28T01:30:16Z",
-   "continent": "Global",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "El telescopi Webb troba una galàxia gairebé prístina de fa 13.000 milions d'anys",
-     "summary": "El telescopi espacial James Webb ha detectat una galàxia molt primitiva que podria conservar rastres de les primeres estrelles de l'univers.",
-     "why": "Descobriment interessant sense benefici directe per ara."
-    },
-    "fr": {
-     "title": "Le télescope Webb découvre une galaxie presque vierge datant de 13 milliards d'années",
-     "summary": "Le télescope spatial James Webb a repéré une galaxie très primitive qui pourrait conserver des traces des toutes premières étoiles de l'univers.",
-     "why": "Découverte intéressante, sans bénéfice direct pour l'instant."
-    },
-    "ru": {
-     "title": "Телескоп «Уэбб» обнаружил почти первозданную галактику возрастом 13 миллиардов лет",
-     "summary": "Космический телескоп имени Джеймса Уэбба обнаружил очень примитивную галактику, которая, возможно, хранит следы первых звёзд Вселенной.",
-     "why": "Интересное открытие, пока без прямой пользы."
-    }
-   }
-  },
-  {
-   "id": "mb-jaguars-hold-on-at-the-edges-of-their-range",
-   "title": "Jaguars hold on at the edges of their range",
-   "summary": "On International Jaguar Day, the article notes that the big cats' range has shrunk by more than half, though populations persist at its margins.",
-   "why": "Mixed: ongoing loss, with some survival at the edges.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/international-jaguar-day-big-cats-hold-on-at-the-edges-of-their-range/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Latin America",
-   "published": "2026-11-27T17:37:23Z",
-   "continent": "South America",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els jaguars resisteixen als límits de la seva distribució",
-     "summary": "Amb motiu del Dia Internacional del Jaguar, l'article indica que l'àrea de distribució d'aquests felins s'ha reduït en més de la meitat, tot i que les poblacions persisteixen als seus marges.",
-     "why": "Situació mixta: pèrdua contínua, però amb supervivència en algunes zones perifèriques."
-    },
-    "fr": {
-     "title": "Les jaguars tiennent bon aux limites de leur aire de répartition",
-     "summary": "À l'occasion de la Journée internationale du jaguar, l'article souligne que l'aire de répartition de ces grands félins a diminué de plus de moitié, bien que des populations subsistent à ses marges.",
-     "why": "Situation mitigée : perte continue, mais survie dans certaines zones périphériques."
-    },
-    "ru": {
-     "title": "Ягуары удерживаются на границах своего ареала",
-     "summary": "В Международный день ягуара статья отмечает, что ареал этих крупных кошек сократился более чем вдвое, однако популяции сохраняются на его окраинах.",
-     "why": "Неоднозначная картина: продолжающаяся потеря, но есть выживание на окраинах ареала."
-    }
-   }
-  },
-  {
-   "id": "tbi-carbon-craft-air-pollution-tiles",
-   "title": "Indian designer makes building tiles from recovered air-pollution carbon",
-   "summary": "Carbon Craft Design turns carbon waste recovered from pollution into eco-friendly tiles, giving it a second use.",
-   "why": "Creative reuse of pollution, scale still to be shown.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/videos/business/they-are-turning-air-pollution-into-homes-12847511",
-   "score": 7,
-   "category": "Environment",
-   "region": "India",
-   "published": "2026-11-27T17:03:30Z",
-   "continent": "Asia",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Una dissenyadora índia fa rajoles per a edificis amb carboni recuperat de la contaminació atmosfèrica",
-     "summary": "Carbon Craft Design transforma els residus de carboni recuperats de la contaminació en rajoles ecològiques, cosa que els dona una segona vida.",
-     "why": "Reutilització creativa de la contaminació, però encara cal demostrar-ne l'escala."
-    },
-    "fr": {
-     "title": "Une designer indienne fabrique des carreaux de construction à partir de carbone capté dans la pollution de l'air",
-     "summary": "Carbon Craft Design transforme les déchets de carbone récupérés dans la pollution en carreaux écologiques, leur offrant une seconde vie.",
-     "why": "Une réutilisation créative de la pollution, mais son échelle reste à démontrer."
-    },
-    "ru": {
-     "title": "Индийский дизайнер делает строительную плитку из углерода, извлечённого из загрязнения воздуха",
-     "summary": "Carbon Craft Design превращает углеродные отходы, извлечённые из загрязнения, в экологичную плитку, давая им второе применение.",
-     "why": "Творческое повторное использование загрязнения, но масштаб ещё предстоит показать."
-    }
-   }
-  },
-  {
-   "id": "mb-rohingya-agroforestry-bangladesh",
-   "title": "Rohingya refugees use agroforestry to restore degraded land in Bangladesh",
-   "summary": "Families in Kutupalong camp combine farming projects with traditional agroecology to bring back degraded landscape around the camp.",
-   "why": "Restores land and livelihoods for a displaced community.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/refugee-families-use-agroforestry-to-restore-degraded-landscape-in-bangladesh-camp/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Cox's Bazar, Bangladesh",
-   "published": "2026-11-27T15:32:02Z",
-   "continent": "Asia",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Refugiats rohingya recorren a l'agrosilvicultura per restaurar terres degradades a Bangladesh",
-     "summary": "Famílies del campament de Kutupalong combinen projectes agrícoles amb l'agroecologia tradicional per recuperar el paisatge degradat que envolta el campament.",
-     "why": "Restaura la terra i els mitjans de vida d'una comunitat desplaçada."
-    },
-    "fr": {
-     "title": "Des réfugiés rohingyas recourent à l'agroforesterie pour restaurer des terres dégradées au Bangladesh",
-     "summary": "Des familles du camp de Kutupalong associent des projets agricoles à une agroécologie traditionnelle afin de rétablir le paysage dégradé qui entoure le camp.",
-     "why": "Restaure les terres et les moyens de subsistance d'une communauté déplacée."
-    },
-    "ru": {
-     "title": "Беженцы рохинджа используют агролесоводство для восстановления деградировавших земель в Бангладеш",
-     "summary": "Семьи из лагеря Кутупалонг сочетают сельскохозяйственные проекты с традиционной агроэкологией, чтобы восстановить деградировавший ландшафт вокруг лагеря.",
-     "why": "Восстанавливает земли и средства к существованию перемещённого сообщества."
-    }
-   }
-  },
-  {
-   "id": "an-europe-s-largest-museum-complex-set-to-open-in-bru",
-   "title": "Europe's largest museum complex set to open in Brussels",
-   "summary": "The Kanal-Centre Pompidou in Brussels is about to open as the biggest museum complex in Europe.",
-   "why": "A cultural landmark offering broad public access to art.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/27/europes-biggest-museum-complex-about-to-open-in-the-belgian-capital/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Belgium",
-   "published": "2026-11-27T15:19:31Z",
-   "continent": "Europe",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "El major complex de museus d'Europa s'obre a Brussel·les",
-     "summary": "El Kanal-Centre Pompidou de Brussel·les està a punt d'obrir com el major complex de museus d'Europa.",
-     "why": "Un referent cultural que ofereix un ampli accés públic a l'art."
-    },
-    "fr": {
-     "title": "Le plus grand complexe muséal d'Europe s'apprête à ouvrir à Bruxelles",
-     "summary": "Le Kanal-Centre Pompidou de Bruxelles est sur le point d'ouvrir ses portes, faisant de lui le plus grand complexe muséal d'Europe.",
-     "why": "Un jalon culturel qui offre un large accès public à l'art."
-    },
-    "ru": {
-     "title": "В Брюсселе вот-вот откроется крупнейший музейный комплекс Европы",
-     "summary": "Канал-центр Помпиду в Брюсселе вот-вот откроется и станет крупнейшим музейным комплексом Европы.",
-     "why": "Культурная достопримечательность, открывающая широкий публичный доступ к искусству."
-    }
-   }
-  },
-  {
-   "id": "mb-florida-bay-everglades-recovery",
-   "title": "Aerial photos show Florida Bay recovering as Everglades restoration advances",
-   "summary": "More freshwater flowing under Everglades restoration is linked to returning wading birds and waterfowl in Florida Bay.",
-   "why": "Visible ecological recovery from a long-running restoration.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/custom-story/2026/11/aerial-photos-show-recovery-of-florida-bay-us-as-restoration-sends-everglades-water/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Florida, USA",
-   "published": "2026-11-27T14:04:23Z",
-   "continent": "North America",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Fotografies aèries mostren la recuperació de la badia de Florida mentre avança la restauració dels Everglades",
-     "summary": "Més aigua dolça que flueix gràcies a la restauració dels Everglades s'associa al retorn d'ocells zancuts i aus aquàtiques a la badia de Florida.",
-     "why": "Recuperació ecològica visible d'una restauració de llarga durada."
-    },
-    "fr": {
-     "title": "Des photos aériennes montrent le rétablissement de la baie de Floride avec l'avancée de la restauration des Everglades",
-     "summary": "Un débit d'eau douce plus important, lié à la restauration des Everglades, est associé au retour des oiseaux échassiers et des oiseaux d'eau dans la baie de Floride.",
-     "why": "Un rétablissement écologique visible à la suite d'une restauration de longue haleine."
-    },
-    "ru": {
-     "title": "Аэроснимки показывают восстановление залива Флорида по мере продвижения восстановления Эверглейдс",
-     "summary": "Увеличение потока пресной воды в рамках восстановления Эверглейдс связывают с возвращением болотных птиц и водоплавающих в залив Флорида.",
-     "why": "Заметное экологическое восстановление в результате долгосрочной программы."
-    }
-   }
-  },
-  {
-   "id": "mb-taiwan-community-rallies-to-protect-beloved-woods",
-   "title": "Taiwan community rallies to protect beloved woods",
-   "summary": "Residents of Ciaotou oppose a government redevelopment plan for a 154-hectare woodland and hope a respected local figure can help save it.",
-   "why": "Active community effort, outcome still uncertain.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/vote-for-trees-taiwan-community-pins-hope-on-forest-grandma-to-save-beloved-woods/",
-   "score": 5,
-   "category": "Environment",
-   "region": "Taiwan",
-   "published": "2026-11-27T13:52:03Z",
-   "continent": "Asia",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una comunitat de Taiwan es mobilitza per protegir un bosc molt estimat",
-     "summary": "Els residents de Ciaotou s'oposen a un pla de remodelació del govern per a un bosc de 154 hectàrees i confien que una figura local molt respectada pugui ajudar a salvar-lo.",
-     "why": "Activitat comunitària activa, però el resultat encara és incert."
-    },
-    "fr": {
-     "title": "Une communauté de Taïwan se mobilise pour protéger une forêt chère à ses habitants",
-     "summary": "Les habitants de Ciaotou s'opposent à un projet de réaménagement gouvernemental visant une zone boisée de 154 hectares, et espèrent qu'une figure locale respectée pourra contribuer à la sauver.",
-     "why": "Mobilisation citoyenne active, mais issue encore incertaine."
-    },
-    "ru": {
-     "title": "Жители Тайваня объединяются, чтобы защитить любимый лес",
-     "summary": "Жители Цяотоу выступают против правительственного плана реконструкции леса площадью 154 гектара и надеются, что уважаемый местный деятель поможет его спасти.",
-     "why": "Активная работа общины, но результат пока неясен."
-    }
-   }
-  },
-  {
-   "id": "tbi-former-ship-captain-builds-robot-to-clean-toxic-oi",
-   "title": "Former ship captain builds robot to clean toxic oil tanks",
-   "summary": "DC Sekhar of Bengaluru, who spent years cleaning oil tanks as a merchant navy captain, built a robot to do the hazardous job instead.",
-   "why": "Technology that could protect workers from toxic conditions.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/web-stories/technology/robotic-oil-tank-cleaning-betatank-dc-sekhar-bengaluru-12846311",
-   "score": 7,
-   "category": "Science",
-   "region": "Bengaluru, India",
-   "published": "2026-11-27T13:07:02Z",
-   "continent": "Asia",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un antic capità de vaixell construeix un robot per netejar tancs de petroli tòxics",
-     "summary": "DC Sekhar, de Bengaluru, va passar anys netejant tancs de petroli com a capità de la marina mercant, i ara ha construït un robot que fa aquesta feina perillosa en el seu lloc.",
-     "why": "Tecnologia que podria protegir els treballadors de condicions tòxiques."
-    },
-    "fr": {
-     "title": "Un ancien capitaine de navire met au point un robot pour nettoyer des citernes à pétrole toxiques",
-     "summary": "DC Sekhar, de Bengaluru, qui a passé des années à nettoyer des citernes à pétrole en tant que capitaine de la marine marchande, a conçu un robot pour effectuer ce travail dangereux à sa place.",
-     "why": "Une technologie qui pourrait protéger les travailleurs de conditions toxiques."
-    },
-    "ru": {
-     "title": "Бывший капитан судна создал робота для очистки токсичных нефтяных танков",
-     "summary": "DC Sekhar из Бенгалуру, который годами очищал нефтяные танки в должности капитана торгового флота, создал робота, который будет выполнять эту опасную работу.",
-     "why": "Технология, которая может защитить работников от токсичных условий."
-    }
-   }
-  },
-  {
-   "id": "am-farm-robot-profits-green-policy",
-   "title": "Green policy may decide where farm robots become profitable",
-   "summary": "A modelling study estimates 42% of global farmland could support profitable smart farming now, rising to 71% by 2035 under strong environmental policies.",
-   "why": "Promising projection, but it is a model and not yet reality.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/11/the-best-predictor-of-farm-robot-profits-isnt-tech-its-green-policy/?utm_source=rss&utm_medium=rss&utm_campaign=smart-farming-is-more-sustainable-but-what-about-profit",
-   "score": 5,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-11-27T13:00:13Z",
-   "continent": "Global",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "La política verda podria decidir on els robots agrícoles seran rendibles",
-     "summary": "Un estudi de modelització estima que el 42 % de les terres de conreu del món podrien donar suport a una agricultura intel·ligent rendible ara mateix, xifra que pujaria al 71 % el 2035 amb polítiques ambientals sòlides.",
-     "why": "Projecció prometedora, però és un model i encara no és una realitat."
-    },
-    "fr": {
-     "title": "Les politiques environnementales pourraient déterminer où les robots agricoles deviendront rentables",
-     "summary": "Une étude de modélisation estime que 42 % des terres agricoles mondiales pourraient déjà soutenir une agriculture intelligente rentable, un chiffre qui passerait à 71 % d'ici 2035 avec des politiques environnementales ambitieuses.",
-     "why": "Projection prometteuse, mais il s'agit d'un modèle et non encore d'une réalité."
-    },
-    "ru": {
-     "title": "Экологическая политика может определить, где фермерские роботы станут прибыльными",
-     "summary": "По оценкам модельного исследования, сейчас 42% мировых сельскохозяйственных угодий могли бы обеспечить прибыльное «умное» земледелие, а к 2035 году эта доля может вырасти до 71% при действенной экологической политике.",
-     "why": "Перспективный прогноз, но это модель, а не реальность."
-    }
-   }
-  },
-  {
-   "id": "mb-deep-sea-cardinalfish-new-species",
-   "title": "Fish found in a stomach in 1984 is named a new deep-sea species",
-   "summary": "A deepwater cardinalfish specimen from the stomach of a beardfish caught in 1984, held in a Tokyo museum, has now been described as a new species.",
-   "why": "Museum collections still yield discoveries.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/",
-   "score": 5,
-   "category": "Science",
-   "region": "Japan",
-   "published": "2026-11-27T12:40:25Z",
-   "continent": "Asia",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Un peix trobat dins l'estómac d'un altre peix el 1984 rep el nom d'una nova espècie d'aigües profundes",
-     "summary": "Un exemplar de peix cardenal d'aigües profundes, trobat a l'estómac d'un peix barbut capturat el 1984 i conservat en un museu de Tòquio, ha estat descrit ara com a nova espècie.",
-     "why": "Les col·leccions dels museus encara permeten fer descobertes."
-    },
-    "fr": {
-     "title": "Un poisson trouvé dans un estomac en 1984 est désormais reconnu comme une nouvelle espèce des grands fonds",
-     "summary": "Un spécimen de cardinal des grands fonds, retrouvé dans l'estomac d'un poisson-barbu capturé en 1984 et conservé dans un musée de Tokyo, vient d'être décrit comme une nouvelle espèce.",
-     "why": "Les collections muséales continuent de livrer des découvertes."
-    },
-    "ru": {
-     "title": "Рыбка, найденная в желудке другой рыбы в 1984 году, получила название нового глубоководного вида",
-     "summary": "Экземпляр глубоководной кардинальной рыбки, обнаруженный в желудке бородача, пойманного в 1984 году и хранящегося в токийском музее, описан как новый вид.",
-     "why": "Музейные коллекции по-прежнему дают новые открытия."
-    }
-   }
-  },
-  {
-   "id": "mb-whales-return-patagonia",
-   "title": "Whale populations recover in Argentine waters after whaling bans",
-   "summary": "Humpback and other whale populations are returning to Patagonia, though they now face new pressures such as shipping and fishing.",
-   "why": "Clear recovery success, tempered by emerging threats.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/whales-return-to-patagonia-but-face-new-threats-in-argentina/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Patagonia, Argentina",
-   "published": "2026-11-27T11:07:04Z",
-   "continent": "South America",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Les poblacions de balenes es recuperen a les aigües argentines després de la prohibició de la caça de balenes",
-     "summary": "Les balenes jorobades i altres espècies tornen a la Patagònia, tot i que ara s'enfronten a noves pressions, com el trànsit marítim i la pesca.",
-     "why": "Un clar èxit de recuperació, atenuat per amenaces emergents."
-    },
-    "fr": {
-     "title": "Les populations de baleines se rétablissent dans les eaux argentines après l'interdiction de la chasse à la baleine",
-     "summary": "Les baleines à bosse et d'autres espèces reviennent en Patagonie, mais elles font désormais face à de nouvelles menaces, comme le trafic maritime et la pêche.",
-     "why": "Une réussite claire en matière de rétablissement, nuancée par des menaces émergentes."
-    },
-    "ru": {
-     "title": "Популяции китов восстанавливаются в аргентинских водах после запрета на китобойный промысел",
-     "summary": "Горбатые киты и другие виды возвращаются в Патагонию, однако теперь они сталкиваются с новыми угрозами, включая судоходство и рыболовство.",
-     "why": "Явный успех в восстановлении популяций, омрачённый новыми угрозами."
-    }
-   }
-  },
-  {
-   "id": "sd-narwhal-tusk-double-spiral",
-   "title": "X-rays reveal a double spiral structure inside the narwhal tusk",
-   "summary": "Imaging showed the narwhal tusk contains two intertwined microscopic spirals, which may explain how it combines strength and flexibility.",
-   "why": "Interesting science with no direct benefit yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Arctic",
-   "published": "2026-11-27T10:01:39Z",
-   "continent": "Global",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Els raigs X revelen una doble estructura d'espiral a l'interior del ullal del narval",
-     "summary": "Les imatges mostren que l'ullal del narval conté dues espirals microscòpiques entrellaçades, que podrien explicar com combina resistència i flexibilitat.",
-     "why": "Ciència interessant, sense benefici directe encara."
-    },
-    "fr": {
-     "title": "Des rayons X révèlent une double structure en spirale à l'intérieur de la défense du narval",
-     "summary": "L'imagerie montre que la défense du narval contient deux spirales microscopiques entrelacées, qui pourraient expliquer comment elle allie résistance et souplesse.",
-     "why": "Une science intéressante, sans bénéfice direct pour l'instant."
-    },
-    "ru": {
-     "title": "Рентгеновские снимки выявили двойную спиральную структуру внутри бивня нарвала",
-     "summary": "Визуализация показала, что бивень нарвала содержит две переплетённые микроскопические спирали, которые, возможно, объясняют, как в нём сочетаются прочность и гибкость.",
-     "why": "Интересное научное открытие без прямой пользы на данный момент."
-    }
-   }
-  },
-  {
-   "id": "sd-recycled-pvc-engine-material",
-   "title": "Researchers turn discarded PVC into a material for high-performance engines",
-   "summary": "Virginia Tech scientists converted waste PVC, a hard-to-recycle plastic, into a material usable in demanding engine applications.",
-   "why": "Promising recycling route, but still a research result.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Virginia, USA",
-   "published": "2026-11-27T09:52:24Z",
-   "continent": "North America",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors converteixen PVC descartat en un material per a motors d'alt rendiment",
-     "summary": "Científics de Virginia Tech han convertit el PVC residual, un plàstic difícil de reciclar, en un material que es pot emprar en aplicacions exigents de motors.",
-     "why": "Una via de reciclatge prometedora, però encara és un resultat de recerca."
-    },
-    "fr": {
-     "title": "Des chercheurs transforment du PVC usagé en matériau pour moteurs haute performance",
-     "summary": "Des scientifiques de Virginia Tech ont converti des déchets de PVC, un plastique difficile à recycler, en un matériau utilisable dans les moteurs soumis à de fortes contraintes.",
-     "why": "Une piste de recyclage prometteuse, mais il ne s'agit encore que d'un résultat de recherche."
-    },
-    "ru": {
-     "title": "Исследователи превращают отработанный ПВХ в материал для высокоэффективных двигателей",
-     "summary": "Учёные из Virginia Tech переработали отходы ПВХ, трудно поддающегося переработке пластика, в материал, пригодный для применения в высоконагруженных двигателях.",
-     "why": "Перспективный путь переработки, но пока это лишь результат исследования."
-    }
-   }
-  },
-  {
-   "id": "tbi-nagaland-football-pangolin-ban",
-   "title": "Football tournament helps 30 Nagaland villages agree to ban pangolin hunting",
-   "summary": "Community initiatives in Nagaland, Manipur and Gujarat, including a tournament that united 30 villages, are protecting pangolins from hunting.",
-   "why": "Community-driven protection of a heavily trafficked species.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/india-community-led-wildlife-conservation-pangolin-whale-shark-rescue-12845533",
-   "score": 7,
-   "category": "Animals",
-   "region": "Nagaland, India",
-   "published": "2026-11-27T09:24:52Z",
-   "continent": "Asia",
-   "added": "2026-11-28T05:14:08Z",
-   "i18n": {
-    "ca": {
-     "title": "Un torneig de futbol ajuda 30 pobles de Nagaland a acordar la prohibició de caçar pangolins",
-     "summary": "Iniciatives comunitàries a Nagaland, Manipur i Gujarat, entre elles un torneig que va unir 30 pobles, protegeixen els pangolins de la caça.",
-     "why": "Protecció d'una espècie molt traficada impulsada per la comunitat."
-    },
-    "fr": {
-     "title": "Un tournoi de football aide 30 villages du Nagaland à s'engager à interdire la chasse au pangolin",
-     "summary": "Des initiatives communautaires au Nagaland, au Manipur et au Gujarat, dont un tournoi ayant réuni 30 villages, protègent les pangolins de la chasse.",
-     "why": "Une protection, portée par la communauté, d'une espèce très victime du trafic."
-    },
-    "ru": {
-     "title": "Футбольный турнир помог 30 деревням Нагаленда договориться о запрете охоты на панголинов",
-     "summary": "Инициативы общин в Нагаленде, Манипуре и Гуджарате, включая турнир, объединивший 30 деревень, защищают панголинов от охоты.",
-     "why": "Защита сильно страдающего от браконьерства вида, инициированная самими общинами."
     }
    }
   }
