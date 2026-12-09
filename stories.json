@@ -1,20 +1,203 @@
 {
- "updated": "2026-12-08T05:14:24Z",
+ "updated": "2026-12-09T05:13:05Z",
  "sources": [
-  "Positive News",
+  "The Better India",
   "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
-  "The Better India",
-  "Anthropocene Magazine",
-  "Grist",
   "Africanews"
  ],
- "count": 128,
- "last_run": "run-20261208T0514Z.json",
- "note": "14 new, 38 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 132,
+ "last_run": "run-20261209T0513Z.json",
+ "note": "11 new, 58 skipped, 7 pruned, 0 translations added, failed feeds: The Optimist Daily, Anthropocene Magazine, Grist, Positive News",
  "stories": [
+  {
+   "id": "mb-blind-snake-named-for-enslaved-forest-planter",
+   "title": "New blind snake species named after an enslaved woman who helped restore Rio's forest",
+   "summary": "Researchers described a new caecilian species limited to Rio de Janeiro state. Its name honours one of 11 enslaved people who planted trees in the Tijuca Forest in the 1860s and 1870s.",
+   "why": "A new species, plus recognition of forest restorers from history.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Rio de Janeiro, Brazil",
+   "published": "2026-12-08T20:38:13Z",
+   "continent": "South America",
+   "added": "2026-12-09T05:13:05Z",
+   "i18n": {
+    "ca": {
+     "title": "Una nova espècie de serp cega porta el nom d'una dona esclavitzada que va ajudar a restaurar el bosc de Rio",
+     "summary": "Els investigadors han descrit una nova espècie de cecília limitada a l'estat de Rio de Janeiro. El nom honora una de les 11 persones esclavitzades que van plantar arbres al bosc de Tijuca als anys 1860 i 1870.",
+     "why": "Una espècie nova, i reconeixement de la història dels restauradors del bosc."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce de « serpent aveugle » porte le nom d'une femme réduite en esclavage qui a aidé à restaurer la forêt de Rio",
+     "summary": "Des chercheurs ont décrit une nouvelle espèce de cécilie, limitée à l'État de Rio de Janeiro. Son nom honore l'une des 11 personnes réduites en esclavage qui ont planté des arbres dans la forêt de Tijuca dans les années 1860 et 1870.",
+     "why": "Une nouvelle espèce, et la reconnaissance de restaurateurs de la forêt dans l'histoire."
+    },
+    "ru": {
+     "title": "Новый вид цецилий назван в честь порабощённой женщины, помогавшей восстанавливать лес Рио",
+     "summary": "Исследователи описали новый вид цецилий, безногих земноводных, обитающих только в штате Рио-де-Жанейро. Название увековечивает одного из 11 порабощённых людей, сажавших деревья в лесу Тижука в 1860–1870-х годах.",
+     "why": "Новый вид и признание исторических лесовосстановителей."
+    }
+   }
+  },
+  {
+   "id": "gnn-acorns-restore-appalachian-oak-forests",
+   "title": "Nearly 200,000 acorns gathered to regrow oak forests hit by Hurricane Helene",
+   "summary": "Volunteers and agencies collected close to 200,000 acorns in October to restore oak woodlands in Appalachia damaged by Hurricane Helene.",
+   "why": "A practical restoration effort that could rebuild forests for decades.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Appalachia, USA",
+   "published": "2026-12-08T19:30:55Z",
+   "continent": "North America",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Recullen gairebé 200.000 glans per regenerar boscos de roures afectats per l'huracà Helene",
+     "summary": "Voluntaris i agències van recollir prop de 200.000 glans l'octubre per restaurar boscos de roures dels Apalatxes danyats per l'huracà Helene.",
+     "why": "Un esforç de restauració pràctic que pot ajudar a regenerar boscos durant dècades."
+    },
+    "fr": {
+     "title": "Près de 200 000 glands récoltés pour reboiser les chênaies touchées par l'ouragan Helene",
+     "summary": "Des bénévoles et des agences ont récolté près de 200 000 glands en octobre pour restaurer les chênaies des Appalaches endommagées par l'ouragan Helene.",
+     "why": "Un effort de restauration concret qui peut aider à reconstituer des forêts pendant des décennies."
+    },
+    "ru": {
+     "title": "Почти 200 000 желудей собрали для восстановления дубрав, пострадавших от урагана «Хелен»",
+     "summary": "В октябре волонтёры и ведомства собрали почти 200 000 желудей, чтобы восстановить дубовые леса в Аппалачах, пострадавшие от урагана «Хелен».",
+     "why": "Практическая мера по восстановлению, которая может помочь лесам восстановиться на десятилетия."
+    }
+   }
+  },
+  {
+   "id": "mb-smooth-coated-otters-return-klang-river",
+   "title": "Smooth-coated otters return to Kuala Lumpur's Klang River",
+   "summary": "Smooth-coated otters are being seen more often along the Klang River in Kuala Lumpur, a sign that water quality is improving after cleanup efforts.",
+   "why": "Wildlife returning to an urban river signals real pollution progress.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Kuala Lumpur, Malaysia",
+   "published": "2026-12-08T15:55:18Z",
+   "continent": "Asia",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Les llúdries de pelatge llis tornen al riu Klang de Kuala Lumpur",
+     "summary": "Les llúdries de pelatge llis es veuen cada cop més sovint al llarg del riu Klang, a Kuala Lumpur, un senyal que l'aigua millora després dels treballs de neteja.",
+     "why": "La fauna que torna a un riu urbà indica un progrés real contra la contaminació."
+    },
+    "fr": {
+     "title": "Des loutres à poil lisse reviennent dans la rivière Klang à Kuala Lumpur",
+     "summary": "Les loutres à poil lisse sont de plus en plus souvent observées le long de la rivière Klang, à Kuala Lumpur, signe que la qualité de l'eau s'améliore après les opérations de nettoyage.",
+     "why": "Le retour de la faune dans une rivière urbaine montre un vrai progrès contre la pollution."
+    },
+    "ru": {
+     "title": "Гладкошёрстные выдры возвращаются к реке Кланг в Куала-Лумпуре",
+     "summary": "Гладкошёрстных выдр всё чаще замечают вдоль реки Кланг в Куала-Лумпуре — это признак улучшения качества воды после работ по очистке.",
+     "why": "Возвращение дикой природы в городскую реку говорит о реальном прогрессе в борьбе с загрязнением."
+    }
+   }
+  },
+  {
+   "id": "gnn-sahel-rainfall-restores-water-and-wildlife",
+   "title": "Decades of rising rainfall restore water to rivers, lakes and aquifers in the Sahel",
+   "summary": "Rainfall in the Sahel has risen for decades, refilling rivers, lakes and aquifers. Farmers and endangered wildlife are benefiting from the change.",
+   "why": "Rare good news from Africa's climate, with clear benefits for farms and wildlife.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Sahel",
+   "published": "2026-12-08T14:00:29Z",
+   "continent": "Africa",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Dècades de pluges en augment retornen l'aigua a rius, llacs i aqüífers del Sahel",
+     "summary": "Les pluges al Sahel han augmentat durant dècades, cosa que ha reomplert rius, llacs i aqüífers. Els agricultors i la fauna amenaçada se'n beneficien.",
+     "why": "Notícia positiva poc habitual sobre el clima africà, amb beneficis clars per a camps i fauna."
+    },
+    "fr": {
+     "title": "Des décennies de pluies en hausse rendent l'eau aux rivières, lacs et nappes du Sahel",
+     "summary": "Les précipitations au Sahel augmentent depuis des décennies, ce qui a rempli rivières, lacs et nappes phréatiques. Agriculteurs et espèces menacées en profitent.",
+     "why": "Une bonne nouvelle climatique rare pour l'Afrique, avec des bénéfices clairs pour les cultures et la faune."
+    },
+    "ru": {
+     "title": "Десятилетия роста осадков вернули воду рекам, озёрам и водоносным горизонтам Сахеля",
+     "summary": "Осадки в Сахеле растут уже несколько десятилетий, пополняя реки, озёра и водоносные горизонты. От этого выигрывают фермеры и исчезающие виды животных.",
+     "why": "Редкая хорошая новость о климате Африки с явной пользой для фермеров и дикой природы."
+    }
+   }
+  },
+  {
+   "id": "gnn-queensland-farmers-harvest-firefighters-barley",
+   "title": "Queensland farmers harvest barley for an injured firefighter who is also a farmer",
+   "summary": "After a firefighter was hurt battling crop fires, dozens of farmers in Queensland, Australia, volunteered to harvest his barley.",
+   "why": "Community support in a hard season.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+   "score": 6,
+   "category": "Society",
+   "region": "Queensland, Australia",
+   "published": "2026-12-08T12:30:08Z",
+   "continent": "Oceania",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Pagesos de Queensland recullen l'ordi d'un bomber ferit que també és pagès",
+     "summary": "Després que un bomber resultés ferit lluitant contra incendis en conreus, desenes de pagesos de Queensland, a Austràlia, es van oferir voluntaris per collir-li l'ordi.",
+     "why": "Suport comunitari en un moment difícil."
+    },
+    "fr": {
+     "title": "Des agriculteurs du Queensland moissonnent l'orge d'un pompier blessé, lui-même agriculteur",
+     "summary": "Après qu'un pompier a été blessé en combattant des incendies de cultures, des dizaines d'agriculteurs du Queensland, en Australie, se sont portés volontaires pour moissonner son orge.",
+     "why": "Solidarité communautaire dans une période difficile."
+    },
+    "ru": {
+     "title": "Фермеры Квинсленда убрали урожай ячменя пострадавшего пожарного, который сам фермер",
+     "summary": "После того как пожарный получил травмы, тушя пожары на полях, десятки фермеров в австралийском Квинсленде вызвались убрать его ячмень. Он тоже фермер.",
+     "why": "Поддержка общины в трудное время."
+    }
+   }
+  },
+  {
+   "id": "an-eu-drops-namibia-financial-crime-list",
+   "title": "EU removes Namibia and three other African countries from high-risk financial crime list",
+   "summary": "The European Union dropped Namibia, Algeria, Côte d'Ivoire and DR Congo from its list of high-risk countries for money laundering and terrorist financing.",
+   "why": "A concrete step that may ease financial dealings for four countries.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/08/eu-drops-namibia-three-other-african-countries-from-high-risk-financial-crime-list/",
+   "score": 6,
+   "category": "Society",
+   "region": "Namibia, Algeria, Côte d'Ivoire, DR Congo",
+   "published": "2026-12-08T12:11:58Z",
+   "continent": "Africa",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "La UE treu Namíbia i altres tres països africans de la llista de risc alt de delictes financers",
+     "summary": "La Unió Europea ha retirat Namíbia, Algèria, Costa d'Ivori i la RD del Congo de la seva llista de països d'alt risc per blanqueig de capitals i finançament del terrorisme.",
+     "why": "Un pas concret que pot facilitar les operacions financeres de quatre països."
+    },
+    "fr": {
+     "title": "L'UE retire la Namibie et trois autres pays africains de sa liste à haut risque de criminalité financière",
+     "summary": "L'Union européenne a retiré la Namibie, l'Algérie, la Côte d'Ivoire et la RD Congo de sa liste des pays à haut risque de blanchiment de capitaux et de financement du terrorisme.",
+     "why": "Une mesure concrète qui peut faciliter les transactions financières de quatre pays."
+    },
+    "ru": {
+     "title": "ЕС исключил Намибию и ещё три африканские страны из списка высокого риска финансовых преступлений",
+     "summary": "Европейский союз исключил Намибию, Алжир, Кот-д’Ивуар и ДР Конго из списка стран высокого риска отмывания денег и финансирования терроризма.",
+     "why": "Конкретный шаг, который может облегчить финансовые операции для четырёх стран."
+    }
+   }
+  },
   {
    "id": "mb-wolves-longevity-indigenous-coexistence",
    "title": "Study suggests wolves that coexist with Indigenous groups may live longer",
@@ -105,6 +288,68 @@
      "title": "Гоанское вязание крючком для свадеб сохраняют пожилые женщины",
      "summary": "Гоанское вязание крючком, которое передаётся от матерей к дочерям для свадебных наборов, сегодня чаще всего практикуют пожилые женщины. Штат Гоа подал заявку на географическое указание для этого ремесла.",
      "why": "Культурное наследие, которое сохраняется и добивается официального признания."
+    }
+   }
+  },
+  {
+   "id": "an-nigeria-declares-ebola-free-after-42-days",
+   "title": "Nigeria declares itself Ebola-free after 42 days without new cases",
+   "summary": "Nigeria has declared itself free of Ebola after 42 days passed without a new case, the standard period used to mark the end of an outbreak.",
+   "why": "A major public health milestone after an outbreak.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-after-42-days-with-no-new-infections/",
+   "score": 8,
+   "category": "Health",
+   "region": "Nigeria",
+   "published": "2026-12-07T14:55:04Z",
+   "continent": "Africa",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Nigèria declara que està lliure d'ebola després de 42 dies sense nous casos",
+     "summary": "Nigèria ha declarat que està lliure d'ebola després que passessin 42 dies sense cap cas nou, el període habitual per donar per acabat un brot.",
+     "why": "Una fita important per a la salut pública després d'un brot."
+    },
+    "fr": {
+     "title": "Le Nigeria se déclare exempt d'Ebola après 42 jours sans nouveau cas",
+     "summary": "Le Nigeria a déclaré être exempt d'Ebola après 42 jours sans nouveau cas, la période habituelle pour considérer qu'une épidémie est terminée.",
+     "why": "Une étape importante pour la santé publique après une épidémie."
+    },
+    "ru": {
+     "title": "Нигерия объявила об отсутствии Эболы после 42 дней без новых случаев",
+     "summary": "Нигерия объявила себя свободной от Эболы после 42 дней без новых случаев — стандартного срока, по истечении которого вспышку считают завершённой.",
+     "why": "Важная веха для общественного здравоохранения после вспышки."
+    }
+   }
+  },
+  {
+   "id": "gnn-oysters-return-to-scottish-highland-seas",
+   "title": "Native oysters return to Scottish Highland seas after a century-long absence",
+   "summary": "Restoration work has brought native oysters back to waters off the Scottish Highlands, where they had disappeared over a century ago. Two reefs now reproduce on their own.",
+   "why": "Recovery of a native species, with reefs sustaining themselves.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Scottish Highlands, UK",
+   "published": "2026-12-07T14:30:05Z",
+   "continent": "Europe",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Les ostres autòctones tornen als mars de les Highlands escoceses després d'un segle d'absència",
+     "summary": "Un projecte de restauració ha tornat les ostres autòctones a les aigües de les Highlands escoceses, on havien desaparegut fa més d'un segle. Dos esculls ja es reprodueixen sols.",
+     "why": "Recuperació d'una espècie autòctona, amb esculls que es mantenen per si sols."
+    },
+    "fr": {
+     "title": "Les huîtres indigènes reviennent dans les mers des Highlands écossais après plus d'un siècle d'absence",
+     "summary": "Des travaux de restauration ont ramené les huîtres indigènes dans les eaux des Highlands écossais, où elles avaient disparu il y a plus d'un siècle. Deux récifs se reproduisent désormais seuls.",
+     "why": "Rétablissement d'une espèce indigène, avec des récifs qui se maintiennent d'eux-mêmes."
+    },
+    "ru": {
+     "title": "Местные устрицы возвращаются к берегам шотландского нагорья спустя более века",
+     "summary": "Проект по восстановлению вернул местных устриц в воды шотландского нагорья, где они исчезли более века назад. Два рифа уже размножаются самостоятельно.",
+     "why": "Восстановление местного вида; рифы поддерживают себя без помощи человека."
     }
    }
   },
@@ -388,6 +633,37 @@
    }
   },
   {
+   "id": "gnn-san-diego-124-affordable-homes",
+   "title": "Construction begins on 124 affordable homes in downtown San Diego",
+   "summary": "Officials broke ground on an eight-story, $47 million building in downtown San Diego with 124 affordable homes. Father Joe's Villages is developing it.",
+   "why": "Adds affordable housing in a city where it is scarce.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
+   "score": 7,
+   "category": "Society",
+   "region": "San Diego, USA",
+   "published": "2026-12-06T22:11:27Z",
+   "continent": "North America",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Comencen les obres de 124 habitatges assequibles al centre de San Diego",
+     "summary": "Les autoritats han inaugurat les obres d'un edifici de vuit plantes i 47 milions de dòlars amb 124 habitatges assequibles al centre de San Diego. Ho desenvolupa Father Joe's Villages.",
+     "why": "Afegeix habitatge assequible en una ciutat on n'hi ha poc."
+    },
+    "fr": {
+     "title": "Début des travaux de 124 logements abordables au centre-ville de San Diego",
+     "summary": "Les autorités ont lancé les travaux d'un immeuble de huit étages, pour 47 millions de dollars, avec 124 logements abordables au centre-ville de San Diego. Father Joe's Villages en est le promoteur.",
+     "why": "Ajoute des logements abordables dans une ville où ils sont rares."
+    },
+    "ru": {
+     "title": "В центре Сан-Диего начинается строительство 124 доступных квартир",
+     "summary": "Власти дали старт строительству восьмиэтажного здания стоимостью 47 миллионов долларов с 124 доступными квартирами в центре Сан-Диего. Проект ведёт Father Joe’s Villages.",
+     "why": "Добавляет доступное жильё в городе, где его не хватает."
+    }
+   }
+  },
+  {
    "id": "sd-cancer-drug-undruggable-mutation",
    "title": "New drug shrinks tumors in patients with a previously undruggable mutation",
    "summary": "An experimental drug shrank tumors in a substantial share of previously treated pancreatic and lung cancer patients and was generally well tolerated. Larger trials are still needed.",
@@ -415,6 +691,37 @@
      "title": "Новый препарат уменьшает опухоли при мутации, ранее считавшейся неподдающейся лечению",
      "summary": "Экспериментальный препарат уменьшил опухоли у значительной части пациентов с раком поджелудочной железы и лёгких, которые уже получали лечение, и в целом хорошо переносился. Нужны более крупные испытания.",
      "why": "Многообещающий результат у пациентов, но это пока ранние испытания."
+    }
+   }
+  },
+  {
+   "id": "sd-melatonin-heart-failure-warning",
+   "title": "Long-term melatonin use linked to higher heart failure risk in a large study",
+   "summary": "A large preliminary study linked long-term melatonin use in adults with chronic insomnia to higher rates of heart failure, hospitalization and death. It does not prove cause.",
+   "why": "A useful warning, since the link is preliminary and observational.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+   "score": 4,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-06T17:27:17Z",
+   "continent": "Global",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "El consum prolongat de melatonina s'associa a un major risc d'insuficiència cardíaca en un estudi gran",
+     "summary": "Un estudi preliminar gran relaciona l'ús prolongat de melatonina en adults amb insomni crònic amb més insuficiència cardíaca, hospitalitzacions i morts. No demostra la causa.",
+     "why": "Un avís útil, ja que el vincle és preliminar i observacional."
+    },
+    "fr": {
+     "title": "Un usage prolongé de mélatonine associé à un risque accru d'insuffisance cardiaque dans une grande étude",
+     "summary": "Une vaste étude préliminaire associe l'usage prolongé de mélatonine chez des adultes souffrant d'insomnie chronique à davantage d'insuffisance cardiaque, d'hospitalisations et de décès. Elle ne prouve pas de lien de cause à effet.",
+     "why": "Un avertissement utile, car le lien est préliminaire et observationnel."
+    },
+    "ru": {
+     "title": "Длительный приём мелатонина связан с повышенным риском сердечной недостаточности в крупном исследовании",
+     "summary": "Крупное предварительное исследование связало длительный приём мелатонина взрослыми с хронической бессонницей с более частой сердечной недостаточностью, госпитализациями и смертью. Причинность это не доказывает.",
+     "why": "Полезное предупреждение: связь предварительная и наблюдательная."
     }
    }
   },
@@ -632,6 +939,37 @@
      "title": "Обзор 139 исследований ранжирует немедикаментозные способы облегчения боли при артрозе коленного сустава",
      "summary": "Обзор 139 клинических исследований с участием почти 10 000 пациентов показал, что наиболее перспективными немедикаментозными методами лечения боли при артрозе коленного сустава являются коленные бандажи, гидротерапия и упражнения.",
      "why": "Практичные варианты без лекарств для очень распространённого заболевания."
+    }
+   }
+  },
+  {
+   "id": "gnn-fatu-hiva-monarch-chicks-raised",
+   "title": "Fourth captive-bred chick lifts Fatu Hiva monarch population to 22",
+   "summary": "A captive-bred Fatu Hiva monarch chick was raised successfully on its home island in French Polynesia, bringing the species' total to 22 birds.",
+   "why": "Progress for one of the world's most threatened birds.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Fatu Hiva, French Polynesia",
+   "published": "2026-12-05T16:23:34Z",
+   "continent": "Oceania",
+   "added": "2026-12-09T05:12:01Z",
+   "i18n": {
+    "ca": {
+     "title": "Una quarta cria criada en captivitat porta a 22 la població del monarca de Fatu Hiva",
+     "summary": "Un monarca de Fatu Hiva criat en captivitat s'ha criat amb èxit a la seva illa natal, a la Polinèsia Francesa. L'espècie ja suma 22 ocells.",
+     "why": "Progrés per a un dels ocells més amenaçats del món."
+    },
+    "fr": {
+     "title": "Un quatrième poussin élevé en captivité porte à 22 la population du monarque de Fatu Hiva",
+     "summary": "Un poussin de monarque de Fatu Hiva élevé en captivité a été mené à bien sur son île natale, en Polynésie française. L'espèce compte désormais 22 oiseaux.",
+     "why": "Progrès pour l'un des oiseaux les plus menacés au monde."
+    },
+    "ru": {
+     "title": "Четвёртый птенец, выращенный в неволе, поднял численность монарха с Фату-Хива до 22 птиц",
+     "summary": "Птенец фату-хивского монарха, выращенный в неволе, успешно вырос на родном острове во Французской Полинезии. Общая численность вида теперь составляет 22 птицы.",
+     "why": "Прогресс для одной из самых исчезающих птиц в мире."
     }
    }
   },
@@ -3763,223 +4101,6 @@
      "title": "Число смертей от кори в мире упало до самого низкого за всю историю наблюдений уровня",
      "summary": "ВОЗ сообщает, что смертность от кори достигла рекордно низкого уровня; по её оценке, вакцинация спасла более 60 миллионов жизней с 2000 года, однако организация предупреждает о сохраняющихся пробелах в иммунизации.",
      "why": "Широкий и долговременный успех для множества людей, омрачённый пробелами в вакцинации."
-    }
-   }
-  },
-  {
-   "id": "sd-blackbirds-innate-snake-recognition",
-   "title": "Blackbirds appear to recognise venomous snakes by instinct",
-   "summary": "Red-winged blackbirds attacked models of harmless gopher snakes but rarely struck rattlesnake models, suggesting an innate sense of threat.",
-   "why": "Interesting animal-behaviour finding.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-   "score": 5,
-   "category": "Animals",
-   "region": "USA",
-   "published": "2026-11-29T03:18:11Z",
-   "continent": "North America",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Els mirlos d'ales vermelles semblen reconèixer les serps verinoses per instint",
-     "summary": "Els mirlos d'ales vermelles van atacar models de serps gopher inofensives, però rarament van atacar models de serps de cascavell, cosa que suggereix un sentit innat de l'amenaça.",
-     "why": "Descoberta interessant sobre el comportament animal."
-    },
-    "fr": {
-     "title": "Les carouges à épaulettes semblent reconnaître instinctivement les serpents venimeux",
-     "summary": "Les carouges à épaulettes ont attaqué des leurres de couleuvres gopher inoffensives, mais ont rarement frappé les leurres de crotales, ce qui suggère un sentiment inné de la menace.",
-     "why": "Une découverte intéressante sur le comportement animal."
-    },
-    "ru": {
-     "title": "Краснокрылые трупиалы, похоже, инстинктивно распознают ядовитых змей",
-     "summary": "Краснокрылые трупиалы атаковали муляжи безвредных змей-гоферов, но редко нападали на муляжи гремучих змей, что говорит о врождённом чувстве опасности.",
-     "why": "Интересное открытие о поведении животных."
-    }
-   }
-  },
-  {
-   "id": "sd-nerve-regeneration-protein",
-   "title": "Researchers find a protein that limits nerve regrowth in mice",
-   "summary": "Scientists identified a molecular brake on nerve fibre regeneration; releasing it improved movement and sensation in injured mice.",
-   "why": "Early animal result, not yet a treatment.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "USA",
-   "published": "2026-11-29T00:58:19Z",
-   "continent": "North America",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors descobreixen una proteïna que limita la regeneració dels nervis en ratolins",
-     "summary": "Els científics han identificat un fre molecular per a la regeneració de les fibres nervioses; en alliberar-lo, van millorar el moviment i la sensibilitat dels ratolins lesionats.",
-     "why": "Resultat inicial en animals, encara no és un tractament."
-    },
-    "fr": {
-     "title": "Des chercheurs découvrent une protéine qui limite la repousse des nerfs chez la souris",
-     "summary": "Des scientifiques ont identifié un frein moléculaire à la régénération des fibres nerveuses ; en le levant, les souris blessées ont retrouvé une meilleure mobilité et une meilleure sensibilité.",
-     "why": "Résultat précoce chez l'animal, qui n'est pas encore un traitement."
-    },
-    "ru": {
-     "title": "Учёные нашли белок, ограничивающий рост нервов у мышей",
-     "summary": "Исследователи выявили молекулярный «тормоз» регенерации нервных волокон; при его снятии у поврежденных мышей улучшились движения и чувствительность.",
-     "why": "Ранний результат на животных, пока это не лечение."
-    }
-   }
-  },
-  {
-   "id": "gr-paradise-schools-rebound",
-   "title": "Families return to Paradise school district eight years after wildfire",
-   "summary": "Enrollment in Paradise, California is rebounding after the 2018 Camp Fire, driven partly by young families moving in, though chronic absenteeism remains a challenge.",
-   "why": "Recovery for a community, with challenges remaining.",
-   "source": "Grist",
-   "url": "https://grist.org/wildfires/8-years-after-a-deadly-wildfire-young-families-are-returning-to-this-california-school-district/",
-   "score": 6,
-   "category": "Society",
-   "region": "California, USA",
-   "published": "2026-11-28T14:00:00Z",
-   "continent": "North America",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Les famílies tornen al districte escolar de Paradise vuit anys després de l'incendi forestal",
-     "summary": "La matrícula a Paradise (Califòrnia) es recupera després de l'incendi Camp Fire del 2018, en part gràcies a l'arribada de joves famílies, tot i que l'absentisme crònic continua sent un problema.",
-     "why": "La recuperació d'una comunitat, amb reptes que encara perduren."
-    },
-    "fr": {
-     "title": "Des familles reviennent dans le district scolaire de Paradise huit ans après l'incendie",
-     "summary": "Les inscriptions dans les écoles de Paradise, en Californie, remontent après le Camp Fire de 2018, en partie grâce à l'arrivée de jeunes familles, même si l'absentéisme chronique reste un défi.",
-     "why": "La reconstruction d'une communauté, avec des défis qui subsistent."
-    },
-    "ru": {
-     "title": "Семьи возвращаются в школьный округ Парадайз через восемь лет после пожара",
-     "summary": "Число учеников в Парадайзе (Калифорния) восстанавливается после пожара Camp Fire 2018 года, отчасти благодаря переезду молодых семей, однако хроническое пропускание занятий остаётся проблемой.",
-     "why": "Восстановление общины, при этом проблемы сохраняются."
-    }
-   }
-  },
-  {
-   "id": "sd-moderate-calorie-cutting-may-lower-an-ageing-linke",
-   "title": "Moderate calorie cutting may lower an ageing-linked immune protein",
-   "summary": "Yale researchers found that moderate calorie restriction reduces an immune protein tied to ageing and inflammation, apparently without needing weight loss.",
-   "why": "Early research that may lead to health benefits later.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "Connecticut, USA",
-   "published": "2026-11-28T13:44:12Z",
-   "continent": "North America",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "La reducció moderada de calories podria baixar una proteïna immunitària vinculada a l'envelliment",
-     "summary": "Investigadors de Yale han comprovat que la restricció calòrica moderada redueix una proteïna immunitària relacionada amb l'envelliment i la inflamació, aparentment sense necessitat de perdre pes.",
-     "why": "Investigació inicial que podria dur a beneficis per a la salut en el futur."
-    },
-    "fr": {
-     "title": "Une réduction modérée des calories pourrait faire baisser une protéine immunitaire liée au vieillissement",
-     "summary": "Des chercheurs de Yale ont constaté qu'une restriction calorique modérée réduit une protéine immunitaire associée au vieillissement et à l'inflammation, apparemment sans qu'une perte de poids soit nécessaire.",
-     "why": "Recherche préliminaire qui pourrait conduire à des bénéfices pour la santé à l'avenir."
-    },
-    "ru": {
-     "title": "Умеренное снижение калорийности рациона может уменьшить иммунный белок, связанный со старением",
-     "summary": "Исследователи из Йельского университета выяснили, что умеренное ограничение калорий снижает уровень иммунного белка, связанного со старением и воспалением, по-видимому, без необходимости терять вес.",
-     "why": "Ранние исследования, которые в будущем могут принести пользу для здоровья."
-    }
-   }
-  },
-  {
-   "id": "tbi-new-begonia-species-found-in-arunachal-pradesh-for",
-   "title": "New begonia species found in Arunachal Pradesh forests",
-   "summary": "Researchers described Begonia siangensis, a previously unknown plant from the forests of Arunachal Pradesh in the Himalayas.",
-   "why": "A real discovery that adds to knowledge of Himalayan biodiversity.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/conservation/nature/new-begonia-species-siangensis-discovery-arunachal-pradesh-himalayas-12841651",
-   "score": 6,
-   "category": "Science",
-   "region": "Arunachal Pradesh, India",
-   "published": "2026-11-28T10:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Descobreixen una nova espècie de begònia als boscos d'Arunachal Pradesh",
-     "summary": "Els investigadors han descrit Begonia siangensis, una planta desconeguda fins ara, procedent dels boscos d'Arunachal Pradesh, a l'Himàlaia.",
-     "why": "Un descobriment real que amplia el coneixement de la biodiversitat de l'Himàlaia."
-    },
-    "fr": {
-     "title": "Une nouvelle espèce de bégonia découverte dans les forêts de l'Arunachal Pradesh",
-     "summary": "Des chercheurs ont décrit Begonia siangensis, une plante jusqu'alors inconnue des forêts de l'Arunachal Pradesh, dans l'Himalaya.",
-     "why": "Une véritable découverte qui enrichit la connaissance de la biodiversité himalayenne."
-    },
-    "ru": {
-     "title": "В лесах штата Аруначал-Прадеш обнаружен новый вид бегонии",
-     "summary": "Учёные описали Begonia siangensis — ранее неизвестное растение из лесов Аруначал-Прадеша в Гималаях.",
-     "why": "Реальное открытие, которое расширяет знания о гималайском биоразнообразии."
-    }
-   }
-  },
-  {
-   "id": "an-uganda-starts-first-african-trial-of-an-mrna-ebola",
-   "title": "Uganda starts first African trial of an mRNA Ebola vaccine",
-   "summary": "The Uganda Virus Research Institute has begun a trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
-   "why": "Important step toward protection, but trial results are still to come.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
-   "score": 7,
-   "category": "Health",
-   "region": "Uganda",
-   "published": "2026-11-28T09:14:15Z",
-   "continent": "Africa",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Uganda inicia el primer assaig africà d'una vacuna d'ARNm contra l'ebola",
-     "summary": "L'Institut de Recerca de Virus d'Uganda ha començat un assaig d'una vacuna d'ARNm contra la soca Bundibugyo de l'ebola.",
-     "why": "Pas important cap a la protecció, però encara falten els resultats de l'assaig."
-    },
-    "fr": {
-     "title": "L'Ouganda lance le premier essai africain d'un vaccin à ARNm contre Ebola",
-     "summary": "L'Institut de recherche sur les virus de l'Ouganda a entamé un essai d'un vaccin à ARNm contre la souche Bundibugyo d'Ebola.",
-     "why": "Étape importante vers la protection, mais les résultats de l'essai restent à venir."
-    },
-    "ru": {
-     "title": "Уганда начала первое в Африке испытание мРНК-вакцины против Эболы",
-     "summary": "Институт исследований вирусов Уганды начал испытание мРНК-вакцины против штамма Бундибугьо вируса Эбола.",
-     "why": "Важный шаг к защите, но результаты испытания ещё впереди."
-    }
-   }
-  },
-  {
-   "id": "tbi-nagaland-holds-statewide-clean-up-ahead-of-hornbil",
-   "title": "Nagaland holds statewide clean-up ahead of Hornbill Festival",
-   "summary": "Shops closed and residents joined a statewide clean-up on 13 November to tidy public spaces before the Hornbill Festival.",
-   "why": "Good community effort, limited in scope.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/governance/nagaland-social-work-clean-up-hornbill-festival-12846440",
-   "score": 6,
-   "category": "Society",
-   "region": "Nagaland, India",
-   "published": "2026-11-28T08:25:32Z",
-   "continent": "Asia",
-   "added": "2026-11-29T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Nagaland organitza una neteja a tot l'estat abans del Festival Hornbill",
-     "summary": "Els comerços van tancar i els residents es van sumar a una neteja a tot l'estat el 13 de novembre per ordenar els espais públics abans del Festival Hornbill.",
-     "why": "Bon esforç comunitari, però d'abast limitat."
-    },
-    "fr": {
-     "title": "Le Nagaland organise un nettoyage à l'échelle de l'État avant le Festival Hornbill",
-     "summary": "Les commerces ont fermé et les habitants ont participé à un nettoyage à l'échelle de l'État, le 13 novembre, pour remettre en ordre les espaces publics avant le Festival Hornbill.",
-     "why": "Bel effort collectif, mais de portée limitée."
-    },
-    "ru": {
-     "title": "Нагаленд провёл общегосударственную уборку перед фестивалем Хорнбилл",
-     "summary": "13 ноября магазины закрылись, а жители присоединились к общегосударственной уборке, чтобы привести в порядок общественные пространства перед фестивалем Хорнбилл.",
-     "why": "Хорошая общественная инициатива, но ограниченная по масштабу."
     }
    }
   }
