@@ -1,17 +1,392 @@
 {
- "updated": "2026-12-09T05:13:05Z",
+ "updated": "2026-12-10T05:12:27Z",
  "sources": [
-  "The Better India",
+  "Positive News",
   "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
+  "The Better India",
+  "Anthropocene Magazine",
+  "Grist",
   "Africanews"
  ],
- "count": 132,
- "last_run": "run-20261209T0513Z.json",
- "note": "11 new, 58 skipped, 7 pruned, 0 translations added, failed feeds: The Optimist Daily, Anthropocene Magazine, Grist, Positive News",
+ "count": 134,
+ "last_run": "run-20261210T0512Z.json",
+ "note": "15 new, 62 skipped, 13 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "mb-dugongs-marine-carbon-storage",
+   "title": "Study suggests dugongs help seagrass meadows store more carbon",
+   "summary": "A Frontiers in Marine Science study argues that large grazers such as dugongs affect how much carbon seagrass meadows store. Current carbon models typically leave them out.",
+   "why": "A useful correction to carbon models, though the finding is a study rather than a measured large-scale effect.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-09T20:37:08Z",
+   "continent": "Global",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi suggereix que els dugongs ajuden les praderies de posidònia a emmagatzemar més carboni",
+     "summary": "Un estudi de Frontiers in Marine Science sosté que els grans herbívors com els dugongs afecten la quantitat de carboni que emmagatzemen les praderies marines. Els models de carboni actuals els solen deixar de banda.",
+     "why": "Una correcció útil dels models de carboni, tot i que es tracta d'un estudi i no d'un efecte mesurat a gran escala."
+    },
+    "fr": {
+     "title": "Une étude suggère que les dugongs aident les herbiers à stocker davantage de carbone",
+     "summary": "Une étude de Frontiers in Marine Science affirme que les grands herbivores comme les dugongs influent sur la quantité de carbone stockée par les herbiers. Les modèles actuels les omettent généralement.",
+     "why": "Une correction utile des modèles de carbone, même s'il s'agit d'une étude et non d'un effet mesuré à grande échelle."
+    },
+    "ru": {
+     "title": "Исследование: дюгони помогают морским травам запасать больше углерода",
+     "summary": "Исследование в журнале Frontiers in Marine Science утверждает, что крупные травоядные, такие как дюгони, влияют на объём углерода, который накапливают морские луга. В текущих моделях углерода их обычно не учитывают.",
+     "why": "Полезная поправка к моделям углерода, хотя это исследование, а не измеренный эффект в больших масштабах."
+    }
+   }
+  },
+  {
+   "id": "mb-hawaii-reef-insurance-payout",
+   "title": "Hawaiian coral reefs receive first payout from reef insurance policy",
+   "summary": "After Hurricane Lala damaged West Hawai'i reefs, a U.S. coral reef insurance policy bought by The Nature Conservancy paid out for the first time. The $200,000 will fund reef restoration.",
+   "why": "A new insurance model is funding reef recovery quickly after a storm.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Hawaii, USA",
+   "published": "2026-12-09T16:32:10Z",
+   "continent": "North America",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Els esculls de corall de Hawaii reben el primer pagament d'una pòlissa d'assegurança",
+     "summary": "Després que l'huracà Lala danyés els esculls de l'oest de Hawaii, una pòlissa d'assegurança de corall dels EUA comprada per The Nature Conservancy va pagar per primera vegada. Els 200.000 dòlars financiaran la restauració dels esculls.",
+     "why": "Un model d'assegurança nou finança la recuperació dels esculls amb rapidesa després d'una tempesta."
+    },
+    "fr": {
+     "title": "Les récifs coralliens d'Hawaï reçoivent le premier versement d'une assurance récifs",
+     "summary": "Après les dégâts de l'ouragan Lala sur les récifs de l'ouest de Hawaï, une police d'assurance récifs américaine souscrite par The Nature Conservancy a versé pour la première fois une indemnité. Les 200 000 dollars financeront la restauration des récifs.",
+     "why": "Un nouveau modèle d'assurance finance rapidement la reconstitution des récifs après une tempête."
+    },
+    "ru": {
+     "title": "Коралловые рифы Гавайев впервые получили выплату по страховке",
+     "summary": "После ущерба, нанесённого рифам западной части Гавайев ураганом Лала, страховой полис для коралловых рифов в США, оформленный The Nature Conservancy, выплатил компенсацию впервые. Сумма в 200 000 долларов пойдёт на восстановление рифов.",
+     "why": "Новая страховая модель быстро финансирует восстановление рифов после шторма."
+    }
+   }
+  },
+  {
+   "id": "tbi-visually-impaired-writer-memoir",
+   "title": "A young man with retinitis pigmentosa writes a memoir about his vision loss",
+   "summary": "Rishabh Gupta, 26, from Raipur, describes hiding his degenerative eye condition from his family for years. His memoir grew out of recorded reflections he made in 2024.",
+   "why": "A personal story of openness and creative recovery, with a modest community benefit.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/changemakers/rishabh-gupta-retinitis-pigmentosa-eye-condition-what-i-see-now-memoir-12881129",
+   "score": 6,
+   "category": "Society",
+   "region": "Raipur, India",
+   "published": "2026-12-09T15:25:13Z",
+   "continent": "Asia",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Un jove amb retinosi pigmentària escriu una memòria sobre la seva pèrdua de visió",
+     "summary": "Rishabh Gupta, de 26 anys, de Raipur, explica que va amagar la seva malaltia ocular degenerativa a la família durant anys. La memòria va sorgir de reflexions gravades el 2024.",
+     "why": "Una història personal d'obertura i recuperació creativa, amb un benefici comunitari modest."
+    },
+    "fr": {
+     "title": "Un jeune homme atteint de rétinite pigmentaire publie un mémoire sur sa perte de vision",
+     "summary": "Rishabh Gupta, 26 ans, de Raipur, raconte avoir caché sa maladie oculaire dégénérative à sa famille pendant des années. Son mémoire est né de réflexions enregistrées en 2024.",
+     "why": "Un récit personnel d'ouverture et de reconstruction créative, avec un bénéfice communautaire modeste."
+    },
+    "ru": {
+     "title": "Молодой человек с пигментной дистрофией сетчатки написал мемуары о потере зрения",
+     "summary": "26-летний Ришабх Гупта из Райпура рассказывает, что много лет скрывал от семьи прогрессирующее заболевание глаз. Мемуары выросли из записанных им в 2024 году размышлений.",
+     "why": "Личная история открытости и творческого восстановления с умеренной пользой для общества."
+    }
+   }
+  },
+  {
+   "id": "mb-women-ranger-units-zimbabwe-south-africa",
+   "title": "Women ranger units in Zimbabwe and South Africa agree to share training",
+   "summary": "Zimbabwe's Akashinga and South Africa's Black Mambas, both women-led antipoaching units, announced a partnership for joint training and exchange visits. The first exchange is planned for 2027.",
+   "why": "Two proven community conservation teams are sharing skills, which can strengthen protection across the region.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
+   "score": 7,
+   "category": "Society",
+   "region": "Zimbabwe and South Africa",
+   "published": "2026-12-09T14:42:58Z",
+   "continent": "Africa",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Unitats de guardaparcs dones de Zimbabwe i Sud-àfrica acorden compartir formació",
+     "summary": "Akashinga, de Zimbabwe, i Black Mambas, de Sud-àfrica, dues unitats antipoaching liderades per dones, han anunciat un acord per a formació conjunta i visites d'intercanvi. El primer intercanvi està previst per al 2027.",
+     "why": "Dos equips comunitaris de conservació ja provats comparteixen competències, cosa que pot reforçar la protecció a la regió."
+    },
+    "fr": {
+     "title": "Des unités de rangers féminines au Zimbabwe et en Afrique du Sud s'associent pour partager leur formation",
+     "summary": "Akashinga (Zimbabwe) et Black Mambas (Afrique du Sud), deux unités antibraconnage dirigées par des femmes, ont annoncé un partenariat pour une formation commune et des échanges. Le premier échange est prévu en 2027.",
+     "why": "Deux équipes communautaires de conservation éprouvées partagent leurs savoir-faire, ce qui peut renforcer la protection dans la région."
+    },
+    "ru": {
+     "title": "Женские отряды рейнджеров в Зимбабве и ЮАР объединяются для обмена опытом",
+     "summary": "Akashinga из Зимбабве и Black Mambas из ЮАР, два отряда борьбы с браконьерством во главе с женщинами, объявили о партнёрстве для совместного обучения и обменных визитов. Первый обмен запланирован на 2027 год.",
+     "why": "Два проверенных общинных природоохранных отряда делятся навыками, что может укрепить защиту в регионе."
+    }
+   }
+  },
+  {
+   "id": "mb-samauma-community-restoration-brazil",
+   "title": "Community-led mangrove restoration gains ground in Brazil",
+   "summary": "The nonprofit SamaÚma supports mangrove and ecosystem restoration with local communities such as fishers in Tutóia. Its approach starts with land use and relationships with residents.",
+   "why": "Restoration led by communities tends to last, and it benefits both nature and local livelihoods.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Tutóia, Maranhão, Brazil",
+   "published": "2026-12-09T14:00:39Z",
+   "continent": "South America",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "La restauració de manglars liderada per comunitats guanya terreny al Brasil",
+     "summary": "L'ONG SamaÚma dona suport a la restauració de manglars i d'altres ecosistemes amb comunitats locals, com els pescadors de Tutóia. El seu enfocament comença per l'ús del territori i per la relació amb els residents.",
+     "why": "La restauració liderada per les comunitats tendeix a durar i beneficia tant la natura com els mitjans de vida locals."
+    },
+    "fr": {
+     "title": "La restauration des mangroves menée par les communautés progresse au Brésil",
+     "summary": "L'ONG SamaÚma soutient la restauration des mangroves et d'autres écosystèmes avec des communautés locales, comme les pêcheurs de Tutóia. Son approche commence par l'usage des terres et les relations avec les habitants.",
+     "why": "La restauration menée par les communautés tend à durer et profite à la fois à la nature et aux moyens de subsistance locaux."
+    },
+    "ru": {
+     "title": "Восстановление мангровых лесов силами общин набирает обороты в Бразилии",
+     "summary": "Некоммерческая организация SamaÚma поддерживает восстановление мангров и других экосистем вместе с местными общинами, например с рыбаками из Тутоии. Её подход начинается с землепользования и отношений с жителями.",
+     "why": "Восстановление, которым руководят общины, как правило, более устойчиво и приносит пользу и природе, и местной экономике."
+    }
+   }
+  },
+  {
+   "id": "an-who-malaria-progress-slowing",
+   "title": "WHO warns that progress against malaria is slowing",
+   "summary": "The WHO head said progress against malaria has slowed and is reversing in some places. The warning came in a new report.",
+   "why": "A useful warning rather than good news, as progress has stalled.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/09/global-progress-against-malaria-slowing-who-warns-in-new-report/",
+   "score": 4,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-09T13:16:22Z",
+   "continent": "Global",
+   "added": "2026-12-10T05:12:27Z",
+   "i18n": {
+    "ca": {
+     "title": "L'OMS avisa que el progrés contra la malària s'alenteix",
+     "summary": "El director de l'OMS ha advertit que el progrés contra la malària s'ha alentit i que en alguns llocs s'està revertint. L'avís apareix en un nou informe.",
+     "why": "Més aviat un avís que no pas una bona notícia, perquè el progrés s'ha estancat."
+    },
+    "fr": {
+     "title": "L'OMS alerte sur le ralentissement des progrès contre le paludisme",
+     "summary": "Le directeur de l'OMS a averti que les progrès contre le paludisme ralentissent et s'inversent dans certains endroits. Cet avertissement figure dans un nouveau rapport.",
+     "why": "Un avertissement utile plutôt qu'une bonne nouvelle, car les progrès se sont ralentis."
+    },
+    "ru": {
+     "title": "ВОЗ предупреждает о замедлении борьбы с малярией",
+     "summary": "Глава ВОЗ заявил, что прогресс в борьбе с малярией замедлился и в некоторых местах сменился откатом. Предупреждение содержится в новом докладе.",
+     "why": "Скорее полезное предупреждение, чем хорошая новость, поскольку прогресс остановился."
+    }
+   }
+  },
+  {
+   "id": "mb-sea-cucumbers-live-longer",
+   "title": "Two Great Barrier Reef sea cucumber species may live decades longer than assumed",
+   "summary": "Two studies suggest leopardfish and black teatfish sea cucumbers live much longer than fisheries models assumed. Lifespan estimates are key inputs for managing these fisheries.",
+   "why": "Better lifespan data can lead to more sustainable fishery limits for these species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
+   "score": 5,
+   "category": "Animals",
+   "region": "Great Barrier Reef, Australia",
+   "published": "2026-12-09T11:35:56Z",
+   "continent": "Oceania",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Dues espècies de cogombres de mar del Gran Barrier de Corall podrien viure dècades més del que es creia",
+     "summary": "Dos estudis suggereixen que els cogombres de mar leopardfish i black teatfish viuen molt més temps del que suposaven els models de pesqueries. Les estimacions de l'edat de vida són claus per gestionar aquestes pesqueries.",
+     "why": "Dades més precises sobre l'edat de vida poden portar a límits de pesca més sostenibles per a aquestes espècies."
+    },
+    "fr": {
+     "title": "Deux espèces de concombres de mer de la Grande Barrière pourraient vivre des décennies de plus que prévu",
+     "summary": "Deux études suggèrent que les concombres de mer leopardfish et black teatfish vivent bien plus longtemps que ne le supposaient les modèles de pêcheries. Les estimations de longévité sont essentielles pour gérer ces pêcheries.",
+     "why": "De meilleures données sur la longévité peuvent conduire à des limites de pêche plus durables pour ces espèces."
+    },
+    "ru": {
+     "title": "Два вида морских огурцов Большого Барьерного рифа могут жить на десятки лет дольше, чем считалось",
+     "summary": "Два исследования показывают, что морские огурцы leopardfish и black teatfish живут гораздо дольше, чем предполагали модели промысла. Оценки продолжительности жизни важны для управления промыслом.",
+     "why": "Более точные данные о продолжительности жизни могут привести к более устойчивым лимитам вылова этих видов."
+    }
+   }
+  },
+  {
+   "id": "tbi-india-small-wild-cats-conservation",
+   "title": "Profile of India's nine small wild cats and their conservation",
+   "summary": "The article covers habitats, conservation status and threats for India's nine small wild cat species. It notes a Field Manual on Small Cats released in November 2026.",
+   "why": "Public attention and a new field manual support conservation of little-studied cats.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/indias-nine-small-wild-cats-fishing-cat-caracal-12879753",
+   "score": 5,
+   "category": "Animals",
+   "region": "India",
+   "published": "2026-12-09T11:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-10T05:12:27Z",
+   "i18n": {
+    "ca": {
+     "title": "Les nou espècies de petits felins de l'Índia i com es conserven",
+     "summary": "L'article descriu els hàbitats, l'estat de conservació i les amenaces de les nou espècies de felins petits de l'Índia. Esmenta un manual de camp sobre felins petits publicat el novembre del 2026.",
+     "why": "L'atenció pública i un nou manual de camp donen suport a la conservació de felins poc estudiats."
+    },
+    "fr": {
+     "title": "Les neuf petits félins de l'Inde et leur conservation",
+     "summary": "L'article présente les habitats, le statut de conservation et les menaces pesant sur les neuf espèces de petits félins de l'Inde. Il mentionne un manuel de terrain sur les petits félins publié en novembre 2026.",
+     "why": "L'attention du public et un nouveau manuel de terrain soutiennent la conservation de félins peu étudiés."
+    },
+    "ru": {
+     "title": "Девять малых диких кошек Индии и их охрана",
+     "summary": "Статья описывает среду обитания, статус охраны и угрозы для девяти видов малых диких кошек Индии. Упоминается полевое руководство по малым кошкам, выпущенное в ноябре 2026 года.",
+     "why": "Внимание общества и новое полевое руководство помогают охране мало изученных кошек."
+    }
+   }
+  },
+  {
+   "id": "an-benin-guinea-ivory-coast-artefacts-return",
+   "title": "Benin, Guinea and Côte d'Ivoire seek return of artefacts from France",
+   "summary": "Benin, Côte d'Ivoire and Guinea are requesting the return of artefacts taken from their countries during the French colonial era.",
+   "why": "A step toward returning cultural heritage, though the outcome is still pending.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/09/benin-guinea-and-cote-divoire-request-return-of-looted-artefacts-from-france/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Benin, Guinea, Côte d'Ivoire",
+   "published": "2026-12-09T11:23:30Z",
+   "continent": "Africa",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Benín, Guinea i Costa d'Ivori demanen la devolució d'artefactes de França",
+     "summary": "Benín, Costa d'Ivori i Guinea reclamen la devolució d'artefactes emportats dels seus països durant l'època colonial francesa.",
+     "why": "Un pas cap a la devolució del patrimoni cultural, tot i que el resultat encara està pendent."
+    },
+    "fr": {
+     "title": "Le Bénin, la Guinée et la Côte d'Ivoire demandent la restitution d'objets à la France",
+     "summary": "Le Bénin, la Côte d'Ivoire et la Guinée réclament la restitution d'objets emportés de leurs pays pendant la période coloniale française.",
+     "why": "Un pas vers la restitution du patrimoine culturel, même si le résultat reste en suspens."
+    },
+    "ru": {
+     "title": "Бенин, Гвинея и Кот-д'Ивуар требуют вернуть у Франции артефакты",
+     "summary": "Бенин, Кот-д'Ивуар и Гвинея добиваются возвращения артефактов, вывезенных из их стран в период французской колонизации.",
+     "why": "Шаг к возвращению культурного наследия, хотя результат пока не определён."
+    }
+   }
+  },
+  {
+   "id": "pn-thinking-long-term-short-term-world",
+   "title": "Historical examples show communities planning beyond their own lifetimes",
+   "summary": "Positive News draws on examples from Indigenous traditions and citizens' assemblies to show communities making decisions for future generations. The piece argues long-term thinking is practical.",
+   "why": "Useful examples of long-term planning that offer a constructive model.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/education/how-to-think-long-term-in-a-short-term-world/",
+   "score": 6,
+   "category": "Society",
+   "region": "Global",
+   "published": "2026-12-09T10:19:50Z",
+   "continent": "Global",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Exemples històrics mostren comunitats que planifiquen més enllà de la seva pròpia vida",
+     "summary": "Positive News recull exemples de tradicions indígenes i d'assemblees ciutadanes per mostrar com comunitats prenen decisions pensant en les generacions futures. L'article sosté que pensar a llarg termini és pràctic.",
+     "why": "Exemples útils de planificació a llarg termini que ofereixen un model constructiu."
+    },
+    "fr": {
+     "title": "Des exemples historiques montrent des communautés qui planifient au-delà de leur propre vie",
+     "summary": "Positive News s'appuie sur des exemples issus de traditions autochtones et d'assemblées citoyennes pour montrer des communautés qui prennent des décisions pour les générations futures. L'article soutient que la vision à long terme est pragmatique.",
+     "why": "Des exemples utiles de planification à long terme qui offrent un modèle constructif."
+    },
+    "ru": {
+     "title": "Исторические примеры показывают общины, которые планируют дальше собственной жизни",
+     "summary": "Positive News приводит примеры из традиций коренных народов и граждански ассамблей, показывая, как общины принимают решения для будущих поколений. Автор утверждает, что долгосрочное мышление практично.",
+     "why": "Полезные примеры долгосрочного планирования, которые предлагают конструктивную модель."
+    }
+   }
+  },
+  {
+   "id": "an-kalk-bay-coolest-neighbourhood",
+   "title": "Cape Town coastal village Kalk Bay named among the world's coolest neighbourhoods",
+   "summary": "Kalk Bay, about 30 kilometres from Cape Town, has been named among the world's coolest neighbourhoods. It is known for historic architecture, its fishing harbour and an artistic community.",
+   "why": "Recognition for a local community's heritage and creative life.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/08/cape-town-coastal-village-named-among-worlds-coolest-neighbourhoods/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Kalk Bay, South Africa",
+   "published": "2026-12-09T09:01:11Z",
+   "continent": "Africa",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "El poblet costaner de Kalk Bay, a prop de Ciutat del Cap, és nomenat un dels barris més genials del món",
+     "summary": "Kalk Bay, a uns 30 quilòmetres de Ciutat del Cap, ha estat inclòs entre els barris més genials del món. És conegut per la seva arquitectura històrica, el port pesquer i la comunitat artística.",
+     "why": "Reconeixement del patrimoni i de la vida creativa d'una comunitat local."
+    },
+    "fr": {
+     "title": "Le village côtier de Kalk Bay, près du Cap, figure parmi les quartiers les plus cool du monde",
+     "summary": "Kalk Bay, à environ 30 kilomètres du Cap, a été classé parmi les quartiers les plus cool du monde. Il est réputé pour son architecture historique, son port de pêche et sa communauté artistique.",
+     "why": "Une reconnaissance du patrimoine et de la vie créative d'une communauté locale."
+    },
+    "ru": {
+     "title": "Прибрежную деревню Калк-Бэй под Кейптауном назвали одним из самых модных районов мира",
+     "summary": "Калк-Бэй, примерно в 30 километрах от Кейптауна, вошёл в число самых модных районов мира. Он известен историческими постройками, рыбацкой гаванью и творческим сообществом.",
+     "why": "Признание наследия и творческой жизни местной общины."
+    }
+   }
+  },
+  {
+   "id": "an-poland-bison-rescued-from-mud",
+   "title": "Rescuers free nine European bison trapped in a Polish swamp",
+   "summary": "Nine European bison were rescued near Lake Gniewosz after becoming stuck in a muddy swamp. Firefighters and conservationists worked for about three hours to free them.",
+   "why": "A successful rescue of an endangered species after a few hours of effort.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Lake Gniewosz, Poland",
+   "published": "2026-12-08T21:57:53Z",
+   "continent": "Europe",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Rescatadors alliberen nou bisons europeus atrapats en un pantà polonès",
+     "summary": "Nou bisons europeus van ser rescatats prop del llac Gniewosz després de quedar atrapats en un pantà fangós. Els bombers i els conservacionistes van treballar unes tres hores per alliberar-los.",
+     "why": "Un rescat reeixit d'una espècie amenaçada després de poques hores d'esforç."
+    },
+    "fr": {
+     "title": "Des secouristes libèrent neuf bisons d'Europe piégés dans un marais polonais",
+     "summary": "Neuf bisons d'Europe ont été secourus près du lac Gniewosz après s'être retrouvés coincés dans un marécage boueux. Pompiers et défenseurs de la nature ont travaillé environ trois heures pour les libérer.",
+     "why": "Un sauvetage réussi d'une espèce menacée après quelques heures d'efforts."
+    },
+    "ru": {
+     "title": "Спасатели вытащили девять европейских зубров, застрявших в польском болоте",
+     "summary": "Девять европейских зубров спасли возле озера Гнежоз, где они застряли в топком болоте. Пожарные и природоохранники около трёх часов работали над их освобождением.",
+     "why": "Успешное спасение редкого вида за несколько часов работы."
+    }
+   }
+  },
   {
    "id": "mb-blind-snake-named-for-enslaved-forest-planter",
    "title": "New blind snake species named after an enslaved woman who helped restore Rio's forest",
@@ -106,6 +481,37 @@
    }
   },
   {
+   "id": "am-dryer-lint-battery-graphite",
+   "title": "Recycled dryer lint may yield a battery graphite substitute",
+   "summary": "A life cycle analysis suggests that heating wet laundry microfibers can produce graphite-like material. This could reduce microplastic release and replace energy-intensive production.",
+   "why": "Turns a waste stream into a possible low-impact material, though it is still at the analysis stage.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/researchers-found-a-possible-new-source-for-battery-graphite-its-recycled-dryer-lint/",
+   "score": 6,
+   "category": "Energy",
+   "region": "Global",
+   "published": "2026-12-08T14:00:34Z",
+   "continent": "Global",
+   "added": "2026-12-10T05:12:27Z",
+   "i18n": {
+    "ca": {
+     "title": "La pelusa de la rentadora podria ser una nova font de grafit per a bateries",
+     "summary": "Una anàlisi del cicle de vida suggereix que escalfar microfibres de roba humida pot produir un material semblant al grafit. Això podria reduir l'alliberament de microplàstics i substituir una producció intensiva en energia.",
+     "why": "Converteix un residu en un possible material de baix impacte, tot i que encara és en fase d'anàlisi."
+    },
+    "fr": {
+     "title": "Les peluches de sèche-linge pourraient fournir du graphite pour batteries",
+     "summary": "Une analyse du cycle de vie suggère que le chauffage de microfibres de linge humide peut produire un matériau proche du graphite. Cela pourrait réduire le rejet de microplastiques et remplacer une production énergivore.",
+     "why": "Transforme un déchet en matériau possible à faible impact, bien que l'étude en soit encore au stade de l'analyse."
+    },
+    "ru": {
+     "title": "Пыль из сушилок может стать источником графита для батарей",
+     "summary": "Анализ жизненного цикла показывает, что нагрев влажных микроволокон от стирки может дать материал, похожий на графит. Это может снизить выброс микропластика и заменить энергоёмкое производство.",
+     "why": "Превращает отходы в возможный материал с низким воздействием, хотя исследование пока на стадии анализа."
+    }
+   }
+  },
+  {
    "id": "gnn-sahel-rainfall-restores-water-and-wildlife",
    "title": "Decades of rising rainfall restore water to rivers, lakes and aquifers in the Sahel",
    "summary": "Rainfall in the Sahel has risen for decades, refilling rivers, lakes and aquifers. Farmers and endangered wildlife are benefiting from the change.",
@@ -195,6 +601,68 @@
      "title": "ЕС исключил Намибию и ещё три африканские страны из списка высокого риска финансовых преступлений",
      "summary": "Европейский союз исключил Намибию, Алжир, Кот-д’Ивуар и ДР Конго из списка стран высокого риска отмывания денег и финансирования терроризма.",
      "why": "Конкретный шаг, который может облегчить финансовые операции для четырёх стран."
+    }
+   }
+  },
+  {
+   "id": "an-senegal-beat-mali-u17-semifinals",
+   "title": "Senegal reach Under-17 World Cup semi-finals after penalty win",
+   "summary": "Senegal beat Mali 6-5 on penalties at the Under-17 World Cup in Qatar. The result sends Senegal into the semi-finals.",
+   "why": "A sporting success for young players and their country.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/08/senegal-stun-mali-in-dramatic-penalty-shootout-to-reach-u17-world-cup-semifinals/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Senegal",
+   "published": "2026-12-08T11:10:22Z",
+   "continent": "Africa",
+   "added": "2026-12-10T05:12:27Z",
+   "i18n": {
+    "ca": {
+     "title": "Senegal arriba a les semifinals del Mundial sub-17 després de guanyar als penals",
+     "summary": "Senegal va vèncer Mali 6-5 als penals en el Mundial sub-17 de Qatar. El resultat porta Senegal a les semifinals.",
+     "why": "Un èxit esportiu per als jugadors joves i per al país."
+    },
+    "fr": {
+     "title": "Le Sénégal qualifié pour les demi-finales de la Coupe du monde U17 après les tirs au but",
+     "summary": "Le Sénégal a battu le Mali 6-5 aux tirs au but lors de la Coupe du monde U17 au Qatar. Ce résultat qualifie le Sénégal pour les demi-finales.",
+     "why": "Un succès sportif pour de jeunes joueurs et pour leur pays."
+    },
+    "ru": {
+     "title": "Сенегал вышел в полуфинал чемпионата мира U-17 после победы в серии пенальти",
+     "summary": "Сенегал обыграл Мали со счётом 6:5 в серии пенальти на чемпионате мира U-17 в Катаре. Этот результат выводит сборную Сенегала в полуфинал.",
+     "why": "Спортивный успех молодых игроков и их страны."
+    }
+   }
+  },
+  {
+   "id": "sd-pfas-broken-down-nanoparticles",
+   "title": "Nanoparticles break down PFAS forever chemicals in lab tests",
+   "summary": "Researchers used hydrogen and palladium nanoparticles to break down PFAS compounds. The system removed over 90% of six tested PFAS and dismantled much of their chemical structure.",
+   "why": "Promising laboratory results for a hard-to-destroy pollutant, not yet tested at scale.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-08T03:20:21Z",
+   "continent": "Global",
+   "added": "2026-12-10T05:11:19Z",
+   "i18n": {
+    "ca": {
+     "title": "Nanopartícules descomponen els PFAS, els anomenats productes químics eterns, en proves de laboratori",
+     "summary": "Els investigadors van fer servir nanopartícules d'hidrogen i de pal·ladi per descompondre compostos PFAS. El sistema va eliminar més del 90% de sis PFAS provats i va desmuntar gran part de la seva estructura química.",
+     "why": "Resultats de laboratori prometedors per a un contaminant difícil de destruir, encara no provats a escala."
+    },
+    "fr": {
+     "title": "Des nanoparticules décomposent les PFAS, ces polluants éternels, dans des tests de laboratoire",
+     "summary": "Des chercheurs ont utilisé des nanoparticules d'hydrogène et de palladium pour décomposer des composés PFAS. Le système a éliminé plus de 90 % de six PFAS testés et démantelé une grande partie de leur structure chimique.",
+     "why": "Des résultats de laboratoire prometteurs pour un polluant difficile à détruire, mais pas encore testés à grande échelle."
+    },
+    "ru": {
+     "title": "Наночастицы разрушают «вечные химикаты» PFAS в лабораторных тестах",
+     "summary": "Учёные использовали наночастицы водорода и палладия для разложения соединений PFAS. Система удалила более 90% шести протестированных PFAS и разрушила большую часть их химической структуры.",
+     "why": "Перспективные лабораторные результаты для трудноразрушимого загрязнителя, которые ещё не проверены в масштабе."
     }
    }
   },
@@ -3698,409 +4166,6 @@
      "title": "Молодёжь Гомы собирается на праздник и призывает к миру",
      "summary": "Несколько сотен молодых людей пришли на «White Mood Barbecue» в Гоме, городе, пострадавшем от вооружённого конфликта, чтобы призвать к миру на востоке Демократической Республики Конго.",
      "why": "Обнадёживающий жест сообщества, хотя конфликт продолжается."
-    }
-   }
-  },
-  {
-   "id": "gr-quiet-atlantic-hurricane-season",
-   "title": "The 2026 Atlantic hurricane season was unusually quiet",
-   "summary": "Only one hurricane formed this Atlantic season, far below average, largely because of weather patterns linked to El Niño.",
-   "why": "Fewer storms meant less harm, though the cause is natural variation.",
-   "source": "Grist",
-   "url": "https://grist.org/extreme-weather/why-this-atlantic-hurricane-season-was-utterly-bonkers-in-a-good-way/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Atlantic",
-   "published": "2026-11-30T09:30:00Z",
-   "continent": "North America",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "La temporada d'huracans de l'Atlàntic del 2026 ha estat inusualment tranquil·la",
-     "summary": "Només es va formar un huracà en aquesta temporada atlàntica, molt per sota de la mitjana, sobretot per patrons meteorològics vinculats a El Niño.",
-     "why": "Menys tempestes han significat menys danys, tot i que la causa és una variació natural."
-    },
-    "fr": {
-     "title": "La saison des ouragans 2026 dans l'Atlantique a été exceptionnellement calme",
-     "summary": "Un seul ouragan s'est formé lors de cette saison dans l'Atlantique, bien en deçà de la moyenne, principalement en raison de configurations météorologiques liées à El Niño.",
-     "why": "Moins de tempêtes ont signifié moins de dégâts, même si la cause tient à une variation naturelle."
-    },
-    "ru": {
-     "title": "Сезон ураганов 2026 года в Атлантике выдался необычайно спокойным",
-     "summary": "В этом атлантическом сезоне сформировался только один ураган, что намного ниже среднего, главным образом из-за погодных условий, связанных с Эль-Ниньо.",
-     "why": "Меньше штормов означало меньше ущерба, хотя причина — естественные колебания климата."
-    }
-   }
-  },
-  {
-   "id": "mb-lears-macaw-recovery-stalling",
-   "title": "Lear's macaw recovery may be stalling in Brazil",
-   "summary": "An August census counted 2,476 Lear's macaws, slightly down from 2,548 two years earlier, after two decades of growth.",
-   "why": "Long-term recovery is real, but the latest count shows a possible plateau.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Brazil",
-   "published": "2026-11-30T09:27:43Z",
-   "continent": "South America",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "La recuperació de l'ara de Lear podria estancar-se al Brasil",
-     "summary": "Un cens realitzat l'agost va comptar 2.476 exemplars d'ara de Lear, una xifra lleugerament inferior als 2.548 de fa dos anys, després de dues dècades de creixement.",
-     "why": "La recuperació a llarg termini és real, però l'últim recompte apunta a una possible estabilització."
-    },
-    "fr": {
-     "title": "Le rétablissement de l'ara de Lear pourrait marquer le pas au Brésil",
-     "summary": "Un recensement réalisé en août a dénombré 2 476 aras de Lear, contre 2 548 deux ans plus tôt, après deux décennies de croissance.",
-     "why": "Le rétablissement à long terme est réel, mais le dernier recensement laisse entrevoir un possible palier."
-    },
-    "ru": {
-     "title": "Восстановление популяции ары Лира в Бразилии, возможно, замедляется",
-     "summary": "Перепись, проведённая в августе, насчитала 2 476 ар Лира — немного меньше, чем 2 548 двумя годами ранее, — после двух десятилетий роста.",
-     "why": "Долгосрочное восстановление вида реально, но последняя перепись указывает на возможное замедление."
-    }
-   }
-  },
-  {
-   "id": "mb-thai-dugong-drones-satellites",
-   "title": "Thai scientists use drones and satellites to help protect dugongs",
-   "summary": "A university study off Koh Libong combines drones, satellite imagery and ground surveys to monitor and help save the local dugong population.",
-   "why": "New monitoring tools support protection of a threatened species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/from-sky-to-seabed-thai-scientists-harness-drones-and-satellites-to-help-save-dugong-population/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Thailand",
-   "published": "2026-11-30T09:14:38Z",
-   "continent": "Asia",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Científics tailandesos usen drons i satèl·lits per protegir els dugongs",
-     "summary": "Un estudi universitari al costat de Koh Libong combina drons, imatges de satèl·lit i enquestes sobre el terreny per monitoritzar la població local de dugongs i ajudar a salvar-la.",
-     "why": "Noves eines de seguiment donen suport a la protecció d'una espècie amenaçada."
-    },
-    "fr": {
-     "title": "Des scientifiques thaïlandais utilisent drones et satellites pour protéger les dugongs",
-     "summary": "Une étude universitaire menée au large de Koh Libong combine drones, imagerie satellite et relevés sur le terrain pour surveiller la population locale de dugongs et contribuer à la sauver.",
-     "why": "De nouveaux outils de suivi soutiennent la protection d'une espèce menacée."
-    },
-    "ru": {
-     "title": "Тайские учёные используют дроны и спутники для защиты дюгоней",
-     "summary": "Исследование университета у острова Ко Либонг сочетает дроны, спутниковые снимки и наземные обследования, чтобы отслеживать местную популяцию дюгоней и помочь её сохранить.",
-     "why": "Новые инструменты мониторинга помогают защищать находящийся под угрозой вид."
-    }
-   }
-  },
-  {
-   "id": "tbi-aerobos-rooftop-air-purifier",
-   "title": "Indian startup builds rooftop air purifiers for vehicles",
-   "summary": "Aerobos Environment Solutions has developed a unit that filters air as a bus or vehicle moves, aiming to help clean city air.",
-   "why": "Practical clean-air idea, but still at an early stage.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/startup/vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental-solutions-startup-12852354",
-   "score": 6,
-   "category": "Environment",
-   "region": "India",
-   "published": "2026-11-30T06:32:53Z",
-   "continent": "Asia",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Una startup índia construeix purificadors d'aire per instal·lar al sostre de vehicles",
-     "summary": "Aerobos Environment Solutions ha desenvolupat una unitat que filtra l'aire mentre un autobús o un vehicle es desplaça, amb l'objectiu de contribuir a netejar l'aire de les ciutats.",
-     "why": "Una idea pràctica per a l'aire net, però encara en una fase inicial."
-    },
-    "fr": {
-     "title": "Une start-up indienne conçoit des purificateurs d'air à installer sur le toit des véhicules",
-     "summary": "La société Aerobos Environment Solutions a mis au point un dispositif qui filtre l'air pendant qu'un bus ou un véhicule roule, dans le but de contribuer à assainir l'air des villes.",
-     "why": "Une idée concrète pour un air plus propre, mais encore au stade précoce."
-    },
-    "ru": {
-     "title": "Индийский стартап создаёт очистители воздуха для крыш автомобилей",
-     "summary": "Компания Aerobos Environment Solutions разработала устройство, которое очищает воздух во время движения автобуса или автомобиля, чтобы помочь улучшить качество воздуха в городах.",
-     "why": "Практичная идея чистого воздуха, но пока на ранней стадии."
-    }
-   }
-  },
-  {
-   "id": "mb-five-new-frogs-arunachal",
-   "title": "Five new miniature horned frog species found in the Indian Himalayas",
-   "summary": "Field surveys in Arunachal Pradesh between 2021 and 2025 turned up five new species of miniature horned frogs.",
-   "why": "New species discoveries show the region's biodiversity and support protection.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Arunachal Pradesh, India",
-   "published": "2026-11-30T05:55:20Z",
-   "continent": "Asia",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Descobreixen cinc noves espècies de granotes cornudes en miniatura a l'Himàlaia indi",
-     "summary": "Els treballs de camp a Arunachal Pradesh entre el 2021 i el 2025 han permès trobar cinc noves espècies de granotes cornudes en miniatura.",
-     "why": "El descobriment de noves espècies mostra la biodiversitat de la regió i reforça la necessitat de protegir-la."
-    },
-    "fr": {
-     "title": "Cinq nouvelles espèces de petites grenouilles cornues découvertes dans l'Himalaya indien",
-     "summary": "Des prospections de terrain menées dans l'Arunachal Pradesh entre 2021 et 2025 ont permis de découvrir cinq nouvelles espèces de petites grenouilles cornues.",
-     "why": "La découverte de nouvelles espèces illustre la richesse biologique de la région et appuie les efforts de protection."
-    },
-    "ru": {
-     "title": "В индийских Гималаях найдены пять новых видов миниатюрных рогатых лягушек",
-     "summary": "Полевые исследования в Аруначал-Прадеше в 2021–2025 годах выявили пять новых видов миниатюрных рогатых лягушек.",
-     "why": "Открытие новых видов показывает богатство биоразнообразия региона и подтверждает необходимость его защиты."
-    }
-   }
-  },
-  {
-   "id": "tbi-teacher-ali-asqar-arunachal",
-   "title": "Teacher from Kerala brings readers' support to a remote Arunachal school",
-   "summary": "Teacher Ali Asqar moved to a remote school in Shi-Yomi district near the India-China border, and reader donations then helped improve it.",
-   "why": "Benefits a small community of children directly.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
-   "score": 6,
-   "category": "Society",
-   "region": "Arunachal Pradesh, India",
-   "published": "2026-11-30T05:48:32Z",
-   "continent": "Asia",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Un professor de Kerala porta el suport dels lectors a una escola remota d'Arunachal",
-     "summary": "El professor Ali Asqar es va traslladar a una escola remota del districte de Shi-Yomi, prop de la frontera entre l'Índia i la Xina, i després les donacions dels lectors van ajudar a millorar-la.",
-     "why": "Beneficia directament un petit grup d'infants."
-    },
-    "fr": {
-     "title": "Un enseignant du Kerala apporte le soutien des lecteurs à une école isolée de l'Arunachal",
-     "summary": "L'enseignant Ali Asqar a rejoint une école isolée du district de Shi-Yomi, près de la frontière entre l'Inde et la Chine, puis les dons des lecteurs ont contribué à améliorer l'établissement.",
-     "why": "Profite directement à une petite communauté d'enfants."
-    },
-    "ru": {
-     "title": "Учитель из Кералы привлёк поддержку читателей для отдалённой школы в Аруначал-Прадеше",
-     "summary": "Учитель Али Аскар переехал в отдалённую школу в округе Ши-Йоми, недалеко от границы Индии с Китаем, а затем пожертвования читателей помогли улучшить её.",
-     "why": "Непосредственно помогает небольшой группе детей."
-    }
-   }
-  },
-  {
-   "id": "mb-devils-hole-pupfish-doubles",
-   "title": "Devils Hole pupfish population doubles",
-   "summary": "The US National Park Service counted 137 critically endangered Devils Hole pupfish in October, roughly twice the previous count, though numbers remain historically low.",
-   "why": "A clear recovery for a critically endangered fish, still at low numbers.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/devils-hole-pupfish-population-doubles-but-remains-historically-low/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Nevada, USA",
-   "published": "2026-11-30T05:07:19Z",
-   "continent": "North America",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "La població de peixets Devils Hole es duplica",
-     "summary": "El Servei de Parcs Nacionals dels Estats Units va comptar 137 peixets Devils Hole, en perill crític d'extinció, a l'octubre, gairebé el doble del recompte anterior, tot i que les xifres continuen sent històricament baixes.",
-     "why": "Una clara recuperació d'un peix en perill crític d'extinció, encara amb xifres baixes."
-    },
-    "fr": {
-     "title": "La population de cyprinodons de Devils Hole double",
-     "summary": "Le National Park Service américain a recensé 137 cyprinodons de Devils Hole, espèce en danger critique d'extinction, en octobre, soit environ le double du recensement précédent, même si les effectifs restent historiquement bas.",
-     "why": "Un net rétablissement pour un poisson en danger critique, bien que les effectifs restent faibles."
-    },
-    "ru": {
-     "title": "Популяция карпозубых рыб Devils Hole удвоилась",
-     "summary": "Национальная служба парков США насчитала в октябре 137 карпозубых рыб Devils Hole, находящихся под угрозой критического исчезновения, — примерно вдвое больше предыдущего подсчёта, однако численность по-прежнему остаётся исторически низкой.",
-     "why": "Явное восстановление численности критически исчезающей рыбы, хотя особей по-прежнему немного."
-    }
-   }
-  },
-  {
-   "id": "tbi-sumitra-gagrai-mental-health",
-   "title": "Adivasi woman brings mental health support to villages in Jharkhand",
-   "summary": "Sumitra Gagrai, a community health worker from the Ho Adivasi community, extends mental health services to villagers through the organisation Ekjut.",
-   "why": "Community-led care reaching many people in rural areas.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968",
-   "score": 7,
-   "category": "Health",
-   "region": "Jharkhand, India",
-   "published": "2026-11-30T02:30:37Z",
-   "continent": "Asia",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Una dona adivasi porta suport en salut mental a pobles de Jharkhand",
-     "summary": "Sumitra Gagrai, treballadora sanitària comunitària de la comunitat adivasi ho, amplia els serveis de salut mental als vilatans a través de l'organització Ekjut.",
-     "why": "Atenció liderada per la comunitat que arriba a moltes persones de les zones rurals."
-    },
-    "fr": {
-     "title": "Une femme adivasi apporte un soutien en santé mentale aux villages du Jharkhand",
-     "summary": "Sumitra Gagrai, agente de santé communautaire de la communauté adivasie ho, étend les services de santé mentale aux villageois grâce à l'organisation Ekjut.",
-     "why": "Des soins portés par la communauté, qui touchent de nombreuses personnes dans les zones rurales."
-    },
-    "ru": {
-     "title": "Женщина из народности адиваси приносит помощь в сфере психического здоровья в деревни Джаркханда",
-     "summary": "Сумитра Гаграй, сотрудница общинной службы здравоохранения из народности хо (адиваси), через организацию Ekjut предоставляет услуги психического здоровья жителям деревень.",
-     "why": "Забота, организованная самой общиной, охватывает многих людей в сельской местности."
-    }
-   }
-  },
-  {
-   "id": "mb-tigers-reclaim-thailand",
-   "title": "Tigers reclaim lost territory in Thailand",
-   "summary": "Camera traps in Salak Phra Wildlife Sanctuary photographed five Indochinese tigers in 2025, a sign that conservation efforts are starting to pay off.",
-   "why": "Endangered tigers returning to former range shows conservation working.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Thailand",
-   "published": "2026-11-30T02:01:32Z",
-   "continent": "Asia",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Els tigres recuperen territori perdut a Tailàndia",
-     "summary": "Les càmeres trampa del Santuari de Fauna de Salak Phra han fotografiat cinc tigres indoxinesos el 2025, un senyal que els esforços de conservació comencen a donar fruit.",
-     "why": "El retorn de tigres en perill a la seva antiga àrea de distribució demostra que la conservació funciona."
-    },
-    "fr": {
-     "title": "Des tigres reconquièrent des territoires perdus en Thaïlande",
-     "summary": "Des pièges photographiques installés dans le sanctuaire faunique de Salak Phra ont photographié cinq tigres indochinois en 2025, signe que les efforts de conservation commencent à porter leurs fruits.",
-     "why": "Le retour de tigres menacés sur leur ancienne aire de répartition montre que la conservation fonctionne."
-    },
-    "ru": {
-     "title": "Тигры возвращают утраченные территории в Таиланде",
-     "summary": "Фотоловушки в заповеднике дикой природы Салак Пра зафиксировали в 2025 году пять индокитайских тигров — признак того, что природоохранные усилия начинают приносить плоды.",
-     "why": "Возвращение исчезающих тигров на прежние территории показывает, что охрана природы работает."
-    }
-   }
-  },
-  {
-   "id": "an-baby-hema-survives-ebola",
-   "title": "A baby born at an Ebola treatment centre in DR Congo survives the disease",
-   "summary": "A two-week-old boy born while his mother was being treated for Ebola in eastern DR Congo has recovered from the virus.",
-   "why": "A single survival is heartening amid an ongoing outbreak.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/29/baby-hema-survives-ebola-after-being-born-in-treatment-center/",
-   "score": 7,
-   "category": "Health",
-   "region": "DR Congo",
-   "published": "2026-11-29T16:45:27Z",
-   "continent": "Africa",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Un nadó nascut en un centre de tractament de l'ebola a la RD del Congo sobreviu a la malaltia",
-     "summary": "Un nen de dues setmanes nascut mentre la mare rebia tractament per l'ebola a l'est de la RD del Congo s'ha recuperat del virus.",
-     "why": "Una sola supervivència és una bona notícia en mig d'un brot que continua."
-    },
-    "fr": {
-     "title": "Un bébé né dans un centre de traitement contre Ebola en RDC survit à la maladie",
-     "summary": "Un garçon de deux semaines, né alors que sa mère était soignée contre Ebola dans l'est de la RDC, a guéri du virus.",
-     "why": "La survie d'un seul enfant est encourageante au milieu d'une épidémie en cours."
-    },
-    "ru": {
-     "title": "Младенец, родившийся в центре лечения лихорадки Эбола в ДР Конго, выжил",
-     "summary": "Двухнедельный мальчик, родившийся, пока его мать проходила лечение от Эболы на востоке ДР Конго, выздоровел от вируса.",
-     "why": "Одна выжившая жизнь вселяет надежду на фоне продолжающейся вспышки."
-    }
-   }
-  },
-  {
-   "id": "tbi-inspiring-seniors-tutors",
-   "title": "Retired people tutor underprivileged children in Delhi",
-   "summary": "The Inspiring Seniors Foundation, founded in 2024, helps retirees stay active through a tutoring programme that now teaches over 1,200 children.",
-   "why": "Benefits both older adults and children locally.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/senior-citizens/inspiring-sr-citizens/delhi-malti-jaiswal-inspiring-seniors-foundation-teaching-underprivileged-children-finding-purpose-12846226",
-   "score": 6,
-   "category": "Society",
-   "region": "Delhi, India",
-   "published": "2026-11-29T14:21:18Z",
-   "continent": "Asia",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Persones jubilades fan classes particulars a infants en situació de vulnerabilitat a Delhi",
-     "summary": "La Fundació Inspiring Seniors, fundada el 2024, ajuda les persones grans jubilades a mantenir-se actives mitjançant un programa de reforç escolar que ja ensenya més de 1.200 infants.",
-     "why": "Beneficia alhora les persones grans i els infants de la zona."
-    },
-    "fr": {
-     "title": "Des retraités donnent des cours particuliers à des enfants défavorisés à Delhi",
-     "summary": "La fondation Inspiring Seniors, créée en 2024, aide les retraités à rester actifs grâce à un programme de soutien scolaire qui accueille aujourd'hui plus de 1 200 enfants.",
-     "why": "Profite à la fois aux personnes âgées et aux enfants de la région."
-    },
-    "ru": {
-     "title": "Пенсионеры занимаются с детьми из малообеспеченных семей в Дели",
-     "summary": "Фонд Inspiring Seniors, основанный в 2024 году, помогает пенсионерам оставаться активными благодаря программе репетиторства, которая сейчас охватывает более 1200 детей.",
-     "why": "Приносит пользу и пожилым людям, и детям в своём районе."
-    }
-   }
-  },
-  {
-   "id": "an-bee-hotels-south-africa",
-   "title": "Volunteers monitor tiny bee hotels in South African cities",
-   "summary": "Hundreds of volunteers in Johannesburg and Cape Town track wooden bee hotels and submit regular photos of the bees living in them.",
-   "why": "Community science that supports pollinators.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/29/tiny-hotels-offer-bees-a-place-to-live-in-south-africa/",
-   "score": 6,
-   "category": "Animals",
-   "region": "South Africa",
-   "published": "2026-11-29T10:33:38Z",
-   "continent": "Africa",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Voluntaris vigilen els petits hotels d'abelles de ciutats sud-africanes",
-     "summary": "Centenars de voluntaris de Johannesburg i Ciutat del Cap fan el seguiment d'hotels d'abelles de fusta i envien fotografies periòdiques de les abelles que hi viuen.",
-     "why": "Ciència comunitària que dona suport als pol·linitzadors."
-    },
-    "fr": {
-     "title": "Des bénévoles surveillent de minuscules hôtels à abeilles dans les villes sud-africaines",
-     "summary": "Des centaines de bénévoles à Johannesburg et au Cap suivent des hôtels à abeilles en bois et envoient régulièrement des photos des abeilles qui y vivent.",
-     "why": "Une science citoyenne qui soutient les pollinisateurs."
-    },
-    "ru": {
-     "title": "Волонтёры наблюдают за крошечными «гостиницами» для пчёл в городах ЮАР",
-     "summary": "Сотни волонтёров в Йоханнесбурге и Кейптауне следят за деревянными «гостиницами» для пчёл и регулярно присылают фотографии пчёл, которые в них живут.",
-     "why": "Гражданская наука, помогающая опылителям."
-    }
-   }
-  },
-  {
-   "id": "an-measles-deaths-record-low",
-   "title": "Global measles deaths fall to lowest level on record",
-   "summary": "The WHO reports measles deaths have reached a record low, with vaccination credited for saving over 60 million lives since 2000, though it warns of remaining immunisation gaps.",
-   "why": "Broad, lasting gain for many lives, tempered by vaccine gaps.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/29/measles-deaths-hit-historic-low-who-warns-of-vaccine-gaps/",
-   "score": 8,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-11-29T07:45:22Z",
-   "continent": "Global",
-   "added": "2026-11-30T05:13:31Z",
-   "i18n": {
-    "ca": {
-     "title": "Les morts per xarampió a tot el món baixen al nivell més baix registrat",
-     "summary": "L'OMS informa que les morts per xarampió han arribat a un mínim històric i que la vacunació ha salvat més de 60 milions de vides des del 2000, tot i que avisa que encara hi ha llacunes en la immunització.",
-     "why": "Un benefici ampli i duradora per a moltes persones, atenuat per les llacunes en la vacunació."
-    },
-    "fr": {
-     "title": "Les décès dus à la rougeole dans le monde tombent à leur plus bas niveau jamais enregistré",
-     "summary": "L'OMS indique que les décès liés à la rougeole ont atteint un niveau historiquement bas, la vaccination ayant sauvé plus de 60 millions de vies depuis 2000, tout en mettant en garde contre des lacunes persistantes en matière d'immunisation.",
-     "why": "Un progrès large et durable pour de nombreuses vies, tempéré par les lacunes vaccinales."
-    },
-    "ru": {
-     "title": "Число смертей от кори в мире упало до самого низкого за всю историю наблюдений уровня",
-     "summary": "ВОЗ сообщает, что смертность от кори достигла рекордно низкого уровня; по её оценке, вакцинация спасла более 60 миллионов жизней с 2000 года, однако организация предупреждает о сохраняющихся пробелах в иммунизации.",
-     "why": "Широкий и долговременный успех для множества людей, омрачённый пробелами в вакцинации."
     }
    }
   }
