@@ -1,20 +1,360 @@
 {
- "updated": "2026-12-10T05:12:27Z",
+ "updated": "2026-12-11T05:12:36Z",
  "sources": [
   "Positive News",
-  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Anthropocene Magazine",
   "Grist",
-  "Africanews"
+  "Africanews",
+  "Good News Network"
  ],
- "count": 134,
- "last_run": "run-20261210T0512Z.json",
- "note": "15 new, 62 skipped, 13 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 126,
+ "last_run": "run-20261211T0512Z.json",
+ "note": "15 new, 63 skipped, 23 pruned, 0 translations added, failed feeds: The Optimist Daily, Anthropocene Magazine",
  "stories": [
+  {
+   "id": "mb-bangka-slow-loris-facility",
+   "title": "Rescue centre to open new slow loris facility on Bangka Island",
+   "summary": "The Alobi Wildlife Rescue Center is opening a rehabilitation facility on Bangka Island in Indonesia and urges a review of the slow loris's possibly extinct status.",
+   "why": "New care capacity for a threatened primate, though its status remains uncertain.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Bangka, Indonesia",
+   "published": "2026-12-11T03:44:57Z",
+   "continent": "Asia",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Un centre de rescat obrirà una nova instal·lació per a lorisos lents a l'illa de Bangka",
+     "summary": "El Centre de Rescat de Fauna Alobi obre una instal·lació de rehabilitació a l'illa de Bangka, a Indonèsia, i demana revisar l'estat possiblement extingit del lori lent.",
+     "why": "Nova capacitat d'atenció per a un primat amenaçat, tot i que el seu estat és incert."
+    },
+    "fr": {
+     "title": "Un centre de sauvetage ouvre une nouvelle installation pour les loris lents sur l'île de Bangka",
+     "summary": "Le centre de sauvetage de la faune Alobi ouvre une installation de réhabilitation sur l'île de Bangka, en Indonésie, et demande un réexamen du statut possiblement éteint du loris lent.",
+     "why": "Nouvelle capacité de prise en charge pour un primate menacé, même si son statut reste incertain."
+    },
+    "ru": {
+     "title": "Центр спасения откроет новый объект для медленных лори на острове Банка",
+     "summary": "Центр спасения диких животных Алоби открывает реабилитационный объект на острове Банка в Индонезии и призывает пересмотреть возможно исчезнувший статус медленного лори.",
+     "why": "Новые возможности по уходу за находящимся под угрозой приматом, хотя его статус остаётся неясным."
+    }
+   }
+  },
+  {
+   "id": "mb-bambara-groundnut-planting",
+   "title": "Scientists predict best planting time for bambara groundnuts",
+   "summary": "A study aims to advise farmers in Southern Africa on the best time to plant bambara groundnuts, an underused native crop.",
+   "why": "Useful guidance for a resilient local crop.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
+   "score": 6,
+   "category": "Science",
+   "region": "Southern Africa",
+   "published": "2026-12-10T19:49:50Z",
+   "continent": "Africa",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Els científics calculen el millor moment per sembrar cacauets bambara",
+     "summary": "Un estudi vol assessorar els agricultors del sud d'Àfrica sobre el millor moment per sembrar els cacauets bambara, un cultiu autòcton poc aprofitat.",
+     "why": "Orientació útil per a un cultiu local resilient."
+    },
+    "fr": {
+     "title": "Des scientifiques prévoient la meilleure période de semis pour le voandzou",
+     "summary": "Une étude vise à conseiller les agriculteurs d'Afrique australe sur la meilleure période pour semer le voandzou, une culture indigène peu exploitée.",
+     "why": "Conseils utiles pour une culture locale résiliente."
+    },
+    "ru": {
+     "title": "Учёные определили лучшее время посадки бамбарского арахиса",
+     "summary": "Исследование должно помочь фермерам Южной Африки выбрать лучшее время для посадки бамбарского арахиса, недостаточно используемой местной культуры.",
+     "why": "Полезные рекомендации для устойчивой местной культуры."
+    }
+   }
+  },
+  {
+   "id": "mb-alter-do-chao-fire-alerts",
+   "title": "Residents of Alter do Chão build community fire alert system",
+   "summary": "Residents of Alter do Chão in the Brazilian Amazon launched a fire alert system using WhatsApp and drones to help fight blazes in their area.",
+   "why": "Community action helps against fires, though the wider fire problem remains.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Pará, Brazil",
+   "published": "2026-12-10T17:31:19Z",
+   "continent": "South America",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Els habitants d'Alter do Chão creen un sistema comunitari d'alerta d'incendis",
+     "summary": "Els habitants d'Alter do Chão, a l'Amazònia brasilera, han posat en marxa un sistema d'alerta d'incendis amb WhatsApp i drons per ajudar a combatre els focs de la zona.",
+     "why": "L'acció comunitària ajuda contra els incendis, tot i que el problema més ampli dels incendis continua."
+    },
+    "fr": {
+     "title": "Les habitants d'Alter do Chão mettent en place un système d'alerte aux incendies",
+     "summary": "Les habitants d'Alter do Chão, en Amazonie brésilienne, ont lancé un système d'alerte aux incendies utilisant WhatsApp et des drones pour lutter contre les feux dans leur région.",
+     "why": "L'action communautaire aide à lutter contre les incendies, mais le problème plus large des incendies persiste."
+    },
+    "ru": {
+     "title": "Жители Алтер-ду-Шан создали общинную систему оповещения о пожарах",
+     "summary": "Жители Алтер-ду-Шан в бразильской части Амазонии запустили систему оповещения о пожарах с использованием WhatsApp и дронов, чтобы помочь бороться с возгораниями в их районе.",
+     "why": "Общинные действия помогают бороться с пожарами, однако более широкая проблема пожаров сохраняется."
+    }
+   }
+  },
+  {
+   "id": "mb-bluefin-tuna-harvest-strategy",
+   "title": "Pacific nations adopt harvest strategy for bluefin tuna",
+   "summary": "Pacific fisheries members approved a harvest strategy for Pacific bluefin tuna, a stock that had fallen to a small fraction of its historic size, setting rules for future catch limits.",
+   "why": "Binding management rules help a depleted species, though recovery will take years.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Pacific Ocean",
+   "published": "2026-12-10T17:19:47Z",
+   "continent": "Global",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Les nacions del Pacífic adopten una estratègia de captura per a la tonyina blava",
+     "summary": "Els membres de les pesqueries del Pacífic han aprovat una estratègia de captura per a la tonyina blava del Pacífic, una població que s'ha reduït a una petita fracció de la seva mida històrica, i han establert normes per als futurs límits de captura.",
+     "why": "Les normes de gestió vinculants ajuden una espècie esgotada, tot i que la recuperació trigarà anys."
+    },
+    "fr": {
+     "title": "Les nations du Pacifique adoptent une stratégie de récolte pour le thon rouge",
+     "summary": "Les membres des pêcheries du Pacifique ont approuvé une stratégie de récolte pour le thon rouge du Pacifique, dont le stock est tombé à une petite fraction de sa taille historique, et ont fixé des règles pour les futurs quotas de capture.",
+     "why": "Des règles de gestion contraignantes aident une espèce épuisée, même si le rétablissement prendra des années."
+    },
+    "ru": {
+     "title": "Тихоокеанские страны утвердили стратегию промысла тихоокеанского голубого тунца",
+     "summary": "Участники рыбохозяйственных организаций Тихоокеанского региона одобрили стратегию промысла тихоокеанского голубого тунца, запас которого сократился до небольшой доли исторического уровня, и установили правила для будущих ограничений вылова.",
+     "why": "Обязательные правила управления помогают истощённому виду, однако восстановление потребует нескольких лет."
+    }
+   }
+  },
+  {
+   "id": "mb-dna-restored-rainforest",
+   "title": "Environmental DNA shows life returning to restored Colombian rainforest",
+   "summary": "Scientists used DNA from soil and water in Colombia's El Silencio Nature Reserve to track how species rebound in a restored rainforest.",
+   "why": "Evidence that restoration works, in a single reserve.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Colombia",
+   "published": "2026-12-10T16:57:27Z",
+   "continent": "South America",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "L'ADN ambiental mostra com la vida torna a una selva tropical restaurada de Colòmbia",
+     "summary": "Els científics han utilitzat ADN del sòl i de l'aigua de la Reserva Natural El Silencio, a Colòmbia, per seguir com es recuperen les espècies en una selva tropical restaurada.",
+     "why": "Evidència que la restauració funciona, en una sola reserva."
+    },
+    "fr": {
+     "title": "L'ADN environnemental montre le retour de la vie dans une forêt tropicale restaurée en Colombie",
+     "summary": "Des scientifiques ont utilisé l'ADN prélevé dans le sol et l'eau de la réserve naturelle El Silencio, en Colombie, pour suivre la reprise des espèces dans une forêt tropicale restaurée.",
+     "why": "Preuve que la restauration fonctionne, dans une seule réserve."
+    },
+    "ru": {
+     "title": "Экологическая ДНК показывает возвращение жизни в восстановленный колумбийский тропический лес",
+     "summary": "Учёные использовали ДНК из почвы и воды в природном заповеднике Эль-Силенсио в Колумбии, чтобы проследить, как виды восстанавливаются в восстановленном тропическом лесу.",
+     "why": "Свидетельство того, что восстановление работает, но на примере одного заповедника."
+    }
+   }
+  },
+  {
+   "id": "rtbc-montana-microcredentials",
+   "title": "Montana offers short courses for in-demand jobs",
+   "summary": "Montana's Year-to-Career Initiative offers short noncredit college courses in fields like welding and nursing to prepare rural residents for entry-level jobs.",
+   "why": "Practical job training that opens opportunities in rural areas.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+   "score": 7,
+   "category": "Society",
+   "region": "Montana, USA",
+   "published": "2026-12-10T15:53:44Z",
+   "continent": "North America",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Montana ofereix cursos breus per a feines molt demandades",
+     "summary": "La iniciativa Year-to-Career de Montana ofereix cursos universitaris breus sense crèdit en àmbits com la soldadura i la infermeria, per preparar els residents rurals per a feines d'entrada.",
+     "why": "Formació laboral pràctica que obre oportunitats a les zones rurals."
+    },
+    "fr": {
+     "title": "Le Montana propose des formations courtes pour des métiers recherchés",
+     "summary": "L'initiative Year-to-Career du Montana propose de courtes formations universitaires sans crédits dans des domaines comme le soudage et les soins infirmiers, afin de préparer les habitants des zones rurales à des emplois d'entrée de gamme.",
+     "why": "Formation professionnelle concrète qui ouvre des perspectives dans les zones rurales."
+    },
+    "ru": {
+     "title": "В Монтане открыли короткие курсы для востребованных профессий",
+     "summary": "Инициатива Монтаны Year-to-Career предлагает короткие курсы без зачётных кредитов в колледжах по таким специальностям, как сварщик и медсестра, чтобы подготовить жителей сельской местности к начальным должностям.",
+     "why": "Практическое профессиональное обучение, открывающее возможности в сельских районах."
+    }
+   }
+  },
+  {
+   "id": "mb-costa-rica-tapir-corridor",
+   "title": "Costa Rican wildlife corridor gives tapirs safe passage",
+   "summary": "A study of a wildlife corridor in Costa Rica examines how residents' attitudes toward wildlife affect its success in letting tapirs move between forest areas.",
+   "why": "A working corridor helps an endangered animal, at a local scale.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Costa Rica",
+   "published": "2026-12-10T13:33:34Z",
+   "continent": "North America",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Un corredor de fauna de Costa Rica garanteix un pas segur als tapirs",
+     "summary": "Un estudi d'un corredor de fauna a Costa Rica analitza com les actituds dels residents envers la fauna afecten l'èxit del corredor per permetre que els tapirs es desplacin entre zones boscoses.",
+     "why": "Un corredor en funcionament ajuda una espècie amenaçada, a escala local."
+    },
+    "fr": {
+     "title": "Un corridor faunique au Costa Rica offre un passage sûr aux tapirs",
+     "summary": "Une étude d'un corridor faunique au Costa Rica examine comment l'attitude des habitants envers la faune influence sa réussite, qui permet aux tapirs de circuler entre les zones forestières.",
+     "why": "Un corridor fonctionnel aide un animal menacé, à l'échelle locale."
+    },
+    "ru": {
+     "title": "Коридор для диких животных в Коста-Рике обеспечивает тапирам безопасный проход",
+     "summary": "Исследование коридора для диких животных в Коста-Рике изучает, как отношение местных жителей к дикой природе влияет на его эффективность в обеспечении перемещения тапиров между лесными участками.",
+     "why": "Действующий коридор помогает находящемуся под угрозой животному, но в локальном масштабе."
+    }
+   }
+  },
+  {
+   "id": "sd-spirulina-vitamin-b12",
+   "title": "Changing light makes spirulina produce active vitamin B12",
+   "summary": "Scientists altered light conditions so spirulina produces biologically active vitamin B12, which could help address deficiency.",
+   "why": "Early-stage research with potential for a plant-based B12 source.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-10T11:35:19Z",
+   "continent": "Global",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Canviar la llum fa que l'espirulina produeixi vitamina B12 activa",
+     "summary": "Els científics han modificat les condicions de llum perquè l'espirulina produeixi vitamina B12 biològicament activa, cosa que podria ajudar a combatre la deficiència d'aquesta vitamina.",
+     "why": "Recerca en fase inicial amb potencial per a una font vegetal de B12."
+    },
+    "fr": {
+     "title": "Modifier la lumière fait produire à la spiruline de la vitamine B12 active",
+     "summary": "Des scientifiques ont modifié les conditions lumineuses pour que la spiruline produise de la vitamine B12 biologiquement active, ce qui pourrait aider à lutter contre les carences.",
+     "why": "Recherche à un stade précoce, avec un potentiel de source végétale de B12."
+    },
+    "ru": {
+     "title": "Изменение освещения заставляет спирулину вырабатывать активный витамин B12",
+     "summary": "Учёные изменили условия освещения, и спирулина стала производить биологически активный витамин B12, что может помочь в борьбе с его дефицитом.",
+     "why": "Исследование на раннем этапе с потенциалом растительного источника B12."
+    }
+   }
+  },
+  {
+   "id": "tbi-assam-oriental-darter-nests",
+   "title": "Oriental darter breeding colony found in Assam",
+   "summary": "Researchers found nine active nests of the Oriental darter, with 18 adults and 33 young, on a rain tree in Assam, the first such breeding colony recorded there.",
+   "why": "A rare breeding record for a near-threatened bird, though a small find.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
+   "score": 6,
+   "category": "Animals",
+   "region": "Assam, India",
+   "published": "2026-12-10T09:28:45Z",
+   "continent": "Asia",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Es troba una colònia de reproducció d'anhinga oriental a Assam",
+     "summary": "Els investigadors han trobat nou nius actius d'anhinga oriental, amb 18 adults i 33 cries, en un arbre rain tree d'Assam, la primera colònia de reproducció d'aquest tipus registrada a la zona.",
+     "why": "Un registre poc habitual de reproducció d'un ocell gairebé amenaçat, tot i que és una troballa petita."
+    },
+    "fr": {
+     "title": "Une colonie de reproduction d'anhinga d'Orient découverte dans l'Assam",
+     "summary": "Des chercheurs ont trouvé neuf nids actifs d'anhinga d'Orient, avec 18 adultes et 33 jeunes, sur un arbre à pluie dans l'Assam, première colonie de reproduction de ce type signalée dans la région.",
+     "why": "Un rare signalement de reproduction pour un oiseau quasi menacé, mais une découverte modeste."
+    },
+    "ru": {
+     "title": "В Ассаме обнаружена колония размножения восточной змеешейки",
+     "summary": "Исследователи нашли девять действующих гнёзд восточной змеешейки, с 18 взрослыми птицами и 33 птенцами, на дереве rain tree (дождевое дерево) в Ассаме — первой зарегистрированной в этом районе колонией размножения такого рода.",
+     "why": "Редкая запись о размножении почти угрожаемого вида птиц, хотя находка небольшая."
+    }
+   }
+  },
+  {
+   "id": "pn-york-social-economy",
+   "title": "York's social economy could be on the cusp of a boom",
+   "summary": "A drive to build community wealth in York is helping social enterprises succeed, led by local organisations.",
+   "why": "Local community-wealth model showing early success.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/the-opportunities-are-enormous-why-yorks-social-economy-could-be-on-the-cusp-of-a-boom/",
+   "score": 6,
+   "category": "Society",
+   "region": "York, UK",
+   "published": "2026-12-10T07:00:19Z",
+   "continent": "Europe",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "L'economia social de York podria estar a punt d'un boom",
+     "summary": "Un impuls per crear riquesa comunitària a York ajuda les empreses socials a tenir èxit, impulsat per organitzacions locals.",
+     "why": "Model local de riquesa comunitària que mostra èxits inicials."
+    },
+    "fr": {
+     "title": "L'économie sociale de York pourrait être sur le point de décoller",
+     "summary": "Une dynamique visant à bâtir la richesse communautaire à York aide les entreprises sociales à réussir, portée par des organisations locales.",
+     "why": "Modèle local de richesse communautaire qui montre des premiers succès."
+    },
+    "ru": {
+     "title": "Социальная экономика Йорка может вот-вот пойти в рост",
+     "summary": "Усилия по созданию общинного богатства в Йорке помогают социальным предприятиям добиваться успеха при ведущей роли местных организаций.",
+     "why": "Местная модель общинного богатства, показывающая первые успехи."
+    }
+   }
+  },
+  {
+   "id": "mb-ghana-leaf-forest-finance",
+   "title": "Ghana qualifies for climate finance over reduced deforestation",
+   "summary": "Ghana became the first African country to qualify for payments through the LEAF Coalition for verified reductions in deforestation, which could bring in millions of dollars.",
+   "why": "Rewards forest protection with money, but payments depend on continued results.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Ghana",
+   "published": "2026-12-10T05:15:52Z",
+   "continent": "Africa",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Ghana es qualifica per a finançament climàtic per la reducció de la desforestació",
+     "summary": "Ghana s'ha convertit en el primer país africà que es qualifica per rebre pagaments a través de la LEAF Coalition per reduccions verificades de la desforestació, que podrien aportar milions de dòlars.",
+     "why": "Recompensa la protecció forestal amb diners, però els pagaments depenen que els resultats es mantinguin."
+    },
+    "fr": {
+     "title": "Le Ghana se qualifie pour un financement climatique grâce à la réduction de la déforestation",
+     "summary": "Le Ghana est devenu le premier pays africain à se qualifier pour des paiements versés par la LEAF Coalition au titre de réductions vérifiées de la déforestation, qui pourraient rapporter plusieurs millions de dollars.",
+     "why": "Récompense la protection des forêts par de l'argent, mais les paiements dépendent de la poursuite des résultats."
+    },
+    "ru": {
+     "title": "Гана получила право на климатическое финансирование за сокращение вырубки лесов",
+     "summary": "Гана стала первой африканской страной, получившей право на выплаты через Коалицию LEAF за подтверждённое сокращение вырубки лесов, что может принести миллионы долларов.",
+     "why": "Вознаграждает защиту лесов деньгами, но выплаты зависят от сохранения результатов."
+    }
+   }
+  },
   {
    "id": "mb-dugongs-marine-carbon-storage",
    "title": "Study suggests dugongs help seagrass meadows store more carbon",
@@ -295,6 +635,37 @@
    }
   },
   {
+   "id": "sd-new-garter-snake-species",
+   "title": "1965 museum snake identified as new garter snake species",
+   "summary": "A snake specimen collected in 1965 was identified as a new garter snake species after a student noticed it differed from known species.",
+   "why": "Interesting discovery with little direct impact.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Mexico",
+   "published": "2026-12-09T11:23:12Z",
+   "continent": "North America",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Una serp de museu del 1965 identificada com una nova espècie de serp jarretera",
+     "summary": "Un exemplar de serp recollit el 1965 ha estat identificat com una nova espècie de serp jarretera després que un estudiant notés que es diferenciava de les espècies conegudes.",
+     "why": "Descobriment interessant amb poc impacte directe."
+    },
+    "fr": {
+     "title": "Un serpent de musée de 1965 identifié comme une nouvelle espèce de couleuvre-jarretière",
+     "summary": "Un spécimen de serpent collecté en 1965 a été identifié comme une nouvelle espèce de couleuvre-jarretière après qu'un étudiant a remarqué qu'il différait des espèces connues.",
+     "why": "Découverte intéressante, sans effet direct notable."
+    },
+    "ru": {
+     "title": "Музейную змею 1965 года определили как новый вид подвязочного ужа",
+     "summary": "Экземпляр змеи, собранный в 1965 году, определили как новый вид подвязочного ужа после того, как студент заметил его отличия от известных видов.",
+     "why": "Интересное открытие с небольшим прямым влиянием."
+    }
+   }
+  },
+  {
    "id": "pn-thinking-long-term-short-term-world",
    "title": "Historical examples show communities planning beyond their own lifetimes",
    "summary": "Positive News draws on examples from Indigenous traditions and citizens' assemblies to show communities making decisions for future generations. The piece argues long-term thinking is practical.",
@@ -384,6 +755,37 @@
      "title": "Спасатели вытащили девять европейских зубров, застрявших в польском болоте",
      "summary": "Девять европейских зубров спасли возле озера Гнежоз, где они застряли в топком болоте. Пожарные и природоохранники около трёх часов работали над их освобождением.",
      "why": "Успешное спасение редкого вида за несколько часов работы."
+    }
+   }
+  },
+  {
+   "id": "an-kengo-kuma-copenhagen-baths",
+   "title": "Kengo Kuma-designed bathing complex opens in Copenhagen",
+   "summary": "A swimming and wellness complex designed by architect Kengo Kuma, inspired by Japanese bathing culture, opened on Copenhagen's waterfront.",
+   "why": "New public amenity; neutral cultural news.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Copenhagen, Denmark",
+   "published": "2026-12-08T21:29:16Z",
+   "continent": "Europe",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Obre a Copenhaguen un complex de banys dissenyat per Kengo Kuma",
+     "summary": "Un complex de natació i benestar dissenyat per l'arquitecte Kengo Kuma, inspirat en la cultura japonesa dels banys, ha obert a la costa de Copenhaguen.",
+     "why": "Nou equipament públic; notícia cultural neutra."
+    },
+    "fr": {
+     "title": "Un complexe de bains conçu par Kengo Kuma ouvre à Copenhague",
+     "summary": "Un complexe de natation et de bien-être conçu par l'architecte Kengo Kuma, inspiré de la culture japonaise des bains, a ouvert sur le front de mer de Copenhague.",
+     "why": "Nouvel équipement public ; actualité culturelle neutre."
+    },
+    "ru": {
+     "title": "В Копенгагене открылся банный комплекс по проекту Кенго Кумы",
+     "summary": "Комплекс для плавания и отдыха по проекту архитектора Кенго Кумы, вдохновлённый японской банной культурой, открылся на копенгагенской набережной.",
+     "why": "Новый общественный объект; нейтральная культурная новость."
     }
    }
   },
@@ -601,6 +1003,37 @@
      "title": "ЕС исключил Намибию и ещё три африканские страны из списка высокого риска финансовых преступлений",
      "summary": "Европейский союз исключил Намибию, Алжир, Кот-д’Ивуар и ДР Конго из списка стран высокого риска отмывания денег и финансирования терроризма.",
      "why": "Конкретный шаг, который может облегчить финансовые операции для четырёх стран."
+    }
+   }
+  },
+  {
+   "id": "sd-inflammation-off-switch",
+   "title": "Researchers find body's natural off switch for inflammation",
+   "summary": "University College London researchers found that fat-derived molecules called epoxy-oxylipins help switch off inflammation.",
+   "why": "Basic research that may eventually inform treatments.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "United Kingdom",
+   "published": "2026-12-08T11:16:57Z",
+   "continent": "Europe",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors descobreixen l'interruptor natural de la inflamació del cos",
+     "summary": "Investigadors del University College London han descobert que unes molècules derivades dels greixos, anomenades epoxi-oxilipines, ajuden a apagar la inflamació.",
+     "why": "Recerca bàsica que potser acabarà informant tractaments."
+    },
+    "fr": {
+     "title": "Des chercheurs découvrent l'interrupteur naturel de l'inflammation dans l'organisme",
+     "summary": "Des chercheurs de l'University College London ont découvert que des molécules dérivées des graisses, appelées époxy-oxylipines, contribuent à éteindre l'inflammation.",
+     "why": "Recherche fondamentale qui pourrait, à terme, éclairer des traitements."
+    },
+    "ru": {
+     "title": "Учёные нашли природный механизм выключения воспаления в организме",
+     "summary": "Исследователи из Университетского колледжа Лондона выяснили, что производные жиров — эпоксиоксилипины — помогают выключать воспаление.",
+     "why": "Фундаментальное исследование, которое со временем может повлиять на методы лечения."
     }
    }
   },
@@ -973,6 +1406,37 @@
      "title": "Растяжение алмаза предсказуемо меняет свет, излучаемый его дефектами",
      "summary": "Растяжение или сжатие алмаза предсказуемо меняет свет, который излучают его крошечные дефекты, что может сделать их полезными квантовыми датчиками.",
      "why": "Фундаментальная физика с возможным применением в датчиках, пока на раннем этапе."
+    }
+   }
+  },
+  {
+   "id": "sd-gladiolin-candida",
+   "title": "Natural antibiotic calms a dangerous fungus without killing it",
+   "summary": "Researchers found that the bacterial antibiotic gladiolin switches the fungus Candida albicans into a less harmful form instead of killing it.",
+   "why": "Promising early lab finding for a new treatment approach.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-07T09:35:53Z",
+   "continent": "Global",
+   "added": "2026-12-11T05:12:36Z",
+   "i18n": {
+    "ca": {
+     "title": "Un antibiòtic natural calma un fong perillós sense matar-lo",
+     "summary": "Els investigadors han constatat que l'antibiòtic bacterià gladiolina fa que el fong Candida albicans passi a una forma menys nociva en lloc de matar-lo.",
+     "why": "Troballa inicial de laboratori prometedora per a un nou enfocament terapèutic."
+    },
+    "fr": {
+     "title": "Un antibiotique naturel apaise un champignon dangereux sans le tuer",
+     "summary": "Des chercheurs ont constaté que l'antibiotique bactérien gladiolin fait passer le champignon Candida albicans sous une forme moins nocive, au lieu de le tuer.",
+     "why": "Découverte prometteuse en laboratoire pour une nouvelle approche thérapeutique."
+    },
+    "ru": {
+     "title": "Природный антибиотик смягчает опасный гриб, не убивая его",
+     "summary": "Учёные выяснили, что бактериальный антибиотик гладиолин переводит гриб Candida albicans в менее вредную форму, вместо того чтобы его убивать.",
+     "why": "Перспективное раннее лабораторное открытие для нового подхода к лечению."
     }
    }
   },
@@ -3453,719 +3917,6 @@
      "title": "Картофель успешно выращен в имитации лунного грунта",
      "summary": "Исследователи вырастили картофель в имитации лунного грунта с добавлением вермикомпоста; урожайность была такой же, как в земельной почве, а клубни сохранили питательные свойства.",
      "why": "Перспективно для будущего космического земледелия, но это пока лабораторный эксперимент."
-    }
-   }
-  },
-  {
-   "id": "mb-cameroon-smoked-fish-mangroves",
-   "title": "Cameroon fish smokers and mangrove restoration go hand in hand",
-   "summary": "Women in Londji, Cameroon, rely on nearby mangroves for the wood that smokes their fish, and restoration projects are under way to protect both the forest and their livelihoods.",
-   "why": "Local work linking livelihoods and ecosystem recovery, still in progress.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Cameroon",
-   "published": "2026-12-01T17:42:45Z",
-   "continent": "Africa",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Els fumadors de peix del Camerun i la restauració dels manglars avancen de la mà",
-     "summary": "Les dones de Londji, al Camerun, depenen dels manglars propers per obtenir la fusta amb què fumen el peix, i hi ha projectes de restauració en marxa per protegir tant el bosc com els seus mitjans de vida.",
-     "why": "Treball local que vincula els mitjans de vida amb la recuperació de l'ecosistema, encara en curs."
-    },
-    "fr": {
-     "title": "Fumage du poisson et restauration des mangroves vont de pair au Cameroun",
-     "summary": "À Londji, au Cameroun, les femmes dépendent des mangroves voisines pour le bois qui sert à fumer leur poisson, et des projets de restauration sont en cours pour protéger à la fois la forêt et leurs moyens de subsistance.",
-     "why": "Un travail local qui relie moyens de subsistance et restauration des écosystèmes, toujours en cours."
-    },
-    "ru": {
-     "title": "Коптильщицы рыбы в Камеруне и восстановление мангровых лесов идут рука об руку",
-     "summary": "Женщины из Лондджи, Камерун, зависят от соседних мангровых зарослей, откуда берут дрова для копчения рыбы, и сейчас идут проекты по восстановлению, которые защищают и лес, и их источники дохода.",
-     "why": "Местная работа, которая связывает источники дохода с восстановлением экосистемы; она пока продолжается."
-    }
-   }
-  },
-  {
-   "id": "an-mali-s-bamako-encounters-offer-a-differe",
-   "title": "Bamako photography biennale showcases 49 African and global artists",
-   "summary": "The 15th Bamako Encounters photography biennale features works by 49 artists from 26 countries.",
-   "why": "A cultural showcase for African photography.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/01/malis-bamako-encounters-offer-a-different-view-of-african-photography/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Mali",
-   "published": "2026-12-01T15:20:47Z",
-   "continent": "Africa",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "La biennal de fotografia de Bamako reuneix 49 artistes africans i internacionals",
-     "summary": "La 15a edició de la biennal de fotografia Bamako Encounters presenta obres de 49 artistes de 26 països.",
-     "why": "Un aparador cultural de la fotografia africana."
-    },
-    "fr": {
-     "title": "La biennale de photographie de Bamako présente 49 artistes africains et internationaux",
-     "summary": "La 15e édition des Rencontres de Bamako, biennale de photographie, présente des œuvres de 49 artistes issus de 26 pays.",
-     "why": "Une vitrine culturelle de la photographie africaine."
-    },
-    "ru": {
-     "title": "Фотобиеннале в Бамако представляет работы 49 африканских и зарубежных художников",
-     "summary": "В 15-й фотобиеннале «Бамако Энкаунтерс» представлены работы 49 художников из 26 стран.",
-     "why": "Культурная витрина африканской фотографии."
-    }
-   }
-  },
-  {
-   "id": "am-renewables-will-soon-make-more-power-tha",
-   "title": "Study finds surplus renewable power could be put to use in four ways",
-   "summary": "A modelling study of US wind and solar grids finds renewables will often produce more power than needed and suggests ways to use the surplus.",
-   "why": "Shows clean power growing fast, with a design challenge to solve.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/renewables-will-soon-make-more-power-than-we-need-here-are-at-least-4-ways-to-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=as-renewable-electricity-grows-so-does-a-surprising-challenge-too-much-power",
-   "score": 7,
-   "category": "Energy",
-   "region": "United States",
-   "published": "2026-12-01T14:00:42Z",
-   "continent": "North America",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi troba que l'energia renovable sobrant es podria aprofitar de quatre maneres",
-     "summary": "Un estudi de modelització de les xarxes eòliques i solars dels EUA conclou que les renovables sovint produiran més energia de la necessària i suggereix maneres d'aprofitar-ne l'excedent.",
-     "why": "Mostra que l'energia neta creix ràpidament, amb un repte de disseny per resoldre."
-    },
-    "fr": {
-     "title": "Une étude montre que l'excédent d'électricité renouvelable pourrait être utilisé de quatre façons",
-     "summary": "Une étude de modélisation des réseaux éoliens et solaires américains conclut que les énergies renouvelables produiront souvent plus d'électricité que nécessaire et propose des façons d'utiliser ce surplus.",
-     "why": "Montre que l'électricité propre progresse rapidement, avec un défi de conception à relever."
-    },
-    "ru": {
-     "title": "Исследование: избыток возобновляемой энергии можно использовать четырьмя способами",
-     "summary": "Модельное исследование энергосетей США на основе ветра и солнца показывает, что возобновляемые источники часто будут давать больше энергии, чем нужно, и предлагает способы использовать излишки.",
-     "why": "Показывает быстрый рост чистой энергетики и задачу по проектированию, которую предстоит решить."
-    }
-   }
-  },
-  {
-   "id": "mb-nepal-captive-elephants-welfare",
-   "title": "Nepal seeks better welfare for captive elephants and tigers",
-   "summary": "Nepal's conservation authorities are pursuing new partnerships to improve conditions for captive elephants and tigers, which currently face welfare problems.",
-   "why": "A step toward better animal care, with results still to come.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Nepal",
-   "published": "2026-12-01T13:46:37Z",
-   "continent": "Asia",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Nepal busca millorar el benestar dels elefants i dels tigres en captivitat",
-     "summary": "Les autoritats de conservació del Nepal impulsen noves associacions per millorar les condicions dels elefants i dels tigres en captivitat, que actualment tenen problemes de benestar.",
-     "why": "Un pas cap a una millor cura dels animals, amb resultats encara pendents."
-    },
-    "fr": {
-     "title": "Le Népal veut améliorer le bien-être des éléphants et des tigres en captivité",
-     "summary": "Les autorités chargées de la conservation au Népal nouent de nouveaux partenariats pour améliorer les conditions de vie des éléphants et des tigres en captivité, dont le bien-être est actuellement compromis.",
-     "why": "Un pas vers de meilleurs soins pour les animaux, dont les résultats restent à venir."
-    },
-    "ru": {
-     "title": "Непал стремится улучшить условия содержания пленных слонов и тигров",
-     "summary": "Природоохранные власти Непала налаживают новые партнёрства, чтобы улучшить условия содержания пленных слонов и тигров, у которых сейчас есть проблемы с благополучием.",
-     "why": "Шаг к лучшему уходу за животными, результаты которого ещё впереди."
-    }
-   }
-  },
-  {
-   "id": "sd-ice-reinforced-plant-crystals",
-   "title": "Plant-based crystals and a protein make ice far stronger",
-   "summary": "Researchers strengthened ice with plant-derived crystals and a designed protein, reporting far greater strength and energy absorption than plain ice, a possible low-impact building material.",
-   "why": "Interesting lab result, but still early and far from use.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-01T12:42:15Z",
-   "continent": "Global",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Cristalls d'origen vegetal i una proteïna fan el gel molt més resistent",
-     "summary": "Investigadors han reforçat el gel amb cristalls d'origen vegetal i una proteïna dissenyada, i informen d'una resistència i d'una capacitat d'absorció d'energia molt superiors a les del gel normal, cosa que el podria convertir en un material de construcció de baix impacte.",
-     "why": "Resultat de laboratori interessant, però encara incipient i lluny de la seva aplicació."
-    },
-    "fr": {
-     "title": "Des cristaux d'origine végétale et une protéine rendent la glace beaucoup plus résistante",
-     "summary": "Des chercheurs ont renforcé la glace avec des cristaux d'origine végétale et une protéine conçue, et rapportent une résistance et une capacité d'absorption d'énergie bien supérieures à celles de la glace ordinaire, ce qui en ferait un matériau de construction possible à faible impact.",
-     "why": "Résultat de laboratoire intéressant, mais encore préliminaire et loin d'une utilisation concrète."
-    },
-    "ru": {
-     "title": "Кристаллы растительного происхождения и белок делают лёд намного прочнее",
-     "summary": "Исследователи укрепили лёд кристаллами растительного происхождения и специально созданным белком; по их данным, прочность и способность поглощать энергию у такого льда значительно выше, чем у обычного, а значит, он может стать строительным материалом с низким воздействием на окружающую среду.",
-     "why": "Интересный результат лабораторных опытов, но исследование пока на ранней стадии и далеко от практического применения."
-    }
-   }
-  },
-  {
-   "id": "mb-peace-parks-grant-southern-africa",
-   "title": "$29.2 million grant backs local management of six southern African protected areas",
-   "summary": "The Peace Parks Foundation received a $29.2 million grant from the Rob Walton Foundation to strengthen local management of six key conservation areas in southern Africa.",
-   "why": "Significant funding for community-led conservation across several parks.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Southern Africa",
-   "published": "2026-12-01T10:21:57Z",
-   "continent": "Africa",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Una subvenció de 29,2 milions de dòlars reforça la gestió local de sis àrees protegides del sud d'Àfrica",
-     "summary": "La Peace Parks Foundation ha rebut una subvenció de 29,2 milions de dòlars de la Fundació Rob Walton per reforçar la gestió local de sis àrees de conservació clau del sud d'Àfrica.",
-     "why": "Un finançament important per a la conservació liderada per les comunitats en diversos parcs."
-    },
-    "fr": {
-     "title": "Une subvention de 29,2 millions de dollars soutient la gestion locale de six aires protégées d'Afrique australe",
-     "summary": "La Fondation Peace Parks a reçu une subvention de 29,2 millions de dollars de la Fondation Rob Walton pour renforcer la gestion locale de six grandes aires de conservation en Afrique australe.",
-     "why": "Un financement important pour une conservation menée par les communautés dans plusieurs parcs."
-    },
-    "ru": {
-     "title": "Грант в 29,2 млн долларов поддерживает местное управление шестью охраняемыми территориями юга Африки",
-     "summary": "Фонд Peace Parks получил грант в 29,2 млн долларов от Фонда Роба Уолтона, чтобы укрепить местное управление шестью ключевыми природоохранными территориями на юге Африки.",
-     "why": "Значительное финансирование природоохранной деятельности, которой руководят местные общины, в нескольких парках."
-    }
-   }
-  },
-  {
-   "id": "gr-south-us-heat-pump-savings",
-   "title": "Heat pumps could save Southern US households about $252 a year",
-   "summary": "A report estimates that roughly 7.85 million Southern US households could save about $252 a year by switching to heat pumps.",
-   "why": "Real household savings and lower emissions, but only an estimate.",
-   "source": "Grist",
-   "url": "https://grist.org/energy/switching-to-heat-pumps-could-save-southern-u-s-households-252-a-year/",
-   "score": 6,
-   "category": "Energy",
-   "region": "Southern USA",
-   "published": "2026-12-01T09:45:00Z",
-   "continent": "North America",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Les bombes de calor podrien estalviar uns 252 dòlars l'any a les llars del sud dels EUA",
-     "summary": "Un informe estima que unes 7,85 milions de llars del sud dels Estats Units podrien estalviar uns 252 dòlars l'any en passar a les bombes de calor.",
-     "why": "Estalvi real per a les llars i menys emissions, però només és una estimació."
-    },
-    "fr": {
-     "title": "Les pompes à chaleur pourraient faire économiser environ 252 dollars par an aux foyers du sud des États-Unis",
-     "summary": "Un rapport estime qu'environ 7,85 millions de foyers du sud des États-Unis pourraient économiser environ 252 dollars par an en passant aux pompes à chaleur.",
-     "why": "Des économies réelles pour les ménages et moins d'émissions, mais il ne s'agit que d'une estimation."
-    },
-    "ru": {
-     "title": "Тепловые насосы могли бы экономить домохозяйствам на юге США около 252 долларов в год",
-     "summary": "Согласно докладу, примерно 7,85 млн домохозяйств на юге США могли бы экономить около 252 долларов в год, перейдя на тепловые насосы.",
-     "why": "Реальная экономия для семей и меньше выбросов, но это лишь оценка."
-    }
-   }
-  },
-  {
-   "id": "mb-louisiana-oyster-reef-community",
-   "title": "Community projects are helping bring back lost oyster reefs",
-   "summary": "In Louisiana, the Pointe-au-Chien Tribe and a restoration coalition built a reef from recycled oyster shell, and 2026 surveys found it is thriving.",
-   "why": "Small local projects showing real recovery of a lost habitat.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Louisiana, USA",
-   "published": "2026-12-01T09:30:50Z",
-   "continent": "North America",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Projectes comunitaris ajuden a recuperar els esculls d'ostres perduts",
-     "summary": "A Louisiana, la tribu Pointe-au-Chien i una coalició de restauració van construir un escull amb conquilla d'ostra reciclada, i els estudis del 2026 han constatat que prospera.",
-     "why": "Petits projectes locals que mostren una recuperació real d'un hàbitat perdut."
-    },
-    "fr": {
-     "title": "Des projets communautaires contribuent à restaurer des récifs d'huîtres disparus",
-     "summary": "En Louisiane, la tribu Pointe-au-Chien et une coalition de restauration ont construit un récif à partir de coquilles d'huîtres recyclées, et les relevés de 2026 montrent qu'il prospère.",
-     "why": "De petits projets locaux qui montrent une véritable reconquête d'un habitat disparu."
-    },
-    "ru": {
-     "title": "Общинные проекты помогают возвращать утраченные устричные рифы",
-     "summary": "В Луизиане племя Пойнт-о-Шьен и коалиция по восстановлению построили риф из переработанных устричных раковин, а обследования 2026 года показали, что он процветает.",
-     "why": "Небольшие местные проекты, которые показывают реальное восстановление утраченной среды обитания."
-    }
-   }
-  },
-  {
-   "id": "an-volunteers-in-drc-receive-candidate-vacc",
-   "title": "Trial Ebola vaccine for Bundibugyo strain given to volunteers in DR Congo",
-   "summary": "Volunteers in Ituri province have begun receiving a trial vaccine against the Bundibugyo strain of Ebola.",
-   "why": "A trial step during a severe outbreak; effectiveness is not yet known.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/",
-   "score": 6,
-   "category": "Health",
-   "region": "DR Congo",
-   "published": "2026-12-01T09:28:46Z",
-   "continent": "Africa",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "Voluntaris de la RD del Congo reben una vacuna experimental contra la soca Bundibugyo de l'ebola",
-     "summary": "Voluntaris de la província d'Ituri han començat a rebre una vacuna experimental contra la soca Bundibugyo de l'ebola.",
-     "why": "Un pas d'assaig durant un brot greu; l'eficàcia encara no es coneix."
-    },
-    "fr": {
-     "title": "Des volontaires en RD Congo reçoivent un vaccin expérimental contre la souche Bundibugyo d'Ebola",
-     "summary": "Des volontaires de la province de l'Ituri ont commencé à recevoir un vaccin expérimental contre la souche Bundibugyo du virus Ebola.",
-     "why": "Une étape d'essai lors d'une épidémie grave ; l'efficacité n'est pas encore connue."
-    },
-    "ru": {
-     "title": "Добровольцам в ДР Конго введена экспериментальная вакцина от штамма Бундибугйо вируса эбола",
-     "summary": "Добровольцы в провинции Итури начали получать экспериментальную вакцину против штамма Бундибугйо вируса эбола.",
-     "why": "Этап испытаний во время тяжёлой вспышки; эффективность пока неизвестна."
-    }
-   }
-  },
-  {
-   "id": "mb-chile-darwins-rhea-rewilding",
-   "title": "Darwin's rheas return to Chile's Patagonia through women-led rewilding",
-   "summary": "A women-led team reintroduced more than a dozen Darwin's rheas into Patagonia National Park in 2026, and the wild population has grown to roughly 66 birds.",
-   "why": "A clear species recovery, though the population is still small.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Patagonia, Chile",
-   "published": "2026-12-01T08:41:24Z",
-   "continent": "South America",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Els ñandús de Darwin tornen a la Patagònia xilena gràcies a un projecte de renaturalització liderat per dones",
-     "summary": "Un equip liderat per dones va reintroduir més d'una dotzena d'ñandús de Darwin al Parc Nacional Patagonia el 2026, i la població salvatge ha crescut fins a unes 66 aus.",
-     "why": "Una recuperació clara de l'espècie, tot i que la població encara és petita."
-    },
-    "fr": {
-     "title": "Les nandous de Darwin reviennent en Patagonie chilienne grâce à un projet de réensauvagement mené par des femmes",
-     "summary": "Une équipe dirigée par des femmes a réintroduit plus d'une douzaine de nandous de Darwin dans le parc national de Patagonie en 2026, et la population sauvage compte désormais environ 66 oiseaux.",
-     "why": "Un net rétablissement de l'espèce, même si la population reste petite."
-    },
-    "ru": {
-     "title": "Нанду Дарвина возвращаются в Патагонию Чили благодаря проекту по ренатурализации, который ведут женщины",
-     "summary": "Команда, которую возглавляют женщины, в 2026 году выпустила в национальный парк «Патагония» более десятка нанду Дарвина, и численность диких птиц выросла примерно до 66.",
-     "why": "Заметное восстановление вида, хотя популяция пока невелика."
-    }
-   }
-  },
-  {
-   "id": "rtbc-india-heat-insurance",
-   "title": "Indian union launches heat insurance for informal women workers",
-   "summary": "SEWA, a union of informal women workers in India, now pays members cash when extreme heat lasts several days, so they can rest instead of risking their health to earn.",
-   "why": "Practical protection for vulnerable workers, though reach is still limited to members.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
-   "score": 8,
-   "category": "Society",
-   "region": "India",
-   "published": "2026-12-01T08:00:51Z",
-   "continent": "Asia",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Un sindicat indi llança un segure contra la calor per a treballadores informals",
-     "summary": "SEWA, un sindicat de treballadores informals de l'Índia, ara paga als seus membres una quantitat en efectiu quan la calor extrema dura diversos dies, perquè puguin descansar en lloc de posar en risc la salut per guanyar-se la vida.",
-     "why": "Protecció pràctica per a treballadors vulnerables, tot i que l'abast encara es limita als membres."
-    },
-    "fr": {
-     "title": "Un syndicat indien lance une assurance contre la chaleur pour les travailleuses informelles",
-     "summary": "La SEWA, un syndicat de travailleuses informelles en Inde, verse désormais une somme d'argent à ses membres lorsque la chaleur extrême dure plusieurs jours, afin qu'elles puissent se reposer au lieu de risquer leur santé pour gagner leur vie.",
-     "why": "Une protection concrète pour des travailleurs vulnérables, mais sa portée reste limitée à ses membres."
-    },
-    "ru": {
-     "title": "Индийский профсоюз запускает страхование от жары для неформально занятых женщин",
-     "summary": "SEWA, профсоюз неформально занятых работниц Индии, теперь выплачивает членам союза деньги, когда сильная жара держится несколько дней, чтобы они могли отдыхать, а не рисковать здоровьем ради заработка.",
-     "why": "Практическая защита уязвимых работников, хотя её охват пока ограничен членами профсоюза."
-    }
-   }
-  },
-  {
-   "id": "mb-benin-zangbeto-mangroves",
-   "title": "Benin activists use Vodun tradition to protect mangroves",
-   "summary": "In the coastal town of Dado, environmental activists draw on the Vodun deity Zangbéto to help protect mangrove forests from logging.",
-   "why": "Culture-based conservation that engages the community.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Benin",
-   "published": "2026-12-01T07:23:29Z",
-   "continent": "Africa",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Activistes del Benín recorren a la tradició vodun per protegir els manglars",
-     "summary": "A la població costanera de Dado, activistes ambientals s'inspiren en la divinitat vodun Zangbéto per ajudar a protegir els boscos de manglars de la tala.",
-     "why": "Conservació basada en la cultura que implica la comunitat."
-    },
-    "fr": {
-     "title": "Au Bénin, des militants s'appuient sur la tradition vodoun pour protéger les mangroves",
-     "summary": "Dans la ville côtière de Dado, des militants écologistes s'appuient sur la divinité vodoun Zangbéto pour aider à protéger les forêts de mangroves contre l'exploitation forestière.",
-     "why": "Une conservation fondée sur la culture, qui mobilise la communauté."
-    },
-    "ru": {
-     "title": "Активисты в Бенине опираются на традицию вуду, чтобы защитить мангровые леса",
-     "summary": "В прибрежном городке Дадо экологические активисты обращаются к божеству вуду Зангбето, чтобы помочь защитить мангровые леса от вырубки.",
-     "why": "Природоохранная работа на основе культуры, которая вовлекает местное сообщество."
-    }
-   }
-  },
-  {
-   "id": "tbi-uttarakhand-hemp-homestay",
-   "title": "Couple builds solar-powered hempcrete homestay in Uttarakhand",
-   "summary": "Architects Namrata Kandwal and Gaurav Dixit built a sustainable Himalayan homestay with hempcrete walls and solar power through their GoHemp venture.",
-   "why": "A low-carbon building example on a small scale.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/startup/hemp-homes-sustainable-construction-gohemp-uttrakhand-startup-india-12819857",
-   "score": 6,
-   "category": "Environment",
-   "region": "Uttarakhand, India",
-   "published": "2026-12-01T06:30:37Z",
-   "continent": "Asia",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Una parella construeix un allotjament rural amb energia solar i formigó de cànem a Uttarakhand",
-     "summary": "Les arquitectes Namrata Kandwal i Gaurav Dixit han construït un allotjament rural sostenible a l'Himàlaia, amb parets de formigó de cànem i energia solar, a través de la seva iniciativa GoHemp.",
-     "why": "Un exemple de construcció de baix carboni a petita escala."
-    },
-    "fr": {
-     "title": "Un couple construit un gîte himalayen alimenté à l'énergie solaire, en béton de chanvre, dans l'Uttarakhand",
-     "summary": "Les architectes Namrata Kandwal et Gaurav Dixit ont construit un gîte himalayen durable aux murs en béton de chanvre et alimenté à l'énergie solaire, dans le cadre de leur entreprise GoHemp.",
-     "why": "Un exemple de construction à faible émission de carbone, à petite échelle."
-    },
-    "ru": {
-     "title": "Пара построила в Уттаракханде гостевой дом на солнечной энергии из конопляного бетона",
-     "summary": "Архитекторы Намрата Кандвал и Гаурав Дикшит построили в Гималаях устойчивый гостевой дом со стенами из конопляного бетона и солнечной энергетикой в рамках своего проекта GoHemp.",
-     "why": "Пример низкоуглеродного строительства в небольшом масштабе."
-    }
-   }
-  },
-  {
-   "id": "mb-australia-cultural-burning-desert",
-   "title": "Indigenous rangers use cultural burning to restore Australian desert",
-   "summary": "The Indigenous Desert Alliance's fire program uses about 885 rangers across 70 teams to carry out cultural burning and rehabilitate desert land.",
-   "why": "Large-scale Indigenous-led land care with measurable reach.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
-   "score": 8,
-   "category": "Environment",
-   "region": "Australia",
-   "published": "2026-12-01T03:47:18Z",
-   "continent": "Oceania",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Rangers indígenes usen la crema cultural per restaurar el desert australià",
-     "summary": "El programa de foc de la Indigenous Desert Alliance fa servir uns 885 rangers repartits en 70 equips per dur a terme la crema cultural i rehabilitar terres desèrtiques.",
-     "why": "Cura del territori a gran escala, liderada per indígenes, amb un abast mesurable."
-    },
-    "fr": {
-     "title": "Des rangers autochtones utilisent le brûlage culturel pour restaurer le désert australien",
-     "summary": "Le programme de feux de l'Indigenous Desert Alliance mobilise environ 885 rangers répartis en 70 équipes pour pratiquer le brûlage culturel et réhabiliter les terres désertiques.",
-     "why": "Une gestion des terres à grande échelle, menée par des autochtones, avec une portée mesurable."
-    },
-    "ru": {
-     "title": "Коренные рейнджеры используют культурное выжигание, чтобы восстанавливать австралийскую пустыню",
-     "summary": "Программа по контролю огня Indigenous Desert Alliance задействует около 885 рейнджеров в 70 командах, которые проводят культурное выжигание и восстанавливают пустынные земли.",
-     "why": "Масштабная работа по охране земель, которую ведут коренные жители, с измеримым охватом."
-    }
-   }
-  },
-  {
-   "id": "mb-neotropical-bat-diversity",
-   "title": "Study suggests many undescribed bat species in the tropical Americas",
-   "summary": "A Nature Communications study estimates 95 or more undescribed bat species among 435 known in the neotropics, which points to overlooked conservation needs.",
-   "why": "Discovery of hidden diversity, paired with a conservation warning.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
-   "score": 5,
-   "category": "Science",
-   "region": "Neotropics",
-   "published": "2026-11-30T21:57:19Z",
-   "continent": "South America",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi suggereix que hi ha moltes espècies de ratpenats encara no descrites a les Amèriques tropicals",
-     "summary": "Un estudi publicat a Nature Communications calcula que hi ha 95 espècies de ratpenats o més encara no descrites entre les 435 conegudes al neotròpic, cosa que apunta a necessitats de conservació que han passat desapercebudes.",
-     "why": "Descobriment de diversitat amagada, acompanyat d'un avís sobre la conservació."
-    },
-    "fr": {
-     "title": "Une étude suggère de nombreuses espèces de chauves-souris non décrites dans les Amériques tropicales",
-     "summary": "Une étude publiée dans Nature Communications estime à 95 au moins le nombre d'espèces de chauves-souris non décrites parmi les 435 connues dans la région néotropicale, ce qui révèle des besoins de conservation négligés.",
-     "why": "Découverte d'une diversité cachée, assortie d'une mise en garde pour la conservation."
-    },
-    "ru": {
-     "title": "Исследование указывает на множество неописанных видов летучих мышей в тропической Америке",
-     "summary": "Исследование в Nature Communications оценивает число неописанных видов летучих мышей в неотропиках не менее чем в 95 при 435 известных, что указывает на упущенные из виду природоохранные потребности.",
-     "why": "Открытие скрытого разнообразия в сочетании с предупреждением о необходимости охраны природы."
-    }
-   }
-  },
-  {
-   "id": "an-baobab-trees-replanted",
-   "title": "Five baobab trees saved from export are replanted in a nature reserve",
-   "summary": "Five baobab trees dug up for export were intercepted at the border and replanted in a nature reserve by the Baobab Foundation.",
-   "why": "A small but concrete rescue of ancient trees.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/30/five-baobab-trees-saved-from-export-replanted-in-nature-reserve/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Africa",
-   "published": "2026-11-30T15:31:00Z",
-   "continent": "Africa",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "Cinc baobabs salvats de l'exportació són replantats en una reserva natural",
-     "summary": "Cinc baobabs arrencats per a l'exportació van ser interceptats a la frontera i replantats en una reserva natural per la Baobab Foundation.",
-     "why": "Un rescat petit però concret d'arbres antics."
-    },
-    "fr": {
-     "title": "Cinq baobabs soustraits à l'exportation sont replantés dans une réserve naturelle",
-     "summary": "Cinq baobabs arrachés en vue d'être exportés ont été interceptés à la frontière, puis replantés dans une réserve naturelle par la Baobab Foundation.",
-     "why": "Un sauvetage modeste mais concret d'arbres anciens."
-    },
-    "ru": {
-     "title": "Пять баобабов, спасённых от вывоза, высажены заново в природном заповеднике",
-     "summary": "Пять баобабов, выкопанных на экспорт, были перехвачены на границе, а затем высажены заново в природном заповеднике силами фонда Baobab Foundation.",
-     "why": "Небольшое, но конкретное спасение древних деревьев."
-    }
-   }
-  },
-  {
-   "id": "rtbc-uber-drivers-evs",
-   "title": "Uber drivers switch to electric vehicles as fuel prices climb",
-   "summary": "High gasoline prices are pushing Uber drivers toward electric cars, which now make up a growing share of the vehicles on the platform.",
-   "why": "Cleaner cars adopted for practical reasons, spreading among working drivers.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
-   "score": 7,
-   "category": "Energy",
-   "region": "Uber drivers",
-   "published": "2026-11-30T14:58:47Z",
-   "continent": "Global",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Els conductors d'Uber passen als vehicles elèctrics a mesura que pugen els preus del combustible",
-     "summary": "Els preus alts de la gasolina empenyen els conductors d'Uber cap als cotxes elèctrics, que ja representen una part creixent dels vehicles de la plataforma.",
-     "why": "Cotxes més nets adoptats per raons pràctiques, que s'estenen entre els conductors professionals."
-    },
-    "fr": {
-     "title": "Les chauffeurs Uber passent aux véhicules électriques face à la hausse des prix du carburant",
-     "summary": "La flambée des prix de l'essence pousse les chauffeurs Uber vers les voitures électriques, qui représentent désormais une part croissante des véhicules de la plateforme.",
-     "why": "Des voitures plus propres adoptées pour des raisons pratiques, qui se diffusent parmi les chauffeurs professionnels."
-    },
-    "ru": {
-     "title": "Водители Uber переходят на электромобили на фоне роста цен на топливо",
-     "summary": "Высокие цены на бензин подталкивают водителей Uber к электромобилям, которые занимают всё большую долю машин на платформе.",
-     "why": "Более экологичные автомобили выбирают по практическим причинам, и такой выбор распространяется среди работающих водителей."
-    }
-   }
-  },
-  {
-   "id": "pn-dress-coded-disabled-formalwear",
-   "title": "Dress Coded exhibition rethinks formal wear for disabled bodies",
-   "summary": "A London exhibition put disabled people at the centre of formalwear design, challenging conventional ideas of how formal clothes should look and fit.",
-   "why": "Inclusive design benefits a community, though the reach is a single exhibition.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/uk/fresh-designs-rethink-formal-wear-for-disabled-bodies/",
-   "score": 6,
-   "category": "Culture",
-   "region": "London, UK",
-   "published": "2026-11-30T13:46:54Z",
-   "continent": "Europe",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "L'exposició Dress Coded repensa la roba de gala per a cossos amb discapacitat",
-     "summary": "Una exposició a Londres va situar les persones amb discapacitat al centre del disseny de roba de gala, qüestionant les idees convencionals sobre com han de semblar i encaixar les peces formals.",
-     "why": "El disseny inclusiu beneficia una comunitat, tot i que l'abast és el d'una sola exposició."
-    },
-    "fr": {
-     "title": "L'exposition Dress Coded repense les tenues de cérémonie pour les corps en situation de handicap",
-     "summary": "Une exposition londonienne a placé les personnes handicapées au cœur de la conception des tenues de cérémonie, remettant en question les idées reçues sur l'apparence et la coupe des vêtements formels.",
-     "why": "La conception inclusive profite à une communauté, mais la portée se limite à une seule exposition."
-    },
-    "ru": {
-     "title": "Выставка Dress Coded переосмысливает вечернюю одежду для людей с инвалидностью",
-     "summary": "В Лондоне прошла выставка, в центре которой оказались люди с инвалидностью при создании вечерней одежды. Она ставит под сомнение привычные представления о том, как должна выглядеть и садиться официальная одежда.",
-     "why": "Инклюзивный дизайн приносит пользу сообществу, однако охват ограничен одной выставкой."
-    }
-   }
-  },
-  {
-   "id": "sd-metal-foam-safer-cars",
-   "title": "Lightweight metal foam could make car crashes less severe",
-   "summary": "Simulations suggest a lightweight metal foam could substantially reduce crash severity compared with conventional materials.",
-   "why": "Promising but based on simulations, not yet in real vehicles.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-11-30T12:45:40Z",
-   "continent": "Global",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Una escuma metàl·lica lleugera podria fer que els accidents de cotxe siguin menys greus",
-     "summary": "Les simulacions suggereixen que una escuma metàl·lica lleugera podria reduir de manera considerable la gravetat dels accidents en comparació amb els materials convencionals.",
-     "why": "Prometedor, però basat en simulacions i encara no implementat en vehicles reals."
-    },
-    "fr": {
-     "title": "Une mousse métallique légère pourrait rendre les accidents de voiture moins graves",
-     "summary": "Des simulations suggèrent qu'une mousse métallique légère pourrait réduire sensiblement la gravité des chocs par rapport aux matériaux conventionnels.",
-     "why": "Prometteur, mais fondé sur des simulations et pas encore intégré dans de vrais véhicules."
-    },
-    "ru": {
-     "title": "Легкая металлическая пена может сделать автомобильные аварии менее тяжёлыми",
-     "summary": "Результаты моделирования показывают, что легкая металлическая пена может существенно снизить тяжесть аварий по сравнению с традиционными материалами.",
-     "why": "Перспективно, но основано на моделировании, а не на испытаниях реальных автомобилей."
-    }
-   }
-  },
-  {
-   "id": "sd-happiness-close-relationships",
-   "title": "Six centuries of happiness research highlights close relationships",
-   "summary": "A review of 600 years of writing and research on happiness finds that close personal relationships are a major contributor to well-being.",
-   "why": "Useful, interesting insight, but not a new development for people's lives.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-11-30T12:25:06Z",
-   "continent": "Global",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Sis segles d'investigació sobre la felicitat destaquen les relacions properes",
-     "summary": "Una revisió de 600 anys d'escrits i investigacions sobre la felicitat conclou que les relacions personals properes són un factor important del benestar.",
-     "why": "Una idea útil i interessant, però no és una novetat per a la vida de les persones."
-    },
-    "fr": {
-     "title": "Six siècles de recherche sur le bonheur mettent en lumière les relations proches",
-     "summary": "Une étude portant sur 600 ans d'écrits et de recherches sur le bonheur conclut que les relations personnelles étroites contribuent largement au bien-être.",
-     "why": "Un constat utile et intéressant, mais qui n'apporte pas de nouveauté concrète à la vie des gens."
-    },
-    "ru": {
-     "title": "Шесть веков исследований счастья выделяют близкие отношения",
-     "summary": "Обзор 600 лет текстов и исследований о счастье показывает, что близкие личные отношения являются важным фактором благополучия.",
-     "why": "Полезное и интересное наблюдение, однако оно не открывает новых возможностей для жизни людей."
-    }
-   }
-  },
-  {
-   "id": "an-kenyan-dj-homemade-wooden-deck",
-   "title": "Kenyan DJ gets Nairobi dancing with a homemade wooden deck",
-   "summary": "Paul Mwangi, known as Deejay Boboss, built his own wooden DJ deck with self-taught electronics skills and performs for crowds in Nairobi.",
-   "why": "Uplifting local creativity with limited wider impact.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/30/a-kenyan-dj-gets-nairobi-dancing-with-his-homemade-wooden-deck/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Nairobi, Kenya",
-   "published": "2026-11-30T12:16:04Z",
-   "continent": "Africa",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Un DJ kenyà fa ballar Nairobi amb una taula de mescles de fusta feta a casa",
-     "summary": "Paul Mwangi, conegut com a Deejay Boboss, va construir la seva pròpia taula de mescles de fusta amb coneixements autodidactes d'electrònica i actua davant del públic de Nairobi.",
-     "why": "Creativitat local inspiradora, de projecció més limitada."
-    },
-    "fr": {
-     "title": "Un DJ kényan fait danser Nairobi avec une platine en bois fabriquée maison",
-     "summary": "Paul Mwangi, connu sous le nom de Deejay Boboss, a construit sa propre platine DJ en bois grâce à des compétences en électronique acquises en autodidacte, et se produit devant le public de Nairobi.",
-     "why": "Une créativité locale réjouissante, à la portée toutefois limitée."
-    },
-    "ru": {
-     "title": "Кенийский диджей заставляет танцевать Найроби на самодельном деревянном DJ-пульте",
-     "summary": "Пол Мванги, известный как Deejay Boboss, сам сделал деревянный DJ-пульт, используя знания электроники, полученные самостоятельно, и выступает перед публикой в Найроби.",
-     "why": "Вдохновляющее проявление местного творчества с ограниченным влиянием за пределами сообщества."
-    }
-   }
-  },
-  {
-   "id": "mb-new-deep-sea-shark-indian-ocean",
-   "title": "New deep-sea shark species described from the Indian Ocean",
-   "summary": "Researchers formally described the Indian bramble shark, a deep-sea species living several hundred metres down in the Indian Ocean.",
-   "why": "Discovery adds to knowledge of ocean biodiversity.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Indian Ocean",
-   "published": "2026-11-30T11:15:08Z",
-   "continent": "Global",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Descriuen una nova espècie de tauró d'aigües profundes a l'oceà Índic",
-     "summary": "Els investigadors han descrit formalment el tauró espinós indi, una espècie d'aigües profundes que viu a diversos centenars de metres de fondària a l'oceà Índic.",
-     "why": "El descobriment amplia el coneixement de la biodiversitat oceànica."
-    },
-    "fr": {
-     "title": "Une nouvelle espèce de requin des grands fonds décrite dans l'océan Indien",
-     "summary": "Des chercheurs ont décrit officiellement le requin ronce indien, une espèce des grands fonds qui vit à plusieurs centaines de mètres de profondeur dans l'océan Indien.",
-     "why": "Cette découverte enrichit les connaissances sur la biodiversité océanique."
-    },
-    "ru": {
-     "title": "В Индийском океане описан новый глубоководный вид акул",
-     "summary": "Учёные официально описали индийскую колючую акулу — глубоководный вид, обитающий на глубине нескольких сотен метров в Индийском океане.",
-     "why": "Открытие расширяет знания о биоразнообразии океана."
-    }
-   }
-  },
-  {
-   "id": "an-goma-youth-party-for-peace",
-   "title": "Young people in Goma gather to party and call for peace",
-   "summary": "Several hundred young people attended a 'White Mood Barbecue' in Goma, a city hit by armed conflict, calling for peace in eastern DR Congo.",
-   "why": "A hopeful community gesture, though the conflict continues.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/11/30/gomas-young-people-are-partying-and-calling-for-peace-in-eastern-dr-congo/",
-   "score": 5,
-   "category": "Society",
-   "region": "Goma, DR Congo",
-   "published": "2026-11-30T09:50:10Z",
-   "continent": "Africa",
-   "added": "2026-12-01T05:13:51Z",
-   "i18n": {
-    "ca": {
-     "title": "Joves de Goma es reuneixen per festejar i reclamar la pau",
-     "summary": "Diversos centenars de joves van assistir a un «White Mood Barbecue» a Goma, una ciutat castigada pel conflicte armat, per reclamar la pau a l'est de la República Democràtica del Congo.",
-     "why": "Un gest comunitari esperançador, tot i que el conflicte continua."
-    },
-    "fr": {
-     "title": "À Goma, des jeunes se réunissent pour faire la fête et réclamer la paix",
-     "summary": "Plusieurs centaines de jeunes ont participé à un « White Mood Barbecue » à Goma, ville touchée par le conflit armé, pour réclamer la paix dans l'est de la République démocratique du Congo.",
-     "why": "Un geste communautaire porteur d'espoir, bien que le conflit se poursuive."
-    },
-    "ru": {
-     "title": "Молодёжь Гомы собирается на праздник и призывает к миру",
-     "summary": "Несколько сотен молодых людей пришли на «White Mood Barbecue» в Гоме, городе, пострадавшем от вооружённого конфликта, чтобы призвать к миру на востоке Демократической Республики Конго.",
-     "why": "Обнадёживающий жест сообщества, хотя конфликт продолжается."
     }
    }
   }
