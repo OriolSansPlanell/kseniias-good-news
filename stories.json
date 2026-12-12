@@ -1,19 +1,237 @@
 {
- "updated": "2026-12-11T05:12:36Z",
+ "updated": "2026-12-12T05:12:25Z",
  "sources": [
   "Positive News",
+  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
+  "Anthropocene Magazine",
   "Grist",
-  "Africanews",
-  "Good News Network"
+  "Africanews"
  ],
- "count": 126,
- "last_run": "run-20261211T0512Z.json",
- "note": "15 new, 63 skipped, 23 pruned, 0 translations added, failed feeds: The Optimist Daily, Anthropocene Magazine",
+ "count": 133,
+ "last_run": "run-20261212T0512Z.json",
+ "note": "15 new, 55 skipped, 8 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-haffkine-plague-vaccine-mumbai",
+   "title": "Remembering Haffkine, who tested his plague vaccine on himself in Mumbai",
+   "summary": "The story recounts how Waldemar Haffkine injected himself with an experimental plague preparation in Bombay in 1897 and the vaccine work that followed.",
+   "why": "Historical profile of a life-saving scientific effort.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/health-care/waldemar-haffkine-plague-vaccine-mumbai-institute-history-12899173",
+   "score": 6,
+   "category": "Health",
+   "region": "Mumbai, India",
+   "published": "2026-12-12T03:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "En memòria de Haffkine, que va provar la seva vacuna contra la pesta en si mateix a Mumbai",
+     "summary": "La història explica com Waldemar Haffkine es va injectar una preparació experimental contra la pesta a Bombay el 1897, i recull el treball amb la vacuna que va seguir.",
+     "why": "Perfil històric d'un esforç científic que va salvar vides."
+    },
+    "fr": {
+     "title": "Hommage à Haffkine, qui a testé sur lui-même son vaccin contre la peste à Mumbai",
+     "summary": "Ce récit raconte comment Waldemar Haffkine s'est injecté une préparation expérimentale contre la peste à Bombay en 1897, ainsi que les travaux sur le vaccin qui ont suivi.",
+     "why": "Portrait historique d'un effort scientifique qui a sauvé des vies."
+    },
+    "ru": {
+     "title": "Вспоминая Хаффкина, который испытал свою противочумную вакцину на себе в Мумбаи",
+     "summary": "История рассказывает о том, как Вальдемар Хаффкин ввёл себе экспериментальный противочумный препарат в Бомбее в 1897 году, и о последовавшей работе над вакциной.",
+     "why": "Исторический очерк о научных усилиях, которые спасли жизни."
+    }
+   }
+  },
+  {
+   "id": "an-oldest-elephant-butchery-ethiopia",
+   "title": "Oldest known elephant butchery for food found in Ethiopia",
+   "summary": "Stone tools found beside an elephant skeleton in Ethiopia suggest early humans butchered the animal for food more than 2.5 million years ago.",
+   "why": "Interesting find about early human diets.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/11/oldest-know-butchery-of-an-elephant-for-food-found-in-ethiopia/",
+   "score": 5,
+   "category": "Science",
+   "region": "Ethiopia",
+   "published": "2026-12-11T10:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Troben a Etiòpia la carnisseria d'elefant més antiga coneguda per a consum",
+     "summary": "Eines de pedra trobades al costat d'un esquelet d'elefant a Etiòpia suggereixen que els primers humans van esquarterar l'animal per menjar fa més de 2,5 milions d'anys.",
+     "why": "Descobriment interessant sobre la dieta dels primers humans."
+    },
+    "fr": {
+     "title": "La plus ancienne boucherie d'éléphant connue à des fins alimentaires découverte en Éthiopie",
+     "summary": "Des outils en pierre trouvés à côté d'un squelette d'éléphant en Éthiopie suggèrent que des humains primitifs ont découpé l'animal pour se nourrir il y a plus de 2,5 millions d'années.",
+     "why": "Découverte intéressante sur l'alimentation des premiers humains."
+    },
+    "ru": {
+     "title": "В Эфиопии найдены самые древние следы разделки слона ради мяса",
+     "summary": "Каменные орудия, найденные рядом со скелетом слона в Эфиопии, указывают на то, что древние люди разделывали животное на мясо более 2,5 миллиона лет назад.",
+     "why": "Интересная находка о питании древних людей."
+    }
+   }
+  },
+  {
+   "id": "an-cyclone-kaani-maldives-landfall",
+   "title": "Cyclone Kaani hits the Maldives with no major damage reported",
+   "summary": "Cyclone Kaani made a rare direct landfall in the Maldives, the first in about 150 years, bringing rain and wind but no significant damage.",
+   "why": "A feared storm caused little harm after disaster preparations.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Maldives",
+   "published": "2026-12-11T10:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "El cicló Kaani toca terra a les Maldives sense danys importants",
+     "summary": "El cicló Kaani va tocar terra de manera directa i poc habitual a les Maldives, la primera vegada en uns 150 anys, i va portar pluja i vent però no va causar danys importants.",
+     "why": "Una tempesta molt temuda va causar pocs danys gràcies als preparatius."
+    },
+    "fr": {
+     "title": "Le cyclone Kaani frappe les Maldives sans dégâts majeurs signalés",
+     "summary": "Le cyclone Kaani a touché terre directement et rarement aux Maldives, une première depuis environ 150 ans, apportant pluie et vent mais sans dégâts importants.",
+     "why": "Une tempête redoutée a causé peu de dégâts après les mesures de préparation."
+    },
+    "ru": {
+     "title": "Циклон «Каани» обрушился на Мальдивы без значительного ущерба",
+     "summary": "Циклон «Каани» впервые за примерно 150 лет напрямую обрушился на Мальдивы. Он принёс дождь и ветер, но серьёзных разрушений не вызвал.",
+     "why": "Опасавшийся шторм нанёс мало вреда благодаря мерам подготовки."
+    }
+   }
+  },
+  {
+   "id": "mb-latin-america-soil-friendly-farming",
+   "title": "Latin American farmers shift to soil-focused food growing",
+   "summary": "A Brazilian farmer describes moving from chemical-intensive grain farming to biological, soil-focused methods, part of a wider regional shift.",
+   "why": "Farmer-led change toward healthier soil.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Brazil",
+   "published": "2026-12-11T10:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Agricultors d'Amèrica Llatina passen a cultius centrats en el sòl",
+     "summary": "Un agricultor brasiler explica el pas de la producció de cereals amb molts productes químics a mètodes biològics centrats en el sòl, com a part d'un canvi més ampli a la regió.",
+     "why": "Canvi impulsat pels agricultors cap a un sòl més sa."
+    },
+    "fr": {
+     "title": "En Amérique latine, des agriculteurs se tournent vers une production alimentaire centrée sur les sols",
+     "summary": "Un agriculteur brésilien décrit son passage d'une culture céréalière à forte intensité chimique à des méthodes biologiques centrées sur le sol, dans le cadre d'un mouvement plus large dans la région.",
+     "why": "Un changement mené par les agriculteurs pour des sols plus sains."
+    },
+    "ru": {
+     "title": "Фермеры Латинской Америки переходят к выращиванию продуктов с заботой о почве",
+     "summary": "Бразильский фермер рассказывает о переходе от зернового земледелия с интенсивным применением химикатов к биологическим методам, ориентированным на почву, что является частью более широкого регионального сдвига.",
+     "why": "Перемены, инициированные фермерами, для более здоровой почвы."
+    }
+   }
+  },
+  {
+   "id": "rtbc-ladakh-passive-solar-homes",
+   "title": "Ladakh architects heat homes with passive solar design",
+   "summary": "Architects in Ladakh build walls, roofs and windows that store daytime sun heat, keeping Himalayan homes warm in winter without conventional heaters.",
+   "why": "Practical, low-cost heating that cuts fuel use for a whole region.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+   "score": 8,
+   "category": "Energy",
+   "region": "Ladakh, India",
+   "published": "2026-12-11T09:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Els arquitectes de Ladakh escalfen les cases amb disseny solar passiu",
+     "summary": "Els arquitectes de Ladakh construeixen parets, sostres i finestres que emmagatzemen la calor del sol del dia, i així mantenen les cases de l'Himàlaia càlides a l'hivern sense escalfadors convencionals.",
+     "why": "Calefacció pràctica i de baix cost que redueix el consum de combustible de tota una regió."
+    },
+    "fr": {
+     "title": "Des architectes du Ladakh chauffent les maisons grâce à la conception solaire passive",
+     "summary": "Les architectes du Ladakh conçoivent des murs, des toits et des fenêtres qui stockent la chaleur solaire de la journée, ce qui permet de garder les maisons de l'Himalaya au chaud en hiver sans chauffage conventionnel.",
+     "why": "Un chauffage pratique et peu coûteux qui réduit la consommation de combustible pour toute une région."
+    },
+    "ru": {
+     "title": "Архитекторы Ладакха отапливают дома с помощью пассивного солнечного проектирования",
+     "summary": "Архитекторы в Ладакхе возводят стены, крыши и окна, которые накапливают дневное солнечное тепло. Благодаря этому дома в Гималаях остаются тёплыми зимой без обычных обогревателей.",
+     "why": "Практичное и недорогое отопление, которое сокращает расход топлива во всём регионе."
+    }
+   }
+  },
+  {
+   "id": "tbi-student-waste-robot-helps-teachers",
+   "title": "Class 9 student builds teaching-helper robot from waste",
+   "summary": "A Class 9 student at a government school in Tamil Nadu built a remote-controlled robot from cardboard boxes and e-waste to assist teachers.",
+   "why": "Inventive, low-cost school project, though small in scale.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777",
+   "score": 6,
+   "category": "Science",
+   "region": "Tamil Nadu, India",
+   "published": "2026-12-11T06:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Un alumne de 9è curs construeix un robot d'ajuda als docents amb residus",
+     "summary": "Un alumne de 9è curs d'una escola pública de Tamil Nadu ha construït un robot teledirigit amb caixes de cartró i residus electrònics per ajudar els docents.",
+     "why": "Projecte escolar ingeniós i de baix cost, tot i que de petita escala."
+    },
+    "fr": {
+     "title": "Un élève de classe 9 construit un robot d'aide aux enseignants à partir de déchets",
+     "summary": "Un élève de classe 9 d'une école publique du Tamil Nadu a construit un robot télécommandé à partir de cartons et de déchets électroniques pour assister les enseignants.",
+     "why": "Projet scolaire inventif et peu coûteux, bien que de petite envergure."
+    },
+    "ru": {
+     "title": "Ученик 9 класса построил из отходов робота-помощника для учителей",
+     "summary": "Ученик 9 класса государственной школы в штате Тамил Наду собрал управляемого по радио робота из картонных коробок и электронных отходов, чтобы помогать учителям.",
+     "why": "Изобретательный и недорогой школьный проект, хотя и небольшого масштаба."
+    }
+   }
+  },
+  {
+   "id": "tbi-indian-homes-rethinking-energy",
+   "title": "Three Indian homes cut energy use with simple design",
+   "summary": "A Nilgiris homestay, a Madhya Pradesh mud house and a Bengaluru rooftop solar home show ways to cool and power homes with less electricity, including bills up to 40% lower.",
+   "why": "Replicable household examples of lower energy use.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/energy-conservation-at-home-india-solar-mud-house-12897711",
+   "score": 7,
+   "category": "Energy",
+   "region": "India",
+   "published": "2026-12-11T06:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Tres llars indis redueixen el consum d'energia amb un disseny senzill",
+     "summary": "Una casa d'hostes de Nilgiris, una casa de fang de Madhya Pradesh i una llar amb placa solar a la teulada de Bengaluru mostren maneres de refredar i alimentar les cases amb menys electricitat, amb factures de fins a un 40% més baixes.",
+     "why": "Exemples domèstics replicables de menor consum energètic."
+    },
+    "fr": {
+     "title": "Trois foyers indiens réduisent leur consommation d'énergie grâce à une conception simple",
+     "summary": "Un gîte des Nilgiris, une maison en terre du Madhya Pradesh et un foyer de Bengaluru équipé de panneaux solaires sur le toit montrent comment refroidir et alimenter les habitations avec moins d'électricité, avec des factures pouvant baisser de 40 %.",
+     "why": "Exemples domestiques reproductibles de consommation énergétique réduite."
+    },
+    "ru": {
+     "title": "Три индийских дома снизили потребление энергии благодаря простой архитектуре",
+     "summary": "Гостевой дом в Нилгири, глинобитный дом в Мадхья-Прадеше и дом с солнечными панелями на крыше в Бенгалуру показывают, как охлаждать и обеспечивать электричеством жильё, используя меньше энергии. Счета за электроэнергию в некоторых случаях снижаются на величину до 40%.",
+     "why": "Повторяемые примеры домохозяйств с меньшим потреблением энергии."
+    }
+   }
+  },
   {
    "id": "mb-bangka-slow-loris-facility",
    "title": "Rescue centre to open new slow loris facility on Bangka Island",
@@ -73,6 +291,37 @@
      "title": "Учёные определили лучшее время посадки бамбарского арахиса",
      "summary": "Исследование должно помочь фермерам Южной Африки выбрать лучшее время для посадки бамбарского арахиса, недостаточно используемой местной культуры.",
      "why": "Полезные рекомендации для устойчивой местной культуры."
+    }
+   }
+  },
+  {
+   "id": "an-navi-pillay-receives-nobel-peace-prize",
+   "title": "Navi Pillay receives the 2026 Nobel Peace Prize in Oslo",
+   "summary": "Former UN human rights chief Navi Pillay accepted the 2026 Nobel Peace Prize at Oslo City Hall for her decades of work on human rights and international law.",
+   "why": "Recognition for long-term human rights work with broad impact.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/",
+   "score": 7,
+   "category": "Society",
+   "region": "South Africa",
+   "published": "2026-12-10T18:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Navi Pillay rep el Premi Nobel de la Pau de 2026 a Oslo",
+     "summary": "L'antiga alta comissionada de l'ONU per als drets humans, Navi Pillay, va acceptar el Premi Nobel de la Pau de 2026 a l'Ajuntament d'Oslo per les seves dècades de treball en drets humans i dret internacional.",
+     "why": "Reconeixement d'una tasca de llarga durada en drets humans, amb una àmplia repercussió."
+    },
+    "fr": {
+     "title": "Navi Pillay reçoit le prix Nobel de la paix 2026 à Oslo",
+     "summary": "L'ancienne haute-commissaire des Nations unies aux droits de l'homme, Navi Pillay, a accepté le prix Nobel de la paix 2026 à l'hôtel de ville d'Oslo, pour des décennies de travail en faveur des droits humains et du droit international.",
+     "why": "Reconnaissance d'un engagement de long terme en faveur des droits humains, aux retombées larges."
+    },
+    "ru": {
+     "title": "Нави Пиллэй получила Нобелевскую премию мира 2026 года в Осло",
+     "summary": "Бывший верховный комиссар ООН по правам человека Нави Пиллэй приняла Нобелевскую премию мира 2026 года в здании городской ратуши Осло за многолетнюю работу в области прав человека и международного права.",
+     "why": "Признание многолетней работы в области прав человека, которая имеет широкие последствия."
     }
    }
   },
@@ -232,6 +481,37 @@
    }
   },
   {
+   "id": "am-microwave-heated-cement-clinker",
+   "title": "Cement clinker made in about 20 seconds with electric heating",
+   "summary": "Researchers produced cement clinker in roughly 20 seconds using microwave-heated carbon fibers, instead of the hours of fuel-fired heating normally required.",
+   "why": "Promising route to cutting cement emissions, but still early research.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
+   "score": 6,
+   "category": "Energy",
+   "region": "Global",
+   "published": "2026-12-10T12:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Clínquer de ciment fet en uns 20 segons amb calefacció elèctrica",
+     "summary": "Investigadors han produït clínquer de ciment en uns 20 segons usant fibres de carboni escalfades per microones, en lloc de les hores de calefacció amb combustible que normalment calen.",
+     "why": "Ruta prometedora per reduir les emissions del ciment, però encara en fase d'investigació inicial."
+    },
+    "fr": {
+     "title": "Du clinker de ciment fabriqué en environ 20 secondes grâce au chauffage électrique",
+     "summary": "Des chercheurs ont produit du clinker de ciment en environ 20 secondes à l'aide de fibres de carbone chauffées par micro-ondes, au lieu des heures de chauffage au combustible normalement nécessaires.",
+     "why": "Piste prometteuse pour réduire les émissions du ciment, mais la recherche en est encore à ses débuts."
+    },
+    "ru": {
+     "title": "Цементный клинкер получили примерно за 20 секунд с помощью электрического нагрева",
+     "summary": "Исследователи получили цементный клинкер примерно за 20 секунд, используя углеродные волокна, которые нагревают микроволны. Обычно на такой же процесс с топливным нагревом уходят часы.",
+     "why": "Перспективный путь к снижению выбросов при производстве цемента, но исследования пока на раннем этапе."
+    }
+   }
+  },
+  {
    "id": "sd-spirulina-vitamin-b12",
    "title": "Changing light makes spirulina produce active vitamin B12",
    "summary": "Scientists altered light conditions so spirulina produces biologically active vitamin B12, which could help address deficiency.",
@@ -259,6 +539,130 @@
      "title": "Изменение освещения заставляет спирулину вырабатывать активный витамин B12",
      "summary": "Учёные изменили условия освещения, и спирулина стала производить биологически активный витамин B12, что может помочь в борьбе с его дефицитом.",
      "why": "Исследование на раннем этапе с потенциалом растительного источника B12."
+    }
+   }
+  },
+  {
+   "id": "sd-mariana-trench-volcanic-rocks",
+   "title": "Robot submarine finds record deep volcanic rocks in Mariana Trench",
+   "summary": "A robotic submarine recovered volcanic rocks from the deepest known explosive underwater eruptions in the Mariana Trench.",
+   "why": "Scientific discovery with no direct human benefit yet.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Mariana Trench",
+   "published": "2026-12-10T10:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Un submarí robòtic troba a la fossa de les Marianes roques volcàniques a una profunditat rècord",
+     "summary": "Un submarí robòtic ha recuperat roques volcàniques de les erupcions submarines explosives conegudes més profundes de la fossa de les Marianes.",
+     "why": "Descobriment científic que encara no aporta cap benefici directe als humans."
+    },
+    "fr": {
+     "title": "Un sous-marin robot découvre à une profondeur record des roches volcaniques dans la fosse des Mariannes",
+     "summary": "Un sous-marin robotisé a remonté des roches volcaniques issues des plus profondes éruptions sous-marines explosives connues dans la fosse des Mariannes.",
+     "why": "Découverte scientifique sans bénéfice humain direct pour l'instant."
+    },
+    "ru": {
+     "title": "Роботизированный подводный аппарат нашёл на рекордной глубине вулканические породы в Марианской впадине",
+     "summary": "Роботизированный подводный аппарат поднял вулканические породы из самых глубоких из известных подводных взрывных извержений в Марианской впадине.",
+     "why": "Научное открытие, пока не приносящее прямой пользы людям."
+    }
+   }
+  },
+  {
+   "id": "mb-kichwa-farmers-organic-agroforestry",
+   "title": "Kichwa farmers grow food without agrochemicals in Ecuador",
+   "summary": "A Kichwa farmer in Napo province runs an organic agroforestry chakra using homemade biofertilizers, as farmers resist agrochemicals.",
+   "why": "Local organic farming protecting Amazon land.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Napo, Ecuador",
+   "published": "2026-12-10T10:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Agricultors kichwa cultiven aliments sense agroquímics a l'Equador",
+     "summary": "Un agricultor kichwa de la província de Napo gestiona una chakra agroforestal ecològica amb biofertilitzants casolans, en un context en què els agricultors es resisteixen als agroquímics.",
+     "why": "Agricultura ecològica local que protegeix les terres amazòniques."
+    },
+    "fr": {
+     "title": "Des agriculteurs kichwas cultivent sans agrochimie en Équateur",
+     "summary": "Un agriculteur kichwa de la province de Napo gère une chakra agroforestière biologique, avec des biofertilisants faits maison, à une époque où les agriculteurs résistent aux produits agrochimiques.",
+     "why": "Une agriculture biologique locale qui protège les terres amazoniennes."
+    },
+    "ru": {
+     "title": "Фермеры народа кичуа выращивают продукты без агрохимикатов в Эквадоре",
+     "summary": "Фермер народа кичуа из провинции Напо ведёт органическую агролесную «чакру» с использованием домашних биоудобрений, поскольку фермеры сопротивляются применению агрохимикатов.",
+     "why": "Местное органическое земледелие, защищающее земли Амазонии."
+    }
+   }
+  },
+  {
+   "id": "mb-new-scorpion-species-chile",
+   "title": "New scorpion species described in Chile's volcanic highlands",
+   "summary": "Researchers described Brachistosternus ascotan, a small scorpion found at about 4,000 meters in the Chilean Andes.",
+   "why": "New species add to knowledge of high-altitude biodiversity.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Chile",
+   "published": "2026-12-10T10:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Descriuen una nova espècie d'escorpí a les terres altes volcàniques de Xile",
+     "summary": "Investigadors han descrit Brachistosternus ascotan, un escorpí petit trobat a uns 4.000 metres a les Andes xilenes.",
+     "why": "Les noves espècies amplien el coneixement de la biodiversitat d'alta muntanya."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce de scorpion décrite dans les hautes terres volcaniques du Chili",
+     "summary": "Des chercheurs ont décrit Brachistosternus ascotan, un petit scorpion trouvé à environ 4 000 mètres dans les Andes chiliennes.",
+     "why": "Les nouvelles espèces enrichissent les connaissances sur la biodiversité d'altitude."
+    },
+    "ru": {
+     "title": "В вулканическом нагорье Чили описан новый вид скорпионов",
+     "summary": "Исследователи описали Brachistosternus ascotan, небольшого скорпиона, обнаруженного на высоте около 4000 метров в чилийских Андах.",
+     "why": "Новые виды расширяют знания о биоразнообразии высокогорий."
+    }
+   }
+  },
+  {
+   "id": "mb-armenia-forest-replanting-drive",
+   "title": "Armenia sets ambitious forest replanting targets",
+   "summary": "Armenia aims to restore forests after losing about a quarter of its cover between 1990 and 2010, though weak institutions and competing land uses pose hurdles.",
+   "why": "Positive goals, but delivery faces obstacles.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Armenia",
+   "published": "2026-12-10T10:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Armènia fixa objectius ambiciosos de reforestació",
+     "summary": "Armènia vol restaurar els seus boscos després de perdre aproximadament una quarta part de la superfície forestal entre 1990 i 2010, tot i que les institucions febles i els usos competitius del territori són obstacles.",
+     "why": "Objectius positius, però la seva aplicació topa amb obstacles."
+    },
+    "fr": {
+     "title": "L'Arménie se fixe des objectifs ambitieux de reboisement",
+     "summary": "L'Arménie veut restaurer ses forêts après avoir perdu environ un quart de leur couverture entre 1990 et 2010, mais des institutions faibles et des usages concurrents du territoire constituent des obstacles.",
+     "why": "Des objectifs positifs, mais leur mise en œuvre se heurte à des obstacles."
+    },
+    "ru": {
+     "title": "Армения ставит амбициозные цели по восстановлению лесов",
+     "summary": "Армения намерена восстановить леса, после того как в период с 1990 по 2010 год потеряла около четверти их площади. Однако слабые институты и конкурирующее землепользование создают трудности.",
+     "why": "Позитивные цели, но их реализация сталкивается с препятствиями."
     }
    }
   },
@@ -542,6 +946,37 @@
    }
   },
   {
+   "id": "am-birds-dense-cities-gothenburg",
+   "title": "Study finds building density does not cut city bird diversity",
+   "summary": "A study in Gothenburg found that building density did not change bird species counts, while nearby green space and connected habitat mattered more.",
+   "why": "Useful guidance for designing cities that keep wildlife.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/birds-may-not-mind-crowded-cities-as-much-as-we-thought/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Gothenburg, Sweden",
+   "published": "2026-12-09T12:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi revela que la densitat d'edificis no redueix la diversitat d'ocells de les ciutats",
+     "summary": "Un estudi a Gothenburg ha constatat que la densitat d'edificis no va modificar el nombre d'espècies d'ocells, mentre que els espais verds propers i l'hàbitat connectat hi tenien més pes.",
+     "why": "Orientació útil per dissenyar ciutats que conserven la fauna."
+    },
+    "fr": {
+     "title": "Une étude montre que la densité du bâti ne réduit pas la diversité des oiseaux urbains",
+     "summary": "Une étude menée à Gothenburg révèle que la densité du bâti n'a pas modifié le nombre d'espèces d'oiseaux, tandis que les espaces verts proches et les habitats connectés ont joué un rôle plus important.",
+     "why": "Des repères utiles pour concevoir des villes qui préservent la faune."
+    },
+    "ru": {
+     "title": "Исследование: плотность застройки не снижает разнообразие птиц в городах",
+     "summary": "Исследование в Гётеборге показало, что плотность застройки не влияет на количество видов птиц, тогда как более значимую роль играют близлежащие зелёные зоны и связанные между собой места обитания.",
+     "why": "Полезные рекомендации для проектирования городов, где сохраняется дикая природа."
+    }
+   }
+  },
+  {
    "id": "mb-sea-cucumbers-live-longer",
    "title": "Two Great Barrier Reef sea cucumber species may live decades longer than assumed",
    "summary": "Two studies suggest leopardfish and black teatfish sea cucumbers live much longer than fisheries models assumed. Lifespan estimates are key inputs for managing these fisheries.",
@@ -693,6 +1128,37 @@
      "title": "Исторические примеры показывают общины, которые планируют дальше собственной жизни",
      "summary": "Positive News приводит примеры из традиций коренных народов и граждански ассамблей, показывая, как общины принимают решения для будущих поколений. Автор утверждает, что долгосрочное мышление практично.",
      "why": "Полезные примеры долгосрочного планирования, которые предлагают конструктивную модель."
+    }
+   }
+  },
+  {
+   "id": "sd-sun-sound-waves-solar-atmosphere",
+   "title": "Hidden sound waves may explain the Sun's hot outer atmosphere",
+   "summary": "Astronomers suggest hidden sound waves help heat the Sun's outer atmosphere and launch the solar wind alongside magnetic waves, addressing a 50-year-old puzzle.",
+   "why": "Progress on a long-standing science question.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-09T10:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-12T05:12:25Z",
+   "i18n": {
+    "ca": {
+     "title": "Unes ones sonores ocultes podrien explicar la calor de l'atmosfera exterior del Sol",
+     "summary": "Astrònoms suggereixen que unes ones sonores ocultes ajuden a escalfar l'atmosfera exterior del Sol i a impulsar el vent solar juntament amb les ones magnètiques, i així resolen un enigma de fa 50 anys.",
+     "why": "Avenç en una qüestió científica de llarga data."
+    },
+    "fr": {
+     "title": "Des ondes sonores cachées pourraient expliquer la chaleur de l'atmosphère externe du Soleil",
+     "summary": "Des astronomes avancent que des ondes sonores cachées contribuent à chauffer l'atmosphère externe du Soleil et à propulser le vent solaire, avec les ondes magnétiques, ce qui apporte une réponse à une énigme vieille de 50 ans.",
+     "why": "Progrès sur une question scientifique de longue date."
+    },
+    "ru": {
+     "title": "Скрытые звуковые волны, возможно, объясняют нагрев внешней атмосферы Солнца",
+     "summary": "Астрономы предполагают, что скрытые звуковые волны помогают нагревать внешнюю атмосферу Солнца и запускать солнечный ветер наряду с магнитными волнами. Так может решаться 50-летняя загадка.",
+     "why": "Продвижение в решении давнего научного вопроса."
     }
    }
   },
@@ -3669,254 +4135,6 @@
      "title": "Народ баджау возвращается к традиционному фридайвингу",
      "summary": "Народ баджау возвращается к традиционному фридайвингу после запрета на погружения с помощью воздушного компрессора.",
      "why": "Возрождает культурную традицию и более безопасный способ ловли рыбы для одной общины."
-    }
-   }
-  },
-  {
-   "id": "an-haiti-s-efforts-to-save-traditional-meta",
-   "title": "UNESCO recognises Haiti's cut-metal art tradition",
-   "summary": "UNESCO has recognised efforts to preserve fer découpé, Haiti's centuries-old cut-metal art tradition.",
-   "why": "International recognition supports a living craft and its artisans.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/02/haitis-efforts-to-save-traditional-metal-art-earns-unesco-recognition/",
-   "score": 7,
-   "category": "Culture",
-   "region": "Haiti",
-   "published": "2026-12-02T10:42:36Z",
-   "continent": "North America",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "La UNESCO reconeix la tradició haitiana del metall retallat",
-     "summary": "La UNESCO ha reconegut els esforços per preservar el fer découpé, la tradició centenària d'art de metall retallat d'Haití.",
-     "why": "El reconeixement internacional dona suport a un ofici viu i als seus artesans."
-    },
-    "fr": {
-     "title": "L'UNESCO reconnaît la tradition haïtienne de l'art du métal découpé",
-     "summary": "L'UNESCO a reconnu les efforts de sauvegarde du fer découpé, art haïtien séculaire du métal découpé.",
-     "why": "La reconnaissance internationale soutient un artisanat vivant et ceux qui le pratiquent."
-    },
-    "ru": {
-     "title": "ЮНЕСКО признала традицию гаитянского резного металла",
-     "summary": "ЮНЕСКО отметила усилия по сохранению «фер декупе» — многовековой гаитянской традиции резьбы по металлу.",
-     "why": "Международное признание поддерживает живое ремесло и его мастеров."
-    }
-   }
-  },
-  {
-   "id": "mb-jamaica-celebrates-milestone-in-effort-t",
-   "title": "Jamaican rock iguana recovery passes 1,000 releases",
-   "summary": "More than 1,000 Jamaican rock iguanas, once feared extinct, have now been released into the Hellshire Hills.",
-   "why": "A real recovery milestone for a critically endangered species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Jamaica",
-   "published": "2026-12-02T10:15:17Z",
-   "continent": "North America",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "La recuperació de la iguana de roca jamaicana supera les 1.000 alliberacions",
-     "summary": "Més de 1.000 iguanes de roca jamaicanes, que es temia que s'haguessin extingit, han estat alliberades a les Hellshire Hills.",
-     "why": "Una fita real en la recuperació d'una espècie en perill crític d'extinció."
-    },
-    "fr": {
-     "title": "La restauration de l'iguane de roche de la Jamaïque dépasse les 1 000 relâchers",
-     "summary": "Plus de 1 000 iguanes de roche jamaïcains, autrefois considérés comme éteints, ont été relâchés dans les Hellshire Hills.",
-     "why": "Une avancée réelle pour une espèce en danger critique d'extinction."
-    },
-    "ru": {
-     "title": "Восстановление ямайской скальной игуаны достигло 1000 выпущенных особей",
-     "summary": "Более 1000 ямайских скальных игуан, которых когда-то считали вымершими, выпущены в природу в горах Хеллшир-Хиллз.",
-     "why": "Реальный успех в восстановлении вида, находящегося под критической угрозой исчезновения."
-    }
-   }
-  },
-  {
-   "id": "an-un-marks-world-aids-day-with-call-for-im",
-   "title": "UN marks 30 years of HIV treatment progress on World AIDS Day",
-   "summary": "Leaders and scientists at the UN marked 30 years since a breakthrough in HIV treatment, calling for wider access to medicine.",
-   "why": "Treatment progress is real, but access remains unequal.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/02/un-marks-world-aids-day-with-call-for-improved-access-to-treatment/",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-02T09:11:53Z",
-   "continent": "Global",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "L'ONU commemora el Dia Mundial del Sida amb 30 anys de progrés en el tractament del VIH",
-     "summary": "Líders i científics de l'ONU han commemorat 30 anys des d'un avenç en el tractament del VIH i han reclamat un accés més ampli als medicaments.",
-     "why": "El progrés en el tractament és real, però l'accés continua sent desigual."
-    },
-    "fr": {
-     "title": "L'ONU marque 30 ans de progrès dans le traitement du VIH à l'occasion de la Journée mondiale de lutte contre le sida",
-     "summary": "Des dirigeants et des scientifiques de l'ONU ont célébré les 30 ans d'une avancée dans le traitement du VIH et appelé à un accès élargi aux médicaments.",
-     "why": "Les progrès du traitement sont réels, mais l'accès reste inégal."
-    },
-    "ru": {
-     "title": "ООН отмечает 30 лет прогресса в лечении ВИЧ в связи со Всемирным днём борьбы со СПИДом",
-     "summary": "Руководители и учёные ООН отметили 30 лет с момента прорыва в лечении ВИЧ и призвали расширить доступ к лекарствам.",
-     "why": "Прогресс в лечении реален, но доступ к нему остаётся неравным."
-    }
-   }
-  },
-  {
-   "id": "an-thomas-bach-launches-athletes-for-peace-foundation",
-   "title": "Thomas Bach launches Athletes for Peace foundation in South Africa",
-   "summary": "The former IOC president launched a foundation using sport, culture and education to support young people from conflict areas.",
-   "why": "Promising initiative, still early.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/02/ex-ioc-chief-launches-athletes-for-peace-foundation-in-south-africa/",
-   "score": 6,
-   "category": "Society",
-   "region": "South Africa",
-   "published": "2026-12-02T07:41:53Z",
-   "continent": "Africa",
-   "added": "2026-12-04T05:12:33Z",
-   "i18n": {
-    "ca": {
-     "title": "Thomas Bach llança a Sud-àfrica la fundació Athletes for Peace",
-     "summary": "L'antic president del COI ha llançat una fundació que fa servir l'esport, la cultura i l'educació per donar suport a joves de zones de conflicte.",
-     "why": "Iniciativa prometedora, però encara incipient."
-    },
-    "fr": {
-     "title": "Thomas Bach lance en Afrique du Sud la fondation Athletes for Peace",
-     "summary": "L'ancien président du CIO a lancé une fondation qui utilise le sport, la culture et l'éducation pour soutenir les jeunes issus de zones de conflit.",
-     "why": "Initiative prometteuse, mais encore à ses débuts."
-    },
-    "ru": {
-     "title": "Томас Бах запускает в ЮАР фонд Athletes for Peace",
-     "summary": "Бывший президент МОК запустил фонд, который использует спорт, культуру и образование для поддержки молодёжи из зон конфликтов.",
-     "why": "Перспективная инициатива, но пока на раннем этапе."
-    }
-   }
-  },
-  {
-   "id": "gr-electric-vehicles-are-now-outselling-gas",
-   "title": "Electric cars now outsell gasoline cars in Europe",
-   "summary": "Battery-electric cars have edged past gasoline-only cars in new EU sales over the latest period reported.",
-   "why": "A clear milestone in the shift away from fossil-fuelled transport.",
-   "source": "Grist",
-   "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
-   "score": 8,
-   "category": "Energy",
-   "region": "European Union",
-   "published": "2026-12-02T07:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "Els cotxes elèctrics ja venen més que els de gasolina a Europa",
-     "summary": "Els cotxes totalment elèctrics han superat lleugerament els cotxes només de gasolina en les vendes noves a la UE del darrer període publicat.",
-     "why": "Una fita clara en el canvi cap al transport sense combustibles fòssils."
-    },
-    "fr": {
-     "title": "Les voitures électriques se vendent désormais plus que les voitures à essence en Europe",
-     "summary": "Les voitures électriques à batterie ont légèrement dépassé les voitures exclusivement à essence dans les ventes neuves de l'UE sur la dernière période publiée.",
-     "why": "Une étape nette dans la transition vers des transports sans énergies fossiles."
-    },
-    "ru": {
-     "title": "В Европе электромобили теперь продаются лучше автомобилей с бензиновыми двигателями",
-     "summary": "Электромобили на батарейках незначительно обогнали автомобили только с бензиновым двигателем по новым продажам в ЕС за последний опубликованный период.",
-     "why": "Явная веха на пути отказа от транспорта на ископаемом топливе."
-    }
-   }
-  },
-  {
-   "id": "tbi-5-years-hundreds-of-satellite-images-how",
-   "title": "Satellites track water hyacinth in Indian lakes over five years",
-   "summary": "Scientists used five years of satellite images to track water hyacinth across lakes in five Indian cities.",
-   "why": "Better monitoring can guide lake clean-up, though the weed remains a problem.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/conservation/nature/bengaluru-lakes-satellite-images-water-hyacinth-control-12858602",
-   "score": 6,
-   "category": "Environment",
-   "region": "Bengaluru, India",
-   "published": "2026-12-02T06:30:38Z",
-   "continent": "Asia",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "Satèl·lits fan el seguiment de la jacint d'aigua en llacs indis durant cinc anys",
-     "summary": "Científics han utilitzat cinc anys d'imatges de satèl·lit per seguir la jacint d'aigua en llacs de cinc ciutats índies.",
-     "why": "Un millor seguiment pot orientar la neteja dels llacs, tot i que la planta continua sent un problema."
-    },
-    "fr": {
-     "title": "Des satellites suivent la jacinthe d'eau dans des lacs indiens pendant cinq ans",
-     "summary": "Des scientifiques ont utilisé cinq années d'images satellite pour suivre la jacinthe d'eau dans les lacs de cinq villes indiennes.",
-     "why": "Une meilleure surveillance peut guider le nettoyage des lacs, bien que la plante reste un problème."
-    },
-    "ru": {
-     "title": "Спутниковые снимки за пять лет помогли отследить водный гиацинт в озёрах Индии",
-     "summary": "Учёные использовали пятилетний архив спутниковых снимков, чтобы отследить водный гиацинт в озёрах пяти индийских городов.",
-     "why": "Лучший мониторинг может помочь в очистке озёр, однако сорняк по-прежнему остаётся проблемой."
-    }
-   }
-  },
-  {
-   "id": "tbi-kerala-tinkerhub-student-community",
-   "title": "Kerala student community TinkerHub helps over 100,000 youth build tech projects",
-   "summary": "TinkerHub, founded in 2015 at CUSAT, is a student community where young people learn by building apps, games and robots and teaching one another.",
-   "why": "Peer learning opening tech skills to many young people.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/technology/student-tech-community-build-ai-projects-kerala-tinkerhub-12857358",
-   "score": 7,
-   "category": "Society",
-   "region": "Kerala, India",
-   "published": "2026-12-02T03:59:04Z",
-   "continent": "Asia",
-   "added": "2026-12-02T05:12:58Z",
-   "i18n": {
-    "ca": {
-     "title": "La comunitat d'estudiants TinkerHub de Kerala ajuda més de 100.000 joves a crear projectes tecnològics",
-     "summary": "TinkerHub, fundada el 2015 a la CUSAT, és una comunitat d'estudiants on els joves aprenen construint aplicacions, jocs i robots, i ensenyant-se els uns als altres.",
-     "why": "Aprenentatge entre iguals que obre les competències tecnològiques a molts joves."
-    },
-    "fr": {
-     "title": "La communauté étudiante TinkerHub, au Kerala, aide plus de 100 000 jeunes à créer des projets technologiques",
-     "summary": "TinkerHub, fondée en 2015 à la CUSAT, est une communauté étudiante où les jeunes apprennent en créant des applications, des jeux et des robots, et en s'enseignant mutuellement.",
-     "why": "Un apprentissage entre pairs qui ouvre les compétences technologiques à de nombreux jeunes."
-    },
-    "ru": {
-     "title": "Студенческое сообщество TinkerHub из Кералы помогает более чем 100 000 молодых людей создавать технологические проекты",
-     "summary": "TinkerHub, основанное в 2015 году в CUSAT, — это студенческое сообщество, где молодые люди учатся, создавая приложения, игры и роботов, и обучают друг друга.",
-     "why": "Обучение в кругу сверстников, которое открывает технические навыки многим молодым людям."
-    }
-   }
-  },
-  {
-   "id": "sd-scientists-grow-potatoes-in-simulated-mo",
-   "title": "Potatoes grown successfully in simulated Moon soil",
-   "summary": "Researchers grew potatoes in simulated lunar soil enriched with vermicompost; yields matched Earth soil and the tubers stayed nutritious.",
-   "why": "Promising for future space farming, but still a lab experiment.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-02T03:25:23Z",
-   "continent": "Global",
-   "added": "2026-12-03T05:12:59Z",
-   "i18n": {
-    "ca": {
-     "title": "Patates cultivades amb èxit en sòl lunar simulat",
-     "summary": "Els investigadors han cultivat patates en sòl lunar simulat enriquit amb vermicompost; el rendiment ha estat igual que en sòl terrestre i els tubercles han conservat el valor nutritiu.",
-     "why": "Prometedor per a l'agricultura espacial del futur, però encara és un experiment de laboratori."
-    },
-    "fr": {
-     "title": "Des pommes de terre cultivées avec succès dans un sol lunaire simulé",
-     "summary": "Des chercheurs ont cultivé des pommes de terre dans un sol lunaire simulé enrichi de vermicompost ; les rendements étaient comparables à ceux d'un sol terrestre et les tubercules sont restés nutritifs.",
-     "why": "Prometteur pour l'agriculture spatiale future, mais il ne s'agit encore que d'une expérience de laboratoire."
-    },
-    "ru": {
-     "title": "Картофель успешно выращен в имитации лунного грунта",
-     "summary": "Исследователи вырастили картофель в имитации лунного грунта с добавлением вермикомпоста; урожайность была такой же, как в земельной почве, а клубни сохранили питательные свойства.",
-     "why": "Перспективно для будущего космического земледелия, но это пока лабораторный эксперимент."
     }
    }
   }
