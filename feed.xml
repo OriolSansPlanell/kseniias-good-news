@@ -5,7 +5,7 @@
     <link>https://oriolsansplanell.github.io/kseniias-good-news/</link>
     <description>Positive news from several sources, scored 0-10 for goodness and refreshed every six hours.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:12:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:12:52 +0000</lastBuildDate>
     <item>
       <title>Remembering Haffkine, who tested his plague vaccine on himself in Mumbai [6/10]</title>
       <link>https://thebetterindia.com/health-care/waldemar-haffkine-plague-vaccine-mumbai-institute-history-12899173</link>
@@ -15,6 +15,36 @@
       <category>Asia</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
       <description>The story recounts how Waldemar Haffkine injected himself with an experimental plague preparation in Bombay in 1897 and the vaccine work that followed. (Goodness 6/10: Historical profile of a life-saving scientific effort.)</description>
+    </item>
+    <item>
+      <title>Benin ranks second on new Nature Relationship Index [7/10]</title>
+      <link>https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/</link>
+      <guid isPermaLink="false">mb-benin-ranks-second-on-new-nature-index</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Environment</category>
+      <category>Africa</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
+      <description>Benin placed just behind Finland on a new index measuring conditions in which people and nature can both thrive, ahead of nearly all industrialised countries. (Goodness 7/10: A small African country leads on a new nature measure, though the index is new.)</description>
+    </item>
+    <item>
+      <title>Cameras on whale sharks show flexible feeding habits [6/10]</title>
+      <link>https://www.sciencedaily.com/releases/2026/12/261210215202.htm</link>
+      <guid isPermaLink="false">sd-cameras-on-whale-sharks-show-flexible-feeding</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Animals</category>
+      <category>Global</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
+      <description>Cameras attached to whale sharks show the animals feed in varied ways, including at depths not previously documented, which could help protect the species. (Goodness 6/10: New knowledge about a threatened species may help conservation, but is early research.)</description>
+    </item>
+    <item>
+      <title>Indian founders build whole-home air filtration used in 150 homes [6/10]</title>
+      <link>https://thebetterindia.com/innovation/whole-home-air-purifier-aqi-zero-gurugram-india-12881287</link>
+      <guid isPermaLink="false">tbi-whole-home-air-purifier-aqi-zero-india</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Health</category>
+      <category>Asia</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
+      <description>Two fathers in Gurugram developed a positive-pressure system that filters outdoor air and supplies it throughout a home. It is now installed in more than 150 homes. (Goodness 6/10: A practical response to air pollution, but limited to those who can afford it.)</description>
     </item>
     <item>
       <title>Latin American farmers shift to soil-focused food growing [7/10]</title>
@@ -65,6 +95,76 @@
       <category>Asia</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
       <description>The Alobi Wildlife Rescue Center is opening a rehabilitation facility on Bangka Island in Indonesia and urges a review of the slow loris's possibly extinct status. (Goodness 6/10: New care capacity for a threatened primate, though its status remains uncertain.)</description>
+    </item>
+    <item>
+      <title>Former egg collectors patrol nesting sites for Malaysia's river turtles [7/10]</title>
+      <link>https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/</link>
+      <guid isPermaLink="false">mb-ex-egg-collectors-patrol-malaysia-river-turtles</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Animals</category>
+      <category>Asia</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
+      <description>A 13-member team of former turtle egg harvesters now patrols nesting beaches on the Kemaman River at night to protect critically endangered southern river terrapins. (Goodness 7/10: Local conservation led by former harvesters helps a critically endangered species.)</description>
+    </item>
+    <item>
+      <title>Rare patas monkeys found again in western Serengeti [6/10]</title>
+      <link>https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/</link>
+      <guid isPermaLink="false">mb-patas-monkeys-seen-again-western-serengeti</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Animals</category>
+      <category>Africa</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
+      <description>Researchers in Tanzania confirmed that southern patas monkeys are still alive in the western Serengeti, where none had been seen for almost two years. (Goodness 6/10: A species feared nearly extinct there is confirmed alive, but it remains rare.)</description>
+    </item>
+    <item>
+      <title>Botswana opens 100MW solar plant at Jwaneng [7/10]</title>
+      <link>http://www.africanews.com/2026/12/11/botswana-launches-jwaneng-100mw-solar-plant-in-push-for-energy-security/</link>
+      <guid isPermaLink="false">an-botswana-opens-100mw-jwaneng-solar-plant</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Energy</category>
+      <category>Africa</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
+      <description>Botswana officially launched a 100-megawatt solar plant in Jwaneng, about 200 km from Gaborone, as part of efforts to improve its energy security. (Goodness 7/10: New clean generation for the country, though output is modest.)</description>
+    </item>
+    <item>
+      <title>Rare rhino calf makes public debut at Chester Zoo [6/10]</title>
+      <link>http://www.africanews.com/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name/</link>
+      <guid isPermaLink="false">an-chester-zoo-rhino-calf-debut</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Animals</category>
+      <category>Europe</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
+      <description>A two-month-old greater one-horned rhinoceros calf has appeared in public at Chester Zoo in England, and visitors will vote on his name. (Goodness 6/10: A birth in a vulnerable species is welcome but small in scale.)</description>
+    </item>
+    <item>
+      <title>Large medieval church uncovered at Old Dongola, Sudan [6/10]</title>
+      <link>http://www.africanews.com/2026/12/11/sudans-largest-medieval-church-emerges-from-the-desert-after-years-of-war/</link>
+      <guid isPermaLink="false">an-medieval-church-emerges-old-dongola-sudan</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Culture</category>
+      <category>Africa</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
+      <description>Excavations at Old Dongola in Sudan are uncovering the country's largest medieval church, shedding light on a Christian kingdom that flourished centuries ago. (Goodness 6/10: Heritage research continues despite years of war.)</description>
+    </item>
+    <item>
+      <title>GLP-1 obesity drugs could reduce farmland demand by 2050 [6/10]</title>
+      <link>https://www.anthropocenemagazine.org/2026/12/glp-1-obesity-drugs-could-slim-down-agriculture-and-improve-our-planets-health/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=glp-1-obesity-drugs-could-slim-down-agriculture-and-improve-our-planets-health</link>
+      <guid isPermaLink="false">am-glp-1-drugs-could-reduce-farmland-demand</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Environment</category>
+      <category>Global</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Anthropocene Magazine</source>
+      <description>A modelling study estimates that wider use of GLP-1 drugs could lower global calorie intake and food demand, reducing farmland, fertiliser and water use. (Goodness 6/10: A possible environmental side benefit, but based on modelling.)</description>
+    </item>
+    <item>
+      <title>Brazilian investigators use AI and covert teams against wildlife trafficking [6/10]</title>
+      <link>https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/</link>
+      <guid isPermaLink="false">mb-brazil-investigators-use-ai-against-wildlife-trafficking</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Animals</category>
+      <category>South America</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
+      <description>Investigators in Brazil are moving beyond seizures to track wildlife smuggling networks, using AI and covert teams as social media changes trade and demand. (Goodness 6/10: Better enforcement tools, though trafficking remains a large problem.)</description>
     </item>
     <item>
       <title>Scientists predict best planting time for bambara groundnuts [6/10]</title>
@@ -205,6 +305,16 @@
       <category>Africa</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
       <description>Ghana became the first African country to qualify for payments through the LEAF Coalition for verified reductions in deforestation, which could bring in millions of dollars. (Goodness 7/10: Rewards forest protection with money, but payments depend on continued results.)</description>
+    </item>
+    <item>
+      <title>Girls in Brazil football project look ahead to 2027 Women's World Cup [6/10]</title>
+      <link>http://www.africanews.com/2026/12/10/brazils-football-loving-girls-dream-big-as-womens-world-cup-approaches/</link>
+      <guid isPermaLink="false">an-girls-football-project-brazil-womens-world-cup</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Society</category>
+      <category>South America</category>
+      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
+      <description>Girls in Daminhas da Bola, a football project near Rio, are looking forward to the 2027 FIFA Women's World Cup being held in Brazil. (Goodness 6/10: A community sports story with local, modest impact.)</description>
     </item>
     <item>
       <title>Study suggests dugongs help seagrass meadows store more carbon [6/10]</title>
@@ -495,116 +605,6 @@
       <category>Global</category>
       <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
       <description>An experimental drug shrank tumors in a substantial share of previously treated pancreatic and lung cancer patients and was generally well tolerated. Larger trials are still needed. (Goodness 6/10: Promising response in patients, but still an early trial.)</description>
-    </item>
-    <item>
-      <title>Researchers identify a protein weakness shared by cancers with a common mutation [6/10]</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261130075014.htm</link>
-      <guid isPermaLink="false">sd-one-in-five-cancers-shared-weakness</guid>
-      <pubDate>Sun, 06 Dec 2026 12:31:54 +0000</pubDate>
-      <category>Health</category>
-      <category>Global</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
-      <description>A protein reshapes DNA structure in cancers carrying a common mutation. Removing it reversed those effects in animal models, pointing to a possible new treatment target. (Goodness 6/10: Promising but still preclinical, tested only in animals.)</description>
-    </item>
-    <item>
-      <title>Bhopal couple hosts 300 wedding guests without single-use plastic [6/10]</title>
-      <link>https://thebetterindia.com/sustainability/sustainable-wedding-ideas-bhopal-couple-india-12866845</link>
-      <guid isPermaLink="false">tbi-bhopal-plastic-free-wedding</guid>
-      <pubDate>Sun, 06 Dec 2026 07:45:37 +0000</pubDate>
-      <category>Environment</category>
-      <category>Asia</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
-      <description>Ashish Garg and Neha Singhal used reusable utensils and seed-ball favours to hold a low-waste wedding in Bhopal, and share their ideas for others. (Goodness 6/10: A small but replicable example of low-waste celebrations.)</description>
-    </item>
-    <item>
-      <title>Nagaland club restores World War II jeeps and records war memories [6/10]</title>
-      <link>https://thebetterindia.com/culture/nagaland-flatfenders-club-world-war-jeeps-12866970</link>
-      <guid isPermaLink="false">tbi-nagaland-flatfenders-jeeps</guid>
-      <pubDate>Sun, 06 Dec 2026 06:44:21 +0000</pubDate>
-      <category>Culture</category>
-      <category>Asia</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">The Better India</source>
-      <description>The Nagaland Flatfenders Club restores vintage jeeps and records the memories of elderly residents who lived through the Battle of Kohima. (Goodness 6/10: Preserves local history and living memory.)</description>
-    </item>
-    <item>
-      <title>Short workout may match a nap for restoring memory after poor sleep [6/10]</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261129061059.htm</link>
-      <guid isPermaLink="false">sd-exercise-matches-nap-memory</guid>
-      <pubDate>Sun, 06 Dec 2026 04:19:35 +0000</pubDate>
-      <category>Health</category>
-      <category>Global</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
-      <description>After a sleepless night, 20 minutes of exercise and a 90-minute nap each improved memory test performance by about 22%, through different brain mechanisms. (Goodness 6/10: A practical, low-cost finding, though from a small experiment.)</description>
-    </item>
-    <item>
-      <title>Review of 139 trials ranks non-drug options for knee arthritis pain [7/10]</title>
-      <link>https://www.sciencedaily.com/releases/2026/12/261202040559.htm</link>
-      <guid isPermaLink="false">sd-knee-arthritis-trials-review</guid>
-      <pubDate>Sat, 05 Dec 2026 17:50:11 +0000</pubDate>
-      <category>Health</category>
-      <category>Global</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
-      <description>A review of 139 clinical trials covering nearly 10,000 patients found knee braces, hydrotherapy and exercise among the most promising non-drug treatments for knee arthritis pain. (Goodness 7/10: Practical, drug-free options for a very common condition.)</description>
-    </item>
-    <item>
-      <title>Fourth captive-bred chick lifts Fatu Hiva monarch population to 22 [7/10]</title>
-      <link>https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/</link>
-      <guid isPermaLink="false">gnn-fatu-hiva-monarch-chicks-raised</guid>
-      <pubDate>Sat, 05 Dec 2026 16:23:34 +0000</pubDate>
-      <category>Animals</category>
-      <category>Oceania</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Good News Network</source>
-      <description>A captive-bred Fatu Hiva monarch chick was raised successfully on its home island in French Polynesia, bringing the species' total to 22 birds. (Goodness 7/10: Progress for one of the world's most threatened birds.)</description>
-    </item>
-    <item>
-      <title>New US permitting law aims to speed up power line construction [6/10]</title>
-      <link>https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/</link>
-      <guid isPermaLink="false">gr-us-permitting-reform-transmission-lines</guid>
-      <pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
-      <category>Energy</category>
-      <category>North America</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Grist</source>
-      <description>A permitting reform law is meant to accelerate high-voltage transmission construction, which could help connect more clean energy to the grid. (Goodness 6/10: Could ease a major grid bottleneck, but results depend on delivery.)</description>
-    </item>
-    <item>
-      <title>Purple fences in South Africa challenge disability stigma [6/10]</title>
-      <link>http://www.africanews.com/2026/12/05/bright-purple-fences-in-south-africa-help-push-against-disability-stigma/</link>
-      <guid isPermaLink="false">an-purple-fences-south-africa-disability</guid>
-      <pubDate>Sat, 05 Dec 2026 13:02:35 +0000</pubDate>
-      <category>Society</category>
-      <category>Africa</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
-      <description>A community campaign in South Africa uses bright purple fencing as a visible symbol against stigma and discrimination towards people with disabilities. (Goodness 6/10: Local awareness effort with symbolic but real community value.)</description>
-    </item>
-    <item>
-      <title>Giant wetas released to rebuild wild populations in New Zealand [8/10]</title>
-      <link>https://www.sciencedaily.com/releases/2026/11/261130075024.htm</link>
-      <guid isPermaLink="false">sd-giant-weta-recovery-new-zealand</guid>
-      <pubDate>Fri, 04 Dec 2026 22:35:33 +0000</pubDate>
-      <category>Animals</category>
-      <category>Oceania</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">ScienceDaily</source>
-      <description>Conservationists in New Zealand have released over 11,000 giant wetas, one of the world's largest insects, establishing new wild populations. (Goodness 8/10: Concrete recovery of a threatened species through breeding and release.)</description>
-    </item>
-    <item>
-      <title>South Africa's Union Buildings receive UNESCO World Heritage plaque [6/10]</title>
-      <link>http://www.africanews.com/2026/12/04/south-africas-union-buildings-receive-unesco-heritage-recognition/</link>
-      <guid isPermaLink="false">an-south-africa-union-buildings-unesco</guid>
-      <pubDate>Fri, 04 Dec 2026 20:57:39 +0000</pubDate>
-      <category>Culture</category>
-      <category>Africa</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Africanews</source>
-      <description>The Union Buildings in Pretoria received a UNESCO World Heritage plaque, recognising the site's role in the country's struggle for freedom and democracy. (Goodness 6/10: Recognition of cultural heritage that benefits the country.)</description>
-    </item>
-    <item>
-      <title>Renewable power keeps growing worldwide [7/10]</title>
-      <link>https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/</link>
-      <guid isPermaLink="false">mb-renewables-keep-growing-despite-talks</guid>
-      <pubDate>Fri, 04 Dec 2026 20:51:28 +0000</pubDate>
-      <category>Energy</category>
-      <category>Global</category>
-      <source url="https://oriolsansplanell.github.io/kseniias-good-news/feed.xml">Mongabay</source>
-      <description>Wind and solar electricity have grown sharply over the past decade and continue to expand, even after the latest UN climate talks ended without agreement. (Goodness 7/10: Steady real-world growth in clean power, though talks stalled.)</description>
     </item>
   </channel>
 </rss>
