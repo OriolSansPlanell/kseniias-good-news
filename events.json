@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:29:01Z",
+ "updated": "2026-12-14T08:00:06Z",
  "events": [
   {
    "id": "christmas-markets-2026",
@@ -30,34 +30,6 @@
    }
   },
   {
-   "id": "hornbill-festival-2026",
-   "date": "2026-12-01",
-   "end": "2026-12-10",
-   "category": "Culture",
-   "importance": 2,
-   "title": "Hornbill Festival",
-   "summary": "Nagaland's 'festival of festivals' brings all the state's Naga tribes together for ten days of dances, songs, crafts, traditional games and food at the Kisama heritage village.",
-   "where": "Nagaland, India",
-   "link": "https://en.wikipedia.org/wiki/Hornbill_Festival",
-   "i18n": {
-    "ca": {
-     "title": "Festival Hornbill",
-     "summary": "El «festival dels festivals» de Nagaland reuneix totes les tribus naga de l'estat durant deu dies de danses, cançons, artesania, jocs tradicionals i menjar al poble patrimonial de Kisama.",
-     "where": "Nagaland, Índia"
-    },
-    "fr": {
-     "title": "Festival Hornbill",
-     "summary": "Le « festival des festivals » du Nagaland réunit toutes les tribus naga de l'État pendant dix jours de danses, de chants, d'artisanat, de jeux traditionnels et de cuisine au village patrimonial de Kisama.",
-     "where": "Nagaland, Inde"
-    },
-    "ru": {
-     "title": "Фестиваль Хорнбилл",
-     "summary": "«Фестиваль фестивалей» Нагаленда на десять дней собирает все племена нага в этнодеревне Кисама: танцы, песни, ремёсла, традиционные игры и национальная кухня.",
-     "where": "Нагаленд, Индия"
-    }
-   }
-  },
-  {
    "id": "hanukkah-2026",
    "date": "2026-12-04",
    "end": "2026-12-12",
@@ -82,279 +54,6 @@
      "title": "Ханука, праздник огней",
      "summary": "Восемь вечеров света, начиная с заката 4 декабря. Каждый вечер семьи зажигают на ханукии ещё одну свечу, играют в волчок и едят латкес и пончики, жаренные в масле.",
      "where": "Еврейские общины по всему миру"
-    }
-   }
-  },
-  {
-   "id": "volunteer-day-2026",
-   "date": "2026-12-05",
-   "category": "Society",
-   "title": "International Volunteer Day",
-   "summary": "A thank-you to the millions of people who give their time to help others and their communities.",
-   "link": "https://www.un.org/en/observances/volunteer-day",
-   "i18n": {
-    "ca": {
-     "title": "Dia Internacional del Voluntariat",
-     "summary": "Un agraïment als milions de persones que dediquen el seu temps a ajudar els altres i les seves comunitats."
-    },
-    "fr": {
-     "title": "Journée internationale des volontaires",
-     "summary": "Un merci aux millions de personnes qui donnent de leur temps pour aider les autres et leur communauté."
-    },
-    "ru": {
-     "title": "Международный день добровольцев",
-     "summary": "Благодарность миллионам людей, которые тратят своё время, помогая другим и своим сообществам."
-    }
-   }
-  },
-  {
-   "id": "world-soil-day-2026",
-   "date": "2026-12-05",
-   "category": "Society",
-   "title": "World Soil Day",
-   "summary": "A day celebrating healthy soil, the quiet foundation of food, forests and clean water.",
-   "link": "https://www.fao.org/world-soil-day/en",
-   "i18n": {
-    "ca": {
-     "title": "Dia Mundial del Sòl",
-     "summary": "Un dia per celebrar els sòls sans, la base silenciosa de l'alimentació, els boscos i l'aigua neta."
-    },
-    "fr": {
-     "title": "Journée mondiale des sols",
-     "summary": "Une journée pour célébrer les sols sains, base discrète de l'alimentation, des forêts et de l'eau propre."
-    },
-    "ru": {
-     "title": "Всемирный день почв",
-     "summary": "День, посвящённый здоровым почвам — тихой основе продовольствия, лесов и чистой воды."
-    }
-   }
-  },
-  {
-   "id": "sinterklaas-2026",
-   "date": "2026-12-05",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Sinterklaas evening",
-   "summary": "On the eve of St Nicholas, Dutch families swap presents wrapped with funny rhyming poems, and children find chocolate letters. In Belgium, gifts arrive on the morning of 6 December.",
-   "where": "Netherlands and Belgium",
-   "link": "https://en.wikipedia.org/wiki/Sinterklaas",
-   "i18n": {
-    "ca": {
-     "title": "Vetllada de Sinterklaas",
-     "summary": "La vigília de Sant Nicolau, les famílies neerlandeses s'intercanvien regals acompanyats de poemes rimats i divertits, i els infants troben lletres de xocolata. A Bèlgica, els regals arriben el matí del 6 de desembre.",
-     "where": "Països Baixos i Bèlgica"
-    },
-    "fr": {
-     "title": "Soirée de Sinterklaas",
-     "summary": "La veille de la Saint-Nicolas, les familles néerlandaises s'échangent des cadeaux accompagnés de poèmes rimés et drôles, et les enfants trouvent des lettres en chocolat. En Belgique, les cadeaux arrivent le matin du 6 décembre.",
-     "where": "Pays-Bas et Belgique"
-    },
-    "ru": {
-     "title": "Вечер Синтерклааса",
-     "summary": "В канун Николина дня нидерландские семьи обмениваются подарками со смешными стихами, а дети находят шоколадные буквы. В Бельгии подарки появляются утром 6 декабря.",
-     "where": "Нидерланды и Бельгия"
-    }
-   }
-  },
-  {
-   "id": "lyon-fete-des-lumieres-2026",
-   "date": "2026-12-05",
-   "end": "2026-12-08",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Lyon's Festival of Lights",
-   "summary": "For four nights artists light up Lyon's buildings, parks and streets with projections and installations, while residents put candles on their windowsills, a tradition dating back to 1852.",
-   "where": "Lyon, France",
-   "link": "https://www.lyon.fr/node/952681",
-   "i18n": {
-    "ca": {
-     "title": "Festa de les Llums de Lió",
-     "summary": "Durant quatre nits, artistes il·luminen edificis, parcs i carrers de Lió amb projeccions i instal·lacions, mentre els veïns posen espelmes a les finestres, una tradició que es remunta a 1852.",
-     "where": "Lió, França"
-    },
-    "fr": {
-     "title": "Fête des Lumières",
-     "summary": "Pendant quatre nuits, des artistes illuminent les bâtiments, les parcs et les rues de Lyon de projections et d'installations, tandis que les habitants posent des lumignons à leurs fenêtres, une tradition qui remonte à 1852.",
-     "where": "Lyon, France"
-    },
-    "ru": {
-     "title": "Праздник света в Лионе",
-     "summary": "Четыре ночи художники подсвечивают здания, парки и улицы Лиона проекциями и инсталляциями, а жители ставят свечи на подоконники — эта традиция существует с 1852 года.",
-     "where": "Лион, Франция"
-    }
-   }
-  },
-  {
-   "id": "st-nicholas-day-2026",
-   "date": "2026-12-06",
-   "category": "Culture",
-   "importance": 3,
-   "title": "St Nicholas Day",
-   "summary": "Children wake up to sweets and small gifts in their boots, left overnight by St Nicholas. In Alpine towns, the evening before belongs to the shaggy, bell-ringing Krampus.",
-   "where": "Germany, Austria, Poland, Czechia and beyond",
-   "link": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day",
-   "i18n": {
-    "ca": {
-     "title": "Sant Nicolau",
-     "summary": "Els infants es desperten amb llaminadures i petits regals a les botes, que Sant Nicolau hi ha deixat durant la nit. Als pobles alpins, la vetlla és per al pelut Krampus i les seves esquelles.",
-     "where": "Alemanya, Àustria, Polònia, Txèquia i més enllà"
-    },
-    "fr": {
-     "title": "La Saint-Nicolas",
-     "summary": "Les enfants trouvent au réveil des friandises et de petits cadeaux dans leurs bottes, laissés pendant la nuit par saint Nicolas. Dans les villages alpins, la veille appartient au Krampus, hirsute et couvert de cloches.",
-     "where": "Allemagne, Autriche, Pologne, Tchéquie et au-delà"
-    },
-    "ru": {
-     "title": "День святого Николая",
-     "summary": "Утром дети находят в сапожках сладости и маленькие подарки от святого Николая. В альпийских городках накануне вечером по улицам бродит лохматый Крампус с колокольчиками.",
-     "where": "Германия, Австрия, Польша, Чехия и другие страны"
-    }
-   }
-  },
-  {
-   "id": "velitas-2026",
-   "date": "2026-12-07",
-   "category": "Culture",
-   "importance": 2,
-   "title": "Night of the Little Candles",
-   "summary": "Colombians open the Christmas season by setting candles and paper lanterns on windows, balconies and pavements, lighting up whole neighbourhoods on the eve of the Immaculate Conception.",
-   "where": "Colombia",
-   "link": "https://en.wikipedia.org/wiki/D%C3%ADa_de_las_Velitas",
-   "i18n": {
-    "ca": {
-     "title": "Nit de les Espelmetes",
-     "summary": "Els colombians obren la temporada de Nadal posant espelmes i fanalets de paper a finestres, balcons i voreres, i il·luminen barris sencers la vigília de la Immaculada.",
-     "where": "Colòmbia"
-    },
-    "fr": {
-     "title": "Nuit des petites bougies",
-     "summary": "Les Colombiens ouvrent la saison de Noël en posant bougies et lanternes en papier aux fenêtres, aux balcons et sur les trottoirs, illuminant des quartiers entiers la veille de l'Immaculée Conception.",
-     "where": "Colombie"
-    },
-    "ru": {
-     "title": "Ночь маленьких свечей",
-     "summary": "Колумбийцы открывают рождественский сезон: ставят свечи и бумажные фонарики на окна, балконы и тротуары, и в канун праздника Непорочного зачатия светятся целые кварталы.",
-     "where": "Колумбия"
-    }
-   }
-  },
-  {
-   "id": "bodhi-day-2026",
-   "date": "2026-12-08",
-   "category": "Culture",
-   "importance": 2,
-   "title": "Bodhi Day",
-   "summary": "Buddhists remember the Buddha's enlightenment under the Bodhi tree with meditation, chanting and kindness. Zen temples in Japan mark it as Rōhatsu, after a week of intense meditation.",
-   "where": "Buddhist communities, especially Japan",
-   "link": "https://en.wikipedia.org/wiki/Bodhi_Day",
-   "i18n": {
-    "ca": {
-     "title": "Dia del Bodhi",
-     "summary": "Els budistes recorden la il·luminació de Buda sota l'arbre Bodhi amb meditació, cants i actes de bondat. Als temples zen del Japó se celebra com a Rōhatsu, després d'una setmana de meditació intensa.",
-     "where": "Comunitats budistes, sobretot al Japó"
-    },
-    "fr": {
-     "title": "Jour de la Bodhi",
-     "summary": "Les bouddhistes célèbrent l'Éveil du Bouddha sous l'arbre de la Bodhi par la méditation, les chants et la bienveillance. Les temples zen du Japon le fêtent sous le nom de Rōhatsu, après une semaine de méditation intense.",
-     "where": "Communautés bouddhistes, surtout au Japon"
-    },
-    "ru": {
-     "title": "День Бодхи",
-     "summary": "Буддисты вспоминают просветление Будды под деревом Бодхи медитацией, песнопениями и добрыми делами. В дзэнских храмах Японии это Рохацу — завершение недели интенсивной медитации.",
-     "where": "Буддийские общины, особенно в Японии"
-    }
-   }
-  },
-  {
-   "id": "immaculate-conception-2026",
-   "date": "2026-12-08",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Feast of the Immaculate Conception",
-   "summary": "A public holiday across much of southern Europe. Many Italians put up their Christmas tree today, and in Rome the Pope lays flowers at the Marian column by the Spanish Steps.",
-   "where": "Spain, Italy, Portugal and Latin America",
-   "link": "https://en.wikipedia.org/wiki/Feast_of_the_Immaculate_Conception",
-   "i18n": {
-    "ca": {
-     "title": "La Immaculada",
-     "summary": "Festiu en bona part del sud d'Europa. Molts italians posen l'arbre de Nadal avui, i a Roma el papa ofereix flors a la columna de la Immaculada, al costat de la Plaça d'Espanya.",
-     "where": "Espanya, Itàlia, Portugal i Amèrica Llatina"
-    },
-    "fr": {
-     "title": "L'Immaculée Conception",
-     "summary": "Un jour férié dans une grande partie de l'Europe du Sud. Beaucoup d'Italiens installent leur sapin aujourd'hui, et à Rome le pape dépose des fleurs au pied de la colonne mariale près de la place d'Espagne.",
-     "where": "Espagne, Italie, Portugal et Amérique latine"
-    },
-    "ru": {
-     "title": "Праздник Непорочного зачатия",
-     "summary": "Выходной день на большей части юга Европы. Многие итальянцы наряжают ёлку именно сегодня, а в Риме папа возлагает цветы к колонне Девы Марии у Испанской лестницы.",
-     "where": "Испания, Италия, Португалия и Латинская Америка"
-    }
-   }
-  },
-  {
-   "id": "nobel-ceremonies-2026",
-   "date": "2026-12-10",
-   "category": "Awards",
-   "title": "Nobel Prize award ceremonies",
-   "summary": "This year's laureates receive their medals and diplomas in Stockholm, and the Peace Prize in Oslo.",
-   "link": "https://www.nobelprize.org/",
-   "i18n": {
-    "ca": {
-     "title": "Cerimònies de lliurament dels premis Nobel",
-     "summary": "Els guardonats d'enguany reben les medalles i els diplomes a Estocolm, i el premi de la Pau, a Oslo."
-    },
-    "fr": {
-     "title": "Cérémonies de remise des prix Nobel",
-     "summary": "Les lauréats de l'année reçoivent médailles et diplômes à Stockholm, et le prix de la paix à Oslo."
-    },
-    "ru": {
-     "title": "Церемонии вручения Нобелевских премий",
-     "summary": "Лауреаты этого года получают медали и дипломы в Стокгольме, а премию мира — в Осло."
-    }
-   }
-  },
-  {
-   "id": "human-rights-day-2026",
-   "date": "2026-12-10",
-   "category": "Society",
-   "title": "Human Rights Day",
-   "summary": "The anniversary of the Universal Declaration of Human Rights, celebrated around the world.",
-   "link": "https://www.un.org/en/observances/human-rights-day",
-   "i18n": {
-    "ca": {
-     "title": "Dia dels Drets Humans",
-     "summary": "L'aniversari de la Declaració Universal dels Drets Humans, celebrat arreu del món."
-    },
-    "fr": {
-     "title": "Journée des droits de l'homme",
-     "summary": "L'anniversaire de la Déclaration universelle des droits de l'homme, célébré dans le monde entier."
-    },
-    "ru": {
-     "title": "День прав человека",
-     "summary": "Годовщина Всеобщей декларации прав человека, которую отмечают по всему миру."
-    }
-   }
-  },
-  {
-   "id": "mountain-day-2026",
-   "date": "2026-12-11",
-   "category": "Environment",
-   "title": "International Mountain Day",
-   "summary": "A UN day celebrating mountains and the communities and wildlife that depend on them, and the care they need.",
-   "link": "https://www.un.org/en/observances/international-mountain-day",
-   "i18n": {
-    "ca": {
-     "title": "Dia Internacional de les Muntanyes",
-     "summary": "Un dia de l'ONU per celebrar les muntanyes, les comunitats i la fauna que en depenen, i la cura que necessiten."
-    },
-    "fr": {
-     "title": "Journée internationale de la montagne",
-     "summary": "Une journée de l'ONU pour célébrer les montagnes, les communautés et la faune qui en dépendent, et les soins dont elles ont besoin."
-    },
-    "ru": {
-     "title": "Международный день гор",
-     "summary": "День ООН, посвящённый горам, людям и диким животным, которые от них зависят, и заботе, которая им нужна."
     }
    }
   },
@@ -2906,6 +2605,34 @@
    }
   },
   {
+   "id": "fallas-valencia-2027",
+   "date": "2027-03-01",
+   "end": "2027-03-19",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Las Fallas fill Valencia with fireworks and giant sculptures",
+   "summary": "Daily mascletà firework barrages in the city square, brass bands, paella, and huge satirical papier-mâché figures that are burned on the final night.",
+   "where": "Valencia, Spain",
+   "link": "https://pixidia.com/en/valencia-fallas-2027-schedule-mascletas-nit-del-foc-hotels/",
+   "i18n": {
+    "ca": {
+     "title": "Les Falles omplen València de focs i escultures gegants",
+     "summary": "Mascletades diàries a la plaça, bandes de música, paella i enormes figures satíriques de cartó pedra que es cremen l'última nit.",
+     "where": "València, Espanya"
+    },
+    "fr": {
+     "title": "Les Fallas font vibrer Valence de feux d'artifice et de sculptures géantes",
+     "summary": "Mascletàs quotidiennes sur la place, fanfares, paella et d'énormes figures satiriques en papier mâché brûlées lors de la dernière nuit.",
+     "where": "Valence, Espagne"
+    },
+    "ru": {
+     "title": "Фальяс наполняют Валенсию фейерверками и гигантскими скульптурами",
+     "summary": "Ежедневные масклеты на площади, духовые оркестры, паэлья и огромные сатирические фигуры из папье-маше, которые сжигают в последнюю ночь.",
+     "where": "Валенсия, Испания"
+    }
+   }
+  },
+  {
    "id": "adwa-victory-day-2027",
    "date": "2027-03-02",
    "category": "Culture",
@@ -3012,8 +2739,63 @@
      "where": "Даларна, Швеция"
     }
    }
+  },
+  {
+   "id": "festa-della-donna-mimosa-2027",
+   "date": "2027-03-08",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Festa della Donna: mimosa flowers for International Women's Day",
+   "summary": "Italians give bunches of yellow mimosa to the women in their lives, and friends gather for dinners and parties celebrating women; similar flower customs mark the day in Russia and elsewhere.",
+   "where": "Italy, Russia, Eastern Europe",
+   "link": "https://www.remitly.com/blog/lifestyle-culture/march-national-global-holidays",
+   "i18n": {
+    "ca": {
+     "title": "Festa della Donna: mimoses pel Dia de la Dona",
+     "summary": "Els italians regalen rams de mimosa groga a les dones del seu entorn i les amistats es troben en sopars i festes per celebrar-les; costums florals semblants marquen el dia a Rússia i altres llocs.",
+     "where": "Itàlia, Rússia, Europa de l'Est"
+    },
+    "fr": {
+     "title": "Festa della Donna : du mimosa pour la Journée des femmes",
+     "summary": "Les Italiens offrent des bouquets de mimosa jaune aux femmes de leur entourage, et des amis se retrouvent pour des dîners et fêtes en leur honneur ; des coutumes florales similaires existent en Russie et ailleurs.",
+     "where": "Italie, Russie, Europe de l'Est"
+    },
+    "ru": {
+     "title": "Festa della Donna: мимоза к Международному женскому дню",
+     "summary": "Итальянцы дарят букеты жёлтой мимозы близким женщинам, друзья собираются на ужины и праздники в их честь; похожие цветочные обычаи есть в России и других странах.",
+     "where": "Италия, Россия, Восточная Европа"
+    }
+   }
+  },
+  {
+   "id": "eid-al-fitr-2027",
+   "date": "2027-03-09",
+   "end": "2027-03-11",
+   "category": "Culture",
+   "importance": 5,
+   "title": "Eid al-Fitr ends Ramadan",
+   "summary": "Expected around 9–10 March, depending on the moon sighting: new clothes, festive prayers, sweets, gifts for children and family visits mark the end of the month of fasting.",
+   "where": "Muslim communities worldwide",
+   "link": "https://www.legit.ng/world/asia/1724913-ramadan-2027-expected-february-8-uae-eid-al-fitr-forecast-march-10/",
+   "i18n": {
+    "ca": {
+     "title": "L'Eid al-Fitr tanca el Ramadà",
+     "summary": "Es preveu al voltant del 9–10 de març, segons l'observació de la lluna: roba nova, pregàries festives, dolços, regals per als infants i visites familiars marquen el final del mes de dejuni.",
+     "where": "Comunitats musulmanes de tot el món"
+    },
+    "fr": {
+     "title": "L'Aïd el-Fitr clôt le ramadan",
+     "summary": "Prévu vers le 9–10 mars, selon l'observation de la lune : habits neufs, prières festives, sucreries, cadeaux pour les enfants et visites en famille marquent la fin du mois de jeûne.",
+     "where": "Communautés musulmanes du monde entier"
+    },
+    "ru": {
+     "title": "Ураза-байрам завершает Рамадан",
+     "summary": "Ожидается около 9–10 марта, в зависимости от появления луны: новая одежда, праздничная молитва, сладости, подарки детям и семейные визиты отмечают конец месяца поста.",
+     "where": "Мусульманские общины по всему миру"
+    }
+   }
   }
  ],
  "source_file": "events-20261123T0653Z.json",
- "changes_through": "calendar-20261207T0653Z.json"
+ "changes_through": "calendar-20261214T0653Z.json"
 }

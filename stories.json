@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T05:12:52Z",
+ "updated": "2026-12-14T05:12:18Z",
  "sources": [
-  "Positive News",
   "Good News Network",
+  "Positive News",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
@@ -11,10 +11,289 @@
   "Grist",
   "Africanews"
  ],
- "count": 120,
- "last_run": "run-20261213T0512Z.json",
- "note": "15 new, 53 skipped, 28 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 127,
+ "last_run": "run-20261214T0512Z.json",
+ "note": "13 new, 45 skipped, 6 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-telangana-bharosa-centres",
+   "title": "Telangana's Bharosa centres support a young abuse survivor",
+   "summary": "A 21-year-old survivor of childhood abuse received counselling and legal support through Telangana's Bharosa centres, which back survivors beyond filing a police report.",
+   "why": "Local support system helping survivors, though scale is limited.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
+   "score": 7,
+   "category": "Society",
+   "region": "Telangana, India",
+   "published": "2026-12-14T00:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Els centres Bharosa de Telangana donen suport a una persona jove supervivent d'abusos infantils",
+     "summary": "Una persona de 21 anys, supervivent d'abusos infantils, ha rebut assessorament i suport legal dels centres Bharosa de Telangana, que ofereixen acompanyament més enllà de la denúncia policial.",
+     "why": "Sistema de suport local que ajuda les víctimes, tot i que el seu abast és limitat."
+    },
+    "fr": {
+     "title": "Les centres Bharosa du Telangana soutiennent un jeune survivant d'abus",
+     "summary": "Un survivant d'abus subis pendant l'enfance, âgé de 21 ans, a bénéficié de conseils et d'une aide juridique grâce aux centres Bharosa du Telangana, qui accompagnent les victimes au-delà du dépôt de plainte.",
+     "why": "Dispositif local qui aide les survivants, mais dont la portée reste limitée."
+    },
+    "ru": {
+     "title": "Центры Bharosa в Телангане оказывают поддержку человеку, пережившему насилие в детстве",
+     "summary": "Человеку в возрасте 21 года, пережившему насилие в детстве, центры Bharosa в Телангане оказали консультации и юридическую поддержку, выходящую за рамки подачи заявления в полицию.",
+     "why": "Местная система поддержки, помогающая пострадавшим, но её масштаб ограничен."
+    }
+   }
+  },
+  {
+   "id": "sd-taxol-pathway-engineered-tobacco",
+   "title": "Researchers map the pathway to make cancer drug taxol in plants",
+   "summary": "Scientists mapped the full biological pathway for producing taxol and engineered tobacco plants to make it, pointing to a more sustainable supply of the cancer drug.",
+   "why": "Promising for drug supply, but still at research stage.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+   "score": 7,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors cartografien la ruta per produir el fàrmac contra el càncer taxol en plantes",
+     "summary": "Científics han cartografiat la ruta biològica completa per produir taxol i han modificat plantes de tabac per fabricar-lo, cosa que apunta cap a un subministrament més sostenible del fàrmac contra el càncer.",
+     "why": "Prometedor per al subministrament de medicaments, però encara en fase de recerca."
+    },
+    "fr": {
+     "title": "Des chercheurs cartographient la voie de production du taxol, médicament anticancéreux, dans les plantes",
+     "summary": "Des scientifiques ont cartographié la voie biologique complète de production du taxol et ont modifié des plants de tabac pour le fabriquer, ouvrant la voie à un approvisionnement plus durable du médicament contre le cancer.",
+     "why": "Prometteur pour l'approvisionnement en médicaments, mais encore au stade de la recherche."
+    },
+    "ru": {
+     "title": "Учёные расшифровали путь синтеза противоракового препарата таксола в растениях",
+     "summary": "Учёные полностью расшифровали биологический путь производства таксола и вывели трансгенные растения табака, способные его вырабатывать, что указывает на возможность более устойчивых поставок противоракового препарата.",
+     "why": "Перспективно для обеспечения лекарствами, но пока на стадии исследований."
+    }
+   }
+  },
+  {
+   "id": "sd-plesiosaur-fossil-vomit",
+   "title": "Fossilized vomit reveals hunting habits of Jurassic plesiosaurs",
+   "summary": "Fossilized vomit suggests plesiosaurs hunted in deep water, then moved near shore to expel indigestible remains, offering new insight into their lives.",
+   "why": "Interesting discovery with no direct human benefit.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Vòmit fossilitzat revela els hàbits de caça dels plesiosaures del Juràssic",
+     "summary": "Un vòmit fossilitzat indica que els plesiosaures caçaven en aigües profundes i després s'apropaven a la costa per expulsar les restes no digeribles, cosa que aporta noves dades sobre la seva vida.",
+     "why": "Descoberta interessant sense benefici directe per a les persones."
+    },
+    "fr": {
+     "title": "Un vomi fossilisé révèle les habitudes de chasse des plésiosaures jurassiques",
+     "summary": "Un vomi fossilisé suggère que les plésiosaures chassaient en eau profonde, puis se rapprochaient du rivage pour rejeter les restes indigestes, ce qui apporte un nouvel éclairage sur leur mode de vie.",
+     "why": "Découverte intéressante, sans bénéfice direct pour l'humain."
+    },
+    "ru": {
+     "title": "Окаменевшая рвотная масса раскрыла охотничьи привычки юрских плезиозавров",
+     "summary": "Окаменевшие остатки рвоты указывают на то, что плезиозавры охотились на больших глубинах, а затем приближались к берегу, чтобы выбросить непереваримые останки, что даёт новое представление об их образе жизни.",
+     "why": "Интересное открытие без прямой пользы для человека."
+    }
+   }
+  },
+  {
+   "id": "sd-creatine-muscle-without-exercise",
+   "title": "Creatine may build muscle and strength even without exercise",
+   "summary": "A 12-week study found creatine helped middle-aged adults gain lean tissue and strength without a structured exercise programme.",
+   "why": "Useful finding for healthy ageing, from a single short study.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "La creatina pot augmentar la massa muscular i la força fins i tot sense exercici",
+     "summary": "Un estudi de 12 setmanes ha constatat que la creatina ajudava adults de mitjana edat a guanyar teixit magre i força sense un programa d'exercici estructurat.",
+     "why": "Resultat útil per a un envelliment saludable, però basat en un sol estudi de curta durada."
+    },
+    "fr": {
+     "title": "La créatine pourrait renforcer les muscles et la force même sans exercice physique",
+     "summary": "Une étude de douze semaines a montré que la créatine aidait des adultes d'âge moyen à gagner en masse maigre et en force, sans programme d'entraînement structuré.",
+     "why": "Résultat utile pour un vieillissement en bonne santé, mais issu d'une seule étude de courte durée."
+    },
+    "ru": {
+     "title": "Креатин может наращивать мышечную массу и силу даже без физических упражнений",
+     "summary": "Двенадцатинедельное исследование показало, что креатин помогал людям среднего возраста набирать мышечную массу и силу без систематических физических упражнений.",
+     "why": "Полезный результат для здорового старения, но основан на одном кратком исследовании."
+    }
+   }
+  },
+  {
+   "id": "sd-overlooked-ovarian-structure",
+   "title": "Overlooked ovarian structure may help explain infertility and cancer",
+   "summary": "A long-overlooked ovarian structure was found to contribute to cells that protect and nourish developing eggs, which could inform fertility and cancer research.",
+   "why": "Early basic research with potential long-term health value.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Una estructura ovàrica oblidada podria ajudar a explicar la infertilitat i el càncer",
+     "summary": "S'ha descobert que una estructura de l'ovari, durant molt de temps ignorada, contribueix a les cèl·lules que protegeixen i nodreixen els òvuls en desenvolupament, cosa que podria orientar la recerca sobre fertilitat i càncer.",
+     "why": "Recerca bàsica inicial amb un potencial valor per a la salut a llarg termini."
+    },
+    "fr": {
+     "title": "Une structure ovarienne longtemps négligée pourrait aider à expliquer l'infertilité et le cancer",
+     "summary": "Une structure ovarienne longtemps ignorée contribue aux cellules qui protègent et nourrissent les ovocytes en développement, ce qui pourrait éclairer la recherche sur la fertilité et le cancer.",
+     "why": "Recherche fondamentale précoce, avec un potentiel de bénéfices à long terme pour la santé."
+    },
+    "ru": {
+     "title": "Давно не замечавшаяся структура яичника может помочь объяснить бесплодие и рак",
+     "summary": "Выяснилось, что давно остававшаяся без внимания структура яичника участвует в формировании клеток, которые защищают и питают развивающиеся яйцеклетки, что может быть полезно для исследований фертильности и рака.",
+     "why": "Ранние фундаментальные исследования с потенциальной долгосрочной пользой для здоровья."
+    }
+   }
+  },
+  {
+   "id": "sd-roman-telescope-10-million-stars",
+   "title": "Roman Space Telescope images over 10 million stars in a neighbouring galaxy",
+   "summary": "NASA's Roman Space Telescope observed more than 10 million stars in a nearby galaxy, including stars that brighten and dim rhythmically.",
+   "why": "Impressive science milestone, indirect benefit.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "El telescopi espacial Roman capta més de 10 milions d'estrelles d'una galàxia veïna",
+     "summary": "El telescopi espacial Roman de la NASA ha observat més de 10 milions d'estrelles en una galàxia propera, incloses estrelles que s'il·luminen i s'esvaeixen de manera rítmica.",
+     "why": "Un gran avenç científic amb un benefici indirecte."
+    },
+    "fr": {
+     "title": "Le télescope spatial Roman photographie plus de 10 millions d'étoiles dans une galaxie voisine",
+     "summary": "Le télescope spatial Roman de la NASA a observé plus de 10 millions d'étoiles dans une galaxie proche, dont certaines dont la luminosité varie de façon rythmée.",
+     "why": "Une avancée scientifique impressionnante, aux retombées indirectes."
+    },
+    "ru": {
+     "title": "Космический телескоп Roman получил снимки более 10 миллионов звёзд в соседней галактике",
+     "summary": "Космический телескоп Roman NASA наблюдал более 10 миллионов звёзд в близкой галактике, в том числе звёзды, яркость которых периодически меняется.",
+     "why": "Впечатляющее научное достижение с косвенной пользой."
+    }
+   }
+  },
+  {
+   "id": "sd-fossil-fuel-emissions-falling-2026",
+   "title": "Fossil fuel emissions expected to fall in 2026, but land-use emissions rise",
+   "summary": "Fossil fuel CO2 emissions are projected to fall in 2026, though rising land-use emissions push total output higher.",
+   "why": "A hopeful turning point offset by a significant catch.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+   "score": 5,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Es preveu que les emissions de combustibles fòssils baixin el 2026, però les emissions per canvi d'ús del sòl augmenten",
+     "summary": "Les emissions de CO2 dels combustibles fòssils es projecten a la baixa el 2026, però l'augment de les emissions per canvi d'ús del sòl fa que el total pugi.",
+     "why": "Un punt d'inflexió esperançador, compensat per un inconvenient important."
+    },
+    "fr": {
+     "title": "Les émissions de combustibles fossiles devraient baisser en 2026, mais celles liées à l'usage des terres augmentent",
+     "summary": "Les émissions de CO2 issues des combustibles fossiles devraient diminuer en 2026, mais la hausse des émissions liées à l'usage des terres fait grimper le total.",
+     "why": "Un tournant encourageant, mais contrebalancé par un revers notable."
+    },
+    "ru": {
+     "title": "Выбросы от ископаемого топлива в 2026 году должны снизиться, но выбросы от землепользования растут",
+     "summary": "Прогнозируется снижение выбросов CO2 от ископаемого топлива в 2026 году, однако рост выбросов от землепользования повышает общий объём.",
+     "why": "Обнадёживающий поворотный момент, но с серьёзной оговоркой."
+    }
+   }
+  },
+  {
+   "id": "sd-closest-supermassive-black-hole-pair",
+   "title": "Astronomers find closest confirmed pair of supermassive black holes from the early universe",
+   "summary": "Using the Chandra telescope, astronomers found a record-breaking close pair of supermassive black holes dating from the early universe.",
+   "why": "Science milestone with no direct human impact.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Astrònoms troben el parell de forats negres supermassius confirmat més proper de l'univers primerenc",
+     "summary": "Amb el telescopi Chandra, els astrònoms han trobat un parell de forats negres supermassius molt proper, amb un rècord, que data de l'univers primerenc.",
+     "why": "Fita científica sense impacte humà directe."
+    },
+    "fr": {
+     "title": "Des astronomes découvrent la paire de trous noirs supermassifs confirmée la plus proche de l'univers primitif",
+     "summary": "Grâce au télescope Chandra, des astronomes ont identifié une paire de trous noirs supermassifs particulièrement rapprochés, un record, datant des premiers temps de l'univers.",
+     "why": "Jalon scientifique sans impact direct sur l'humain."
+    },
+    "ru": {
+     "title": "Астрономы нашли самую близкую из подтверждённых пар сверхмассивных чёрных дыр ранней Вселенной",
+     "summary": "С помощью телескопа Chandra астрономы обнаружили рекордно близкую пару сверхмассивных чёрных дыр, относящуюся к ранней Вселенной.",
+     "why": "Научная веха без прямого влияния на людей."
+    }
+   }
+  },
+  {
+   "id": "tbi-new-gecko-species-assam",
+   "title": "New gecko species discovered in Assam's Dima Hasao hills",
+   "summary": "Researchers from Mizoram University described a new bent-toed gecko species, Cyrtodactylus dimaensis, after seven nights of searching in Assam's hills.",
+   "why": "Adds to documented biodiversity in a rich region.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+   "score": 6,
+   "category": "Animals",
+   "region": "Assam, India",
+   "published": "2026-12-13T08:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Descobreixen una nova espècie de gecko a les colines de Dima Hasao, a Assam",
+     "summary": "Investigadors de la Universitat de Mizoram han descrit una nova espècie de gecko de dits corbats, Cyrtodactylus dimaensis, després de set nits de recerca a les colines d'Assam.",
+     "why": "Amplia la biodiversitat documentada en una regió rica."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce de gecko découverte dans les collines de Dima Hasao, en Assam",
+     "summary": "Des chercheurs de l'université de Mizoram ont décrit une nouvelle espèce de gecko à doigts recourbés, Cyrtodactylus dimaensis, après sept nuits de recherches dans les collines de l'Assam.",
+     "why": "Contribue à la biodiversité documentée d'une région riche."
+    },
+    "ru": {
+     "title": "В холмах Дима-Хасао в Ассаме открыт новый вид гекконов",
+     "summary": "Исследователи из Университета Мизорама описали новый вид гекконов с изогнутыми пальцами, Cyrtodactylus dimaensis, после семи ночей поисков в холмах Ассама.",
+     "why": "Расширяет известное биоразнообразие богатого в этом отношении региона."
+    }
+   }
+  },
   {
    "id": "tbi-haffkine-plague-vaccine-mumbai",
    "title": "Remembering Haffkine, who tested his plague vaccine on himself in Mumbai",
@@ -167,6 +446,68 @@
      "title": "Индийские основатели создали систему фильтрации воздуха для всего дома, которую уже установили в 150 домах",
      "summary": "Два отца семейств из Гургаона разработали систему с положительным давлением, которая фильтрует наружный воздух и подаёт его по всему дому. Сейчас она установлена более чем в 150 домах.",
      "why": "Практичный ответ на загрязнение воздуха, но доступный лишь тем, кто может себе это позволить."
+    }
+   }
+  },
+  {
+   "id": "mb-sharks-unknown-to-science-fishers",
+   "title": "Marine biologist works with fishers to identify unknown shark species",
+   "summary": "David Ebert describes how collaborating with local fishers helps him identify little-studied shark species that are unknown to science.",
+   "why": "Collaboration advancing knowledge of marine life.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Global",
+   "published": "2026-12-11T12:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Un biòleg marí treballa amb pescadors per identificar espècies de taurons desconegudes per la ciència",
+     "summary": "David Ebert explica com la col·laboració amb pescadors locals li permet identificar espècies de tauró poc estudiades i desconegudes per la ciència.",
+     "why": "La col·laboració fa avançar el coneixement de la vida marina."
+    },
+    "fr": {
+     "title": "Un biologiste marin travaille avec des pêcheurs pour identifier des espèces de requins inconnues de la science",
+     "summary": "David Ebert décrit comment la collaboration avec des pêcheurs locaux l'aide à identifier des espèces de requins peu étudiées et inconnues de la science.",
+     "why": "Une collaboration qui fait progresser la connaissance de la vie marine."
+    },
+    "ru": {
+     "title": "Морской биолог работает с рыбаками, чтобы выявить неизвестные науке виды акул",
+     "summary": "Дэвид Эберт рассказывает, как сотрудничество с местными рыбаками помогает ему определять малоизученные виды акул, неизвестные науке.",
+     "why": "Сотрудничество способствует расширению знаний о морской жизни."
+    }
+   }
+  },
+  {
+   "id": "an-lula-reelection-certified",
+   "title": "Brazil's electoral court certifies Lula's re-election",
+   "summary": "Brazil's electoral court formally certified the re-election of Lula and Alckmin, clearing them to take office at the January inauguration.",
+   "why": "Orderly democratic process, though routine.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/11/brazil-lulas-re-election-formally-certified-ahead-of-january-inauguration/",
+   "score": 5,
+   "category": "Society",
+   "region": "Brazil",
+   "published": "2026-12-11T12:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "El tribunal electoral del Brasil certifica la reelecció de Lula",
+     "summary": "El tribunal electoral del Brasil ha certificat formalment la reelecció de Lula i Alckmin, cosa que els permet assumir el càrrec en la investidura de gener.",
+     "why": "Procés democràtic ordenat, tot i que rutinari."
+    },
+    "fr": {
+     "title": "La justice électorale brésilienne certifie la réélection de Lula",
+     "summary": "La Cour électorale brésilienne a officiellement certifié la réélection de Lula et d'Alckmin, qui pourront ainsi prendre leurs fonctions lors de l'investiture de janvier.",
+     "why": "Processus démocratique ordonné, bien que de routine."
+    },
+    "ru": {
+     "title": "Избирательный суд Бразилии утвердил переизбрание Лулы",
+     "summary": "Избирательный суд Бразилии официально утвердил переизбрание Лулы и Алькмина, что позволяет им приступить к исполнению обязанностей на январской инаугурации.",
+     "why": "Упорядоченный демократический процесс, хотя и рутинный."
     }
    }
   },
@@ -667,6 +1008,37 @@
    }
   },
   {
+   "id": "an-navi-pillay-nobel-peace-oslo",
+   "title": "Navi Pillay receives the 2026 Nobel Peace Prize in Oslo",
+   "summary": "Navi Pillay was recognised at the Oslo ceremony for her decades of work on peace and international law, and hundreds marched by torchlight in her honour.",
+   "why": "Recognition of long human rights work.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
+   "score": 7,
+   "category": "Society",
+   "region": "Norway",
+   "published": "2026-12-11T00:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "Navi Pillay rep el Premi Nobel de la Pau 2026 a Oslo",
+     "summary": "Navi Pillay ha estat reconeguda a la cerimònia d'Oslo per dècades de treball en favor de la pau i del dret internacional, i centenars de persones han marxat amb torxes en el seu honor.",
+     "why": "Reconeixement a una llarga trajectòria de defensa dels drets humans."
+    },
+    "fr": {
+     "title": "Navi Pillay reçoit le prix Nobel de la paix 2026 à Oslo",
+     "summary": "Navi Pillay a été honorée lors de la cérémonie d'Oslo pour des décennies de travail en faveur de la paix et du droit international, et des centaines de personnes ont défilé aux flambeaux en son honneur.",
+     "why": "Reconnaissance d'un long engagement en faveur des droits humains."
+    },
+    "ru": {
+     "title": "Нави Пиллэй получила Нобелевскую премию мира 2026 года в Осло",
+     "summary": "Нави Пиллэй была отмечена на церемонии в Осло за десятилетия работы в сфере мира и международного права; в её честь сотни людей прошли с факелами.",
+     "why": "Признание многолетней работы в области прав человека."
+    }
+   }
+  },
+  {
    "id": "mb-bambara-groundnut-planting",
    "title": "Scientists predict best planting time for bambara groundnuts",
    "summary": "A study aims to advise farmers in Southern Africa on the best time to plant bambara groundnuts, an underused native crop.",
@@ -911,6 +1283,37 @@
      "title": "Цементный клинкер получили примерно за 20 секунд с помощью электрического нагрева",
      "summary": "Исследователи получили цементный клинкер примерно за 20 секунд, используя углеродные волокна, которые нагревают микроволны. Обычно на такой же процесс с топливным нагревом уходят часы.",
      "why": "Перспективный путь к снижению выбросов при производстве цемента, но исследования пока на раннем этапе."
+    }
+   }
+  },
+  {
+   "id": "mb-red-list-plants-kew",
+   "title": "IUCN Red List assessment of over 1,500 plants highlights threats",
+   "summary": "A new IUCN Red List assessment led largely by Kew scientists covers more than 1,500 plants and finds many threatened, helping direct conservation priorities.",
+   "why": "Better data helps conservation, but the findings show many threats.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+   "score": 4,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-10T12:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-14T05:12:18Z",
+   "i18n": {
+    "ca": {
+     "title": "L'avaluació de la Llista Roja de la UICN sobre més de 1.500 plantes posa en relleu les amenaces",
+     "summary": "Una nova avaluació de la Llista Roja de la UICN, dirigida en gran part per científics de Kew, abasta més de 1.500 plantes i constata que moltes estan amenaçades, cosa que ajuda a orientar les prioritats de conservació.",
+     "why": "Millors dades ajuden la conservació, però els resultats mostren moltes amenaces."
+    },
+    "fr": {
+     "title": "L'évaluation de la Liste rouge de l'UICN portant sur plus de 1 500 plantes met en évidence des menaces",
+     "summary": "Une nouvelle évaluation de la Liste rouge de l'UICN, menée en grande partie par des scientifiques de Kew, porte sur plus de 1 500 plantes et révèle qu'un grand nombre d'entre elles sont menacées, ce qui aide à orienter les priorités de conservation.",
+     "why": "De meilleures données profitent à la conservation, mais les résultats montrent de nombreuses menaces."
+    },
+    "ru": {
+     "title": "Оценка Красного списка МСОП более 1500 растений выявила угрозы",
+     "summary": "Новая оценка Красного списка МСОП, проведённая в основном сотрудниками Королевских ботанических садов Кью, охватывает более 1500 растений; многие из них оказались под угрозой, что поможет определить приоритеты охраны природы.",
+     "why": "Более качественные данные помогают охране природы, но результаты показывают множество угроз."
     }
    }
   },
@@ -3546,192 +3949,6 @@
      "title": "Группа из Небраски и лондонский стартап ставят перед собой небольшие общественные цели",
      "summary": "Группа из Небраски ставит себе небольшие и недорогие цели по улучшению жизни в своём сообществе, а лондонский стартап даёт вторую жизнь выброшенным рождественским украшениям.",
      "why": "Небольшие местные инициативы, приносящие скромную, но реальную пользу сообществу."
-    }
-   }
-  },
-  {
-   "id": "sd-bone-building-switch-osteoporosis",
-   "title": "Experimental compound targets a bone-building switch for osteoporosis",
-   "summary": "Scientists identified a molecular switch that promotes bone formation and limits breakdown, and an experimental compound acting on it is being studied as a possible osteoporosis treatment.",
-   "why": "Promising but still early-stage research.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-04T07:36:17Z",
-   "continent": "Global",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Un compost experimental actua sobre un interruptor que afavoreix la formació d'os en l'osteoporosi",
-     "summary": "Els científics han identificat un interruptor molecular que promou la formació d'os i limita la seva destrucció. S'està estudiant un compost experimental que actua sobre aquest interruptor com a possible tractament de l'osteoporosi.",
-     "why": "Recerca prometedora, però encara en una fase molt inicial."
-    },
-    "fr": {
-     "title": "Un composé expérimental cible un interrupteur de formation osseuse contre l'ostéoporose",
-     "summary": "Des scientifiques ont identifié un interrupteur moléculaire qui favorise la formation osseuse et limite sa dégradation. Un composé expérimental agissant sur ce mécanisme est étudié comme traitement possible de l'ostéoporose.",
-     "why": "Recherche prometteuse, mais encore à un stade précoce."
-    },
-    "ru": {
-     "title": "Экспериментальное соединение воздействует на молекулярный переключатель, стимулирующий образование кости при остеопорозе",
-     "summary": "Учёные обнаружили молекулярный переключатель, который стимулирует образование костной ткани и ограничивает её разрушение. Экспериментальное соединение, действующее на этот переключатель, изучается как возможное средство лечения остеопороза.",
-     "why": "Перспективное, но пока находящееся на ранней стадии исследование."
-    }
-   }
-  },
-  {
-   "id": "mb-west-africa-vultures-decline",
-   "title": "West Africa's vultures have declined sharply, with calls for protection",
-   "summary": "Some vulture populations in West Africa have fallen by as much as 97% since the 1980s, driven partly by demand for body parts. Conservationists argue the birds deserve stronger protection.",
-   "why": "A serious warning, though it raises attention to the problem.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/",
-   "score": 3,
-   "category": "Animals",
-   "region": "West Africa",
-   "published": "2026-12-04T06:41:46Z",
-   "continent": "Africa",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els voltors de l'Àfrica occidental han disminuït molt, i es demana protegir-los",
-     "summary": "Algunes poblacions de voltors a l'Àfrica occidental han caigut fins a un 97 % des dels anys vuitanta, en part per la demanda de parts del seu cos. Els conservacionistes defensen que les aus mereixen una protecció més gran.",
-     "why": "Un avís greu, tot i que ajuda a posar el problema en primer pla."
-    },
-    "fr": {
-     "title": "Les vautours d'Afrique de l'Ouest ont fortement décliné, et des voix réclament leur protection",
-     "summary": "Certaines populations de vautours d'Afrique de l'Ouest ont chuté de 97 % depuis les années 1980, en partie à cause de la demande en parties de leur corps. Les défenseurs de la nature estiment que ces oiseaux méritent une protection renforcée.",
-     "why": "Un avertissement sérieux, qui attire toutefois l'attention sur le problème."
-    },
-    "ru": {
-     "title": "Численность грифов в Западной Африке резко сократилась, природоохранники призывают к защите",
-     "summary": "Некоторые популяции грифов в Западной Африке с 1980-х годов сократились до 97 %, отчасти из-за спроса на части их тел. Природоохранники считают, что птицы заслуживают более строгой защиты.",
-     "why": "Серьёзное предупреждение, которое привлекает внимание к проблеме."
-    }
-   }
-  },
-  {
-   "id": "sd-gorillas-living-ladder-electric-fence",
-   "title": "Two gorillas stack up as a living ladder to reach food",
-   "summary": "Two female gorillas repeatedly worked together, one acting as a platform for the other, to reach food that neither could get alone behind an electric fence.",
-   "why": "A charming sign of animal problem-solving, with limited wider impact.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-   "score": 6,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-12-04T04:21:49Z",
-   "continent": "Global",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Dues goril·les s'apilen com una escala viva per arribar al menjar",
-     "summary": "Dues goril·les femelles van treballar juntes de manera repetida: una feia de plataforma per a l'altra per arribar a menjar que cap de les dues no podia aconseguir sola darrere d'una tanca elèctrica.",
-     "why": "Un exemple encantador de resolució de problemes en animals, amb un impacte més ampli limitat."
-    },
-    "fr": {
-     "title": "Deux gorilles se superposent pour former une échelle vivante et atteindre de la nourriture",
-     "summary": "Deux femelles gorilles ont coopéré à plusieurs reprises, l'une servant de plateforme à l'autre, pour atteindre de la nourriture qu'aucune des deux ne pouvait obtenir seule derrière une clôture électrique.",
-     "why": "Un bel exemple de résolution de problèmes chez les animaux, à portée plus large limitée."
-    },
-    "ru": {
-     "title": "Две гориллы выстраиваются живой лестницей, чтобы добраться до еды",
-     "summary": "Две самки горилл неоднократно действовали сообща: одна становилась платформой для другой, чтобы добраться до еды, которую ни одна из них не могла получить в одиночку за электрическим забором.",
-     "why": "Трогательный пример решения задач животными, с ограниченным более широким значением."
-    }
-   }
-  },
-  {
-   "id": "tbi-documentary-follows-a-himalayan-village-that-honor",
-   "title": "Documentary follows a Himalayan village that honors hornbills",
-   "summary": "Two filmmakers spent 2.5 years documenting a Darjeeling-hills village that treats Rufous-necked Hornbills as ancestors.",
-   "why": "Cultural and wildlife conservation story, local in scale.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/himalayan-village-hornbills-ancestors-wildlife-documentary-12860399",
-   "score": 6,
-   "category": "Culture",
-   "region": "Darjeeling, India",
-   "published": "2026-12-04T04:04:54Z",
-   "continent": "Asia",
-   "added": "2026-12-04T05:12:33Z",
-   "i18n": {
-    "ca": {
-     "title": "Un documental segueix un poble de l'Himàlaia que honora els calaus com a avantpassats",
-     "summary": "Dues cineastes van dedicar 2,5 anys a documentar un poble de les colines de Darjeeling que considera els calaus de coll rogenc com a avantpassats.",
-     "why": "Una història de conservació cultural i de fauna, d'abast local."
-    },
-    "fr": {
-     "title": "Un documentaire suit un village de l'Himalaya qui honore les calaos",
-     "summary": "Deux cinéastes ont passé deux ans et demi à filmer un village des collines de Darjeeling qui considère les calaos à cou roux comme des ancêtres.",
-     "why": "Une histoire de conservation culturelle et faunique, d'une portée locale."
-    },
-    "ru": {
-     "title": "Документальный фильм о деревне в Гималаях, которая почитает рыжешейных калао",
-     "summary": "Двое кинематографистов провели два с половиной года, снимая деревню в холмах Дарджилинга, которая считает рыжешейных калао своими предками.",
-     "why": "История культурной и природоохранной направленности, местного масштаба."
-    }
-   }
-  },
-  {
-   "id": "mb-sacred-forests-30x30-study",
-   "title": "Study asks whether sacred forests could count toward 30x30 targets",
-   "summary": "A review tests whether sacred forests protected by communities could count as other effective area-based conservation measures toward the global 30x30 goal.",
-   "why": "Could widen protection, but it is a proposal under review.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
-   "score": 5,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-03T22:51:23Z",
-   "continent": "Global",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi analitza si els boscos sagrats podrien comptar cap als objectius 30x30",
-     "summary": "Una revisió analitza si els boscos sagrats protegits per comunitats podrien comptar com a altres mesures efectives de conservació basades en àrees cap a l'objectiu global 30x30.",
-     "why": "Podria ampliar la protecció, però es tracta d'una proposta en revisió."
-    },
-    "fr": {
-     "title": "Une étude examine si les forêts sacrées pourraient compter dans les objectifs 30x30",
-     "summary": "Une revue examine si les forêts sacrées protégées par les communautés pourraient être comptabilisées comme d'autres mesures efficaces de conservation par zone dans le cadre de l'objectif mondial 30x30.",
-     "why": "Pourrait élargir la protection, mais il s'agit d'une proposition encore à l'étude."
-    },
-    "ru": {
-     "title": "Исследование выясняет, могут ли священные леса засчитываться в цели 30х30",
-     "summary": "В обзоре проверяется, могут ли священные леса, находящиеся под защитой общин, учитываться как другие эффективные меры сохранения территорий в рамках глобальной цели 30х30.",
-     "why": "Может расширить охрану природы, но это предложение, находящееся на рассмотрении."
-    }
-   }
-  },
-  {
-   "id": "an-senegal-navy-rescues-1350-migrants",
-   "title": "Senegal navy rescues 1,350 migrants from nine boats",
-   "summary": "Senegal's navy reported rescuing 1,350 people from nine vessels between November 24 and December 2.",
-   "why": "Lives saved, though it reflects a continuing dangerous crisis.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/03/senegal-navy-rescues-1350-migrants-from-nine-boats/",
-   "score": 5,
-   "category": "Society",
-   "region": "Senegal",
-   "published": "2026-12-03T18:48:48Z",
-   "continent": "Africa",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "La marina senegalesa rescata 1.350 migrants de nou embarcacions",
-     "summary": "La marina del Senegal ha informat que va rescatar 1.350 persones de nou vaixells entre el 24 de novembre i el 2 de desembre.",
-     "why": "Vides salvades, tot i que reflecteix una crisi perillosa que continua."
-    },
-    "fr": {
-     "title": "La marine sénégalaise secourt 1 350 migrants à bord de neuf embarcations",
-     "summary": "La marine sénégalaise a annoncé avoir secouru 1 350 personnes à bord de neuf embarcations entre le 24 novembre et le 2 décembre.",
-     "why": "Des vies sauvées, même si cela reflète une crise dangereuse qui se poursuit."
-    },
-    "ru": {
-     "title": "ВМС Сенегала спасли 1350 мигрантов с девяти лодок",
-     "summary": "ВМС Сенегала сообщили о спасении 1350 человек с девяти судов в период с 24 ноября по 2 декабря.",
-     "why": "Спасены жизни, хотя это отражает продолжающийся опасный кризис."
     }
    }
   }
