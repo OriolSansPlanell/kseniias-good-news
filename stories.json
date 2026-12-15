@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T05:12:18Z",
+ "updated": "2026-12-15T05:12:13Z",
  "sources": [
-  "Good News Network",
   "Positive News",
+  "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
@@ -11,10 +11,289 @@
   "Grist",
   "Africanews"
  ],
- "count": 127,
- "last_run": "run-20261214T0512Z.json",
- "note": "13 new, 45 skipped, 6 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 122,
+ "last_run": "run-20261215T0512Z.json",
+ "note": "14 new, 43 skipped, 19 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-injured-olive-ridley-turtle-gets-prosthetic-flipper",
+   "title": "Injured sea turtle swims again with a silicone prosthetic flipper",
+   "summary": "An artist in Maharashtra helped develop a silicone flipper for an olive ridley turtle rescued off the coast in 2020, letting it swim again.",
+   "why": "Helps one animal and shows a workable rescue method.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
+   "score": 7,
+   "category": "Animals",
+   "region": "Maharashtra, India",
+   "published": "2026-12-15T05:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una tortuga marina ferida torna a nedar amb una aleta protèsica de silicona",
+     "summary": "Un artista de Maharashtra va ajudar a desenvolupar una aleta de silicona per a una tortuga olivàcia rescatada a la costa el 2020, cosa que li ha permès tornar a nedar.",
+     "why": "Ajuda un animal i mostra un mètode de rescat viable."
+    },
+    "fr": {
+     "title": "Une tortue marine blessée nage à nouveau grâce à une nageoire prothétique en silicone",
+     "summary": "Un artiste du Maharashtra a contribué à concevoir une nageoire en silicone pour une tortue olivâtre recueillie au large de la côte en 2020, ce qui lui permet de nouveau de nager.",
+     "why": "Elle aide un animal et montre une méthode de sauvetage applicable."
+    },
+    "ru": {
+     "title": "Раненая морская черепаха снова плавает благодаря силиконовому протезу ласты",
+     "summary": "Художник из Махараштры помог создать силиконовую ласту для оливковой ридлеевой черепахи, спасённой у побережья в 2020 году, благодаря чему она снова может плавать.",
+     "why": "Помогает одному животному и демонстрирует работоспособный метод спасения."
+    }
+   }
+  },
+  {
+   "id": "rtbc-teachers-bring-food-into-classrooms",
+   "title": "Teachers use food and nutrition to teach school subjects",
+   "summary": "Teachers in the US are using cooking and food to teach subjects such as science and literature, helped by groups like Pilot Light and new food education programs.",
+   "why": "Practical classroom approach spreading, though still limited in reach.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+   "score": 6,
+   "category": "Society",
+   "region": "United States",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Els docents fan servir l'alimentació i la nutrició per ensenyar matèries escolars",
+     "summary": "Als Estats Units, els docents fan servir la cuina i els aliments per ensenyar matèries com ciències i literatura, amb l'ajuda de grups com Pilot Light i de nous programes d'educació alimentària.",
+     "why": "L'enfocament pràctic a l'aula s'estén, tot i que encara té un abast limitat."
+    },
+    "fr": {
+     "title": "Des enseignants utilisent l'alimentation et la nutrition pour enseigner des matières scolaires",
+     "summary": "Aux États-Unis, des enseignants utilisent la cuisine et l'alimentation pour enseigner des matières comme les sciences et la littérature, avec l'aide de groupes comme Pilot Light et de nouveaux programmes d'éducation alimentaire.",
+     "why": "Cette approche concrète en classe se répand, mais sa portée reste limitée."
+    },
+    "ru": {
+     "title": "Учителя используют еду и питание для преподавания школьных предметов",
+     "summary": "В США учителя используют приготовление пищи и продукты для преподавания таких предметов, как естественные науки и литература, при поддержке таких групп, как Pilot Light, и новых программ по пищевому образованию.",
+     "why": "Практический подход к обучению в классе распространяется, хотя его охват пока ограничен."
+    }
+   }
+  },
+  {
+   "id": "sd-ancient-australians-hunted-varied-animals",
+   "title": "Bones show ancient Australians hunted many animal types deliberately",
+   "summary": "Animal remains from nearly 50,000 years ago suggest people in Australia hunted a wide range of species on purpose, challenging the view that diets only broadened later.",
+   "why": "Interesting research that improves understanding of human history.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Australia",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "Oceania",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Els ossos demostren que els antics australians caçaven deliberadament molts tipus d'animals",
+     "summary": "Restes animals de fa gairebé 50.000 anys suggereixen que a Austràlia la gent caçava intencionadament una àmplia varietat d'espècies, cosa que qüestiona la idea que la dieta només es va ampliar més tard.",
+     "why": "Recerca interessant que millora la comprensió de la història humana."
+    },
+    "fr": {
+     "title": "Des ossements montrent que les anciens Australiens chassaient délibérément de nombreuses espèces animales",
+     "summary": "Des restes animaux vieux de près de 50 000 ans suggèrent qu'en Australie, les humains chassaient intentionnellement une grande variété d'espèces, ce qui remet en cause l'idée que le régime alimentaire ne s'est diversifié que plus tard.",
+     "why": "Une recherche intéressante qui améliore la compréhension de l'histoire humaine."
+    },
+    "ru": {
+     "title": "Кости показывают, что древние австралийцы намеренно охотились на множество видов животных",
+     "summary": "Остатки животных возрастом почти 50 000 лет указывают на то, что жители Австралии целенаправленно охотились на широкий круг видов, что ставит под сомнение представление о том, что рацион расширился лишь позднее.",
+     "why": "Интересное исследование, которое углубляет понимание истории человечества."
+    }
+   }
+  },
+  {
+   "id": "sd-language-logic-predict-childrens-math",
+   "title": "Language and reasoning skills strongly predict children's maths ability",
+   "summary": "Researchers found language comprehension and logical reasoning predict maths skill, a finding that could change how educators support children who struggle.",
+   "why": "Useful finding for teaching, not yet applied in classrooms.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "La comprensió lingüística i el raonament lògic prediuen fortament la capacitat matemàtica dels infants",
+     "summary": "Els investigadors han constatat que la comprensió del llenguatge i el raonament lògic prediuen el nivell en matemàtiques, una troballa que podria canviar la manera com els educadors ajuden els infants que tenen dificultats.",
+     "why": "Troballa útil per a l'ensenyament, encara no aplicada a les aules."
+    },
+    "fr": {
+     "title": "La compréhension du langage et le raisonnement prédisent fortement les capacités en mathématiques des enfants",
+     "summary": "Des chercheurs ont constaté que la compréhension du langage et le raisonnement logique prédisent le niveau en mathématiques, une découverte susceptible de changer la façon dont les éducateurs soutiennent les enfants en difficulté.",
+     "why": "Résultat utile pour l'enseignement, mais pas encore appliqué dans les classes."
+    },
+    "ru": {
+     "title": "Понимание языка и логическое мышление во многом предсказывают способности детей к математике",
+     "summary": "Исследователи выяснили, что понимание речи и логическое рассуждение предсказывают успехи в математике. Это открытие может изменить подход педагогов к поддержке детей, которым математика даётся с трудом.",
+     "why": "Полезный для преподавания результат, который пока не внедрён в классах."
+    }
+   }
+  },
+  {
+   "id": "sd-roman-telescope-deep-galaxy-image",
+   "title": "Roman Space Telescope image shows thousands of galaxies",
+   "summary": "NASA's Roman Space Telescope captured a single image spanning billions of light-years, revealing thousands of galaxies, collisions and gravitational lensing.",
+   "why": "A scientific milestone with wide public interest.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una imatge del telescopi espacial Roman mostra milers de galàxies",
+     "summary": "El telescopi espacial Roman de la NASA ha captat una única imatge que abasta milers de milions d'anys llum i mostra milers de galàxies, col·lisions i lents gravitatòries.",
+     "why": "Una fita científica amb un gran interès públic."
+    },
+    "fr": {
+     "title": "Une image du télescope spatial Roman montre des milliers de galaxies",
+     "summary": "Le télescope spatial Roman de la NASA a capturé une seule image couvrant des milliards d'années-lumière, qui révèle des milliers de galaxies, des collisions et des effets de lentille gravitationnelle.",
+     "why": "Une étape scientifique qui suscite un large intérêt du public."
+    },
+    "ru": {
+     "title": "Снимок телескопа «Роман» показывает тысячи галактик",
+     "summary": "Космический телескоп «Роман» NASA получил единый снимок, охватывающий миллиарды световых лет, на котором видны тысячи галактик, их столкновения и гравитационное линзирование.",
+     "why": "Научная веха, вызывающая большой интерес у широкой публики."
+    }
+   }
+  },
+  {
+   "id": "mb-himalayan-frog-rediscovered-after-40-years",
+   "title": "Himalayan frog not seen since 1985 is found again in India",
+   "summary": "Researchers confirmed the Dehradun stream frog in Uttarakhand for the first time in over 40 years, though only two individuals were found across 14 surveys.",
+   "why": "Encouraging rediscovery, but the species remains very rare.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Uttarakhand, India",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una granota himalaiana no vista des del 1985 torna a ser trobada a l'Índia",
+     "summary": "Els investigadors han confirmat la presència de la granota de rierol de Dehradun a Uttarakhand per primera vegada en més de 40 anys, tot i que només es van trobar dos exemplars en 14 prospeccions.",
+     "why": "Redescoberta esperançadora, però l'espècie continua sent molt rara."
+    },
+    "fr": {
+     "title": "Une grenouille de l'Himalaya non observée depuis 1985 retrouvée en Inde",
+     "summary": "Des chercheurs ont confirmé la présence de la grenouille de ruisseau de Dehradun dans l'Uttarakhand pour la première fois depuis plus de 40 ans, mais seuls deux individus ont été trouvés lors de 14 relevés.",
+     "why": "Une redécouverte encourageante, mais l'espèce reste très rare."
+    },
+    "ru": {
+     "title": "Гималайская лягушка, не виденная с 1985 года, вновь найдена в Индии",
+     "summary": "Исследователи впервые за более чем 40 лет подтвердили наличие дехрадунской ручьевой лягушки в Уттаракханде, однако за 14 обследований были найдены всего две особи.",
+     "why": "Обнадеживающая повторная находка, но вид остаётся очень редким."
+    }
+   }
+  },
+  {
+   "id": "tbi-rajasthan-hunar-tribe-tyre-upcycling-livelihoods",
+   "title": "Rajasthan initiative turns old tyres into furniture and sculptures, creating income",
+   "summary": "The Hunar Tribe project trains tribal youth to make furniture, sculptures and playgrounds from discarded tyres, metal and plastic, with over 100 people earning from it.",
+   "why": "Local jobs and less waste, at community scale.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
+   "score": 7,
+   "category": "Society",
+   "region": "Rajasthan, India",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una iniciativa del Rajasthan transforma pneumàtics vells en mobles i escultures i genera ingressos",
+     "summary": "El projecte Hunar Tribe forma joves de comunitats tribals perquè fabriquin mobles, escultures i parcs infantils amb pneumàtics, metall i plàstic descartats, i més de 100 persones en obtenen ingressos.",
+     "why": "Ocupació local i menys residus, a escala comunitària."
+    },
+    "fr": {
+     "title": "Une initiative du Rajasthan transforme de vieux pneus en meubles et sculptures, créant des revenus",
+     "summary": "Le projet Hunar Tribe forme des jeunes de communautés tribales à fabriquer meubles, sculptures et aires de jeux à partir de pneus, de métal et de plastique mis au rebut, et plus de 100 personnes en tirent un revenu.",
+     "why": "Des emplois locaux et moins de déchets, à l'échelle d'une communauté."
+    },
+    "ru": {
+     "title": "В Раджастхане старые шины превращают в мебель и скульптуры, создавая источник дохода",
+     "summary": "Проект Hunar Tribe обучает молодёжь из племенных общин изготавливать мебель, скульптуры и игровые площадки из выброшенных шин, металла и пластика; более 100 человек уже получают от этого доход.",
+     "why": "Местные рабочие места и меньше отходов в масштабах общины."
+    }
+   }
+  },
+  {
+   "id": "tbi-teen-builds-satellite-weather-receiver-himalayan-villages",
+   "title": "Teen builds offline weather receiver for Himalayan villages",
+   "summary": "A Class 12 student in Hyderabad built SummitSathi, a device that receives satellite cloud images without internet, planned for use in ten Himalayan villages.",
+   "why": "Promising local innovation, not yet deployed widely.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/innovation/aagam-jain-summitsathi-satellite-weather-receiver-12907538",
+   "score": 7,
+   "category": "Science",
+   "region": "Hyderabad, India",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un adolescent construeix un receptor meteorològic sense connexió per a viles de l'Himàlaia",
+     "summary": "Un estudiant de l'últim curs de secundària d'Hyderabad ha construït SummitSathi, un dispositiu que rep imatges satel·litàries de núvols sense necessitat d'internet, previst per a deu viles de l'Himàlaia.",
+     "why": "Innovació local prometedora, encara no desplegada gaire."
+    },
+    "fr": {
+     "title": "Un adolescent conçoit un récepteur météo hors ligne pour des villages de l'Himalaya",
+     "summary": "Un élève de terminale de Hyderabad a conçu SummitSathi, un appareil qui reçoit des images satellite de nuages sans connexion internet, destiné à dix villages de l'Himalaya.",
+     "why": "Une innovation locale prometteuse, pas encore largement déployée."
+    },
+    "ru": {
+     "title": "Подросток создал автономный приёмник метеоснимков для гималайских деревень",
+     "summary": "Ученик 12 класса из Хайдарабада создал SummitSathi, устройство, которое принимает спутниковые снимки облачности без доступа к интернету; его планируют установить в десяти гималайских деревнях.",
+     "why": "Перспективная местная разработка, которая пока не внедрена широко."
+    }
+   }
+  },
+  {
+   "id": "tbi-valmiki-tiger-reserve-tigers-rise-10-to-54",
+   "title": "Valmiki Tiger Reserve in Bihar recognised as tiger numbers rise from 10 to 54",
+   "summary": "Valmiki Tiger Reserve won runner-up in a national corridor conservation category at the 2026 TOFT awards, with its tiger population growing from 10 to 54.",
+   "why": "Clear conservation recovery of an endangered species.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+   "score": 8,
+   "category": "Animals",
+   "region": "Bihar, India",
+   "published": "2026-12-14T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "La reserva de tigres de Valmiki, a Bihar, és reconeguda mentre el nombre de tigres puja de 10 a 54",
+     "summary": "La reserva de tigres de Valmiki va obtenir el segon lloc en la categoria nacional de conservació de corredors dels premis TOFT 2026, amb una població de tigres que ha crescut de 10 a 54.",
+     "why": "Recuperació clara de la conservació d'una espècie amenaçada."
+    },
+    "fr": {
+     "title": "La réserve de tigres de Valmiki, au Bihar, est récompensée alors que la population de tigres passe de 10 à 54",
+     "summary": "La réserve de tigres de Valmiki a obtenu la deuxième place dans la catégorie nationale de conservation des corridors lors des TOFT Awards 2026, sa population de tigres étant passée de 10 à 54.",
+     "why": "Un rétablissement clair de la conservation d'une espèce menacée."
+    },
+    "ru": {
+     "title": "Заповедник тигров Вальмики в Бихаре отмечен наградой: численность тигров выросла с 10 до 54",
+     "summary": "Заповедник тигров Вальмики занял второе место в национальной номинации по сохранению коридоров на премии TOFT 2026; за это время популяция тигров выросла с 10 до 54 особей.",
+     "why": "Явное восстановление популяции исчезающего вида благодаря охране."
+    }
+   }
+  },
   {
    "id": "tbi-telangana-bharosa-centres",
    "title": "Telangana's Bharosa centres support a young abuse survivor",
@@ -43,6 +322,161 @@
      "title": "Центры Bharosa в Телангане оказывают поддержку человеку, пережившему насилие в детстве",
      "summary": "Человеку в возрасте 21 года, пережившему насилие в детстве, центры Bharosa в Телангане оказали консультации и юридическую поддержку, выходящую за рамки подачи заявления в полицию.",
      "why": "Местная система поддержки, помогающая пострадавшим, но её масштаб ограничен."
+    }
+   }
+  },
+  {
+   "id": "an-maasai-warriors-swap-hunting-for-sports-medals",
+   "title": "Maasai warriors swap hunting for sports at the Maasai Olympics",
+   "summary": "At Kenya's Kimana Conservancy, warriors compete in athletics instead of hunting lions, which has shifted local attitudes toward wildlife.",
+   "why": "Community-led conservation with local effect.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/13/maasai-warriors-trading-hunting-for-sports-medals-in-conservation-push/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Kenya",
+   "published": "2026-12-13T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Guerrers masai canvien la caça per l'esport als Maasai Olympics",
+     "summary": "Al Kimana Conservancy de Kenya, els guerrers competeixen en atletisme en lloc de caçar lleons, cosa que ha canviat l'actitud de la comunitat local envers la fauna.",
+     "why": "Conservació liderada per la comunitat, amb efecte local."
+    },
+    "fr": {
+     "title": "Des guerriers maasaï troquent la chasse contre le sport lors des Maasai Olympics",
+     "summary": "Dans la Kimana Conservancy au Kenya, des guerriers participent à des épreuves d'athlétisme plutôt que de chasser les lions, ce qui a fait évoluer les mentalités locales envers la faune.",
+     "why": "Conservation menée par la communauté, avec un effet local."
+    },
+    "ru": {
+     "title": "Воины масаи променяли охоту на спорт на «Олимпиаде масаи»",
+     "summary": "В заповеднике Кимана в Кении воины соревнуются в лёгкой атлетике вместо охоты на львов, что изменило отношение местных жителей к диким животным.",
+     "why": "Сохранение природы, которое инициирует община, с ощутимым местным эффектом."
+    }
+   }
+  },
+  {
+   "id": "an-rabat-promotes-reading-world-book-capital",
+   "title": "Rabat sets up small public libraries as World Book Capital",
+   "summary": "After being named UNESCO World Book Capital 2026, Rabat placed small public libraries across the city to encourage reading.",
+   "why": "Positive cultural initiative with modest reach.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/13/reading-takes-over-rabat-unesco-world-book-capital-2026/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Morocco",
+   "published": "2026-12-13T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Rabat instal·la petites biblioteques públiques com a Capital Mundial del Llibre",
+     "summary": "Després de ser nomenada Capital Mundial del Llibre 2026 per la UNESCO, Rabat ha distribuït petites biblioteques públiques per la ciutat per fomentar la lectura.",
+     "why": "Iniciativa cultural positiva, amb un abast modest."
+    },
+    "fr": {
+     "title": "Rabat installe de petites bibliothèques publiques en tant que Capitale mondiale du livre",
+     "summary": "Après avoir été nommée Capitale mondiale du livre 2026 par l'UNESCO, Rabat a installé de petites bibliothèques publiques dans toute la ville pour encourager la lecture.",
+     "why": "Initiative culturelle positive, à portée modeste."
+    },
+    "ru": {
+     "title": "Рабат открывает небольшие общественные библиотеки в статусе Всемирной столицы книги",
+     "summary": "Получив звание Всемирной столицы книги 2026 по версии ЮНЕСКО, Рабат разместил по всему городу небольшие общественные библиотеки, чтобы поощрять чтение.",
+     "why": "Позитивная культурная инициатива с ограниченным охватом."
+    }
+   }
+  },
+  {
+   "id": "an-serbia-volunteer-vets-care-for-rescued-dogs",
+   "title": "Volunteer vets treat dogs rescued after Serbian factory blasts",
+   "summary": "Volunteer veterinarians are caring for dogs rescued from Barič after explosions at the Prva Iskra factory that killed 13 people.",
+   "why": "Kindness after a tragedy, but the event itself was deadly.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Serbia",
+   "published": "2026-12-13T12:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Veterinaris voluntaris tracten gossos rescatats després de les explosions en una fàbrica de Sèrbia",
+     "summary": "Veterinaris voluntaris cuiden gossos rescatats a Barič després de les explosions a la fàbrica Prva Iskra, que van causar la mort de 13 persones.",
+     "why": "Gest de solidaritat després d'una tragèdia, però el succés va ser mortal."
+    },
+    "fr": {
+     "title": "Des vétérinaires bénévoles soignent des chiens sauvés après les explosions d'une usine serbe",
+     "summary": "Des vétérinaires bénévoles s'occupent de chiens recueillis à Barič après les explosions de l'usine Prva Iskra, qui ont fait 13 morts.",
+     "why": "Un geste de solidarité après un drame, mais l'événement a été meurtrier."
+    },
+    "ru": {
+     "title": "Волонтёры-ветеринары выхаживают собак, спасённых после взрывов на сербском заводе",
+     "summary": "Волонтёры-ветеринары ухаживают за собаками, спасёнными в Бариче после взрывов на заводе «Прва Искра», в которых погибли 13 человек.",
+     "why": "Проявление доброты после трагедии, но само событие унесло жизни."
+    }
+   }
+  },
+  {
+   "id": "an-budapest-santa-speedo-run-charity",
+   "title": "Runners in Santa hats and swimwear raise money in Budapest",
+   "summary": "About 100 people took part in the 23rd Santa Speedo Run through Budapest, a charity event held in the cold.",
+   "why": "Cheerful local charity event.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest/",
+   "score": 6,
+   "category": "Society",
+   "region": "Hungary",
+   "published": "2026-12-13T12:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Corredors amb barrets de Pare Noel i banyadors recapten diners a Budapest",
+     "summary": "Unes 100 persones van participar en la 23a Santa Speedo Run per Budapest, una cursa benèfica que es va celebrar amb fred.",
+     "why": "Acte benèfic local i alegre."
+    },
+    "fr": {
+     "title": "Des coureurs en bonnets de Père Noël et en maillot de bain collectent des fonds à Budapest",
+     "summary": "Environ 100 personnes ont participé à la 23e Santa Speedo Run à travers Budapest, une course caritative organisée malgré le froid.",
+     "why": "Événement caritatif local et joyeux."
+    },
+    "ru": {
+     "title": "Бегуны в шапках Санта-Клауса и купальниках собирают деньги в Будапеште",
+     "summary": "Около 100 человек приняли участие в 23-м забеге Santa Speedo Run по Будапешту, благотворительном мероприятии, которое прошло на холоде.",
+     "why": "Весёлое местное благотворительное мероприятие."
+    }
+   }
+  },
+  {
+   "id": "an-musee-dorsay-40th-anniversary-party",
+   "title": "Musée d'Orsay marks 40 years with a 1980s-themed party",
+   "summary": "The Paris museum celebrated its 40th anniversary with an 80s disco event staged by Thomas Jolly, the Paris 2024 artistic director.",
+   "why": "Pleasant cultural news with limited impact.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party/",
+   "score": 5,
+   "category": "Culture",
+   "region": "France",
+   "published": "2026-12-13T12:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-15T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "El Museu d'Orsay celebra 40 anys amb una festa d'estil dels vuitanta",
+     "summary": "El museu parisenc va celebrar el seu 40è aniversari amb un esdeveniment de discoteca dels vuitanta a càrrec de Thomas Jolly, director artístic de París 2024.",
+     "why": "Notícia cultural agradable, amb un impacte limitat."
+    },
+    "fr": {
+     "title": "Le musée d'Orsay fête ses 40 ans avec une soirée à thème années 1980",
+     "summary": "Le musée parisien a célébré son 40e anniversaire avec une soirée disco des années 80 mise en scène par Thomas Jolly, directeur artistique de Paris 2024.",
+     "why": "Actualité culturelle agréable, à l'impact limité."
+    },
+    "ru": {
+     "title": "Музей д'Орсе отмечает 40-летие вечеринкой в стиле 1980-х",
+     "summary": "Парижский музей отпраздновал 40-летие диско-вечеринкой в духе 80-х, поставленной Томасом Жолли, художественным руководителем Парижа-2024.",
+     "why": "Приятная культурная новость с ограниченным влиянием."
     }
    }
   },
@@ -3360,595 +3794,6 @@
      "title": "В немецкой пещере найдены две фигурки птиц из слоновой кости возрастом 40 000 лет",
      "summary": "Археологи обнаружили в пещере в Германии две фигурки птиц, вырезанные из мамонтовой кости около 40 000 лет назад. Находка признана открытием года.",
      "why": "Интересное археологическое открытие, не связанное напрямую с благополучием людей."
-    }
-   }
-  },
-  {
-   "id": "sd-homo-erectus-rainforest-southern-china",
-   "title": "Homo erectus lived in tropical rainforest in southern China, teeth suggest",
-   "summary": "Fossilised teeth indicate that Homo erectus lived in dense tropical rainforests in southern China hundreds of thousands of years ago.",
-   "why": "Interesting science that revises human history.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "China",
-   "published": "2026-12-04T23:23:46Z",
-   "continent": "Asia",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Les dents suggereixen que l'Homo erectus vivia en una selva tropical del sud de la Xina",
-     "summary": "Les dents fossilitzades indiquen que l'Homo erectus va viure en densos boscos tropicals del sud de la Xina fa centenars de milers d'anys.",
-     "why": "Ciència interessant que revisa la història humana."
-    },
-    "fr": {
-     "title": "Les dents suggèrent qu'Homo erectus vivait dans une forêt tropicale du sud de la Chine",
-     "summary": "Des dents fossilisées indiquent qu'Homo erectus vivait dans de denses forêts tropicales du sud de la Chine il y a plusieurs centaines de milliers d'années.",
-     "why": "Science intéressante qui révise l'histoire de l'humanité."
-    },
-    "ru": {
-     "title": "Зубы указывают, что Homo erectus жил в тропических лесах на юге Китая",
-     "summary": "Окаменелые зубы свидетельствуют о том, что Homo erectus обитал в густых тропических лесах на юге Китая сотни тысяч лет назад.",
-     "why": "Интересное научное открытие, пересматривающее историю человечества."
-    }
-   }
-  },
-  {
-   "id": "sd-chemistry-rule-cheaper-fuel-cells",
-   "title": "Chemical principle may help make fuel cells cheaper",
-   "summary": "Researchers identified a chemical principle explaining why pairs of atoms can outperform single atoms in energy conversion, which could lower fuel cell costs.",
-   "why": "Early lab-stage insight, with benefits still to be shown.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-   "score": 5,
-   "category": "Energy",
-   "region": "Global",
-   "published": "2026-12-04T23:09:11Z",
-   "continent": "Global",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Un principi químic podria ajudar a abaratir les piles de combustible",
-     "summary": "Investigadors han identificat un principi químic que explica per què parells d'àtoms poden superar els àtoms individuals en la conversió d'energia, cosa que podria reduir el cost de les piles de combustible.",
-     "why": "Idea incipient a escala de laboratori, els beneficis encara s'han de demostrar."
-    },
-    "fr": {
-     "title": "Un principe chimique pourrait aider à réduire le coût des piles à combustible",
-     "summary": "Des chercheurs ont identifié un principe chimique expliquant pourquoi des paires d'atomes peuvent surpasser des atomes isolés dans la conversion d'énergie, ce qui pourrait faire baisser le coût des piles à combustible.",
-     "why": "Résultat encore au stade du laboratoire, dont les bénéfices restent à démontrer."
-    },
-    "ru": {
-     "title": "Химический принцип может помочь удешевить топливные элементы",
-     "summary": "Исследователи выявили химический принцип, объясняющий, почему пары атомов могут превосходить одиночные атомы в преобразовании энергии, что может снизить стоимость топливных элементов.",
-     "why": "Ранний результат на уровне лабораторных исследований, выгоды ещё предстоит показать."
-    }
-   }
-  },
-  {
-   "id": "sd-giant-weta-recovery-new-zealand",
-   "title": "Giant wetas released to rebuild wild populations in New Zealand",
-   "summary": "Conservationists in New Zealand have released over 11,000 giant wetas, one of the world's largest insects, establishing new wild populations.",
-   "why": "Concrete recovery of a threatened species through breeding and release.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
-   "score": 8,
-   "category": "Animals",
-   "region": "New Zealand",
-   "published": "2026-12-04T22:35:33Z",
-   "continent": "Oceania",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "S'alliberen weta gegants per reconstruir les poblacions salvatges a Nova Zelanda",
-     "summary": "Els conservacionistes de Nova Zelanda han alliberat més de 11.000 weta gegants, un dels insectes més grans del món, i han establert noves poblacions salvatges.",
-     "why": "Recuperació concreta d'una espècie amenaçada mitjançant la cria i l'alliberament."
-    },
-    "fr": {
-     "title": "Des wetas géants relâchés pour reconstituer les populations sauvages en Nouvelle-Zélande",
-     "summary": "Des conservationnistes néo-zélandais ont relâché plus de 11 000 wetas géants, l'un des plus grands insectes du monde, établissant ainsi de nouvelles populations sauvages.",
-     "why": "Rétablissement concret d'une espèce menacée grâce à l'élevage et au relâchement."
-    },
-    "ru": {
-     "title": "Гигантских вет выпустили на волю в Новой Зеландии для восстановления диких популяций",
-     "summary": "Природоохранники Новой Зеландии выпустили более 11 000 гигантских вет, одних из крупнейших насекомых в мире, и создали новые дикие популяции.",
-     "why": "Реальное восстановление угрожаемого вида благодаря разведению и выпуску в природу."
-    }
-   }
-  },
-  {
-   "id": "an-south-africa-union-buildings-unesco",
-   "title": "South Africa's Union Buildings receive UNESCO World Heritage plaque",
-   "summary": "The Union Buildings in Pretoria received a UNESCO World Heritage plaque, recognising the site's role in the country's struggle for freedom and democracy.",
-   "why": "Recognition of cultural heritage that benefits the country.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/04/south-africas-union-buildings-receive-unesco-heritage-recognition/",
-   "score": 6,
-   "category": "Culture",
-   "region": "South Africa",
-   "published": "2026-12-04T20:57:39Z",
-   "continent": "Africa",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els Union Buildings de Sud-àfrica reben una placa de patrimoni mundial de la UNESCO",
-     "summary": "Els Union Buildings de Pretòria han rebut una placa de patrimoni mundial de la UNESCO, que reconeix el paper del lloc en la lluita del país per la llibertat i la democràcia.",
-     "why": "Reconeixement del patrimoni cultural que beneficia el país."
-    },
-    "fr": {
-     "title": "Les Union Buildings d'Afrique du Sud reçoivent une plaque du patrimoine mondial de l'UNESCO",
-     "summary": "Les Union Buildings de Pretoria ont reçu une plaque du patrimoine mondial de l'UNESCO, qui reconnaît le rôle du site dans la lutte du pays pour la liberté et la démocratie.",
-     "why": "Reconnaissance d'un patrimoine culturel bénéfique pour le pays."
-    },
-    "ru": {
-     "title": "Здание Union Buildings в ЮАР получило табличку объекта всемирного наследия ЮНЕСКО",
-     "summary": "Здание Union Buildings в Претории получило табличку объекта всемирного наследия ЮНЕСКО, которая отмечает роль этого места в борьбе страны за свободу и демократию.",
-     "why": "Признание культурного наследия, которое приносит пользу стране."
-    }
-   }
-  },
-  {
-   "id": "mb-renewables-keep-growing-despite-talks",
-   "title": "Renewable power keeps growing worldwide",
-   "summary": "Wind and solar electricity have grown sharply over the past decade and continue to expand, even after the latest UN climate talks ended without agreement.",
-   "why": "Steady real-world growth in clean power, though talks stalled.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
-   "score": 7,
-   "category": "Energy",
-   "region": "Global",
-   "published": "2026-12-04T20:51:28Z",
-   "continent": "Global",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "L'energia renovable continua creixent arreu del món",
-     "summary": "L'electricitat eòlica i solar ha crescut amb força durant l'última dècada i continua expandint-se, fins i tot després que les darreres negociacions climàtiques de l'ONU acabessin sense acord.",
-     "why": "Creixement constant de l'energia neta sobre el terreny, tot i que les negociacions s'han estancat."
-    },
-    "fr": {
-     "title": "L'énergie renouvelable continue de progresser dans le monde",
-     "summary": "La production d'électricité éolienne et solaire a fortement augmenté au cours de la dernière décennie et continue de croître, même après la fin sans accord des dernières négociations climatiques de l'ONU.",
-     "why": "Croissance constante de l'énergie propre sur le terrain, malgré le blocage des négociations."
-    },
-    "ru": {
-     "title": "Производство возобновляемой энергии во всём мире продолжает расти",
-     "summary": "Выработка электроэнергии из ветра и солнца за последнее десятилетие резко выросла и продолжает расти, несмотря на то что последние климатические переговоры ООН завершились без соглашения.",
-     "why": "Устойчивый реальный рост чистой энергетики, хотя переговоры зашли в тупик."
-    }
-   }
-  },
-  {
-   "id": "an-seychelles-champion-of-the-earth-marine",
-   "title": "Seychelles named UN Champion of the Earth for marine conservation",
-   "summary": "The UN Environment Programme honoured Seychelles as a Champion of the Earth for its leadership in marine conservation.",
-   "why": "Recognition of lasting ocean protection by a small nation.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/04/environment-seychelles-wins-un-award-for-marine-conservation/",
-   "score": 8,
-   "category": "Environment",
-   "region": "Seychelles",
-   "published": "2026-12-04T20:19:38Z",
-   "continent": "Africa",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Les Seychelles reben el títol de Campiones de la Terra de l'ONU per la conservació marina",
-     "summary": "El Programa de les Nacions Unides per al Medi Ambient ha distingit les Seychelles com a Campiones de la Terra pel seu lideratge en la conservació marina.",
-     "why": "Reconeixement de la protecció duradora dels oceans per part d'un petit estat."
-    },
-    "fr": {
-     "title": "Les Seychelles distinguées Champion de la Terre de l'ONU pour la conservation marine",
-     "summary": "Le Programme des Nations unies pour l'environnement a honoré les Seychelles en leur décernant le titre de Champion de la Terre pour leur leadership en matière de conservation marine.",
-     "why": "Reconnaissance de la protection durable des océans par un petit pays."
-    },
-    "ru": {
-     "title": "Сейшельские Острова удостоены звания «Чемпион Земли» ООН за охрану морской среды",
-     "summary": "Программа ООН по окружающей среде отметила Сейшельские Острова званием «Чемпион Земли» за лидерство в сохранении морской среды.",
-     "why": "Признание долговременной защиты океана небольшой страной."
-    }
-   }
-  },
-  {
-   "id": "sd-blue-suckers-missouri-river-130-years",
-   "title": "Blue suckers in Montana's Missouri River found to live over 130 years",
-   "summary": "Researchers found that blue suckers in Montana's Missouri River can live more than 130 years, among the longest-lived fish in North America.",
-   "why": "Surprising find that signals long-lived, resilient fish populations.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-   "score": 6,
-   "category": "Animals",
-   "region": "Montana, USA",
-   "published": "2026-12-04T17:53:21Z",
-   "continent": "North America",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Es comprova que els peixos blue sucker del riu Missouri, a Montana, poden viure més de 130 anys",
-     "summary": "Investigadors han descobert que els blue sucker del riu Missouri, a Montana, poden viure més de 130 anys, cosa que els situa entre els peixos amb més esperança de vida d'Amèrica del Nord.",
-     "why": "Descobriment sorprenent que indica poblacions de peixos longeus i resistents."
-    },
-    "fr": {
-     "title": "Des blue suckers du fleuve Missouri, dans le Montana, peuvent vivre plus de 130 ans",
-     "summary": "Des chercheurs ont découvert que les blue suckers du fleuve Missouri, dans le Montana, peuvent vivre plus de 130 ans, ce qui en fait l'un des poissons les plus longévifs d'Amérique du Nord.",
-     "why": "Découverte surprenante, signe de populations de poissons longévives et résistantes."
-    },
-    "ru": {
-     "title": "Голубые сосуны из реки Миссури в Монтане могут жить более 130 лет",
-     "summary": "Исследователи установили, что голубые сосуны из реки Миссури в штате Монтана могут жить более 130 лет, что делает их одними из самых долгоживущих рыб Северной Америки.",
-     "why": "Неожиданное открытие, указывающее на долгоживущие и устойчивые популяции рыб."
-    }
-   }
-  },
-  {
-   "id": "mb-seabird-chicks-plastic-lord-howe",
-   "title": "Seabird chicks that eat plastic are less likely to return to breed",
-   "summary": "Researchers on Lord Howe Island found that sable shearwater chicks that ingested plastic were less likely to return to the colony to breed.",
-   "why": "Useful evidence of plastic harm, which can support action.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
-   "score": 3,
-   "category": "Animals",
-   "region": "Lord Howe Island, Australia",
-   "published": "2026-12-04T16:53:20Z",
-   "continent": "Oceania",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els pollets d'aus marines que mengen plàstic tenen menys probabilitats de tornar a criar",
-     "summary": "Investigadors de Lord Howe Island han constatat que els pollets de sable shearwater que han ingerit plàstic tenen menys probabilitats de tornar a la colònia per criar.",
-     "why": "Proves útils del dany que causa el plàstic, que poden ajudar a impulsar mesures."
-    },
-    "fr": {
-     "title": "Les poussins d'oiseaux de mer qui mangent du plastique sont moins susceptibles de revenir se reproduire",
-     "summary": "Des chercheurs de Lord Howe Island ont constaté que les poussins de sable shearwater ayant ingéré du plastique étaient moins susceptibles de revenir à la colonie pour se reproduire.",
-     "why": "Des preuves utiles des dégâts du plastique, susceptibles d'appuyer l'action."
-    },
-    "ru": {
-     "title": "Птенцы морских птиц, которые едят пластик, реже возвращаются на гнездовья для размножения",
-     "summary": "Исследователи с острова Лорд-Хау выяснили, что птенцы sable shearwater, проглотившие пластик, реже возвращались в колонию для размножения.",
-     "why": "Полезные доказательства вреда пластика, которые могут подтолкнуть к действиям."
-    }
-   }
-  },
-  {
-   "id": "mb-great-desert-skink-indigenous-conservation",
-   "title": "Indigenous-led conservation protects Australia's great desert skink",
-   "summary": "The vulnerable great desert skink, which lives in family groups in shared burrows, is finding protection through conservation led by Indigenous communities in Australia.",
-   "why": "Community-led protection helps a vulnerable species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Australia",
-   "published": "2026-12-04T16:35:30Z",
-   "continent": "Oceania",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Una conservació liderada per comunitats indígenes protegeix l'escinc gran del desert d'Austràlia",
-     "summary": "L'escinc gran del desert, una espècie vulnerable que viu en grups familiars en caus compartits, està guanyant protecció gràcies a la conservació liderada per comunitats indígenes d'Austràlia.",
-     "why": "La protecció impulsada per la comunitat ajuda una espècie vulnerable."
-    },
-    "fr": {
-     "title": "Une conservation menée par des peuples autochtones protège le grand scinque du désert australien",
-     "summary": "Le grand scinque du désert, espèce vulnérable qui vit en groupes familiaux dans des terriers partagés, bénéficie d'une protection grâce à une conservation menée par des communautés autochtones en Australie.",
-     "why": "La protection portée par la communauté aide une espèce vulnérable."
-    },
-    "ru": {
-     "title": "Охрана, организованная коренными народами, защищает большого пустынного сцинка Австралии",
-     "summary": "Уязвимый большой пустынный сцинк, который живёт семейными группами в общих норах, получает защиту благодаря природоохранным программам, которые ведут коренные общины Австралии.",
-     "why": "Защита, организованная местными сообществами, помогает уязвимому виду."
-    }
-   }
-  },
-  {
-   "id": "mb-secretary-bird-chicks-chester-zoo",
-   "title": "Five endangered secretary bird chicks hatch at Chester Zoo",
-   "summary": "Chester Zoo in the UK has hatched five secretary bird chicks for the first time, a boost for a highly endangered species from Africa.",
-   "why": "A first breeding success for an endangered species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Chester, UK",
-   "published": "2026-12-04T16:02:29Z",
-   "continent": "Europe",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Cinc polls d'ocell secretari eclosionen al zoo de Chester",
-     "summary": "El zoo de Chester, al Regne Unit, ha fet eclosionar per primera vegada cinc polls d'ocell secretari, un impuls per a una espècie africana molt amenaçada.",
-     "why": "Un primer èxit reproductor d'una espècie amenaçada."
-    },
-    "fr": {
-     "title": "Cinq poussins de messager sagittaire, espèce menacée, éclosent au zoo de Chester",
-     "summary": "Le zoo de Chester, au Royaume-Uni, a fait éclore pour la première fois cinq poussins de messager sagittaire, une bonne nouvelle pour cette espèce africaine fortement menacée.",
-     "why": "Une première réussite de reproduction pour une espèce en danger."
-    },
-    "ru": {
-     "title": "В зоопарке Честер вылупились пять птенцов секретарской птицы, находящейся под угрозой исчезновения",
-     "summary": "Зоопарк Честер в Великобритании впервые вывел пять птенцов секретарской птицы, что стало важным успехом для сильно сократившегося африканского вида.",
-     "why": "Первый успех в размножении вида, находящегося под угрозой исчезновения."
-    }
-   }
-  },
-  {
-   "id": "an-sydney-bondi-hanukkah-lights",
-   "title": "Sydney marks Hanukkah with 6,200 handmade lights at Bondi Beach",
-   "summary": "About 6,200 handmade lights lit Bondi Beach on the first night of Hanukkah, honouring victims of last year's attack.",
-   "why": "A community act of remembrance and solidarity.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims/",
-   "score": 5,
-   "category": "Society",
-   "region": "Sydney, Australia",
-   "published": "2026-12-04T15:51:02Z",
-   "continent": "Oceania",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Sydney celebra Hanukkah amb 6.200 llums fetes a mà a la platja de Bondi",
-     "summary": "Unes 6.200 llums fetes a mà il·luminaren la platja de Bondi la primera nit de Hanukkah, en homenatge a les víctimes de l'atac de l'any passat.",
-     "why": "Un acte comunitari de record i solidaritat."
-    },
-    "fr": {
-     "title": "Sydney célèbre Hanouka avec 6 200 lumières artisanales à Bondi Beach",
-     "summary": "Quelque 6 200 lumières artisanales ont illuminé la plage de Bondi la première nuit de Hanouka, en hommage aux victimes de l'attaque de l'an dernier.",
-     "why": "Un geste communautaire de mémoire et de solidarité."
-    },
-    "ru": {
-     "title": "Сидней отмечает Хануку 6 200 самодельными огнями на пляже Бонди",
-     "summary": "Около 6 200 самодельных огней зажглись на пляже Бонди в первую ночь Хануки в память о жертвах прошлогоднего нападения.",
-     "why": "Общинный акт памяти и солидарности."
-    }
-   }
-  },
-  {
-   "id": "mb-sri-lanka-elephant-social-networks",
-   "title": "Sri Lankan elephant social groups are fracturing, study finds",
-   "summary": "A 12-year study in Udawalawe National Park found that the loss of adult females has split larger elephant groups, which researchers see as a warning sign.",
-   "why": "A concerning trend, but the research gives managers useful guidance.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
-   "score": 3,
-   "category": "Animals",
-   "region": "Sri Lanka",
-   "published": "2026-12-04T15:33:59Z",
-   "continent": "Asia",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi constata que els grups socials dels elefants de Sri Lanka es fragmenten",
-     "summary": "Un estudi de dotze anys al parc nacional d'Udawalawe ha constatat que la pèrdua de femelles adultes ha dividit els grups d'elefants més grans, cosa que els investigadors consideren un senyal d'alerta.",
-     "why": "Una tendència preocupant, però la recerca ofereix orientacions útils als gestors."
-    },
-    "fr": {
-     "title": "Les groupes sociaux des éléphants du Sri Lanka se fragmentent, selon une étude",
-     "summary": "Une étude de douze ans menée dans le parc national d'Udawalawe a montré que la disparition des femelles adultes a scindé les plus grands groupes d'éléphants, ce que les chercheurs considèrent comme un signal d'alerte.",
-     "why": "Une tendance préoccupante, mais la recherche fournit aux gestionnaires des orientations utiles."
-    },
-    "ru": {
-     "title": "Социальные группы слонов Шри-Ланки распадаются, показало исследование",
-     "summary": "Двенадцатилетнее исследование в национальном парке Удавалаве показало, что потеря взрослых самок раскололо крупные группы слонов, что учёные расценивают как тревожный сигнал.",
-     "why": "Тревожная тенденция, но исследование даёт управляющим полезные рекомендации."
-    }
-   }
-  },
-  {
-   "id": "tbi-ahmedabad-free-public-libraries",
-   "title": "Two friends build 13 free public libraries in Ahmedabad",
-   "summary": "Two friends in Ahmedabad have set up 13 free public libraries using a simple take-a-book, leave-a-book exchange model.",
-   "why": "A grassroots effort widening access to books.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/web-stories/young-achievers/ahmedabad-free-public-libraries-your-reading-circle-heet-doshi-om-thakkar-gujarat-12863608",
-   "score": 7,
-   "category": "Society",
-   "region": "Ahmedabad, India",
-   "published": "2026-12-04T14:00:37Z",
-   "continent": "Asia",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Dos amics creen 13 biblioteques públiques gratuïtes a Ahmedabad",
-     "summary": "Dos amics d'Ahmedabad han posat en marxa 13 biblioteques públiques gratuïtes basades en un senzill sistema d'intercanvi: en prens un llibre i en deixes un.",
-     "why": "Una iniciativa de base que amplia l'accés als llibres."
-    },
-    "fr": {
-     "title": "Deux amis créent 13 bibliothèques publiques gratuites à Ahmedabad",
-     "summary": "Deux amis d'Ahmedabad ont mis en place 13 bibliothèques publiques gratuites selon un modèle d'échange simple : on prend un livre, on en laisse un.",
-     "why": "Une initiative citoyenne qui élargit l'accès aux livres."
-    },
-    "ru": {
-     "title": "Два друга создали 13 бесплатных общественных библиотек в Ахмедабаде",
-     "summary": "Два друга из Ахмедабада открыли 13 бесплатных общественных библиотек по простой схеме обмена: взял книгу, оставил книгу.",
-     "why": "Инициатива снизу, которая расширяет доступ к книгам."
-    }
-   }
-  },
-  {
-   "id": "am-plant-based-meat-replace-beef",
-   "title": "Replacing beef with plant-based meat gives the biggest climate gain",
-   "summary": "A global model found that replacing ruminant meat with plant-based alternatives cuts emissions about twice as much as replacing other meats.",
-   "why": "Useful guidance, but a modelling result, not a change yet.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/for-plant-based-meat-replacing-beef-not-all-meat-may-be-the-climate-sweet-spot/?utm_source=rss&utm_medium=rss&utm_campaign=for-plant-based-meat-replacing-beef-not-all-meat-may-be-the-climate-sweet-spot",
-   "score": 5,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-04T13:00:56Z",
-   "continent": "Global",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Substituir la vedella per carn vegetal és el que més beneficia el clima",
-     "summary": "Un model global ha conclòs que substituir la carn de remugants per alternatives vegetals redueix les emissions unes dues vegades més que substituir altres tipus de carn.",
-     "why": "Orientació útil, però es tracta d'un resultat de modelització, no d'un canvi ja produït."
-    },
-    "fr": {
-     "title": "Remplacer le bœuf par de la viande végétale offre le plus grand gain climatique",
-     "summary": "Un modèle mondial révèle que remplacer la viande de ruminants par des alternatives végétales réduit les émissions environ deux fois plus que le remplacement d'autres viandes.",
-     "why": "Conseil utile, mais il s'agit d'un résultat de modélisation, pas encore d'un changement effectif."
-    },
-    "ru": {
-     "title": "Замена говядины растительным мясом даёт наибольшую пользу для климата",
-     "summary": "Глобальная модель показала, что замена мяса жвачных растительными альтернативами сокращает выбросы примерно вдвое сильнее, чем замена других видов мяса.",
-     "why": "Полезная рекомендация, но это результат моделирования, а не уже произошедшее изменение."
-    }
-   }
-  },
-  {
-   "id": "am-replacing-beef-plant-based-emissions",
-   "title": "Replacing beef may cut farm emissions most",
-   "summary": "A Nature Food modelling study suggests swapping ruminant meat for plant-based alternatives captures much of the emissions benefit, with smaller nutritional costs than replacing all livestock foods.",
-   "why": "Model-based finding that targeted swaps could cut emissions with fewer trade-offs.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/for-plant-based-meat-replacing-beef-not-all-meat-may-be-the-climate-sweet-spot/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-04T13:00:56Z",
-   "continent": "Global",
-   "added": "2026-12-08T05:14:24Z",
-   "i18n": {
-    "ca": {
-     "title": "Substituir la carn de vaca podria reduir més les emissions agrícoles",
-     "summary": "Un estudi de modelització publicat a Nature Food suggereix que substituir la carn de remugants per alternatives vegetals aconsegueix gran part del benefici d'emissions, amb menys costos nutricionals que substituir tots els aliments d'origen animal.",
-     "why": "Un model que indica que substitucions dirigides podrien reduir emissions amb menys compensacions."
-    },
-    "fr": {
-     "title": "Remplacer le bœuf pourrait réduire davantage les émissions agricoles",
-     "summary": "Une étude de modélisation publiée dans Nature Food suggère que remplacer la viande de ruminants par des alternatives végétales permet de réaliser une grande partie du gain en émissions, avec des coûts nutritionnels plus faibles que le remplacement de tous les aliments d'origine animale.",
-     "why": "Un modèle indiquant que des substitutions ciblées pourraient réduire les émissions avec moins de compromis."
-    },
-    "ru": {
-     "title": "Замена говядины может сильнее всего сократить выбросы сельского хозяйства",
-     "summary": "Модельное исследование в Nature Food показывает, что замена мяса жвачных растительными альтернативами дает большую часть выгоды по выбросам, с меньшими потерями в питательности, чем замена всех продуктов животного происхождения.",
-     "why": "Результаты моделирования: точечные замены могут сократить выбросы с меньшими компромиссами."
-    }
-   }
-  },
-  {
-   "id": "tbi-hyderabad-stepwells-art-festival",
-   "title": "Hyderabad stepwells become venues for a 40-day art festival",
-   "summary": "Baoli Art Sangam is turning Hyderabad's historic stepwells and heritage sites into spaces for art and music over 40 days.",
-   "why": "Gives heritage sites new life for the community.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/sustainability/baoli-art-sangam-hyderabad-stepwell-art-festival-12866135",
-   "score": 6,
-   "category": "Culture",
-   "region": "Hyderabad, India",
-   "published": "2026-12-04T11:30:00Z",
-   "continent": "Asia",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Els pous escalonats d'Hyderabad acullen un festival d'art de 40 dies",
-     "summary": "Baoli Art Sangam converteix els pous escalonats històrics i els llocs patrimonials d'Hyderabad en espais d'art i música durant 40 dies.",
-     "why": "Dona nova vida als llocs patrimonials per a la comunitat."
-    },
-    "fr": {
-     "title": "Les puits à gradins d'Hyderabad accueillent un festival d'art de 40 jours",
-     "summary": "Baoli Art Sangam transforme les puits à gradins historiques et les sites patrimoniaux d'Hyderabad en espaces d'art et de musique pendant 40 jours.",
-     "why": "Redonne vie aux sites patrimoniaux pour la communauté."
-    },
-    "ru": {
-     "title": "Ступенчатые колодцы Хайдарабада становятся площадками 40-дневного фестиваля искусств",
-     "summary": "Фестиваль Baoli Art Sangam на 40 дней превращает исторические ступенчатые колодцы и объекты наследия Хайдарабада в пространства для искусства и музыки.",
-     "why": "Даёт новую жизнь объектам наследия для местного сообщества."
-    }
-   }
-  },
-  {
-   "id": "an-edmundo-gonzalez-returns-venezuela",
-   "title": "Edmundo Gonzalez returns to Venezuela after 27 months in exile",
-   "summary": "Opposition leader Edmundo Gonzalez returned to Venezuela after 27 months in Spain and was welcomed by crowds of supporters.",
-   "why": "Hopeful for supporters, but the political outcome is uncertain.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
-   "score": 5,
-   "category": "Society",
-   "region": "Venezuela",
-   "published": "2026-12-04T10:20:23Z",
-   "continent": "South America",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Edmundo González torna a Veneçuela després de 27 mesos a l'exili",
-     "summary": "El líder de l'oposició Edmundo González ha tornat a Veneçuela després de 27 mesos a Espanya, i ha estat rebut per multituds de simpatitzants.",
-     "why": "Esperançador per als seguidors, però el resultat polític és incert."
-    },
-    "fr": {
-     "title": "Edmundo González rentre au Venezuela après 27 mois d'exil",
-     "summary": "Le dirigeant de l'opposition Edmundo González est rentré au Venezuela après 27 mois passés en Espagne, accueilli par des foules de partisans.",
-     "why": "Motif d'espoir pour ses partisans, mais l'issue politique reste incertaine."
-    },
-    "ru": {
-     "title": "Эдмундо Гонсалес вернулся в Венесуэлу после 27 месяцев изгнания",
-     "summary": "Лидер оппозиции Эдмундо Гонсалес вернулся в Венесуэлу после 27 месяцев в Испании; его встретили толпы сторонников.",
-     "why": "Вселяет надежду сторонникам, но политический исход остаётся неопределённым."
-    }
-   }
-  },
-  {
-   "id": "mb-model-ecocide-law-latin-america",
-   "title": "Coalition launches model ecocide law for Latin America",
-   "summary": "A coalition has published a Model Ecocide Law for Latin America, a ready-to-adapt legal framework meant to help countries criminalize severe environmental destruction.",
-   "why": "A useful tool, but no country has adopted it yet.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/new-legal-model-aims-to-get-the-crime-of-ecocide-on-the-statute-books-in-latin-america/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Latin America",
-   "published": "2026-12-04T10:00:15Z",
-   "continent": "South America",
-   "added": "2026-12-05T05:12:17Z",
-   "i18n": {
-    "ca": {
-     "title": "Una coalició presenta una llei model contra l'ecocidi per a Amèrica Llatina",
-     "summary": "Una coalició ha publicat una llei model d'ecocidi per a Amèrica Llatina, un marc jurídic llest per adaptar-se i pensat per ajudar els països a criminalitzar la destrucció ambiental greu.",
-     "why": "Una eina útil, però cap país no l'ha adoptat encara."
-    },
-    "fr": {
-     "title": "Une coalition lance une loi type sur l'écocide pour l'Amérique latine",
-     "summary": "Une coalition a publié une loi type sur l'écocide pour l'Amérique latine, un cadre juridique prêt à être adapté, destiné à aider les pays à criminaliser les destructions environnementales graves.",
-     "why": "Un outil utile, mais aucun pays ne l'a encore adopté."
-    },
-    "ru": {
-     "title": "Коалиция представила типовой закон об экоциде для Латинской Америки",
-     "summary": "Коалиция опубликовала типовой закон об экоциде для Латинской Америки: готовую к адаптации правовую основу, которая поможет странам криминализировать серьёзное разрушение окружающей среды.",
-     "why": "Полезный инструмент, но пока ни одна страна его не приняла."
-    }
-   }
-  },
-  {
-   "id": "rtbc-nebraska-london-community-resolutions",
-   "title": "Nebraska group and London startup pursue small community goals",
-   "summary": "A Nebraska group sets small, low-cost goals to improve its community, while a London startup gives discarded Christmas items a second life.",
-   "why": "Small local initiatives with modest but real community benefit.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
-   "score": 6,
-   "category": "Society",
-   "region": "Nebraska, USA",
-   "published": "2026-12-04T08:00:11Z",
-   "continent": "North America",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Un grup de Nebraska i una startup de Londres persegueixen petites metes comunitàries",
-     "summary": "Un grup de Nebraska es fixa metes petites i de baix cost per millorar la seva comunitat, mentre que una startup de Londres dona una segona vida als articles de Nadal que s'han descartat.",
-     "why": "Petites iniciatives locals amb un benefici comunitari modest però real."
-    },
-    "fr": {
-     "title": "Un groupe du Nebraska et une start-up londonienne poursuivent de petits objectifs communautaires",
-     "summary": "Un groupe du Nebraska se fixe de petits objectifs peu coûteux pour améliorer sa communauté, tandis qu'une start-up londonienne donne une seconde vie aux articles de Noël mis au rebut.",
-     "why": "De petites initiatives locales aux retombées modestes mais réelles pour la communauté."
-    },
-    "ru": {
-     "title": "Группа из Небраски и лондонский стартап ставят перед собой небольшие общественные цели",
-     "summary": "Группа из Небраски ставит себе небольшие и недорогие цели по улучшению жизни в своём сообществе, а лондонский стартап даёт вторую жизнь выброшенным рождественским украшениям.",
-     "why": "Небольшие местные инициативы, приносящие скромную, но реальную пользу сообществу."
     }
    }
   }
