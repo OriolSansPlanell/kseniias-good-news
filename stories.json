@@ -1,20 +1,175 @@
 {
- "updated": "2026-12-15T05:12:13Z",
+ "updated": "2026-12-16T05:12:13Z",
  "sources": [
-  "Positive News",
-  "Good News Network",
-  "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Anthropocene Magazine",
   "Grist",
-  "Africanews"
+  "Africanews",
+  "Positive News",
+  "Good News Network",
+  "Reasons to be Cheerful",
+  "Anthropocene Magazine"
  ],
- "count": 122,
- "last_run": "run-20261215T0512Z.json",
- "note": "14 new, 43 skipped, 19 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 125,
+ "last_run": "run-20261216T0512Z.json",
+ "note": "15 new, 42 skipped, 12 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "sd-neurons-suppress-glioma-signals",
+   "title": "Brain neurons found to dampen signals that drive glioma growth",
+   "summary": "Researchers found that inhibitory neurons reduce calcium signalling in glioma cells, weakening machinery that drives brain tumour growth.",
+   "why": "Early basic research that could inform future cancer treatments.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-16T03:15:28Z",
+   "continent": "Global",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Neurones del cervell que atenuen els senyals que impulsen el creixement del glioma",
+     "summary": "Investigadors han descobert que les neurones inhibidores redueixen la senyalització de calci a les cèl·lules del glioma, debilitant la maquinària que impulsa el creixement del tumor cerebral.",
+     "why": "Recerca bàsica inicial que podria orientar futurs tractaments contra el càncer."
+    },
+    "fr": {
+     "title": "Des neurones du cerveau atténuent les signaux qui favorisent la croissance des gliomes",
+     "summary": "Des chercheurs ont constaté que des neurones inhibiteurs réduisent la signalisation calcique dans les cellules de gliome, affaiblissant le mécanisme qui favorise la croissance de la tumeur cérébrale.",
+     "why": "Recherche fondamentale préliminaire susceptible d'éclairer de futurs traitements contre le cancer."
+    },
+    "ru": {
+     "title": "Нейроны мозга приглушают сигналы, которые стимулируют рост глиомы",
+     "summary": "Исследователи выяснили, что тормозные нейроны снижают кальциевую сигнализацию в клетках глиомы, ослабляя механизм, который способствует росту опухоли мозга.",
+     "why": "Ранние фундаментальные исследования, которые могут помочь в будущих методах лечения рака."
+    }
+   }
+  },
+  {
+   "id": "tbi-borrowed-earth-climate-art",
+   "title": "Artist's climate exhibition in Ahmedabad draws over 200 students into discussion",
+   "summary": "Filmmaker and artist Tanmay Shah showed 26 paintings and 32 photographs in Ahmedabad, prompting students to talk about climate change.",
+   "why": "Local art-led climate education.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/tanmay-shah-climate-change-art-borrowed-earth-12912199",
+   "score": 6,
+   "category": "Culture",
+   "region": "Gujarat, India",
+   "published": "2026-12-16T02:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una exposició d'art sobre el clima a Ahmedabad porta més de 200 estudiants al debat",
+     "summary": "El cineasta i artista Tanmay Shah va mostrar 26 pintures i 32 fotografies a Ahmedabad, cosa que va portar els estudiants a parlar del canvi climàtic.",
+     "why": "Educació climàtica local impulsada per l'art."
+    },
+    "fr": {
+     "title": "Une exposition sur le climat à Ahmedabad, signée par un artiste, amène plus de 200 étudiants à débattre",
+     "summary": "Le cinéaste et artiste Tanmay Shah a présenté 26 peintures et 32 photographies à Ahmedabad, incitant les étudiants à parler du changement climatique.",
+     "why": "Sensibilisation locale au climat par l'art."
+    },
+    "ru": {
+     "title": "Климатическая выставка художника в Ахмедабаде вовлекла в обсуждение более 200 студентов",
+     "summary": "Режиссёр и художник Танмай Шах показал в Ахмедабаде 26 картин и 32 фотографии, побудив студентов говорить об изменении климата.",
+     "why": "Местное климатическое просвещение с помощью искусства."
+    }
+   }
+  },
+  {
+   "id": "sd-roman-telescope-blocks-starlight",
+   "title": "Roman telescope demonstrates blocking nearly all of a star's light",
+   "summary": "NASA's Roman Space Telescope showed it can suppress over 99.9999% of a star's light, a step toward directly imaging planets around other stars.",
+   "why": "A real technical step toward imaging exoplanets, though the benefit is for science.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-16T00:19:24Z",
+   "continent": "Global",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "El telescopi Roman demostra que pot bloquejar gairebé tota la llum d'una estrella",
+     "summary": "El telescopi espacial Roman de la NASA ha demostrat que pot suprimir més del 99,9999% de la llum d'una estrella, un pas cap a la imatge directa de planetes d'altres estrelles.",
+     "why": "Un pas tècnic real cap a la detecció d'exoplanetes, tot i que el benefici és per a la ciència."
+    },
+    "fr": {
+     "title": "Le télescope Roman démontre qu'il peut bloquer presque toute la lumière d'une étoile",
+     "summary": "Le télescope spatial Roman de la NASA a montré qu'il peut supprimer plus de 99,9999 % de la lumière d'une étoile, une étape vers l'imagerie directe de planètes autour d'autres étoiles.",
+     "why": "Une avancée technique réelle vers l'imagerie des exoplanètes, bien que le bénéfice soit scientifique."
+    },
+    "ru": {
+     "title": "Телескоп Roman продемонстрировал, что может заблокировать почти весь свет звезды",
+     "summary": "Космический телескоп Roman NASA показал, что способен подавлять более 99,9999% света звезды, — это шаг к прямому наблюдению планет у других звёзд.",
+     "why": "Реальный технический шаг к наблюдению экзопланет, хотя пока польза научная."
+    }
+   }
+  },
+  {
+   "id": "tbi-kerala-grandmother-teaches-letters",
+   "title": "Kerala grandmother has taught children their first letters for a decade",
+   "summary": "A grandmother in Kerala has spent ten years teaching young children to write their first letters in sand.",
+   "why": "Warm community story helping local children.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/senior-citizens/kerala-grandmother-indira-amma-teaching-children-sand-12911645",
+   "score": 6,
+   "category": "Society",
+   "region": "Kerala, India",
+   "published": "2026-12-15T12:01:53Z",
+   "continent": "Asia",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una àvia de Kerala fa deu anys que ensenya als infants les primeres lletres",
+     "summary": "Una àvia de Kerala ha dedicat deu anys a ensenyar als infants petits a escriure les primeres lletres a la sorra.",
+     "why": "Història comunitària entranyable que ajuda els infants de la zona."
+    },
+    "fr": {
+     "title": "Une grand-mère du Kerala enseigne les premières lettres aux enfants depuis dix ans",
+     "summary": "Une grand-mère du Kerala consacre depuis dix ans son temps à apprendre aux jeunes enfants à tracer leurs premières lettres dans le sable.",
+     "why": "Récit communautaire touchant qui aide les enfants de la région."
+    },
+    "ru": {
+     "title": "Бабушка из Кералы уже десять лет учит детей первым буквам",
+     "summary": "Бабушка из Кералы в течение десяти лет учит маленьких детей писать первые буквы на песке.",
+     "why": "Тёплая история сообщества, которая помогает местным детям."
+    }
+   }
+  },
+  {
+   "id": "sd-arginine-alzheimers-mice",
+   "title": "Oral arginine reduces Alzheimer's-linked damage in mice",
+   "summary": "Korean researchers report that oral arginine lowered toxic amyloid buildup in two mouse models of Alzheimer's disease.",
+   "why": "Promising but only in mice so far.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "South Korea",
+   "published": "2026-12-15T10:38:55Z",
+   "continent": "Asia",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "L'arginina oral redueix el dany associat a l'Alzheimer en ratolins",
+     "summary": "Investigadors coreans han informat que l'arginina oral va reduir l'acumulació tòxica d'amiloide en dos models de ratolí de la malaltia d'Alzheimer.",
+     "why": "Prometedor, però de moment només en ratolins."
+    },
+    "fr": {
+     "title": "L'arginine par voie orale réduit les lésions liées à Alzheimer chez la souris",
+     "summary": "Des chercheurs sud-coréens rapportent que l'arginine administrée par voie orale a réduit l'accumulation toxique d'amyloïde dans deux modèles murins de la maladie d'Alzheimer.",
+     "why": "Résultats prometteurs, mais jusqu'ici uniquement chez la souris."
+    },
+    "ru": {
+     "title": "Пероральный аргинин уменьшает повреждения, связанные с болезнью Альцгеймера, у мышей",
+     "summary": "Корейские исследователи сообщают, что пероральный аргинин снизил токсичное накопление амилоида в двух моделях болезни Альцгеймера на мышах.",
+     "why": "Многообещающе, но пока только на мышах."
+    }
+   }
+  },
   {
    "id": "tbi-injured-olive-ridley-turtle-gets-prosthetic-flipper",
    "title": "Injured sea turtle swims again with a silicone prosthetic flipper",
@@ -43,6 +198,192 @@
      "title": "Раненая морская черепаха снова плавает благодаря силиконовому протезу ласты",
      "summary": "Художник из Махараштры помог создать силиконовую ласту для оливковой ридлеевой черепахи, спасённой у побережья в 2020 году, благодаря чему она снова может плавать.",
      "why": "Помогает одному животному и демонстрирует работоспособный метод спасения."
+    }
+   }
+  },
+  {
+   "id": "sd-fire-amoeba-hot-springs",
+   "title": "New amoeba reproduces at temperatures once thought impossible for complex life",
+   "summary": "A newly described amoeba from California hot springs reproduces at about 145°F and survives 158°F by forming a protective cyst.",
+   "why": "Interesting discovery that widens the known limits of life.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "California, USA",
+   "published": "2026-12-15T03:49:38Z",
+   "continent": "North America",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una nova amiba es reprodueix a temperatures que es creien impossibles per a la vida complexa",
+     "summary": "Una amiba descrita recentment a les fonts termals de Califòrnia es reprodueix a uns 145 °F i sobreviu a 158 °F formant un quist protector.",
+     "why": "Descoberta interessant que amplia els límits coneguts de la vida."
+    },
+    "fr": {
+     "title": "Une nouvelle amibe se reproduit à des températures jugées impossibles pour la vie complexe",
+     "summary": "Une amibe récemment décrite, issue de sources chaudes de Californie, se reproduit à environ 145 °F et survit à 158 °F en formant un kyste protecteur.",
+     "why": "Découverte intéressante qui élargit les limites connues du vivant."
+    },
+    "ru": {
+     "title": "Новая амёба размножается при температурах, которые считались невозможными для сложной жизни",
+     "summary": "Недавно описанная амёба из калифорнийских горячих источников размножается примерно при 145 °F и выживает при 158 °F, образуя защитную цисту.",
+     "why": "Интересное открытие, расширяющее известные границы существования жизни."
+    }
+   }
+  },
+  {
+   "id": "mb-monkey-day-species-discoveries",
+   "title": "Monkey Day roundup highlights new species and hopeful signs for rare primates",
+   "summary": "A World Monkey Day roundup notes that over 40% of primate species are threatened, and highlights new discoveries and conservation progress.",
+   "why": "Some hope amid a serious extinction risk.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Global",
+   "published": "2026-12-14T21:46:48Z",
+   "continent": "Global",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Resum del Dia Mundial dels Simis destaca noves espècies i senyals d'esperança per als primats rars",
+     "summary": "Un resum del Dia Mundial dels Simis indica que més del 40% de les espècies de primats estan amenaçades, i destaca noves descobertes i avenços en la conservació.",
+     "why": "Motiu d'esperança enmig d'un risc d'extinció greu."
+    },
+    "fr": {
+     "title": "Journée mondiale des singes : nouvelles espèces et signes encourageants pour les primates rares",
+     "summary": "Un bilan publié à l'occasion de la Journée mondiale des singes indique que plus de 40 % des espèces de primates sont menacées, et met en lumière de nouvelles découvertes et des progrès en matière de conservation.",
+     "why": "Un motif d'espoir face à un grave risque d'extinction."
+    },
+    "ru": {
+     "title": "Обзор ко Всемирному дню обезьян: новые виды и обнадёживающие признаки для редких приматов",
+     "summary": "В обзоре ко Всемирному дню обезьян отмечается, что более 40% видов приматов находятся под угрозой, и рассказывается о новых открытиях и успехах в сохранении видов.",
+     "why": "Повод для надежды на фоне серьёзной угрозы вымирания."
+    }
+   }
+  },
+  {
+   "id": "mb-rio-pink-amazon-rhodolith-reef",
+   "title": "Fishers and a biologist document a hidden rhodolith reef near Rio",
+   "summary": "A biologist and local fishers are mapping rhodolith beds, calcareous algae habitats on the seafloor near Rio de Janeiro.",
+   "why": "Community science that builds support for protecting a little-known habitat.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Rio de Janeiro, Brazil",
+   "published": "2026-12-14T18:24:04Z",
+   "continent": "South America",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Pescadors i un biòleg documenten un arrecife de ròdolits amagat prop de Rio",
+     "summary": "Un biòleg i pescadors locals estan cartografiant els llits de ròdolits, hàbitats d'algues calcàries del fons marí prop de Rio de Janeiro.",
+     "why": "Ciència comunitària que dona suport a la protecció d'un hàbitat poc conegut."
+    },
+    "fr": {
+     "title": "Des pêcheurs et un biologiste documentent un récif de rhodolithes caché près de Rio",
+     "summary": "Un biologiste et des pêcheurs locaux cartographient les lits de rhodolithes, des habitats d'algues calcaires sur le fond marin près de Rio de Janeiro.",
+     "why": "Science participative qui renforce le soutien à la protection d'un habitat peu connu."
+    },
+    "ru": {
+     "title": "Рыбаки и биолог задокументировали скрытый родолитовый риф близ Рио",
+     "summary": "Биолог и местные рыбаки картографируют родолитовые банки — известковые водоросли, образующие среду обитания на морском дне близ Рио-де-Жанейро.",
+     "why": "Научные наблюдения с участием местных жителей помогают отстаивать защиту малоизученной среды обитания."
+    }
+   }
+  },
+  {
+   "id": "mb-sloths-electrocuted-bahia",
+   "title": "Endangered sloths are being electrocuted in a Brazilian beach town",
+   "summary": "Northern maned sloths near Praia do Forte, Bahia, are dying from shocks on power lines as displaced animals cross them.",
+   "why": "Bad for an endangered species, but the cause is fixable.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
+   "score": 3,
+   "category": "Animals",
+   "region": "Bahia, Brazil",
+   "published": "2026-12-14T16:20:52Z",
+   "continent": "South America",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Els peresosos en perill d'extinció moren electrocutats en una població costanera del Brasil",
+     "summary": "Els peresosos de crinera del nord prop de Praia do Forte, a Bahia, moren per descàrregues en les línies elèctriques quan els animals desplaçats les travessen.",
+     "why": "Greu per a una espècie amenaçada, però la causa es pot solucionar."
+    },
+    "fr": {
+     "title": "Des paresseux menacés d'extinction électrocutés dans une station balnéaire brésilienne",
+     "summary": "Les paresseux à crinière du Nord, près de Praia do Forte, dans l'État de Bahia, meurent électrocutés sur les lignes électriques lorsque des animaux déplacés les traversent.",
+     "why": "Grave pour une espèce menacée, mais la cause peut être corrigée."
+    },
+    "ru": {
+     "title": "Исчезающие ленивцы гибнут от удара током в бразильском курортном городке",
+     "summary": "Северные гривистые ленивцы близ Прайя-ду-Форте в штате Баия гибнут от разрядов на линиях электропередачи, когда через них переходят перемещённые животные.",
+     "why": "Плохо для вымирающего вида, но причину можно устранить."
+    }
+   }
+  },
+  {
+   "id": "mb-erect-crested-penguin-survey",
+   "title": "Survey of erect-crested penguins finds boom and bust on sub-Antarctic islands",
+   "summary": "Scientists counted erect-crested penguins on the Bounty and Antipodes Islands using drones and on-foot surveys, giving rare data on a poorly known species.",
+   "why": "Better data helps conservation, though the picture is mixed.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/",
+   "score": 5,
+   "category": "Animals",
+   "region": "Bounty and Antipodes Islands, New Zealand",
+   "published": "2026-12-14T16:03:11Z",
+   "continent": "Oceania",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un cens de pingüins de cresta erecta revela alts i baixos a les illes subantàrtiques",
+     "summary": "Científics han comptat pingüins de cresta erecta a les illes Bounty i Antipodes amb drons i censos a peu, aportant dades poc habituals sobre una espècie poc coneguda.",
+     "why": "Millors dades ajuden a la conservació, tot i que el panorama és variat."
+    },
+    "fr": {
+     "title": "Un recensement des gorfous de Sclater révèle des hausses et des baisses sur les îles subantarctiques",
+     "summary": "Des scientifiques ont dénombré des gorfous de Sclater sur les îles Bounty et Antipodes à l'aide de drones et de relevés à pied, fournissant des données rares sur une espèce mal connue.",
+     "why": "De meilleures données aident à la conservation, même si le tableau est contrasté."
+    },
+    "ru": {
+     "title": "Обследование пингвинов Склейтера выявило подъёмы и спады на субантарктических островах",
+     "summary": "Учёные подсчитали пингвинов Склейтера на островах Баунти и Антиподов с помощью дронов и наземных наблюдений, получив редкие данные о малоизученном виде.",
+     "why": "Более точные данные помогают сохранению, хотя картина неоднозначная."
+    }
+   }
+  },
+  {
+   "id": "mb-wolves-netherlands-comeback",
+   "title": "Wolves in the Netherlands reach an estimated 131 animals",
+   "summary": "Wolves returned to the Netherlands from 2015 and numbered an estimated 131 by 2025, while coexistence with farmers remains contested.",
+   "why": "Wildlife recovery with ongoing human conflict.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/wolves-in-the-netherlands-comeback-contempt-and-coexistence/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Netherlands",
+   "published": "2026-12-14T14:43:02Z",
+   "continent": "Europe",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Els llops als Països Baixos arriben a uns 131 exemplars",
+     "summary": "Els llops han tornat als Països Baixos des de 2015 i el 2025 n'hi havia uns 131, mentre que la convivència amb els ramaders continua sent motiu de controvèrsia.",
+     "why": "Recuperació de la fauna salvatge amb conflicte humà persistent."
+    },
+    "fr": {
+     "title": "Les loups aux Pays-Bas atteignent un effectif estimé à 131 animaux",
+     "summary": "Les loups sont revenus aux Pays-Bas à partir de 2015 et comptaient environ 131 individus en 2025, tandis que la cohabitation avec les agriculteurs reste contestée.",
+     "why": "Retour d'une espèce sauvage, avec des conflits humains persistants."
+    },
+    "ru": {
+     "title": "Численность волков в Нидерландах, по оценкам, достигла 131 особи",
+     "summary": "Волки вернулись в Нидерланды начиная с 2015 года, а к 2025 году их численность оценивалась примерно в 131 особь, при этом сосуществование с фермерами остаётся спорным.",
+     "why": "Восстановление популяции диких животных при сохраняющихся конфликтах с людьми."
     }
    }
   },
@@ -291,6 +632,130 @@
      "title": "Заповедник тигров Вальмики в Бихаре отмечен наградой: численность тигров выросла с 10 до 54",
      "summary": "Заповедник тигров Вальмики занял второе место в национальной номинации по сохранению коридоров на премии TOFT 2026; за это время популяция тигров выросла с 10 до 54 особей.",
      "why": "Явное восстановление популяции исчезающего вида благодаря охране."
+    }
+   }
+  },
+  {
+   "id": "an-kivu-fashion-week-ebola-awareness",
+   "title": "Kivu Fashion Week designer uses runway to raise Ebola awareness",
+   "summary": "At Kivu Fashion Week in Goma, designer Junior Dibizo showed outfits designed to raise awareness of Ebola.",
+   "why": "Creative public-health awareness, with a serious backdrop.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/14/designer-turns-dr-congos-kivu-fashion-week-runway-into-ebola-warning/",
+   "score": 5,
+   "category": "Health",
+   "region": "DR Congo",
+   "published": "2026-12-14T11:04:26Z",
+   "continent": "Africa",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un dissenyador de la Kivu Fashion Week fa servir la passarel·la per sensibilitzar sobre l'ebola",
+     "summary": "A la Kivu Fashion Week de Goma, el dissenyador Junior Dibizo va presentar vestits pensats per sensibilitzar sobre l'ebola.",
+     "why": "Sensibilització creativa en salut pública, amb un rerefons greu."
+    },
+    "fr": {
+     "title": "Lors de la Kivu Fashion Week, un créateur utilise le défilé pour sensibiliser à Ebola",
+     "summary": "À la Kivu Fashion Week de Goma, le créateur Junior Dibizo a présenté des tenues conçues pour sensibiliser à la maladie à virus Ebola.",
+     "why": "Sensibilisation créative à la santé publique, dans un contexte grave."
+    },
+    "ru": {
+     "title": "Дизайнер Kivu Fashion Week использует подиум, чтобы привлечь внимание к Эболе",
+     "summary": "На Kivu Fashion Week в Гоме дизайнер Жюниор Дибизо показал наряды, созданные для повышения осведомлённости об Эболе.",
+     "why": "Творческое информирование в области общественного здравоохранения на фоне серьёзной ситуации."
+    }
+   }
+  },
+  {
+   "id": "an-lagos-pet-carnival",
+   "title": "Lagos pet carnival highlights changing attitudes toward animals",
+   "summary": "Hundreds of Nigerians brought dogs, cats, snakes, birds and horses to a pet event in Lagos.",
+   "why": "Small but positive cultural shift.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/14/lagos-pet-carnival-spotlights-changing-attitudes-toward-animals/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Lagos, Nigeria",
+   "published": "2026-12-14T10:08:17Z",
+   "continent": "Africa",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "El carnaval de mascotes de Lagos reflecteix un canvi d'actitud envers els animals",
+     "summary": "Centenars de nigerians van portar gossos, gats, serps, ocells i cavalls a un esdeveniment de mascotes a Lagos.",
+     "why": "Un canvi cultural petit però positiu."
+    },
+    "fr": {
+     "title": "Un carnaval des animaux de compagnie à Lagos met en lumière l'évolution des mentalités envers les animaux",
+     "summary": "Des centaines de Nigérians ont amené chiens, chats, serpents, oiseaux et chevaux à un événement consacré aux animaux de compagnie à Lagos.",
+     "why": "Un changement culturel modeste mais positif."
+    },
+    "ru": {
+     "title": "Карнавал домашних животных в Лагосе отражает меняющееся отношение к животным",
+     "summary": "Сотни нигерийцев привели собак, кошек, змей, птиц и лошадей на мероприятие для домашних животных в Лагосе.",
+     "why": "Небольшой, но позитивный культурный сдвиг."
+    }
+   }
+  },
+  {
+   "id": "an-somali-airlines-resumes-flying",
+   "title": "Somali Airlines resumes flights after 35 years",
+   "summary": "Somalia's flag carrier has resumed flying, 35 years after operations stopped when civil war began.",
+   "why": "A symbolic step in national recovery.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/14/somali-airlines-resumes-flying-after-a-35-year-absence/",
+   "score": 7,
+   "category": "Society",
+   "region": "Somalia",
+   "published": "2026-12-14T08:54:09Z",
+   "continent": "Africa",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Somali Airlines reprèn els vols després de 35 anys",
+     "summary": "La companyia de bandera de Somàlia ha reprès els vols, 35 anys després que s'aturessin les operacions quan va començar la guerra civil.",
+     "why": "Un pas simbòlic en la recuperació nacional."
+    },
+    "fr": {
+     "title": "Somali Airlines reprend ses vols après 35 ans d'interruption",
+     "summary": "La compagnie aérienne nationale de Somalie a repris ses vols, 35 ans après l'arrêt de ses activités au début de la guerre civile.",
+     "why": "Une étape symbolique dans le relèvement du pays."
+    },
+    "ru": {
+     "title": "Somali Airlines возобновила полёты спустя 35 лет",
+     "summary": "Национальный авиаперевозчик Сомали возобновил полёты через 35 лет после прекращения деятельности с началом гражданской войны.",
+     "why": "Символический шаг в восстановлении страны."
+    }
+   }
+  },
+  {
+   "id": "mb-long-lost-crab-durban-mangrove",
+   "title": "Long-lost crab recorded in a Durban mangrove reserve",
+   "summary": "Camera traps recorded the inverse fiddler crab in a Durban mangrove reserve, the first confirmed sighting in South Africa in years, suggesting restoration is working.",
+   "why": "A recovery sign for mangrove habitat.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+   "score": 7,
+   "category": "Environment",
+   "region": "South Africa",
+   "published": "2026-12-14T06:22:27Z",
+   "continent": "Africa",
+   "added": "2026-12-16T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un cranc desaparegut fa temps és registrat en una reserva de manglars de Durban",
+     "summary": "Càmeres de fototrampeig han registrat el cranc violinista invers en una reserva de manglars de Durban, el primer avistament confirmat a Sud-àfrica en anys, cosa que suggereix que la restauració funciona.",
+     "why": "Un senyal de recuperació de l'hàbitat de manglar."
+    },
+    "fr": {
+     "title": "Un crabe longtemps disparu repéré dans une réserve de mangroves à Durban",
+     "summary": "Des pièges photographiques ont enregistré le crabe-violon inverse dans une réserve de mangroves de Durban, première observation confirmée en Afrique du Sud depuis des années, ce qui laisse penser que la restauration porte ses fruits.",
+     "why": "Signe de rétablissement pour l'habitat des mangroves."
+    },
+    "ru": {
+     "title": "Давно пропавший краб зафиксирован в мангровом заповеднике Дурбана",
+     "summary": "Фотоловушки зафиксировали инверсного краба-скрипача в мангровом заповеднике Дурбана — первое подтверждённое наблюдение в ЮАР за несколько лет, что указывает на успешность восстановления.",
+     "why": "Признак восстановления мангровой среды обитания."
     }
    }
   },
@@ -3422,378 +3887,6 @@
      "title": "Длительный приём мелатонина связан с повышенным риском сердечной недостаточности в крупном исследовании",
      "summary": "Крупное предварительное исследование связало длительный приём мелатонина взрослыми с хронической бессонницей с более частой сердечной недостаточностью, госпитализациями и смертью. Причинность это не доказывает.",
      "why": "Полезное предупреждение: связь предварительная и наблюдательная."
-    }
-   }
-  },
-  {
-   "id": "sd-one-in-five-cancers-shared-weakness",
-   "title": "Researchers identify a protein weakness shared by cancers with a common mutation",
-   "summary": "A protein reshapes DNA structure in cancers carrying a common mutation. Removing it reversed those effects in animal models, pointing to a possible new treatment target.",
-   "why": "Promising but still preclinical, tested only in animals.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-06T12:31:54Z",
-   "continent": "Global",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors identifiquen una debilitat proteica compartida pels càncers amb una mutació habitual",
-     "summary": "Una proteïna remodela l'estructura de l'ADN en càncers que porten una mutació habitual. L'eliminació d'aquesta proteïna va revertir aquests efectes en models animals, cosa que apunta a una possible nova diana terapèutica.",
-     "why": "Prometedor, però encara en fase preclínica i només provat en animals."
-    },
-    "fr": {
-     "title": "Des chercheurs identifient une faiblesse protéique commune aux cancers porteurs d'une mutation courante",
-     "summary": "Une protéine remodèle la structure de l'ADN dans les cancers porteurs d'une mutation courante. Sa suppression a inversé ces effets dans des modèles animaux, ce qui ouvre la voie à une nouvelle cible thérapeutique possible.",
-     "why": "Prometteur, mais encore au stade préclinique et testé uniquement sur des animaux."
-    },
-    "ru": {
-     "title": "Учёные выявили белковую уязвимость, общую для раков с распространённой мутацией",
-     "summary": "Белок изменяет структуру ДНК в раковых клетках, несущих распространённую мутацию. Его удаление обратило эти эффекты в опытах на животных, что указывает на возможную новую мишень для лечения.",
-     "why": "Перспективно, но пока на доклинической стадии и проверено только на животных."
-    }
-   }
-  },
-  {
-   "id": "an-gambia-marble-voting-system",
-   "title": "Gambians take pride in their marble voting system",
-   "summary": "Voters in The Gambia drop marbles into coloured buckets matched to each candidate, and a bell rings for each vote, in a method used in Saturday's election.",
-   "why": "A distinctive, accessible voting tradition.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/06/theres-merit-to-the-marble-gambians-proud-of-unique-voting-system/",
-   "score": 5,
-   "category": "Society",
-   "region": "The Gambia",
-   "published": "2026-12-06T11:16:04Z",
-   "continent": "Africa",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els gambians estan orgullosos del seu sistema de votació amb boles",
-     "summary": "Als votants de Gàmbia els toca deixar anar boles en cubells de colors que corresponen a cada candidat, i una campana sona per a cada vot, en un mètode que s'ha fet servir a les eleccions de dissabte.",
-     "why": "Una tradició electoral distintiva i accessible."
-    },
-    "fr": {
-     "title": "Les Gambiens sont fiers de leur système de vote aux billes",
-     "summary": "Les électeurs gambiens déposent des billes dans des seaux de couleur associés à chaque candidat, et une cloche retentit à chaque vote, selon une méthode utilisée lors du scrutin de samedi.",
-     "why": "Une tradition électorale singulière et accessible."
-    },
-    "ru": {
-     "title": "Гамбийцы гордятся своей системой голосования с помощью шариков",
-     "summary": "Избиратели в Гамбии опускают шарики в цветные ведёрки, соответствующие каждому кандидату, а при каждом голосе звенит колокольчик. Этот метод использовался на субботних выборах.",
-     "why": "Самобытная и доступная избирательная традиция."
-    }
-   }
-  },
-  {
-   "id": "tbi-bhopal-plastic-free-wedding",
-   "title": "Bhopal couple hosts 300 wedding guests without single-use plastic",
-   "summary": "Ashish Garg and Neha Singhal used reusable utensils and seed-ball favours to hold a low-waste wedding in Bhopal, and share their ideas for others.",
-   "why": "A small but replicable example of low-waste celebrations.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/sustainability/sustainable-wedding-ideas-bhopal-couple-india-12866845",
-   "score": 6,
-   "category": "Environment",
-   "region": "Bhopal, India",
-   "published": "2026-12-06T07:45:37Z",
-   "continent": "Asia",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una parella de Bhopal convida 300 convidats a la boda sense plàstic d'un sol ús",
-     "summary": "Ashish Garg i Neha Singhal van fer servir coberts reutilitzables i detalls de boles de llavors per celebrar una boda de pocs residus a Bhopal, i comparteixen les seves idees perquè altres les puguin aplicar.",
-     "why": "Un exemple petit però replicable de celebracions amb pocs residus."
-    },
-    "fr": {
-     "title": "Un couple de Bhopal accueille 300 invités à son mariage sans plastique à usage unique",
-     "summary": "Ashish Garg et Neha Singhal ont utilisé des couverts réutilisables et des petits cadeaux en boules de graines pour organiser un mariage peu générateur de déchets à Bhopal, et partagent leurs idées pour d'autres.",
-     "why": "Un exemple modeste mais reproductible de célébrations à faible impact."
-    },
-    "ru": {
-     "title": "Пара из Бхопала принимает 300 гостей на свадьбе без одноразового пластика",
-     "summary": "Ашиш Гарг и Неха Сингхал использовали многоразовые приборы и сувениры в виде семенных шариков, чтобы провести свадьбу с минимумом отходов в Бхопале, и делятся своими идеями с другими.",
-     "why": "Небольшой, но повторяемый пример свадеб с минимумом отходов."
-    }
-   }
-  },
-  {
-   "id": "tbi-nagaland-flatfenders-jeeps",
-   "title": "Nagaland club restores World War II jeeps and records war memories",
-   "summary": "The Nagaland Flatfenders Club restores vintage jeeps and records the memories of elderly residents who lived through the Battle of Kohima.",
-   "why": "Preserves local history and living memory.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/nagaland-flatfenders-club-world-war-jeeps-12866970",
-   "score": 6,
-   "category": "Culture",
-   "region": "Nagaland, India",
-   "published": "2026-12-06T06:44:21Z",
-   "continent": "Asia",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un club de Nagaland restaura jeeps de la Segona Guerra Mundial i recull records de la guerra",
-     "summary": "El Nagaland Flatfenders Club restaura jeeps antics i recull els records dels residents grans que van viure la batalla de Kohima.",
-     "why": "Conserva la història local i la memòria viva."
-    },
-    "fr": {
-     "title": "Un club du Nagaland restaure des jeeps de la Seconde Guerre mondiale et recueille les souvenirs de guerre",
-     "summary": "Le Nagaland Flatfenders Club restaure des jeeps anciennes et recueille les souvenirs des habitants âgés qui ont vécu la bataille de Kohima.",
-     "why": "Préserve l'histoire locale et la mémoire vivante."
-    },
-    "ru": {
-     "title": "Клуб из Нагаленда восстанавливает джипы времён Второй мировой и записывает воспоминания о войне",
-     "summary": "Клуб Nagaland Flatfenders восстанавливает старинные джипы и записывает воспоминания пожилых жителей, переживших битву при Кохиме.",
-     "why": "Сохраняет местную историю и живую память."
-    }
-   }
-  },
-  {
-   "id": "sd-exercise-matches-nap-memory",
-   "title": "Short workout may match a nap for restoring memory after poor sleep",
-   "summary": "After a sleepless night, 20 minutes of exercise and a 90-minute nap each improved memory test performance by about 22%, through different brain mechanisms.",
-   "why": "A practical, low-cost finding, though from a small experiment.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-06T04:19:35Z",
-   "continent": "Global",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un exercici breu podria igualar una migdiada per recuperar la memòria després d'una mala nit de son",
-     "summary": "Després d'una nit sense dormir, 20 minuts d'exercici i una migdiada de 90 minuts van millorar, cadascun, el rendiment en proves de memòria en un 22 % aproximadament, mitjançant mecanismes cerebrals diferents.",
-     "why": "Un resultat pràctic i de baix cost, tot i que procedeix d'un experiment petit."
-    },
-    "fr": {
-     "title": "Un court entraînement pourrait égaler une sieste pour restaurer la mémoire après une mauvaise nuit",
-     "summary": "Après une nuit blanche, 20 minutes d'exercice et une sieste de 90 minutes ont chacune amélioré d'environ 22 % les performances aux tests de mémoire, par des mécanismes cérébraux différents.",
-     "why": "Un résultat pratique et peu coûteux, bien que issu d'une petite expérience."
-    },
-    "ru": {
-     "title": "Короткая тренировка может заменить дневной сон для восстановления памяти после плохой ночи",
-     "summary": "После бессонной ночи 20 минут физической нагрузки и 90-минутный сон по отдельности улучшили результаты тестов на память примерно на 22 % за счёт разных механизмов мозга.",
-     "why": "Практичный и недорогой вывод, хотя он получен в небольшом эксперименте."
-    }
-   }
-  },
-  {
-   "id": "sd-fusion-turbulence-drop-theory",
-   "title": "Theory explains sudden turbulence drop in fusion plasma",
-   "summary": "EPFL researchers propose how plasma flows and magnetic fields combine to cause a sudden fall in turbulence above a heating threshold, which could help fusion reactors confine heat.",
-   "why": "A theoretical step for fusion energy, far from a working power plant.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-   "score": 5,
-   "category": "Energy",
-   "region": "Switzerland",
-   "published": "2026-12-05T21:29:51Z",
-   "continent": "Europe",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una teoria explica la caiguda sobtada de la turbulència en el plasma de fusió",
-     "summary": "Investigadors de l'EPFL proposen com els fluxos de plasma i els camps magnètics es combinen per provocar una caiguda sobtada de la turbulència per sobre d'un llindar d'escalfament, cosa que podria ajudar els reactors de fusió a confinar la calor.",
-     "why": "Un pas teòric per a l'energia de fusió, lluny d'una central elèctrica en funcionament."
-    },
-    "fr": {
-     "title": "Une théorie explique la chute soudaine de la turbulence dans un plasma de fusion",
-     "summary": "Des chercheurs de l'EPFL proposent comment les écoulements du plasma et les champs magnétiques se combinent pour provoquer une baisse soudaine de la turbulence au-delà d'un seuil de chauffage, ce qui pourrait aider les réacteurs à fusion à confiner la chaleur.",
-     "why": "Une avancée théorique pour l'énergie de fusion, encore loin d'une centrale en fonctionnement."
-    },
-    "ru": {
-     "title": "Теория объясняет внезапное падение турбулентности в термоядерной плазме",
-     "summary": "Исследователи из EPFL предлагают объяснение того, как потоки плазмы и магнитные поля совместно вызывают резкое снижение турбулентности выше порога нагрева, что может помочь термоядерным реакторам удерживать тепло.",
-     "why": "Теоретический шаг для термоядерной энергетики, которая пока далека от работающей электростанции."
-    }
-   }
-  },
-  {
-   "id": "sd-knee-arthritis-trials-review",
-   "title": "Review of 139 trials ranks non-drug options for knee arthritis pain",
-   "summary": "A review of 139 clinical trials covering nearly 10,000 patients found knee braces, hydrotherapy and exercise among the most promising non-drug treatments for knee arthritis pain.",
-   "why": "Practical, drug-free options for a very common condition.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-   "score": 7,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-05T17:50:11Z",
-   "continent": "Global",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Una revisió de 139 assaigs classifica les opcions sense medicaments per al dolor d'artrosi de genoll",
-     "summary": "Una revisió de 139 assaigs clínics, que abasten gairebé 10.000 pacients, ha trobat que les genolleres, la hidroteràpia i l'exercici es compten entre els tractaments sense medicaments més prometedors per al dolor d'artrosi de genoll.",
-     "why": "Opcions pràctiques i sense medicaments per a una afecció molt comuna."
-    },
-    "fr": {
-     "title": "Une revue de 139 essais classe les options non médicamenteuses contre la douleur de l'arthrose du genou",
-     "summary": "Une revue de 139 essais cliniques portant sur près de 10 000 patients a révélé que les genouillères, l'hydrothérapie et l'exercice figurent parmi les traitements non médicamenteux les plus prometteurs contre la douleur de l'arthrose du genou.",
-     "why": "Des options pratiques et sans médicament pour une affection très répandue."
-    },
-    "ru": {
-     "title": "Обзор 139 исследований ранжирует немедикаментозные способы облегчения боли при артрозе коленного сустава",
-     "summary": "Обзор 139 клинических исследований с участием почти 10 000 пациентов показал, что наиболее перспективными немедикаментозными методами лечения боли при артрозе коленного сустава являются коленные бандажи, гидротерапия и упражнения.",
-     "why": "Практичные варианты без лекарств для очень распространённого заболевания."
-    }
-   }
-  },
-  {
-   "id": "gnn-fatu-hiva-monarch-chicks-raised",
-   "title": "Fourth captive-bred chick lifts Fatu Hiva monarch population to 22",
-   "summary": "A captive-bred Fatu Hiva monarch chick was raised successfully on its home island in French Polynesia, bringing the species' total to 22 birds.",
-   "why": "Progress for one of the world's most threatened birds.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Fatu Hiva, French Polynesia",
-   "published": "2026-12-05T16:23:34Z",
-   "continent": "Oceania",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Una quarta cria criada en captivitat porta a 22 la població del monarca de Fatu Hiva",
-     "summary": "Un monarca de Fatu Hiva criat en captivitat s'ha criat amb èxit a la seva illa natal, a la Polinèsia Francesa. L'espècie ja suma 22 ocells.",
-     "why": "Progrés per a un dels ocells més amenaçats del món."
-    },
-    "fr": {
-     "title": "Un quatrième poussin élevé en captivité porte à 22 la population du monarque de Fatu Hiva",
-     "summary": "Un poussin de monarque de Fatu Hiva élevé en captivité a été mené à bien sur son île natale, en Polynésie française. L'espèce compte désormais 22 oiseaux.",
-     "why": "Progrès pour l'un des oiseaux les plus menacés au monde."
-    },
-    "ru": {
-     "title": "Четвёртый птенец, выращенный в неволе, поднял численность монарха с Фату-Хива до 22 птиц",
-     "summary": "Птенец фату-хивского монарха, выращенный в неволе, успешно вырос на родном острове во Французской Полинезии. Общая численность вида теперь составляет 22 птицы.",
-     "why": "Прогресс для одной из самых исчезающих птиц в мире."
-    }
-   }
-  },
-  {
-   "id": "gr-us-permitting-reform-transmission-lines",
-   "title": "New US permitting law aims to speed up power line construction",
-   "summary": "A permitting reform law is meant to accelerate high-voltage transmission construction, which could help connect more clean energy to the grid.",
-   "why": "Could ease a major grid bottleneck, but results depend on delivery.",
-   "source": "Grist",
-   "url": "https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/",
-   "score": 6,
-   "category": "Energy",
-   "region": "United States",
-   "published": "2026-12-05T14:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una nova llei dels EUA sobre permisos vol accelerar la construcció de línies elèctriques",
-     "summary": "Una llei de reforma dels permisos pretén accelerar la construcció de línies de transport d'alta tensió, cosa que podria ajudar a connectar més energia neta a la xarxa.",
-     "why": "Podria alleujar un gran coll d'ampolla de la xarxa, però els resultats dependran de l'execució."
-    },
-    "fr": {
-     "title": "Une nouvelle loi américaine sur les autorisations vise à accélérer la construction de lignes électriques",
-     "summary": "Une loi de réforme des autorisations doit accélérer la construction de lignes de transport à haute tension, ce qui pourrait faciliter le raccordement d'une énergie plus propre au réseau.",
-     "why": "Pourrait lever un grand goulot d'étranglement du réseau, mais les résultats dépendront de la mise en œuvre."
-    },
-    "ru": {
-     "title": "Новый закон США о разрешениях призван ускорить строительство линий электропередачи",
-     "summary": "Закон о реформе разрешительных процедур должен ускорить строительство высоковольтных линий передачи, что может помочь подключить к сети больше чистой энергии.",
-     "why": "Может снять серьёзное узкое место электросетей, но результаты будут зависеть от реализации."
-    }
-   }
-  },
-  {
-   "id": "an-purple-fences-south-africa-disability",
-   "title": "Purple fences in South Africa challenge disability stigma",
-   "summary": "A community campaign in South Africa uses bright purple fencing as a visible symbol against stigma and discrimination towards people with disabilities.",
-   "why": "Local awareness effort with symbolic but real community value.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/05/bright-purple-fences-in-south-africa-help-push-against-disability-stigma/",
-   "score": 6,
-   "category": "Society",
-   "region": "South Africa",
-   "published": "2026-12-05T13:02:35Z",
-   "continent": "Africa",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Les tanques morades de Sud-àfrica desafien l'estigma cap a la discapacitat",
-     "summary": "Una campanya comunitària a Sud-àfrica utilitza tanques de color morat intens com a símbol visible contra l'estigma i la discriminació envers les persones amb discapacitat.",
-     "why": "Iniciativa local de sensibilització amb un valor simbòlic però real per a la comunitat."
-    },
-    "fr": {
-     "title": "En Afrique du Sud, des clôtures violettes luttent contre la stigmatisation du handicap",
-     "summary": "Une campagne communautaire menée en Afrique du Sud utilise des clôtures d'un violet vif comme symbole visible de lutte contre la stigmatisation et la discrimination envers les personnes handicapées.",
-     "why": "Action locale de sensibilisation, à la valeur symbolique mais réelle pour la communauté."
-    },
-    "ru": {
-     "title": "Фиолетовые заборы в ЮАР противостоят стигматизации людей с инвалидностью",
-     "summary": "Общественная кампания в ЮАР использует яркие фиолетовые заборы как видимый символ борьбы со стигмой и дискриминацией в отношении людей с инвалидностью.",
-     "why": "Местная просветительская инициатива с символическим, но реальным значением для общества."
-    }
-   }
-  },
-  {
-   "id": "an-stockholm-nobel-week-lights",
-   "title": "Stockholm's Nobel Week Lights marks 125 years of the Nobel Prize",
-   "summary": "Nineteen light installations across Stockholm landmarks celebrate the 125th anniversary of the Nobel Prize, combining art, science and technology.",
-   "why": "A cultural celebration with local appeal.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Sweden",
-   "published": "2026-12-05T08:15:10Z",
-   "continent": "Europe",
-   "added": "2026-12-07T05:13:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Nobel Week Lights d'Estocolm celebra els 125 anys del Premi Nobel",
-     "summary": "Dinou instal·lacions lumíniques en punts emblemàtics d'Estocolm celebren el 125è aniversari del Premi Nobel, combinant art, ciència i tecnologia.",
-     "why": "Una celebració cultural amb atractiu local."
-    },
-    "fr": {
-     "title": "Nobel Week Lights à Stockholm célèbre les 125 ans du prix Nobel",
-     "summary": "Dix-neuf installations lumineuses dans des lieux emblématiques de Stockholm célèbrent le 125e anniversaire du prix Nobel, en associant art, science et technologie.",
-     "why": "Une célébration culturelle qui intéresse particulièrement la population locale."
-    },
-    "ru": {
-     "title": "Nobel Week Lights в Стокгольме отмечает 125 лет Нобелевской премии",
-     "summary": "Девятнадцать световых инсталляций у знаковых мест Стокгольма отмечают 125-летие Нобелевской премии, объединяя искусство, науку и технологии.",
-     "why": "Культурное празднование, которое интересно местным жителям."
-    }
-   }
-  },
-  {
-   "id": "sd-ivory-bird-figurines-german-cave",
-   "title": "Two 40,000-year-old ivory bird figurines found in German cave",
-   "summary": "Archaeologists found two bird figurines carved from mammoth ivory about 40,000 years ago in a cave in Germany, named a find of the year.",
-   "why": "Interesting archaeological discovery, not directly about wellbeing.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
-   "score": 5,
-   "category": "Culture",
-   "region": "Germany",
-   "published": "2026-12-05T05:21:30Z",
-   "continent": "Europe",
-   "added": "2026-12-06T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Es troben dues figuretes d'ocell d'ivori de 40.000 anys en una cova alemanya",
-     "summary": "Arqueòlegs han trobat en una cova d'Alemanya dues figuretes d'ocell tallades en ivori de mamut fa uns 40.000 anys, una troballa que ha estat designada descoberta de l'any.",
-     "why": "Descobriment arqueològic interessant, no directament relacionat amb el benestar."
-    },
-    "fr": {
-     "title": "Deux figurines d'oiseaux en ivoire vieilles de 40 000 ans découvertes dans une grotte allemande",
-     "summary": "Des archéologues ont découvert dans une grotte d'Allemagne deux figurines d'oiseaux sculptées dans de l'ivoire de mammouth il y a environ 40 000 ans ; cette trouvaille a été désignée découverte de l'année.",
-     "why": "Découverte archéologique intéressante, sans lien direct avec le bien-être."
-    },
-    "ru": {
-     "title": "В немецкой пещере найдены две фигурки птиц из слоновой кости возрастом 40 000 лет",
-     "summary": "Археологи обнаружили в пещере в Германии две фигурки птиц, вырезанные из мамонтовой кости около 40 000 лет назад. Находка признана открытием года.",
-     "why": "Интересное археологическое открытие, не связанное напрямую с благополучием людей."
     }
    }
   }
