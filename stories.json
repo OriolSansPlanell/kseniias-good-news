@@ -1,20 +1,112 @@
 {
- "updated": "2026-12-16T05:12:13Z",
+ "updated": "2026-12-17T05:12:14Z",
  "sources": [
+  "Positive News",
+  "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Grist",
+  "Anthropocene Magazine",
   "Africanews",
-  "Positive News",
-  "Good News Network",
-  "Reasons to be Cheerful",
-  "Anthropocene Magazine"
+  "Grist"
  ],
- "count": 125,
- "last_run": "run-20261216T0512Z.json",
- "note": "15 new, 42 skipped, 12 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 130,
+ "last_run": "run-20261217T0512Z.json",
+ "note": "15 new, 42 skipped, 10 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-sidekick-affordable-dog-wheelchairs",
+   "title": "Indian engineer builds affordable wheelchairs for disabled dogs",
+   "summary": "Gurugram startup Sidekick, founded by engineer Sabhya Arora, makes mobility aids for dogs, with wheelchairs starting at Rs 12,990.",
+   "why": "Helps individual animals; small-scale but practical.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
+   "score": 6,
+   "category": "Animals",
+   "region": "Gurugram, India",
+   "published": "2026-12-17T03:25:48Z",
+   "continent": "Asia",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un enginyer indi fabrica cadires de rodes assequibles per a gossos amb discapacitat",
+     "summary": "La startup Sidekick, de Gurugram i fundada per l'enginyer Sabhya Arora, fabrica ajudes per a la mobilitat de gossos, amb cadires de rodes des de Rs 12,990.",
+     "why": "Ajuda animals concrets; de petita escala però pràctica."
+    },
+    "fr": {
+     "title": "Un ingénieur indien conçoit des fauteuils roulants abordables pour chiens handicapés",
+     "summary": "La start-up Sidekick, basée à Gurugram et fondée par l'ingénieur Sabhya Arora, fabrique des aides à la mobilité pour chiens, avec des fauteuils roulants à partir de Rs 12,990.",
+     "why": "Aide des animaux individuels ; à petite échelle, mais concrète."
+    },
+    "ru": {
+     "title": "Индийский инженер создаёт доступные инвалидные коляски для собак с ограниченными возможностями",
+     "summary": "Стартап Sidekick из Гургаона, основанный инженером Сабхьей Аророй, производит средства передвижения для собак; инвалидные коляски стоят от Rs 12,990.",
+     "why": "Помогает отдельным животным; масштаб небольшой, но практичность высокая."
+    }
+   }
+  },
+  {
+   "id": "sd-146000-year-old-stone-tools-china",
+   "title": "Stone tools in central China dated to 146,000 years ago",
+   "summary": "Dating of sophisticated stone tools in central China suggests ancient humans there had advanced technical skills much earlier than assumed.",
+   "why": "Interesting scientific finding with no direct benefit.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Central China",
+   "published": "2026-12-16T12:38:32Z",
+   "continent": "Asia",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Eines de pedra del centre de la Xina datades de fa 146.000 anys",
+     "summary": "La datació d'eines de pedra sofisticades del centre de la Xina suggereix que els humans antics d'aquella zona tenien habilitats tècniques avançades molt abans del que es creia.",
+     "why": "Descoberta científica interessant sense benefici directe."
+    },
+    "fr": {
+     "title": "Des outils en pierre découverts dans le centre de la Chine datent de 146 000 ans",
+     "summary": "La datation d'outils en pierre sophistiqués du centre de la Chine suggère que les humains anciens de cette région possédaient des compétences techniques avancées bien plus tôt qu'on ne le pensait.",
+     "why": "Découverte scientifique intéressante, sans bénéfice direct."
+    },
+    "ru": {
+     "title": "Каменные орудия из центрального Китая датированы 146 000 лет назад",
+     "summary": "Датировка сложных каменных орудий в центральном Китае указывает на то, что древние люди в этом регионе обладали развитыми техническими навыками гораздо раньше, чем считалось.",
+     "why": "Интересное научное открытие без прямой практической пользы."
+    }
+   }
+  },
+  {
+   "id": "mb-hong-kong-shrimp-ponds-smart-wetlands",
+   "title": "Hong Kong shrimp ponds act as wetlands to curb typhoon flooding",
+   "summary": "Traditional shrimp ponds at Mai Po Nature Reserve were drained ahead of Super Typhoon Ragasa and absorbed storm-surge seawater, helping protect nearby areas.",
+   "why": "Nature-based flood protection that worked in practice.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Hong Kong",
+   "published": "2026-12-16T03:50:49Z",
+   "continent": "Asia",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els estanys de gambes de Hong Kong actuen com a aiguamolls per frenar les inundacions dels tifons",
+     "summary": "Els estanys tradicionals de gambes de la reserva natural de Mai Po es van buidar abans del supertifó Ragasa i van absorbir aigua de marea de tempesta, cosa que va ajudar a protegir les zones properes.",
+     "why": "Protecció contra inundacions basada en la natura que va funcionar a la pràctica."
+    },
+    "fr": {
+     "title": "Les bassins à crevettes de Hong Kong jouent le rôle de zones humides pour limiter les inondations liées aux typhons",
+     "summary": "Les bassins traditionnels à crevettes de la réserve naturelle de Mai Po ont été vidangés avant le super typhon Ragasa et ont absorbé l'eau de mer de la surcote, contribuant à protéger les zones voisines.",
+     "why": "Protection contre les inondations fondée sur la nature, qui a fonctionné concrètement."
+    },
+    "ru": {
+     "title": "Креветочные пруды в Гонконге работают как водно-болотные угодья и смягчают наводнения от тайфунов",
+     "summary": "Традиционные креветочные пруды в природном заповеднике Май-По были осушены перед супертайфуном «Рагаса» и приняли морскую воду от штормового нагона, помогая защитить соседние территории.",
+     "why": "Защита от наводнений на основе природных решений, которая сработала на практике."
+    }
+   }
+  },
   {
    "id": "sd-neurons-suppress-glioma-signals",
    "title": "Brain neurons found to dampen signals that drive glioma growth",
@@ -109,6 +201,223 @@
    }
   },
   {
+   "id": "an-ukraine-500-soldiers-return-captivity",
+   "title": "500 Ukrainian soldiers return home in prisoner exchange",
+   "summary": "Ukraine and Russia exchanged 500 prisoners of war each, the first phase of a larger agreement between the two sides.",
+   "why": "Relief for families, within an ongoing war.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity/",
+   "score": 7,
+   "category": "Society",
+   "region": "Ukraine",
+   "published": "2026-12-15T21:05:13Z",
+   "continent": "Europe",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "500 soldats ucraïnesos tornen a casa en un intercanvi de presoners",
+     "summary": "Ucraïna i Rússia han intercanviat 500 presoners de guerra cadascuna, la primera fase d'un acord més ampli entre les dues parts.",
+     "why": "Alleujament per a les famílies, en mig d'una guerra en curs."
+    },
+    "fr": {
+     "title": "500 soldats ukrainiens rentrent chez eux lors d'un échange de prisonniers",
+     "summary": "L'Ukraine et la Russie ont échangé chacune 500 prisonniers de guerre, première étape d'un accord plus large entre les deux pays.",
+     "why": "Soulagement pour les familles, au sein d'une guerre en cours."
+    },
+    "ru": {
+     "title": "500 украинских военных вернулись домой в результате обмена пленными",
+     "summary": "Украина и Россия обменялись по 500 военнопленных — это первый этап более масштабного соглашения между сторонами.",
+     "why": "Облегчение для семей в условиях продолжающейся войны."
+    }
+   }
+  },
+  {
+   "id": "an-wire-car-grand-prix-emmy-philipstown",
+   "title": "Documentary on a wire-car race in a small South African town wins an Emmy",
+   "summary": "Philipstown holds an annual race of model cars made from twisted wire, and a documentary about the event won an International Emmy.",
+   "why": "Recognition for local culture and young makers.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/15/wire-car-grand-prix-brings-emmy-glory-to-small-south-african-town/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Philipstown, South Africa",
+   "published": "2026-12-15T20:11:18Z",
+   "continent": "Africa",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un documental sobre una cursa de cotxes de filferro en una petita població de Sud-àfrica guanya un Emmy",
+     "summary": "A Philipstown se celebra cada any una cursa de models de cotxes fets amb filferro retorçat, i un documental sobre l'esdeveniment ha guanyat un Premi Emmy Internacional.",
+     "why": "Reconeixement de la cultura local i dels joves creadors."
+    },
+    "fr": {
+     "title": "Un documentaire sur une course de voitures en fil de fer dans une petite ville sud-africaine remporte un Emmy",
+     "summary": "Philipstown organise chaque année une course de modèles réduits de voitures en fil de fer torsadé, et un documentaire consacré à l'événement a remporté un Emmy international.",
+     "why": "Reconnaissance de la culture locale et des jeunes créateurs."
+    },
+    "ru": {
+     "title": "Документальный фильм о гонках проволочных машинок в небольшом южноафриканском городке получил «Эмми»",
+     "summary": "В Филипстауне каждый год проходят гонки моделей машин из скрученной проволоки, а документальный фильм об этом событии получил Международную премию «Эмми».",
+     "why": "Признание местной культуры и юных мастеров."
+    }
+   }
+  },
+  {
+   "id": "mb-new-jaguar-refuges-pantanal-corridor",
+   "title": "Two new jaguar refuges close a gap in a Pantanal habitat corridor",
+   "summary": "Mato Grosso decreed two jaguar refuges covering about 44,200 hectares, completing a protected corridor of roughly 3.5 million hectares in the northern Pantanal.",
+   "why": "Large, lasting habitat protection for a threatened species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Pantanal, Brazil",
+   "published": "2026-12-15T18:21:37Z",
+   "continent": "South America",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Dos nous refugis per a jaguars tanquen una bretxa en un corredor d'hàbitat del Pantanal",
+     "summary": "Mato Grosso ha decretat dos refugis per a jaguars que cobreixen unes 44.200 hectàrees, i completa així un corredor protegit d'unes 3,5 milions d'hectàrees al nord del Pantanal.",
+     "why": "Protecció d'hàbitat gran i duradora per a una espècie amenaçada."
+    },
+    "fr": {
+     "title": "Deux nouveaux refuges pour jaguars comblent une brèche dans un corridor d'habitat du Pantanal",
+     "summary": "Le Mato Grosso a décrété deux refuges pour jaguars couvrant environ 44 200 hectares, complétant un corridor protégé d'environ 3,5 millions d'hectares dans le nord du Pantanal.",
+     "why": "Protection importante et durable de l'habitat d'une espèce menacée."
+    },
+    "ru": {
+     "title": "Два новых убежища для ягуаров закрывают брешь в коридоре среды обитания в Пантанале",
+     "summary": "Штат Мату-Гросу объявил о создании двух убежищ для ягуаров общей площадью около 44 200 гектаров, завершив защищённый коридор примерно в 3,5 миллиона гектаров на севере Пантанала.",
+     "why": "Крупная и долговременная защита среды обитания находящегося под угрозой вида."
+    }
+   }
+  },
+  {
+   "id": "mb-jane-goodall-foundation-first-grants",
+   "title": "Jane Goodall foundation awards first competitive grants",
+   "summary": "The Jane Goodall Legacy Foundation gave more than $1.5 million to 10 projects worldwide in its first competitive grant round.",
+   "why": "Funding for conservation work across several countries.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-15T15:43:06Z",
+   "continent": "Global",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "La fundació de Jane Goodall concedeix les primeres subvencions competitives",
+     "summary": "La Jane Goodall Legacy Foundation ha donat més d'1,5 milions de dòlars a 10 projectes d'arreu del món en la seva primera convocatòria competitiva de subvencions.",
+     "why": "Finançament per a treballs de conservació en diversos països."
+    },
+    "fr": {
+     "title": "La fondation Jane Goodall attribue ses premières subventions compétitives",
+     "summary": "La Jane Goodall Legacy Foundation a versé plus de 1,5 million de dollars à 10 projets dans le monde lors de son premier appel à subventions compétitif.",
+     "why": "Financement de travaux de conservation dans plusieurs pays."
+    },
+    "ru": {
+     "title": "Фонд Джейн Гудолл впервые присудил конкурсные гранты",
+     "summary": "Фонд Jane Goodall Legacy Foundation выделил более 1,5 миллиона долларов 10 проектам по всему миру в ходе своего первого конкурсного раунда грантов.",
+     "why": "Финансирование природоохранной работы в нескольких странах."
+    }
+   }
+  },
+  {
+   "id": "an-south-africa-urban-farms-fresh-food",
+   "title": "South African urban farms give families fresh, cheaper food",
+   "summary": "Urban farms in South Africa give families nearby access to vegetables and help them spend less on groceries, and some growers supply local supermarkets.",
+   "why": "Local food access and savings for communities.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/15/south-africas-urban-farms-help-families-grow-fresh-food/",
+   "score": 6,
+   "category": "Society",
+   "region": "South Africa",
+   "published": "2026-12-15T15:33:16Z",
+   "continent": "Africa",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els horts urbans de Sud-àfrica donen a les famílies aliments frescos i més barats",
+     "summary": "Els horts urbans de Sud-àfrica donen a les famílies accés proper a verdures i els ajuden a gastar menys en la compra, i alguns productors subministren supermercats locals.",
+     "why": "Accés local als aliments i estalvi per a les comunitats."
+    },
+    "fr": {
+     "title": "Des fermes urbaines sud-africaines offrent aux familles des aliments frais et moins chers",
+     "summary": "Les fermes urbaines d'Afrique du Sud permettent aux familles d'accéder à proximité à des légumes et de dépenser moins pour leurs courses ; certains producteurs approvisionnent des supermarchés locaux.",
+     "why": "Accès local à l'alimentation et économies pour les communautés."
+    },
+    "ru": {
+     "title": "Городские фермы в Южной Африке дают семьям свежие и более дешёвые продукты",
+     "summary": "Городские фермы в Южной Африке обеспечивают семьям доступ к овощам поблизости и помогают тратить меньше на продукты; некоторые фермеры поставляют овощи местным супермаркетам.",
+     "why": "Доступ местных жителей к продуктам и экономия для общин."
+    }
+   }
+  },
+  {
+   "id": "mb-new-dog-faced-bat-atlantic-forest",
+   "title": "New dog-faced bat species described in the Atlantic Forest",
+   "summary": "Researchers described Molossops olrogi, the southern rufous dog-faced bat, found mainly in Brazil's Atlantic Forest and northern Argentina.",
+   "why": "New species adds to knowledge of regional biodiversity.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Brazil and Argentina",
+   "published": "2026-12-15T15:02:57Z",
+   "continent": "South America",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Es descriu una nova espècie de ratpenat de cara de gos a la Mata Atlàntica",
+     "summary": "Investigadors han descrit Molossops olrogi, el ratpenat de cara de gos rogenc meridional, que es troba sobretot a la Mata Atlàntica del Brasil i al nord de l'Argentina.",
+     "why": "Una nova espècie amplia el coneixement de la biodiversitat regional."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce de chauve-souris à tête de chien décrite dans la forêt atlantique",
+     "summary": "Des chercheurs ont décrit Molossops olrogi, la chauve-souris à tête de chien rousse méridionale, présente principalement dans la forêt atlantique brésilienne et dans le nord de l'Argentine.",
+     "why": "Une nouvelle espèce enrichit la connaissance de la biodiversité régionale."
+    },
+    "ru": {
+     "title": "В атлантическом лесу описан новый вид летучих мышей с собачьей мордой",
+     "summary": "Исследователи описали Molossops olrogi, южную рыжую собакоголовую летучую мышь, которая встречается главным образом в атлантическом лесу Бразилии и на севере Аргентины.",
+     "why": "Новый вид расширяет знания о биоразнообразии региона."
+    }
+   }
+  },
+  {
+   "id": "am-mangroves-florida-housing-value",
+   "title": "Mangroves add about $18 billion to Florida home values",
+   "summary": "A PNAS study estimates mangroves add roughly $18 billion to property values across seven Florida counties, strengthening the economic case for protecting them.",
+   "why": "Useful evidence for conservation, not a direct improvement.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion/?utm_source=rss&utm_medium=rss&utm_campaign=mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion",
+   "score": 5,
+   "category": "Environment",
+   "region": "Florida, USA",
+   "published": "2026-12-15T14:00:44Z",
+   "continent": "North America",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els manglars afegeixen uns 18.000 milions de dòlars al valor dels habitatges de Florida",
+     "summary": "Un estudi publicat a PNAS estima que els manglars afegeixen uns 18.000 milions de dòlars al valor de les propietats en set comtats de Florida, cosa que reforça el cas econòmic per protegir-los.",
+     "why": "Evidència útil per a la conservació, però no és una millora directa."
+    },
+    "fr": {
+     "title": "Les mangroves ajoutent environ 18 milliards de dollars à la valeur des logements en Floride",
+     "summary": "Une étude publiée dans PNAS estime que les mangroves ajoutent environ 18 milliards de dollars à la valeur immobilière dans sept comtés de Floride, renforçant l'argument économique en faveur de leur protection.",
+     "why": "Des éléments utiles pour la conservation, mais pas une amélioration directe."
+    },
+    "ru": {
+     "title": "Мангровые леса добавляют около 18 миллиардов долларов к стоимости домов во Флориде",
+     "summary": "По оценке исследования, опубликованного в PNAS, мангровые леса увеличивают стоимость недвижимости примерно на 18 миллиардов долларов в семи округах Флориды, что усиливает экономический довод в пользу их защиты.",
+     "why": "Полезные доказательства для природоохранной работы, но не прямое улучшение."
+    }
+   }
+  },
+  {
    "id": "tbi-kerala-grandmother-teaches-letters",
    "title": "Kerala grandmother has taught children their first letters for a decade",
    "summary": "A grandmother in Kerala has spent ten years teaching young children to write their first letters in sand.",
@@ -140,6 +449,99 @@
    }
   },
   {
+   "id": "an-russia-ukraine-holiday-ceasefire",
+   "title": "Russia and Ukraine confirm a ceasefire over the year-end holidays",
+   "summary": "Both countries said they will observe a ceasefire during Catholic and Orthodox Christmas and the New Year holidays.",
+   "why": "Short pause in fighting, not a lasting peace.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/15/russia-and-ukraine-confirm-ceasefire-over-end-of-year-holidays/",
+   "score": 6,
+   "category": "Society",
+   "region": "Ukraine and Russia",
+   "published": "2026-12-15T11:55:44Z",
+   "continent": "Europe",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Rússia i Ucraïna confirmen un alto el foc durant les festes de final d'any",
+     "summary": "Tots dos països han dit que observaran un alto el foc durant el Nadal catòlic i ortodox i les festes de Cap d'Any.",
+     "why": "Pausa breu en els combats, no una pau duradora."
+    },
+    "fr": {
+     "title": "La Russie et l'Ukraine confirment un cessez-le-feu pendant les fêtes de fin d'année",
+     "summary": "Les deux pays ont annoncé qu'ils respecteront un cessez-le-feu pendant les fêtes de Noël catholique et orthodoxe ainsi que pendant le Nouvel An.",
+     "why": "Courte pause dans les combats, et non une paix durable."
+    },
+    "ru": {
+     "title": "Россия и Украина подтвердили перемирие на период новогодних праздников",
+     "summary": "Обе страны заявили, что будут соблюдать перемирие во время католического и православного Рождества и новогодних праздников.",
+     "why": "Короткая пауза в боевых действиях, а не прочный мир."
+    }
+   }
+  },
+  {
+   "id": "sd-roman-telescope-orion-nebula",
+   "title": "Roman Space Telescope images Orion Nebula in 10 hours",
+   "summary": "NASA's Roman Space Telescope produced a high-resolution panorama of the Orion Nebula, showing newborn stars, planet-forming disks and stellar jets.",
+   "why": "Impressive science milestone for astronomy.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-15T11:21:03Z",
+   "continent": "Global",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "El Telescopi Espacial Roman fotografia la nebulosa d'Orió en 10 hores",
+     "summary": "El Telescopi Espacial Roman de la NASA ha produït un panorama d'alta resolució de la nebulosa d'Orió, on es veuen estrelles acabades de néixer, discos on es formen planetes i jets estel·lars.",
+     "why": "Una fita científica impressionant per a l'astronomia."
+    },
+    "fr": {
+     "title": "Le télescope spatial Roman photographie la nébuleuse d'Orion en 10 heures",
+     "summary": "Le télescope spatial Roman de la NASA a réalisé un panorama à haute résolution de la nébuleuse d'Orion, montrant des étoiles nouvellement formées, des disques où naissent des planètes et des jets stellaires.",
+     "why": "Une étape scientifique impressionnante pour l'astronomie."
+    },
+    "ru": {
+     "title": "Космический телескоп Roman снял туманность Ориона за 10 часов",
+     "summary": "Космический телескоп Roman НАСА создал панорамное изображение туманности Ориона высокого разрешения, на котором видны новорождённые звёзды, диски, где формируются планеты, и звёздные струи.",
+     "why": "Впечатляющее достижение в астрономии."
+    }
+   }
+  },
+  {
+   "id": "pn-london-mental-health-charity-lady-gaga",
+   "title": "London charity run by young people supported by Lady Gaga's foundation",
+   "summary": "Young Londoners won funding from Lady Gaga's foundation for a mental health charity that supports other young people in the city.",
+   "why": "Community-level help for youth mental health.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/lifestyle/arts/the-london-mental-health-charity-changing-young-lives-with-a-little-help-from-lady-gaga/",
+   "score": 6,
+   "category": "Health",
+   "region": "London, UK",
+   "published": "2026-12-15T10:55:04Z",
+   "continent": "Europe",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Una entitat de Londres dirigida per joves rep el suport de la fundació de Lady Gaga",
+     "summary": "Joves londinencs han obtingut finançament de la fundació de Lady Gaga per a una entitat de salut mental que dona suport a altres joves de la ciutat.",
+     "why": "Ajuda de proximitat per a la salut mental juvenil."
+    },
+    "fr": {
+     "title": "Une association londonienne dirigée par des jeunes soutenue par la fondation de Lady Gaga",
+     "summary": "De jeunes Londoniens ont obtenu un financement de la fondation de Lady Gaga pour une association de santé mentale qui accompagne d'autres jeunes de la ville.",
+     "why": "Aide de proximité pour la santé mentale des jeunes."
+    },
+    "ru": {
+     "title": "Лондонская благотворительная организация, которую создали молодые люди, получила поддержку фонда Леди Гаги",
+     "summary": "Молодые лондонцы получили финансирование от фонда Леди Гаги для организации в области психического здоровья, которая поддерживает других молодых людей в городе.",
+     "why": "Помощь на уровне сообщества для психического здоровья молодёжи."
+    }
+   }
+  },
+  {
    "id": "sd-arginine-alzheimers-mice",
    "title": "Oral arginine reduces Alzheimer's-linked damage in mice",
    "summary": "Korean researchers report that oral arginine lowered toxic amyloid buildup in two mouse models of Alzheimer's disease.",
@@ -167,6 +569,68 @@
      "title": "Пероральный аргинин уменьшает повреждения, связанные с болезнью Альцгеймера, у мышей",
      "summary": "Корейские исследователи сообщают, что пероральный аргинин снизил токсичное накопление амилоида в двух моделях болезни Альцгеймера на мышах.",
      "why": "Многообещающе, но пока только на мышах."
+    }
+   }
+  },
+  {
+   "id": "rtbc-cooking-oil-into-soap-ingredients",
+   "title": "Startup turns waste cooking oil into palm-oil-free soap ingredients",
+   "summary": "Dispersa ferments food waste such as used cooking oil to make biosurfactants, offering an alternative to palm oil and petroleum-based cleaning ingredients.",
+   "why": "Promising waste-to-product idea, still early in scale.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Canada",
+   "published": "2026-12-15T08:00:47Z",
+   "continent": "North America",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Una startup transforma l'oli de cuina usat en ingredients per a sabó sense oli de palma",
+     "summary": "Dispersa fermenta residus alimentaris, com ara l'oli de cuina usat, per obtenir biosurfactants, una alternativa a l'oli de palma i als ingredients de neteja derivats del petroli.",
+     "why": "Idea prometedora de convertir residus en productes, encara en una fase inicial d'escalat."
+    },
+    "fr": {
+     "title": "Une start-up transforme l'huile de friture usagée en ingrédients de savon sans huile de palme",
+     "summary": "Dispersa fait fermenter des déchets alimentaires, comme l'huile de friture usagée, pour produire des biosurfactants, une alternative à l'huile de palme et aux ingrédients de nettoyage à base de pétrole.",
+     "why": "Idée prometteuse de transformation de déchets en produits, encore au début de sa montée en échelle."
+    },
+    "ru": {
+     "title": "Стартап превращает отработанное кухонное масло в компоненты мыла без пальмового масла",
+     "summary": "Dispersa ферментирует пищевые отходы, такие как отработанное кухонное масло, чтобы получать биосурфактанты — альтернативу пальмовому маслу и моющим компонентам на нефтяной основе.",
+     "why": "Перспективная идея превращения отходов в продукт, но пока на раннем этапе масштабирования."
+    }
+   }
+  },
+  {
+   "id": "mb-chinantec-women-tracking-jaguars-mexico",
+   "title": "Indigenous women track jaguars in Mexico's La Chinantla rainforest",
+   "summary": "Chinantec women use camera traps and local knowledge to document at least 24 mammal species, including jaguars, in some of Mexico's last rainforests.",
+   "why": "Community-led conservation with local benefits.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
+   "score": 7,
+   "category": "Animals",
+   "region": "La Chinantla, Mexico",
+   "published": "2026-12-15T07:44:14Z",
+   "continent": "North America",
+   "added": "2026-12-17T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Dones indígenes segueixen la pista dels jaguars a la selva de La Chinantla, a Mèxic",
+     "summary": "Les dones chinantegues fan servir càmeres-trampa i el coneixement local per documentar almenys 24 espècies de mamífers, entre elles els jaguars, en algunes de les últimes selves de Mèxic.",
+     "why": "Conservació liderada per la comunitat amb beneficis locals."
+    },
+    "fr": {
+     "title": "Des femmes autochtones suivent les jaguars dans la forêt tropicale de La Chinantla, au Mexique",
+     "summary": "Les femmes chinantèques utilisent des pièges photographiques et leurs connaissances locales pour recenser au moins 24 espèces de mammifères, dont les jaguars, dans certaines des dernières forêts tropicales du Mexique.",
+     "why": "Conservation menée par la communauté, avec des bénéfices locaux."
+    },
+    "ru": {
+     "title": "Женщины из народа чинантеков выслеживают ягуаров в тропических лесах Чинантлы в Мексике",
+     "summary": "Женщины народа чинантеков с помощью фотоловушек и местных знаний фиксируют не менее 24 видов млекопитающих, включая ягуаров, в некоторых из последних тропических лесов Мексики.",
+     "why": "Природоохранная работа под руководством общины, приносящая местную пользу."
     }
    }
   },
@@ -3577,316 +4041,6 @@
      "title": "Лицевые протезы помогают раненым военным и гражданским на Украине вернуться к жизни",
      "summary": "Специалист Национального реабилитационного центра UNBROKEN во Львове изготавливает индивидуальные лицевые протезы для раненых военных и гражданских.",
      "why": "Практическая реабилитация, которая возвращает достоинство людям, пострадавшим на войне."
-    }
-   }
-  },
-  {
-   "id": "tbi-charpai-sarai-food-wrappers-art",
-   "title": "Designer turns food wrappers into art with charpai weavers",
-   "summary": "Designer Ayush Kasliwal and artisans created Charpai Sarai, an installation of handwoven panels made from recycled food wrappers. It is on show at Purana Qila during India Biennale 2026.",
-   "why": "Recycling and artisan collaboration brought to a major art event.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/sustainability/charpai-sarai-india-biennale-food-wrappers-12873608",
-   "score": 6,
-   "category": "Culture",
-   "region": "Delhi, India",
-   "published": "2026-12-07T09:44:18Z",
-   "continent": "Asia",
-   "added": "2026-12-08T05:14:24Z",
-   "i18n": {
-    "ca": {
-     "title": "Un dissenyador converteix envoltoris d'aliments en art amb teixidors de charpai",
-     "summary": "El dissenyador Ayush Kasliwal i artesans han creat Charpai Sarai, una instal·lació de panells teixits a mà amb envoltoris reciclats. Es pot veure a Purana Qila durant la Biennal de l'Índia 2026.",
-     "why": "Reciclatge i col·laboració artesanal en un gran esdeveniment artístic."
-    },
-    "fr": {
-     "title": "Un designer transforme des emballages alimentaires en art avec des tisserands de charpai",
-     "summary": "Le designer Ayush Kasliwal et des artisans ont créé Charpai Sarai, une installation de panneaux tissés à la main à partir d'emballages alimentaires recyclés. Elle est présentée à Purana Qila pendant la Biennale de l'Inde 2026.",
-     "why": "Recyclage et collaboration artisanale dans un grand événement artistique."
-    },
-    "ru": {
-     "title": "Дизайнер превращает упаковку от еды в искусство вместе с ткачами чарпаев",
-     "summary": "Дизайнер Аюш Касливал и мастера создали инсталляцию «Charpai Sarai» из вручную тканых панелей из переработанной упаковки. Работа выставлена в Пурана-Кила во время Биеннале Индии 2026.",
-     "why": "Переработка отходов и совместная работа с ремесленниками на крупном арт-событии."
-    }
-   }
-  },
-  {
-   "id": "sd-diamonds-quantum-sensors",
-   "title": "Stretching diamond changes the light from its defects in a predictable way",
-   "summary": "Stretching or compressing diamond changes the light emitted by its tiny defects predictably, which could make them useful quantum sensors.",
-   "why": "Basic physics with a plausible sensing application, still at an early stage.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-07T09:43:30Z",
-   "continent": "Global",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Estirar un diamant canvia de manera previsible la llum emesa pels seus defectes",
-     "summary": "Estirar o comprimir el diamant canvia de manera previsible la llum que emeten els seus petits defectes, cosa que podria fer-los útils com a sensors quàntics.",
-     "why": "Física bàsica amb una possible aplicació en sensors, encara en fase inicial."
-    },
-    "fr": {
-     "title": "Étirer le diamant modifie de façon prévisible la lumière émise par ses défauts",
-     "summary": "Étirer ou comprimer le diamant change de façon prévisible la lumière émise par ses minuscules défauts, ce qui pourrait en faire des capteurs quantiques utiles.",
-     "why": "Physique fondamentale avec une application possible en détection, encore au stade précoce."
-    },
-    "ru": {
-     "title": "Растяжение алмаза предсказуемо меняет свет, излучаемый его дефектами",
-     "summary": "Растяжение или сжатие алмаза предсказуемо меняет свет, который излучают его крошечные дефекты, что может сделать их полезными квантовыми датчиками.",
-     "why": "Фундаментальная физика с возможным применением в датчиках, пока на раннем этапе."
-    }
-   }
-  },
-  {
-   "id": "sd-gladiolin-candida",
-   "title": "Natural antibiotic calms a dangerous fungus without killing it",
-   "summary": "Researchers found that the bacterial antibiotic gladiolin switches the fungus Candida albicans into a less harmful form instead of killing it.",
-   "why": "Promising early lab finding for a new treatment approach.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-07T09:35:53Z",
-   "continent": "Global",
-   "added": "2026-12-11T05:12:36Z",
-   "i18n": {
-    "ca": {
-     "title": "Un antibiòtic natural calma un fong perillós sense matar-lo",
-     "summary": "Els investigadors han constatat que l'antibiòtic bacterià gladiolina fa que el fong Candida albicans passi a una forma menys nociva en lloc de matar-lo.",
-     "why": "Troballa inicial de laboratori prometedora per a un nou enfocament terapèutic."
-    },
-    "fr": {
-     "title": "Un antibiotique naturel apaise un champignon dangereux sans le tuer",
-     "summary": "Des chercheurs ont constaté que l'antibiotique bactérien gladiolin fait passer le champignon Candida albicans sous une forme moins nocive, au lieu de le tuer.",
-     "why": "Découverte prometteuse en laboratoire pour une nouvelle approche thérapeutique."
-    },
-    "ru": {
-     "title": "Природный антибиотик смягчает опасный гриб, не убивая его",
-     "summary": "Учёные выяснили, что бактериальный антибиотик гладиолин переводит гриб Candida albicans в менее вредную форму, вместо того чтобы его убивать.",
-     "why": "Перспективное раннее лабораторное открытие для нового подхода к лечению."
-    }
-   }
-  },
-  {
-   "id": "an-morocco-zamane-festival-ahidous",
-   "title": "Morocco's Zamane festival celebrates the Amazigh Ahidous song tradition",
-   "summary": "The fifth M'Hamid El Ghizlane festival features more than 150 musicians performing Ahidous, an orally transmitted Amazigh tradition.",
-   "why": "A living heritage celebrated by a large gathering of musicians.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/06/moroccos-zamane-festival-celebrates-ahidous-song-an-amazigh-heritage/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Morocco",
-   "published": "2026-12-07T08:53:11Z",
-   "continent": "Africa",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "El festival Zamane del Marroc celebra la cançó amazic Ahidous",
-     "summary": "El cinquè festival M'Hamid El Ghizlane reuneix més de 150 músics que interpreten Ahidous, una tradició amazic transmesa oralment.",
-     "why": "Patrimoni viu celebrat per una gran trobada de músics."
-    },
-    "fr": {
-     "title": "Le festival Zamane au Maroc célèbre le chant amazigh Ahidous",
-     "summary": "Le cinquième festival M'Hamid El Ghizlane réunit plus de 150 musiciens qui interprètent l'Ahidous, une tradition amazighe transmise oralement.",
-     "why": "Un patrimoine vivant célébré par un grand rassemblement de musiciens."
-    },
-    "ru": {
-     "title": "Фестиваль Zamane в Марокко посвящён амазигской песне Ахидус",
-     "summary": "На пятом фестивале M'Hamid El Ghizlane выступают более 150 музыкантов, исполняющих ахидус, устную амазигскую традицию.",
-     "why": "Живое наследие, отмеченное масштабным собранием музыкантов."
-    }
-   }
-  },
-  {
-   "id": "rtbc-uzbekistan-translating-books",
-   "title": "Uzbekistan translates classic and scientific books for young readers",
-   "summary": "The 1000KITOB project translates and distributes classic and scientific books into Uzbek, aiming for 1,000 titles for young readers.",
-   "why": "Broad, lasting cultural benefit for a national readership.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
-   "score": 7,
-   "category": "Culture",
-   "region": "Uzbekistan",
-   "published": "2026-12-07T08:00:40Z",
-   "continent": "Asia",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "L'Uzbekistan tradueix llibres clàssics i científics per a joves lectors",
-     "summary": "El projecte 1000KITOB tradueix i distribueix a l'uzbek llibres clàssics i científics, amb l'objectiu d'assolir 1.000 títols per a joves lectors.",
-     "why": "Un benefici cultural ampli i duradora per a un públic nacional."
-    },
-    "fr": {
-     "title": "L'Ouzbékistan traduit des livres classiques et scientifiques pour les jeunes lecteurs",
-     "summary": "Le projet 1000KITOB traduit et diffuse en ouzbek des livres classiques et scientifiques, avec l'objectif d'atteindre 1 000 titres pour les jeunes lecteurs.",
-     "why": "Un bénéfice culturel large et durable pour un public national."
-    },
-    "ru": {
-     "title": "Узбекистан переводит классические и научные книги для юных читателей",
-     "summary": "Проект 1000KITOB переводит и распространяет на узбекском языке классические и научные книги, стремясь к 1000 названиям для юных читателей.",
-     "why": "Широкая и долгосрочная культурная польза для всей национальной аудитории."
-    }
-   }
-  },
-  {
-   "id": "mb-indonesia-river-dolphins-decline",
-   "title": "Irrawaddy dolphin numbers in Indonesia's Mahakam River fell by a quarter, study finds",
-   "summary": "A study of 18 years of observations found the Mahakam River dolphin population fell by about a quarter between 2005 and 2023. It names shipping and fishing as threats.",
-   "why": "Mixed news: a steep decline, with some signs that conservation may help.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Mahakam River, Borneo, Indonesia",
-   "published": "2026-12-07T07:00:31Z",
-   "continent": "Asia",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "El nombre de dofins irrawaddy del riu Mahakam, a Borneo, ha caigut una quarta part, segons un estudi",
-     "summary": "Un estudi de 18 anys d'observacions va trobar que la població de dofins del Mahakam va disminuir aproximadament una quarta part entre el 2005 i el 2023. Assenyala el trànsit fluvial i la pesca com a amenaces.",
-     "why": "Notícia mixta: un descens fort, amb indicis que les mesures de conservació poden ajudar."
-    },
-    "fr": {
-     "title": "Les dauphins de l'Irrawaddy de la rivière Mahakam, à Bornéo, ont diminué d'un quart, selon une étude",
-     "summary": "Une étude de 18 ans d'observations montre que la population de dauphins de la rivière Mahakam a baissé d'environ un quart entre 2005 et 2023. Le trafic fluvial et la pêche figurent parmi les menaces.",
-     "why": "Information mitigée : un fort déclin, avec des signes que la conservation peut aider."
-    },
-    "ru": {
-     "title": "Численность дельфинов иравади в реке Махакам на Борнео сократилась на четверть, но охрана может помочь",
-     "summary": "Исследование 18 лет наблюдений показало, что популяция дельфинов в реке Махакам снизилась примерно на четверть в период с 2005 по 2023 год. Угрозами названы судоходство и рыбный промысел.",
-     "why": "Смешанные новости: резкое сокращение, но есть признаки того, что охрана может помочь."
-    }
-   }
-  },
-  {
-   "id": "mb-thailand-mining-chemicals-export-ban",
-   "title": "Thailand bans export of four mining chemicals after pollution from Myanmar",
-   "summary": "Thailand announced an export ban on four chemicals used in rare earth mining, covering 15 districts bordering Myanmar, after pollution in shared rivers.",
-   "why": "A policy response to transboundary pollution, though the underlying problem continues.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/",
-   "score": 5,
-   "category": "Environment",
-   "region": "Thailand-Myanmar border",
-   "published": "2026-12-07T03:07:11Z",
-   "continent": "Asia",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Tailàndia prohibeix l'exportació de quatre productes químics de la mineria després de la contaminació de Myanmar",
-     "summary": "Tailàndia ha anunciat la prohibició d'exportar quatre productes químics usats en la mineria de terres rares, que afecta 15 districtes fronterers amb Myanmar, per la contaminació dels rius compartits.",
-     "why": "Una resposta política a la contaminació transfronterera, tot i que el problema de fons continua."
-    },
-    "fr": {
-     "title": "La Thaïlande interdit l'exportation de quatre produits chimiques miniers après la pollution venue de Birmanie",
-     "summary": "La Thaïlande a annoncé l'interdiction d'exporter quatre produits chimiques utilisés dans l'extraction de terres rares, dans 15 districts frontaliers de la Birmanie, après la pollution de rivières partagées.",
-     "why": "Une réponse politique à la pollution transfrontalière, même si le problème de fond persiste."
-    },
-    "ru": {
-     "title": "Таиланд запретил экспорт четырёх химикатов для добычи редкоземельных металлов из-за загрязнения из Мьянмы",
-     "summary": "Таиланд объявил запрет на экспорт четырёх химикатов, используемых при добыче редкоземельных металлов, в 15 районах на границе с Мьянмой из-за загрязнения общих рек.",
-     "why": "Политический ответ на трансграничное загрязнение, хотя сама проблема сохраняется."
-    }
-   }
-  },
-  {
-   "id": "gnn-san-diego-124-affordable-homes",
-   "title": "Construction begins on 124 affordable homes in downtown San Diego",
-   "summary": "Officials broke ground on an eight-story, $47 million building in downtown San Diego with 124 affordable homes. Father Joe's Villages is developing it.",
-   "why": "Adds affordable housing in a city where it is scarce.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
-   "score": 7,
-   "category": "Society",
-   "region": "San Diego, USA",
-   "published": "2026-12-06T22:11:27Z",
-   "continent": "North America",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Comencen les obres de 124 habitatges assequibles al centre de San Diego",
-     "summary": "Les autoritats han inaugurat les obres d'un edifici de vuit plantes i 47 milions de dòlars amb 124 habitatges assequibles al centre de San Diego. Ho desenvolupa Father Joe's Villages.",
-     "why": "Afegeix habitatge assequible en una ciutat on n'hi ha poc."
-    },
-    "fr": {
-     "title": "Début des travaux de 124 logements abordables au centre-ville de San Diego",
-     "summary": "Les autorités ont lancé les travaux d'un immeuble de huit étages, pour 47 millions de dollars, avec 124 logements abordables au centre-ville de San Diego. Father Joe's Villages en est le promoteur.",
-     "why": "Ajoute des logements abordables dans une ville où ils sont rares."
-    },
-    "ru": {
-     "title": "В центре Сан-Диего начинается строительство 124 доступных квартир",
-     "summary": "Власти дали старт строительству восьмиэтажного здания стоимостью 47 миллионов долларов с 124 доступными квартирами в центре Сан-Диего. Проект ведёт Father Joe’s Villages.",
-     "why": "Добавляет доступное жильё в городе, где его не хватает."
-    }
-   }
-  },
-  {
-   "id": "sd-cancer-drug-undruggable-mutation",
-   "title": "New drug shrinks tumors in patients with a previously undruggable mutation",
-   "summary": "An experimental drug shrank tumors in a substantial share of previously treated pancreatic and lung cancer patients and was generally well tolerated. Larger trials are still needed.",
-   "why": "Promising response in patients, but still an early trial.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-06T18:04:33Z",
-   "continent": "Global",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Un nou fàrmac redueix tumors en pacients amb una mutació fins ara considerada intractable",
-     "summary": "Un fàrmac experimental va reduir tumors en una part important de pacients amb càncer de pàncrees i de pulmó que ja havien rebut tractament, i en general va ser ben tolerat. Calen assajos més grans.",
-     "why": "Resposta prometedora en pacients, però encara és un assaig precoç."
-    },
-    "fr": {
-     "title": "Un nouveau médicament réduit des tumeurs liées à une mutation jusqu'ici jugée inaccessible",
-     "summary": "Un médicament expérimental a réduit des tumeurs chez une part importante de patients atteints de cancers du pancréas et du poumon déjà traités, et il a été globalement bien toléré. De plus grands essais sont nécessaires.",
-     "why": "Réponse prometteuse chez les patients, mais il s'agit encore d'un essai précoce."
-    },
-    "ru": {
-     "title": "Новый препарат уменьшает опухоли при мутации, ранее считавшейся неподдающейся лечению",
-     "summary": "Экспериментальный препарат уменьшил опухоли у значительной части пациентов с раком поджелудочной железы и лёгких, которые уже получали лечение, и в целом хорошо переносился. Нужны более крупные испытания.",
-     "why": "Многообещающий результат у пациентов, но это пока ранние испытания."
-    }
-   }
-  },
-  {
-   "id": "sd-melatonin-heart-failure-warning",
-   "title": "Long-term melatonin use linked to higher heart failure risk in a large study",
-   "summary": "A large preliminary study linked long-term melatonin use in adults with chronic insomnia to higher rates of heart failure, hospitalization and death. It does not prove cause.",
-   "why": "A useful warning, since the link is preliminary and observational.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-   "score": 4,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-06T17:27:17Z",
-   "continent": "Global",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "El consum prolongat de melatonina s'associa a un major risc d'insuficiència cardíaca en un estudi gran",
-     "summary": "Un estudi preliminar gran relaciona l'ús prolongat de melatonina en adults amb insomni crònic amb més insuficiència cardíaca, hospitalitzacions i morts. No demostra la causa.",
-     "why": "Un avís útil, ja que el vincle és preliminar i observacional."
-    },
-    "fr": {
-     "title": "Un usage prolongé de mélatonine associé à un risque accru d'insuffisance cardiaque dans une grande étude",
-     "summary": "Une vaste étude préliminaire associe l'usage prolongé de mélatonine chez des adultes souffrant d'insomnie chronique à davantage d'insuffisance cardiaque, d'hospitalisations et de décès. Elle ne prouve pas de lien de cause à effet.",
-     "why": "Un avertissement utile, car le lien est préliminaire et observationnel."
-    },
-    "ru": {
-     "title": "Длительный приём мелатонина связан с повышенным риском сердечной недостаточности в крупном исследовании",
-     "summary": "Крупное предварительное исследование связало длительный приём мелатонина взрослыми с хронической бессонницей с более частой сердечной недостаточностью, госпитализациями и смертью. Причинность это не доказывает.",
-     "why": "Полезное предупреждение: связь предварительная и наблюдательная."
     }
    }
   }
