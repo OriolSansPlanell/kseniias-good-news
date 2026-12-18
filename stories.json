@@ -1,19 +1,112 @@
 {
- "updated": "2026-12-17T05:12:14Z",
+ "updated": "2026-12-18T05:12:20Z",
  "sources": [
   "Positive News",
-  "Reasons to be Cheerful",
+  "Good News Network",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Anthropocene Magazine",
-  "Africanews",
-  "Grist"
+  "Grist",
+  "Africanews"
  ],
- "count": 130,
- "last_run": "run-20261217T0512Z.json",
- "note": "15 new, 42 skipped, 10 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 136,
+ "last_run": "run-20261218T0512Z.json",
+ "note": "15 new, 44 skipped, 9 pruned, 0 translations added, failed feeds: The Optimist Daily, Reasons to be Cheerful",
  "stories": [
+  {
+   "id": "gnn-andes-church-murals-reopen-bolivia",
+   "title": "Restored 17th-century Andean church with historic murals reopens in Bolivia",
+   "summary": "After years of restoration, a 17th-century church whose murals blend biblical and Andean imagery has reopened to visitors in Bolivia.",
+   "why": "Cultural heritage preserved, mainly benefiting a local community.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Bolivia",
+   "published": "2026-12-17T08:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Una església andina del segle XVII amb murals històrics reobre a Bolívia",
+     "summary": "Després d'anys de restauració, una església del segle XVII, els murals de la qual barregen imatgeria bíblica i andina, ha tornat a obrir als visitants a Bolívia.",
+     "why": "Patrimoni cultural preservat, que beneficia sobretot una comunitat local."
+    },
+    "fr": {
+     "title": "Une église andine du XVIIe siècle aux fresques historiques rouvre en Bolivie",
+     "summary": "Après des années de restauration, une église du XVIIe siècle dont les fresques mêlent imagerie biblique et andine a rouvert ses portes aux visiteurs en Bolivie.",
+     "why": "Patrimoine culturel préservé, bénéficiant surtout à une communauté locale."
+    },
+    "ru": {
+     "title": "Отреставрированная андская церковь XVII века с историческими росписями вновь открылась в Боливии",
+     "summary": "После многолетней реставрации церковь XVII века, росписи которой сочетают библейские и андские образы, вновь открылась для посетителей в Боливии.",
+     "why": "Сохранено культурное наследие, в первую очередь на пользу местной общине."
+    }
+   }
+  },
+  {
+   "id": "tbi-goa-netravali-mining-halt-streams",
+   "title": "After mining stopped in Goan villages, streams cleared and farms recovered",
+   "summary": "Mining inside Netravali Wildlife Sanctuary ended in 2003, and nearby farmers report cleaner streams and better crops.",
+   "why": "Shows nature and farming can recover, based on local reports.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/governance/goa-netravali-villages-mining-stopped-cleaner-streams-better-crops-12917930",
+   "score": 7,
+   "category": "Environment",
+   "region": "Goa, India",
+   "published": "2026-12-17T08:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Després de l'aturada de la mineria en pobles de Goa, els rierols es van netejar i les collites es van recuperar",
+     "summary": "La mineria dins del Santuari de Fauna de Netravali va acabar el 2003, i els pagesos de la zona informen de rierols més nets i collites millors.",
+     "why": "Mostra que la natura i l'agricultura es poden recuperar, segons informes locals."
+    },
+    "fr": {
+     "title": "Après l'arrêt de l'exploitation minière dans des villages de Goa, les cours d'eau se sont nettoyés et les cultures se sont rétablies",
+     "summary": "L'exploitation minière à l'intérieur du sanctuaire faunique de Netravali a pris fin en 2003, et des agriculteurs voisins signalent des cours d'eau plus propres et de meilleures récoltes.",
+     "why": "Montre que la nature et l'agriculture peuvent se rétablir, selon des témoignages locaux."
+    },
+    "ru": {
+     "title": "После прекращения добычи в деревнях Гоа ручьи очистились, а урожаи восстановились",
+     "summary": "Добыча полезных ископаемых на территории заповедника дикой природы Нетравали прекратилась в 2003 году, а фермеры по соседству сообщают о более чистых ручьях и лучших урожаях.",
+     "why": "Показывает, что природа и сельское хозяйство могут восстанавливаться, по местным данным."
+    }
+   }
+  },
+  {
+   "id": "mb-year-in-rainforests-2026",
+   "title": "Year in review: global deforestation fell 15% in 2025",
+   "summary": "A year-end review notes a 15% drop in global deforestation in 2025 and record-low forest clearing in the Brazilian Amazon.",
+   "why": "Real progress, though threats to rainforests remain.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-17T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Revisió de l'any: la deforestació mundial va baixar un 15% el 2025",
+     "summary": "Una revisió de final d'any constata una caiguda del 15% de la deforestació mundial el 2025 i una tala a l'Amazònia brasilera a mínims històrics.",
+     "why": "Progrés real, tot i que les amenaces per a les selves tropicals persisteixen."
+    },
+    "fr": {
+     "title": "Bilan de l'année : la déforestation mondiale a reculé de 15 % en 2025",
+     "summary": "Un bilan de fin d'année fait état d'une baisse de 15 % de la déforestation mondiale en 2025 et d'un niveau record bas de défrichement en Amazonie brésilienne.",
+     "why": "Progrès réels, même si les menaces pesant sur les forêts tropicales demeurent."
+    },
+    "ru": {
+     "title": "Обзор года: мировая вырубка лесов в 2025 году сократилась на 15%",
+     "summary": "В итоговом обзоре года отмечается снижение мировой вырубки лесов на 15% в 2025 году и рекордно низкий уровень лесных потерь в бразильской части Амазонии.",
+     "why": "Реальный прогресс, хотя угрозы тропическим лесам сохраняются."
+    }
+   }
+  },
   {
    "id": "tbi-sidekick-affordable-dog-wheelchairs",
    "title": "Indian engineer builds affordable wheelchairs for disabled dogs",
@@ -73,6 +166,285 @@
      "title": "Каменные орудия из центрального Китая датированы 146 000 лет назад",
      "summary": "Датировка сложных каменных орудий в центральном Китае указывает на то, что древние люди в этом регионе обладали развитыми техническими навыками гораздо раньше, чем считалось.",
      "why": "Интересное научное открытие без прямой практической пользы."
+    }
+   }
+  },
+  {
+   "id": "pn-marine-protected-areas-restore-oceans",
+   "title": "Marine protected areas help coastal communities and ecosystems recover",
+   "summary": "Decades of marine conservation are paying off, with healthier ocean ecosystems helping restore local fisheries and the communities that depend on them.",
+   "why": "Long-running protection is showing lasting benefits for both nature and people.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/what-happens-when-we-give-the-oceans-time/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Les àrees marines protegides ajuden les comunitats costaneres i els ecosistemes a recuperar-se",
+     "summary": "Dècades de conservació marina estan donant fruit: els ecosistemes oceànics més sans ajuden a restaurar les pesqueries locals i les comunitats que en depenen.",
+     "why": "La protecció de llarga durada mostra beneficis duradors tant per a la natura com per a les persones."
+    },
+    "fr": {
+     "title": "Les aires marines protégées aident les communautés côtières et les écosystèmes à se rétablir",
+     "summary": "Des décennies de conservation marine portent leurs fruits : des écosystèmes océaniques plus sains contribuent à restaurer les pêcheries locales et les communautés qui en dépendent.",
+     "why": "Une protection de longue durée montre des bénéfices durables pour la nature comme pour les populations."
+    },
+    "ru": {
+     "title": "Охраняемые морские территории помогают прибрежным общинам и экосистемам восстанавливаться",
+     "summary": "Десятилетия морской охраны дают результаты: более здоровые океанические экосистемы помогают восстанавливать местные рыбные промыслы и общины, которые от них зависят.",
+     "why": "Долгосрочная защита приносит устойчивую пользу и природе, и людям."
+    }
+   }
+  },
+  {
+   "id": "gnn-outback-ranch-wildlife-sanctuary",
+   "title": "Former Australian outback ranch to become a large wildlife sanctuary",
+   "summary": "A UK-based family's record donation will turn a former ranch in the Australian outback into a large sanctuary for native wildlife.",
+   "why": "Large new protected habitat, though the benefit depends on long-term management.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Australia",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "Oceania",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Un antic ranxo de l'interior australià es convertirà en un gran santuari de fauna",
+     "summary": "Una donació rècord d'una família amb seu al Regne Unit convertirà un antic ranxo de l'interior d'Austràlia en un gran santuari per a la fauna autòctona.",
+     "why": "Un hàbitat protegit nou i de gran extensió, tot i que el benefici depèn de la gestió a llarg termini."
+    },
+    "fr": {
+     "title": "Un ancien ranch de l'outback australien deviendra un grand sanctuaire pour la faune",
+     "summary": "Un don record d'une famille basée au Royaume-Uni va transformer un ancien ranch de l'outback australien en un vaste sanctuaire pour la faune indigène.",
+     "why": "Un nouvel habitat protégé de grande ampleur, même si les bénéfices dépendent d'une gestion à long terme."
+    },
+    "ru": {
+     "title": "Бывшее австралийское ранчо в глубинке станет крупным заповедником дикой природы",
+     "summary": "Рекордное пожертвование семьи из Великобритании превратит бывшее ранчо в глубинке Австралии в обширный заповедник для местных диких животных.",
+     "why": "Крупная новая охраняемая территория, однако польза зависит от долгосрочного управления."
+    }
+   }
+  },
+  {
+   "id": "gnn-food-allergy-rates-fall-australia",
+   "title": "Childhood food allergies fall by nearly a third in Australia",
+   "summary": "Rates of childhood food allergy in Australia dropped by almost a third after guidelines advised introducing allergenic foods to infants early.",
+   "why": "A simple public-health change measurably helped many children.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+   "score": 8,
+   "category": "Health",
+   "region": "Australia",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "Oceania",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Les al·lèrgies alimentàries infantils baixen gairebé un terç a Austràlia",
+     "summary": "La taxa d'al·lèrgies alimentàries infantils a Austràlia ha caigut gairebé un terç després que les guies recomanessin introduir d'hora els aliments al·lergògens als nadons.",
+     "why": "Un canvi senzill en salut pública ha ajudat de manera mesurable molts infants."
+    },
+    "fr": {
+     "title": "Les allergies alimentaires chez les enfants reculent de près d'un tiers en Australie",
+     "summary": "Les taux d'allergies alimentaires chez les enfants en Australie ont baissé de presque un tiers après que des recommandations ont conseillé d'introduire tôt les aliments allergisants chez les nourrissons.",
+     "why": "Un changement simple de santé publique a mesurablement aidé de nombreux enfants."
+    },
+    "ru": {
+     "title": "Детские пищевые аллергии в Австралии снизились почти на треть",
+     "summary": "Доля детских пищевых аллергий в Австралии почти на треть снизилась после того, как рекомендации советовали рано вводить детям аллергенные продукты.",
+     "why": "Простое изменение в сфере общественного здравоохранения заметно помогло многим детям."
+    }
+   }
+  },
+  {
+   "id": "gnn-scott-gift-feeding-america-food-banks",
+   "title": "Food banks learn their share of a record $1 billion donation",
+   "summary": "Local food banks across the US are learning how much they will receive from a $1 billion gift to Feeding America and are planning to distribute more food.",
+   "why": "Large funding should help many families, though it is a one-off gift.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+   "score": 7,
+   "category": "Society",
+   "region": "United States",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Els bancs d'aliments coneixen la seva part d'una donació rècord de 1.000 milions de dòlars",
+     "summary": "Els bancs d'aliments locals dels Estats Units estan coneixent quant rebran d'un donatiu de 1.000 milions de dòlars a Feeding America i preparen la distribució de més aliments.",
+     "why": "Un finançament important ajudarà moltes famílies, tot i que es tracta d'un donatiu puntual."
+    },
+    "fr": {
+     "title": "Les banques alimentaires découvrent leur part d'un don record d'un milliard de dollars",
+     "summary": "Les banques alimentaires locales des États-Unis apprennent le montant qu'elles recevront d'un don d'un milliard de dollars à Feeding America et préparent la distribution de davantage de nourriture.",
+     "why": "Un financement important devrait aider de nombreuses familles, même s'il s'agit d'un don ponctuel."
+    },
+    "ru": {
+     "title": "Продовольственные банки узнают свою долю от рекордного пожертвования в 1 млрд долларов",
+     "summary": "Местные продовольственные банки США выясняют, сколько они получат от пожертвования в 1 млрд долларов в фонд Feeding America, и планируют раздавать больше продуктов.",
+     "why": "Крупное финансирование должно помочь многим семьям, хотя это разовый дар."
+    }
+   }
+  },
+  {
+   "id": "mb-macaws-trained-free-flight-brazil",
+   "title": "Brazilian researchers train captive macaws to fly free before release",
+   "summary": "Researchers in Brazil train captive macaws in free flight before releasing them, and the first group all survived.",
+   "why": "Promising reintroduction method, based on a small first cohort.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Brazil",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors brasilers entrenen guacamais captius per volar en llibertat abans de l'alliberament",
+     "summary": "Investigadors del Brasil entrenen guacamais captius per volar en llibertat abans d'alliberar-los, i el primer grup va sobreviure en la seva totalitat.",
+     "why": "Mètode de reintroducció prometedor, basat en una primera cohort reduïda."
+    },
+    "fr": {
+     "title": "Des chercheurs brésiliens entraînent des aras captifs à voler librement avant leur relâcher",
+     "summary": "Au Brésil, des chercheurs entraînent des aras captifs au vol libre avant de les relâcher, et le premier groupe a entièrement survécu.",
+     "why": "Méthode de réintroduction prometteuse, fondée sur une première cohorte restreinte."
+    },
+    "ru": {
+     "title": "Бразильские исследователи учат содержащихся в неволе ара летать на свободе перед выпуском",
+     "summary": "Исследователи в Бразилии тренируют содержащихся в неволе ара полету на свободе перед выпуском в дикую природу, и первая группа полностью выжила.",
+     "why": "Перспективный метод реинтродукции, основанный на небольшой первой группе."
+    }
+   }
+  },
+  {
+   "id": "mb-vietnam-tourism-curbs-poaching",
+   "title": "Tourism helps curb poaching around a Vietnamese national park",
+   "summary": "At Phong Nha-Ke Bang, growing tourism has reduced poaching and turned former hunters into guides, though the park lost its last rhino.",
+   "why": "Positive local model, but too late for the rhino.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Vietnam",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "El turisme ajuda a frenar la caça furtiva al voltant d'un parc nacional vietnamita",
+     "summary": "Al Phong Nha-Ke Bang, el creixement del turisme ha reduït la caça furtiva i ha convertit antics caçadors en guies, tot i que el parc va perdre el seu últim rinoceront.",
+     "why": "Model local positiu, però massa tard per al rinoceront."
+    },
+    "fr": {
+     "title": "Le tourisme aide à freiner le braconnage autour d'un parc national vietnamien",
+     "summary": "Dans le parc national de Phong Nha-Ke Bang, la croissance du tourisme a réduit le braconnage et transformé d'anciens chasseurs en guides, bien que le parc ait perdu son dernier rhinocéros.",
+     "why": "Modèle local positif, mais arrivé trop tard pour le rhinocéros."
+    },
+    "ru": {
+     "title": "Туризм помогает сдерживать браконьерство вокруг национального парка во Вьетнаме",
+     "summary": "В Фонгня-Кебанг рост туризма снизил браконьерство и превратил бывших охотников в гидов, хотя парк потерял своего последнего носорога.",
+     "why": "Позитивная модель на местном уровне, но для носорога слишком поздно."
+    }
+   }
+  },
+  {
+   "id": "mb-deep-sea-mining-sale-postponed",
+   "title": "US postpones deep-sea mining lease sale near Northern Mariana Islands",
+   "summary": "A planned seabed lease sale near the Northern Mariana Islands will not go ahead because a required final notice was not issued.",
+   "why": "A delay, not a ban, but it spares the seabed for now.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Northern Mariana Islands",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "Oceania",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Els EUA posposen la subhasta de concessions de mineria submarina prop de les Illes Mariannes del Nord",
+     "summary": "Una subhasta prevista de concessions del fons marí prop de les Illes Mariannes del Nord no tindrà lloc perquè no es va emetre un avís final obligatori.",
+     "why": "Un ajornament, no una prohibició, però de moment preserva el fons marí."
+    },
+    "fr": {
+     "title": "Les États-Unis reportent une vente de concessions d'exploitation minière des fonds marins près des îles Mariannes du Nord",
+     "summary": "Une vente prévue de concessions sur les fonds marins près des îles Mariannes du Nord n'aura pas lieu, faute de la publication d'un avis final requis.",
+     "why": "Un report, et non une interdiction, mais qui préserve pour l'instant les fonds marins."
+    },
+    "ru": {
+     "title": "США отложили продажу лицензий на добычу на морском дне у Северных Марианских островов",
+     "summary": "Запланированная продажа лицензий на освоение морского дна у Северных Марианских островов не состоится, поскольку не было опубликовано обязательное итоговое уведомление.",
+     "why": "Отсрочка, а не запрет, однако пока морское дно сохраняется."
+    }
+   }
+  },
+  {
+   "id": "mb-karachi-motorcycle-animal-ambulance",
+   "title": "One man's motorcycle ambulance rescues injured animals in Karachi",
+   "summary": "Syed Faisal runs a 24/7 motorcycle service that rescues injured wildlife and stray animals in Karachi.",
+   "why": "Individual effort that helps many animals locally.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Pakistan",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "L'ambulància en moto d'un home salva animals ferits a Karachi",
+     "summary": "Syed Faisal gestiona un servei de motos les 24 hores que rescata fauna ferida i animals errants a Karachi.",
+     "why": "Esforç individual que ajuda molts animals a nivell local."
+    },
+    "fr": {
+     "title": "Un homme et son ambulance à moto sauvent des animaux blessés à Karachi",
+     "summary": "Syed Faisal gère un service de moto ouvert 24h/24 qui recueille la faune sauvage blessée et les animaux errants à Karachi.",
+     "why": "Initiative individuelle qui aide localement de nombreux animaux."
+    },
+    "ru": {
+     "title": "Мотоцикл-скорая для животных: один человек спасает раненых животных в Карачи",
+     "summary": "Сайед Файсал управляет круглосуточной службой на мотоциклах, которая спасает раненых диких животных и бездомных животных в Карачи.",
+     "why": "Личная инициатива, которая помогает многим животным на местном уровне."
+    }
+   }
+  },
+  {
+   "id": "mb-ethiopia-elephant-conflict-relief",
+   "title": "Elephant conflict measures bring some relief near an Ethiopian national park",
+   "summary": "Villagers near Chebera-Churchura National Park report some relief from new measures against elephant crop raids, but still wait for lasting solutions.",
+   "why": "Partial progress with problems remaining.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+   "score": 5,
+   "category": "Animals",
+   "region": "Ethiopia",
+   "published": "2026-12-16T08:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Les mesures contra els conflictes amb elefants alleugeren la situació al voltant d'un parc nacional etíop",
+     "summary": "Els habitants dels voltants del Parc Nacional de Chebera-Churchura informen d'un cert alleujament amb les noves mesures contra les incursions d'elefants als conreus, però encara esperen solucions duradores.",
+     "why": "Progrés parcial amb problemes pendents."
+    },
+    "fr": {
+     "title": "Les mesures contre les conflits avec les éléphants apportent un certain soulagement près d'un parc national éthiopien",
+     "summary": "Les villageois des environs du parc national de Chebera-Churchura signalent un certain soulagement grâce à de nouvelles mesures contre les incursions d'éléphants dans les cultures, mais attendent toujours des solutions durables.",
+     "why": "Progrès partiels, mais problèmes persistants."
+    },
+    "ru": {
+     "title": "Меры против конфликтов со слонами приносят облегчение рядом с эфиопским национальным парком",
+     "summary": "Жители окрестностей национального парка Чебера-Чурчура отмечают некоторое облегчение благодаря новым мерам против набегов слонов на посевы, но по-прежнему ждут долгосрочных решений.",
+     "why": "Частичный прогресс при сохранении проблем."
     }
    }
   },
@@ -600,6 +972,37 @@
      "title": "Стартап превращает отработанное кухонное масло в компоненты мыла без пальмового масла",
      "summary": "Dispersa ферментирует пищевые отходы, такие как отработанное кухонное масло, чтобы получать биосурфактанты — альтернативу пальмовому маслу и моющим компонентам на нефтяной основе.",
      "why": "Перспективная идея превращения отходов в продукт, но пока на раннем этапе масштабирования."
+    }
+   }
+  },
+  {
+   "id": "mb-africa-plastic-waste-reuse-art",
+   "title": "Artists and communities reuse plastic waste in Nigeria, DRC and Sierra Leone",
+   "summary": "Grassroots and artistic projects in Nigeria, the DRC and Sierra Leone are finding new uses for plastic waste.",
+   "why": "Creative local solutions, limited in scale.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Nigeria, DRC, Sierra Leone",
+   "published": "2026-12-15T08:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Artistes i comunitats reutilitzen residus de plàstic a Nigèria, la RDC i Sierra Leone",
+     "summary": "Projectes comunitaris i artístics a Nigèria, la RDC i Sierra Leone estan trobant nous usos per als residus de plàstic.",
+     "why": "Solucions creatives i locals, de dimensió limitada."
+    },
+    "fr": {
+     "title": "Artistes et communautés réutilisent les déchets plastiques au Nigeria, en RDC et en Sierra Leone",
+     "summary": "Des projets citoyens et artistiques au Nigeria, en RDC et en Sierra Leone trouvent de nouveaux usages aux déchets plastiques.",
+     "why": "Solutions locales créatives, à portée encore limitée."
+    },
+    "ru": {
+     "title": "Художники и общины перерабатывают пластиковые отходы в Нигерии, ДРК и Сьерра-Леоне",
+     "summary": "Низовые и художественные проекты в Нигерии, ДРК и Сьерра-Леоне находят новое применение пластиковым отходам.",
+     "why": "Творческие местные решения, но ограниченного масштаба."
     }
    }
   },
@@ -1189,6 +1592,68 @@
      "title": "Somali Airlines возобновила полёты спустя 35 лет",
      "summary": "Национальный авиаперевозчик Сомали возобновил полёты через 35 лет после прекращения деятельности с началом гражданской войны.",
      "why": "Символический шаг в восстановлении страны."
+    }
+   }
+  },
+  {
+   "id": "gnn-koalas-return-brisbane-reserve",
+   "title": "Koalas thrive again in a Brisbane reserve after reintroduction",
+   "summary": "A University of Queensland program introduced female koalas to a Brisbane reserve, and the population has grown since.",
+   "why": "A local conservation success for a threatened species.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Queensland, Australia",
+   "published": "2026-12-14T08:00:00Z",
+   "continent": "Oceania",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Els coales tornen a prosperar en una reserva de Brisbane després de la reintroducció",
+     "summary": "Un programa de la Universitat de Queensland va introduir coales femelles en una reserva de Brisbane, i la població ha crescut des de llavors.",
+     "why": "Un èxit de conservació local per a una espècie amenaçada."
+    },
+    "fr": {
+     "title": "Les koalas prospèrent à nouveau dans une réserve de Brisbane après leur réintroduction",
+     "summary": "Un programme de l'Université du Queensland a introduit des koalas femelles dans une réserve de Brisbane, et la population a depuis augmenté.",
+     "why": "Un succès local de conservation pour une espèce menacée."
+    },
+    "ru": {
+     "title": "Коалы вновь процветают в заказнике Брисбена после реинтродукции",
+     "summary": "Программа Квинслендского университета выпустила самок коал в заказник Брисбена, и с тех пор их популяция выросла.",
+     "why": "Местный успех в охране находящегося под угрозой вида."
+    }
+   }
+  },
+  {
+   "id": "gnn-hanalei-ridge-permanent-preserve",
+   "title": "Hanalei Bay ridge once planned for a resort becomes a permanent preserve",
+   "summary": "A ridge above Hanalei Bay on Kauai, once slated for an 86-unit resort, is now permanently protected, safeguarding a fishpond and its surroundings.",
+   "why": "Permanent protection of a culturally and ecologically important site.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Hawaii, USA",
+   "published": "2026-12-14T08:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-18T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "La carena sobre la badia de Hanalei, prevista per a un hotel, esdevé una reserva permanent",
+     "summary": "Una carena sobre la badia de Hanalei, a Kauai, que estava destinada a un complex de 86 unitats, queda ara protegida de manera permanent i salvaguarda un estany de pesca i el seu entorn.",
+     "why": "Protecció permanent d'un lloc de gran importància cultural i ecològica."
+    },
+    "fr": {
+     "title": "Une crête surplombant la baie de Hanalei, prévue pour un complexe hôtelier, devient une réserve permanente",
+     "summary": "Une crête au-dessus de la baie de Hanalei, à Kauai, initialement destinée à un complexe de 86 unités, est désormais protégée de manière permanente, préservant un vivier traditionnel et ses alentours.",
+     "why": "Protection permanente d'un site d'une grande importance culturelle et écologique."
+    },
+    "ru": {
+     "title": "Хребет над бухтой Ханалеи, который планировали отдать под курорт, становится постоянным заповедником",
+     "summary": "Хребет над бухтой Ханалеи на Кауаи, где планировался курорт на 86 номеров, теперь находится под постоянной охраной, что защищает рыбный пруд и его окрестности.",
+     "why": "Постоянная защита объекта большого культурного и экологического значения."
     }
    }
   },
@@ -3762,285 +4227,6 @@
      "title": "Сенегал вышел в полуфинал чемпионата мира U-17 после победы в серии пенальти",
      "summary": "Сенегал обыграл Мали со счётом 6:5 в серии пенальти на чемпионате мира U-17 в Катаре. Этот результат выводит сборную Сенегала в полуфинал.",
      "why": "Спортивный успех молодых игроков и их страны."
-    }
-   }
-  },
-  {
-   "id": "sd-pfas-broken-down-nanoparticles",
-   "title": "Nanoparticles break down PFAS forever chemicals in lab tests",
-   "summary": "Researchers used hydrogen and palladium nanoparticles to break down PFAS compounds. The system removed over 90% of six tested PFAS and dismantled much of their chemical structure.",
-   "why": "Promising laboratory results for a hard-to-destroy pollutant, not yet tested at scale.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-08T03:20:21Z",
-   "continent": "Global",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Nanopartícules descomponen els PFAS, els anomenats productes químics eterns, en proves de laboratori",
-     "summary": "Els investigadors van fer servir nanopartícules d'hidrogen i de pal·ladi per descompondre compostos PFAS. El sistema va eliminar més del 90% de sis PFAS provats i va desmuntar gran part de la seva estructura química.",
-     "why": "Resultats de laboratori prometedors per a un contaminant difícil de destruir, encara no provats a escala."
-    },
-    "fr": {
-     "title": "Des nanoparticules décomposent les PFAS, ces polluants éternels, dans des tests de laboratoire",
-     "summary": "Des chercheurs ont utilisé des nanoparticules d'hydrogène et de palladium pour décomposer des composés PFAS. Le système a éliminé plus de 90 % de six PFAS testés et démantelé une grande partie de leur structure chimique.",
-     "why": "Des résultats de laboratoire prometteurs pour un polluant difficile à détruire, mais pas encore testés à grande échelle."
-    },
-    "ru": {
-     "title": "Наночастицы разрушают «вечные химикаты» PFAS в лабораторных тестах",
-     "summary": "Учёные использовали наночастицы водорода и палладия для разложения соединений PFAS. Система удалила более 90% шести протестированных PFAS и разрушила большую часть их химической структуры.",
-     "why": "Перспективные лабораторные результаты для трудноразрушимого загрязнителя, которые ещё не проверены в масштабе."
-    }
-   }
-  },
-  {
-   "id": "mb-wolves-longevity-indigenous-coexistence",
-   "title": "Study suggests wolves that coexist with Indigenous groups may live longer",
-   "summary": "A study reports an 11-year-old wolf in coastal British Columbia, well beyond the typical lifespan, and discusses what older wolves may mean for pack roles.",
-   "why": "An interesting but preliminary signal on wolf longevity.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
-   "score": 5,
-   "category": "Animals",
-   "region": "British Columbia, Canada",
-   "published": "2026-12-07T21:42:41Z",
-   "continent": "North America",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi suggereix que els llops que conviuen amb pobles indígenes podrien viure més",
-     "summary": "Un estudi descriu un llop d'11 anys trobat a la costa de la Colúmbia Britànica, molt per sobre de l'esperança de vida habitual, i analitza què poden significar els exemplars grans per als grups.",
-     "why": "Un senyal interessant sobre la longevitat, però encara preliminar."
-    },
-    "fr": {
-     "title": "Une étude suggère que les loups vivant avec des peuples autochtones pourraient vivre plus longtemps",
-     "summary": "Une étude fait état d'un loup de 11 ans trouvé sur la côte de la Colombie-Britannique, bien au-delà de l'espérance de vie habituelle, et examine le rôle des individus âgés dans les meutes.",
-     "why": "Un signal intéressant sur la longévité, mais encore préliminaire."
-    },
-    "ru": {
-     "title": "Исследование показывает, что волки, живущие рядом с коренными народами, могут жить дольше",
-     "summary": "В исследовании описан 11-летний волк, найденный на побережье Британской Колумбии, что намного превышает обычную продолжительность жизни. Авторы рассматривают роль старых волков в стаях.",
-     "why": "Интересный, но пока предварительный сигнал о долголетии волков."
-    }
-   }
-  },
-  {
-   "id": "mb-bougainville-mine-self-governance",
-   "title": "Bougainville mine reopening floated to fund self-governance",
-   "summary": "Papua New Guinea's parliament voted against ratifying Bougainville's 2019 independence referendum result. Regional leaders hope reopening the Panguna copper mine could fund self-governance.",
-   "why": "A setback for independence, with a contested plan to fund autonomy.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance/",
-   "score": 4,
-   "category": "Society",
-   "region": "Bougainville, Papua New Guinea",
-   "published": "2026-12-07T15:04:27Z",
-   "continent": "Oceania",
-   "added": "2026-12-08T05:14:24Z",
-   "i18n": {
-    "ca": {
-     "title": "Es planteja reobrir la mina de Bougainville per finançar l'autogovern",
-     "summary": "El parlament de Papua Nova Guinea ha votat en contra de ratificar el resultat del referèndum d'independència de Bougainville del 2019. Els líders regionals esperen que reobrir la mina de coure de Panguna pugui finançar l'autogovern.",
-     "why": "Un revés per a la independència, amb un pla polèmic per finançar l'autonomia."
-    },
-    "fr": {
-     "title": "La réouverture de la mine de Bougainville envisagée pour financer l'autonomie",
-     "summary": "Le parlement de Papouasie-Nouvelle-Guinée a voté contre la ratification du résultat du référendum d'indépendance de Bougainville de 2019. Les dirigeants régionaux espèrent que la réouverture de la mine de cuivre de Panguna financera l'autonomie.",
-     "why": "Un revers pour l'indépendance, avec un projet controversé pour financer l'autonomie."
-    },
-    "ru": {
-     "title": "Возобновление работы рудника на Бугенвиле может финансировать самоуправление",
-     "summary": "Парламент Папуа — Новой Гвинеи проголосовал против ратификации результатов референдума о независимости Бугенвиля 2019 года. Региональные лидеры надеются, что возобновление работы медного рудника Пангуна позволит финансировать самоуправление.",
-     "why": "Удар по независимости и спорный план финансирования автономии."
-    }
-   }
-  },
-  {
-   "id": "tbi-goa-crochet-wedding-tradition",
-   "title": "Goan crochet wedding tradition kept alive by older women",
-   "summary": "Goan crochet, passed from mothers to daughters for wedding collections, is now mostly practised by older women. Goa has applied for a Geographical Indication tag for the craft.",
-   "why": "Cultural heritage being kept alive and pursued for formal recognition.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/goan-crochet-craft-wedding-tradition-gi-tag-12874123",
-   "score": 6,
-   "category": "Culture",
-   "region": "Goa, India",
-   "published": "2026-12-07T15:00:37Z",
-   "continent": "Asia",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "La tradició del ganxet goanès de casament es manté viva gràcies a dones grans",
-     "summary": "El ganxet de Goa, que es transmet de mares a filles per a col·leccions de casament, és practicat avui sobretot per dones grans. Goa ha sol·licitat una indicació geogràfica per a aquesta artesania.",
-     "why": "Un patrimoni cultural que es manté viu i que busca el reconeixement formal."
-    },
-    "fr": {
-     "title": "La tradition du crochet goanais pour les mariages perpétuée par des femmes âgées",
-     "summary": "Le crochet de Goa, transmis des mères aux filles pour les trousseaux de mariage, est aujourd'hui pratiqué surtout par des femmes âgées. Goa a demandé une indication géographique pour cet artisanat.",
-     "why": "Un patrimoine culturel qui reste vivant et cherche une reconnaissance officielle."
-    },
-    "ru": {
-     "title": "Гоанское вязание крючком для свадеб сохраняют пожилые женщины",
-     "summary": "Гоанское вязание крючком, которое передаётся от матерей к дочерям для свадебных наборов, сегодня чаще всего практикуют пожилые женщины. Штат Гоа подал заявку на географическое указание для этого ремесла.",
-     "why": "Культурное наследие, которое сохраняется и добивается официального признания."
-    }
-   }
-  },
-  {
-   "id": "an-nigeria-declares-ebola-free-after-42-days",
-   "title": "Nigeria declares itself Ebola-free after 42 days without new cases",
-   "summary": "Nigeria has declared itself free of Ebola after 42 days passed without a new case, the standard period used to mark the end of an outbreak.",
-   "why": "A major public health milestone after an outbreak.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-after-42-days-with-no-new-infections/",
-   "score": 8,
-   "category": "Health",
-   "region": "Nigeria",
-   "published": "2026-12-07T14:55:04Z",
-   "continent": "Africa",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Nigèria declara que està lliure d'ebola després de 42 dies sense nous casos",
-     "summary": "Nigèria ha declarat que està lliure d'ebola després que passessin 42 dies sense cap cas nou, el període habitual per donar per acabat un brot.",
-     "why": "Una fita important per a la salut pública després d'un brot."
-    },
-    "fr": {
-     "title": "Le Nigeria se déclare exempt d'Ebola après 42 jours sans nouveau cas",
-     "summary": "Le Nigeria a déclaré être exempt d'Ebola après 42 jours sans nouveau cas, la période habituelle pour considérer qu'une épidémie est terminée.",
-     "why": "Une étape importante pour la santé publique après une épidémie."
-    },
-    "ru": {
-     "title": "Нигерия объявила об отсутствии Эболы после 42 дней без новых случаев",
-     "summary": "Нигерия объявила себя свободной от Эболы после 42 дней без новых случаев — стандартного срока, по истечении которого вспышку считают завершённой.",
-     "why": "Важная веха для общественного здравоохранения после вспышки."
-    }
-   }
-  },
-  {
-   "id": "gnn-oysters-return-to-scottish-highland-seas",
-   "title": "Native oysters return to Scottish Highland seas after a century-long absence",
-   "summary": "Restoration work has brought native oysters back to waters off the Scottish Highlands, where they had disappeared over a century ago. Two reefs now reproduce on their own.",
-   "why": "Recovery of a native species, with reefs sustaining themselves.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Scottish Highlands, UK",
-   "published": "2026-12-07T14:30:05Z",
-   "continent": "Europe",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Les ostres autòctones tornen als mars de les Highlands escoceses després d'un segle d'absència",
-     "summary": "Un projecte de restauració ha tornat les ostres autòctones a les aigües de les Highlands escoceses, on havien desaparegut fa més d'un segle. Dos esculls ja es reprodueixen sols.",
-     "why": "Recuperació d'una espècie autòctona, amb esculls que es mantenen per si sols."
-    },
-    "fr": {
-     "title": "Les huîtres indigènes reviennent dans les mers des Highlands écossais après plus d'un siècle d'absence",
-     "summary": "Des travaux de restauration ont ramené les huîtres indigènes dans les eaux des Highlands écossais, où elles avaient disparu il y a plus d'un siècle. Deux récifs se reproduisent désormais seuls.",
-     "why": "Rétablissement d'une espèce indigène, avec des récifs qui se maintiennent d'eux-mêmes."
-    },
-    "ru": {
-     "title": "Местные устрицы возвращаются к берегам шотландского нагорья спустя более века",
-     "summary": "Проект по восстановлению вернул местных устриц в воды шотландского нагорья, где они исчезли более века назад. Два рифа уже размножаются самостоятельно.",
-     "why": "Восстановление местного вида; рифы поддерживают себя без помощи человека."
-    }
-   }
-  },
-  {
-   "id": "mb-peru-condor-chick-gps",
-   "title": "First wild Andean condor in Peru fitted with GPS while still in its nest",
-   "summary": "A chick named Uchuy became the first wild condor in Peru to receive a satellite GPS transmitter in its nest, so researchers can track its first flight and threats.",
-   "why": "A useful conservation first that will reveal threats to a rare bird.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/first-gps-tracked-baby-condor/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Peru",
-   "published": "2026-12-07T11:49:44Z",
-   "continent": "South America",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Primer cóndor andí salvatge del Perú equipat amb GPS encara al nap",
-     "summary": "Un poll anomenat Uchuy va ser el primer cóndor salvatge del Perú que va rebre un transmissor GPS per satèl·lit encara al nap, per seguir el seu primer vol i les amenaces.",
-     "why": "Una primícia útil per a la conservació que permetrà detectar amenaces per a un ocell rar."
-    },
-    "fr": {
-     "title": "Premier condor des Andes sauvage du Pérou équipé d'un GPS alors qu'il était encore au nid",
-     "summary": "Un poussin nommé Uchuy est devenu le premier condor sauvage du Pérou à recevoir un émetteur GPS par satellite dans son nid, afin de suivre son premier vol et les menaces qui pèsent sur lui.",
-     "why": "Une avancée utile pour la conservation qui permettra de repérer les menaces pesant sur un oiseau rare."
-    },
-    "ru": {
-     "title": "Первого дикого андского кондора в Перу оснастили GPS-передатчиком прямо в гнезде",
-     "summary": "Птенец по имени Учуй стал первым диким кондором в Перу, получившим спутниковый GPS-передатчик ещё в гнезде. Это позволит отслеживать его первый полёт и угрозы.",
-     "why": "Полезная природоохранная новинка, которая поможет выявлять угрозы для редкой птицы."
-    }
-   }
-  },
-  {
-   "id": "tbi-gujarat-anganwadi-industrial-waste",
-   "title": "Gujarat village centre built from factory waste sees rising attendance",
-   "summary": "GreenBanana's Project Patang built an Anganwadi in Vansda, Gujarat, using composite materials made from industrial waste. Attendance reportedly rose after the centre opened.",
-   "why": "A useful local model that cuts waste and improves a public service.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029",
-   "score": 7,
-   "category": "Environment",
-   "region": "Gujarat, India",
-   "published": "2026-12-07T11:35:00Z",
-   "continent": "Asia",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Un centre de poble construït amb residus industrials a Gujarat veu créixer l'assistència",
-     "summary": "El Projecte Patang de GreenBanana va construir un Anganwadi a Vansda, Gujarat, amb materials compostos fets de residus industrials. Segons els informes, l'assistència va augmentar després de l'obertura del centre.",
-     "why": "Un model local útil que redueix residus i millora un servei públic."
-    },
-    "fr": {
-     "title": "Un centre villageois construit avec des déchets industriels au Gujarat voit sa fréquentation augmenter",
-     "summary": "Le projet Patang de GreenBanana a construit un Anganwadi à Vansda, au Gujarat, avec des matériaux composites fabriqués à partir de déchets industriels. La fréquentation aurait augmenté après l'ouverture du centre.",
-     "why": "Un modèle local utile qui réduit les déchets et améliore un service public."
-    },
-    "ru": {
-     "title": "Сельский центр, построенный из промышленных отходов в Гуджарате, стал посещаться чаще",
-     "summary": "Проект Patang компании GreenBanana построил детский центр Anganwadi в Ванде, штат Гуджарат, из композитных материалов, изготовленных из промышленных отходов. Сообщается, что после открытия центра посещаемость выросла.",
-     "why": "Полезная местная модель, которая сокращает отходы и улучшает государственную услугу."
-    }
-   }
-  },
-  {
-   "id": "an-ukraine-facial-prostheses-rehabilitation",
-   "title": "Facial prostheses help injured soldiers and civilians in Ukraine rebuild their lives",
-   "summary": "A specialist at Lviv's UNBROKEN National Rehabilitation Centre makes individually crafted facial prostheses for injured soldiers and civilians.",
-   "why": "Practical rehabilitation that restores dignity for people hurt in the war.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives/",
-   "score": 6,
-   "category": "Health",
-   "region": "Ukraine",
-   "published": "2026-12-07T11:03:43Z",
-   "continent": "Europe",
-   "added": "2026-12-08T05:13:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Pròtesis facials ajuden soldats i civils ferits a Ucraïna a refer la seva vida",
-     "summary": "Un especialista del Centre Nacional de Rehabilitació UNBROKEN de Lviv fabrica pròtesis facials fetes a mida per a soldats i civils ferits.",
-     "why": "Rehabilitació pràctica que retorna la dignitat a persones ferides per la guerra."
-    },
-    "fr": {
-     "title": "Des prothèses faciales aident les soldats et civils blessés en Ukraine à reconstruire leur vie",
-     "summary": "Un spécialiste du centre national de réadaptation UNBROKEN de Lviv fabrique des prothèses faciales sur mesure pour des soldats et des civils blessés.",
-     "why": "Une réadaptation concrète qui redonne sa dignité aux personnes blessées par la guerre."
-    },
-    "ru": {
-     "title": "Лицевые протезы помогают раненым военным и гражданским на Украине вернуться к жизни",
-     "summary": "Специалист Национального реабилитационного центра UNBROKEN во Львове изготавливает индивидуальные лицевые протезы для раненых военных и гражданских.",
-     "why": "Практическая реабилитация, которая возвращает достоинство людям, пострадавшим на войне."
     }
    }
   }
