@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-18T05:12:20Z",
+ "updated": "2026-12-19T05:15:00Z",
  "sources": [
   "Positive News",
   "Good News Network",
+  "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
@@ -10,10 +11,351 @@
   "Grist",
   "Africanews"
  ],
- "count": 136,
- "last_run": "run-20261218T0512Z.json",
- "note": "15 new, 44 skipped, 9 pruned, 0 translations added, failed feeds: The Optimist Daily, Reasons to be Cheerful",
+ "count": 147,
+ "last_run": "run-20261219T0515Z.json",
+ "note": "22 new, 30 skipped, 11 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-odisha-tribal-women-homestays",
+   "title": "Tribal women in Odisha turn wildlife tourism into livelihoods",
+   "summary": "Women in Dhodrokusum near Debrigarh Wildlife Sanctuary now run homestays for visitors, earning income from nearby wildlife tourism.",
+   "why": "Local income tied to conservation.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+   "score": 7,
+   "category": "Society",
+   "region": "Odisha, India",
+   "published": "2026-12-19T04:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Dones tribals d'Odisha converteixen el turisme de fauna en ingressos",
+     "summary": "Dones de Dhodrokusum, prop del santuari de fauna de Debrigarh, regenten ara allotjaments en domicilis particulars per a visitants i obtenen ingressos del turisme de fauna de la zona.",
+     "why": "Ingressos locals vinculats a la conservació."
+    },
+    "fr": {
+     "title": "Des femmes tribales d'Odisha font du tourisme animalier une source de revenus",
+     "summary": "Des femmes de Dhodrokusum, près du sanctuaire faunique de Debrigarh, accueillent désormais les visiteurs en chambres d'hôtes chez l'habitant et tirent des revenus du tourisme animalier de la région.",
+     "why": "Des revenus locaux liés à la conservation."
+    },
+    "ru": {
+     "title": "Женщины из племенных общин штата Одиша зарабатывают на туризме, связанном с дикой природой",
+     "summary": "Женщины из деревни Додрокусум, расположенной рядом с заповедником дикой природы Дебригарх, теперь принимают гостей в своих домах и получают доход от связанного с дикой природой туризма в этом районе.",
+     "why": "Местный доход, связанный с охраной природы."
+    }
+   }
+  },
+  {
+   "id": "sd-honeybee-semen-parasite-defence",
+   "title": "Honeybee semen contains acids that curb a deadly parasite",
+   "summary": "UC Riverside researchers found male honeybees add protective acids to seminal fluid that curb a parasite harming colonies.",
+   "why": "Interesting finding that may help bee health.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "California, USA",
+   "published": "2026-12-19T04:11:40Z",
+   "continent": "North America",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "El semen de les abelles mascle conté àcids que frenen un paràsit letal",
+     "summary": "Investigadors de la UC Riverside han descobert que les abelles mascle afegeixen àcids protectors al líquid seminal, que frenen un paràsit que perjudica les colònies.",
+     "why": "Descobriment interessant que podria ajudar la salut de les abelles."
+    },
+    "fr": {
+     "title": "Le sperme des abeilles mâles contient des acides qui freinent un parasite mortel",
+     "summary": "Des chercheurs de l'UC Riverside ont constaté que les abeilles mâles ajoutent à leur liquide séminal des acides protecteurs qui freinent un parasite nuisible aux colonies.",
+     "why": "Découverte intéressante qui pourrait contribuer à la santé des abeilles."
+    },
+    "ru": {
+     "title": "Сперма самцов медоносных пчёл содержит кислоты, которые сдерживают смертельного паразита",
+     "summary": "Исследователи из Калифорнийского университета в Риверсайде выяснили, что самцы медоносных пчёл добавляют в семенную жидкость защитные кислоты, которые сдерживают паразита, вредящего пчелиным колониям.",
+     "why": "Интересное открытие, которое может помочь сохранению здоровья пчёл."
+    }
+   }
+  },
+  {
+   "id": "tbi-kashmir-dal-lake-weed-decor",
+   "title": "Kashmiri woman makes Christmas decor from Dal Lake weeds",
+   "summary": "Simran Irshad crafts decorations from weeds removed from Dal Lake, giving the plant waste a second use.",
+   "why": "Small-scale upcycling story.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
+   "score": 6,
+   "category": "Culture",
+   "region": "Kashmir, India",
+   "published": "2026-12-18T14:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Una dona de Caixmir fa decoracions de Nadal amb herbes del llac Dal",
+     "summary": "Simran Irshad crea decoracions amb les herbes retirades del llac Dal, i així dona un segon ús als residus vegetals.",
+     "why": "Petita història de reciclatge creatiu."
+    },
+    "fr": {
+     "title": "Une Cachemirienne fabrique des décorations de Noël avec des plantes aquatiques du lac Dal",
+     "summary": "Simran Irshad confectionne des décorations à partir des plantes aquatiques retirées du lac Dal, donnant ainsi une seconde vie à ces déchets végétaux.",
+     "why": "Petite histoire de recyclage créatif."
+    },
+    "ru": {
+     "title": "Кашмирка делает рождественские украшения из водных растений озера Дал",
+     "summary": "Симран Иршад мастерит украшения из водных растений, которые убирают с озера Дал, и даёт растительным отходам второе применение.",
+     "why": "Небольшая история о переработке и творческом подходе."
+    }
+   }
+  },
+  {
+   "id": "gnn-orinoco-crocodiles-released",
+   "title": "Colombia releases 19 critically endangered Orinoco crocodiles",
+   "summary": "Colombian authorities released 19 adult Orinoco crocodiles into the river in the first reintroduction of large adults of the species.",
+   "why": "Landmark release for a critically endangered species, though recovery is early.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Colombia",
+   "published": "2026-12-18T14:00:32Z",
+   "continent": "South America",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Colòmbia allibera 19 cocodrils de l'Orinoco en perill crític d'extinció",
+     "summary": "Les autoritats colombianes han alliberat 19 cocodrils de l'Orinoco adults al riu, en la primera reintroducció d'exemplars adults grans de l'espècie.",
+     "why": "Alliberament històric per a una espècie en perill crític, tot i que la recuperació només ha fet els primers passos."
+    },
+    "fr": {
+     "title": "La Colombie relâche 19 crocodiles de l'Orénoque en danger critique d'extinction",
+     "summary": "Les autorités colombiennes ont relâché 19 crocodiles de l'Orénoque adultes dans le fleuve, lors de la première réintroduction de grands adultes de l'espèce.",
+     "why": "Lâcher historique pour une espèce en danger critique, même si le rétablissement n'en est qu'à ses débuts."
+    },
+    "ru": {
+     "title": "Колумбия выпустила 19 крокодилов Ориноко, находящихся под угрозой исчезновения",
+     "summary": "Колумбийские власти выпустили в реку 19 взрослых крокодилов Ориноко — впервые в ходе реинтродукции крупных взрослых особей этого вида.",
+     "why": "Знаковый выпуск для вида, находящегося под угрозой исчезновения, хотя восстановление популяции только начинается."
+    }
+   }
+  },
+  {
+   "id": "mb-indonesia-haze-fires-supreme-court",
+   "title": "Indonesian residents win Supreme Court case over haze-causing fires",
+   "summary": "Indonesia's Supreme Court partly granted an appeal by residents and Greenpeace, ordering three pulpwood suppliers to answer for fires that caused haze.",
+   "why": "Landmark legal accountability, though enforcement remains to be seen.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Indonesia",
+   "published": "2026-12-18T04:03:28Z",
+   "continent": "Asia",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Residents d'Indonèsia guanyen al Tribunal Suprem un cas per incendis que van causar boira de fum",
+     "summary": "El Tribunal Suprem d'Indonèsia ha estimat en part un recurs presentat per residents i per Greenpeace, i ordena a tres proveïdors de fusta per a pasta que responguin pels incendis que van provocar la boira de fum.",
+     "why": "Rendició de comptes legal històrica, tot i que encara cal veure si es fa complir."
+    },
+    "fr": {
+     "title": "Des habitants d'Indonésie remportent une victoire devant la Cour suprême après des incendies à l'origine de la brume",
+     "summary": "La Cour suprême d'Indonésie a partiellement accueilli un recours déposé par des habitants et par Greenpeace, et ordonne à trois fournisseurs de bois à pâte de répondre des incendies à l'origine de la brume.",
+     "why": "Précédent juridique important, même si son application reste à confirmer."
+    },
+    "ru": {
+     "title": "Жители Индонезии выиграли дело в Верховном суде из-за пожаров, вызвавших смог",
+     "summary": "Верховный суд Индонезии частично удовлетворил апелляцию жителей и Greenpeace и обязал трёх поставщиков древесины для целлюлозы ответить за пожары, которые вызвали задымление.",
+     "why": "Знаковое решение о юридической ответственности, хотя его исполнение ещё предстоит проверить."
+    }
+   }
+  },
+  {
+   "id": "mb-rohingya-agroforestry-bangladesh",
+   "title": "Rohingya refugees restore degraded land with traditional agroforestry",
+   "summary": "Refugees in Cox's Bazar are reviving ancestral farming methods, using multi-layered agroforestry plots to restore degraded landscapes.",
+   "why": "Community-led restoration that also supports livelihoods.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Bangladesh",
+   "published": "2026-12-18T03:56:54Z",
+   "continent": "Asia",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Refugiats rohingya restauren terres degradades amb agrosilvicultura tradicional",
+     "summary": "Refugiats a Cox's Bazar recuperen mètodes agrícoles ancestrals i utilitzen parcel·les d'agrosilvicultura de diversos estrats per restaurar paisatges degradats.",
+     "why": "Restauració liderada per la comunitat que també dona suport als mitjans de vida."
+    },
+    "fr": {
+     "title": "Des réfugiés rohingyas restaurent des terres dégradées grâce à l'agroforesterie traditionnelle",
+     "summary": "Des réfugiés de Cox's Bazar font revivre des méthodes agricoles ancestrales et utilisent des parcelles agroforestières à plusieurs étages pour restaurer des paysages dégradés.",
+     "why": "Restauration portée par la communauté, qui soutient aussi les moyens de subsistance."
+    },
+    "ru": {
+     "title": "Беженцы рохинья восстанавливают деградировавшие земли традиционным агролесоводством",
+     "summary": "Беженцы в Кокс-Базаре возрождают древние методы земледелия, создавая многоярусные агролесные участки для восстановления деградировавших ландшафтов.",
+     "why": "Восстановление, которым руководит сама община и которое одновременно поддерживает средства к существованию."
+    }
+   }
+  },
+  {
+   "id": "mb-mesoamerican-reef-record-low",
+   "title": "Mesoamerican Reef health hits record low",
+   "summary": "The latest report card gives the Mesoamerican Reef a record-low health score after coral cover fell by nearly half.",
+   "why": "Serious warning about a major reef.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+   "score": 2,
+   "category": "Environment",
+   "region": "Mesoamerica",
+   "published": "2026-12-18T01:59:57Z",
+   "continent": "North America",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "La salut de l'arrecife mesoamericà arriba al nivell més baix registrat",
+     "summary": "El darrer informe atorga a l'arrecife mesoamericà la puntuació de salut més baixa registrada, després que la cobertura de coral hagi caigut gairebé a la meitat.",
+     "why": "Advertència greu sobre un dels grans arrecifs."
+    },
+    "fr": {
+     "title": "La santé de la barrière de corail mésoaméricaine atteint un niveau record bas",
+     "summary": "Le dernier bilan attribue à la barrière de corail mésoaméricaine un score de santé historiquement bas, après une chute de près de moitié de la couverture corallienne.",
+     "why": "Avertissement sérieux concernant un grand récif."
+    },
+    "ru": {
+     "title": "Мезоамериканский риф достиг рекордно низкого уровня здоровья",
+     "summary": "Согласно последнему отчёту, состояние Мезоамериканского рифа оценено как рекордно низкое: площадь коралловых покровов сократилась почти вдвое.",
+     "why": "Серьёзное предупреждение о состоянии крупного рифа."
+    }
+   }
+  },
+  {
+   "id": "mb-edna-detects-cassowary",
+   "title": "Environmental DNA used to detect elusive cassowaries in Australia",
+   "summary": "Researchers detected southern cassowaries by sampling genetic traces in water and air, a method that could help monitor the elusive bird.",
+   "why": "Useful new conservation monitoring tool.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Queensland, Australia",
+   "published": "2026-12-17T20:45:01Z",
+   "continent": "Oceania",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "L'ADN ambiental serveix per detectar casuaris esquius a Austràlia",
+     "summary": "Investigadors han detectat casuaris del sud a partir de mostres de material genètic present a l'aigua i a l'aire, un mètode que podria ajudar a monitoritzar aquesta au esquiva.",
+     "why": "Nova eina útil per al seguiment de la conservació."
+    },
+    "fr": {
+     "title": "L'ADN environnemental permet de détecter le casoar, un oiseau insaisissable, en Australie",
+     "summary": "Des chercheurs ont détecté des casoars du Sud à partir de traces génétiques prélevées dans l'eau et dans l'air, une méthode qui pourrait aider à surveiller cet oiseau difficile à repérer.",
+     "why": "Nouvel outil utile pour le suivi de la conservation."
+    },
+    "ru": {
+     "title": "В Австралии с помощью эДНК обнаружили трудноуловимых казуаров",
+     "summary": "Исследователи обнаружили южных казуаров по генетическим следам, взятым из воды и воздуха. Этот метод может помочь в мониторинге редкой птицы.",
+     "why": "Полезный новый инструмент для мониторинга охраны природы."
+    }
+   }
+  },
+  {
+   "id": "mb-se-asia-leopards-habitat-remains",
+   "title": "Enough habitat remains for Southeast Asian leopards to recover",
+   "summary": "A study finds enough habitat remains for Indochinese leopards to return if snaring stops, though they have largely vanished from parts of Cambodia and Laos.",
+   "why": "Hopeful but conditional on stopping poaching.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Cambodia and Laos",
+   "published": "2026-12-17T19:35:43Z",
+   "continent": "Asia",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Hi ha prou hàbitat perquè els lleopards del sud-est asiàtic es recuperin",
+     "summary": "Un estudi conclou que encara queda prou hàbitat perquè els lleopards indoxinesos tornin, sempre que es deixi de caçar amb trampes, tot i que han desaparegut en gran part de zones de Cambodja i Laos.",
+     "why": "Esperançador, però condicionat a aturar la caça furtiva."
+    },
+    "fr": {
+     "title": "Il reste assez d'habitat pour que les léopards d'Asie du Sud-Est se rétablissent",
+     "summary": "Une étude indique qu'il reste suffisamment d'habitat pour que les léopards indochinois reviennent si le braconnage au moyen de collets cesse, bien qu'ils aient largement disparu de certaines régions du Cambodge et du Laos.",
+     "why": "Espoir réel, mais subordonné à l'arrêt du braconnage."
+    },
+    "ru": {
+     "title": "В Юго-Восточной Азии сохранилось достаточно среды обитания для восстановления популяции леопардов",
+     "summary": "Исследование показало, что для возвращения индокитайских леопардов сохранилось достаточно среды обитания, если прекратится браконьерство с использованием силков, хотя в ряде районов Камбоджи и Лаоса эти животные практически исчезли.",
+     "why": "Обнадеживающий вывод, но при условии прекращения браконьерства."
+    }
+   }
+  },
+  {
+   "id": "gnn-brazil-jaguar-corridor-reserve",
+   "title": "New Brazilian reserve links a large jaguar habitat corridor",
+   "summary": "A new 110,000-acre reserve in Brazil connects a vast corridor in the Pantanal region, protecting habitat for over 1,000 jaguars.",
+   "why": "Large, lasting habitat protection for a threatened big cat.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Brazil",
+   "published": "2026-12-17T19:30:42Z",
+   "continent": "South America",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Una nova reserva brasilera uneix un gran corredor d'hàbitat per als jaguars",
+     "summary": "Una nova reserva brasilera de 110.000 acres connecta un vast corredor a la regió del Pantanal i protegeix l'hàbitat de més de 1.000 jaguars.",
+     "why": "Protecció duradora i de gran extensió de l'hàbitat d'un felí amenaçat."
+    },
+    "fr": {
+     "title": "Une nouvelle réserve brésilienne relie un vaste corridor d'habitat pour les jaguars",
+     "summary": "Une nouvelle réserve brésilienne de 110 000 acres relie un vaste corridor dans la région du Pantanal et protège l'habitat de plus de 1 000 jaguars.",
+     "why": "Protection étendue et durable de l'habitat d'un grand félin menacé."
+    },
+    "ru": {
+     "title": "В Бразилии новый заповедник соединяет обширный коридор для ягуаров",
+     "summary": "Новый заповедник площадью 110 000 акров в Бразилии соединяет обширный коридор в регионе Пантанал и защищает места обитания более чем 1000 ягуаров.",
+     "why": "Масштабная и долговременная охрана среды обитания находящейся под угрозой большой кошки."
+    }
+   }
+  },
+  {
+   "id": "am-perovskite-solar-car-range",
+   "title": "Stacked solar cells bring solar-powered cars closer",
+   "summary": "Researchers improved the stability of stacked perovskite-silicon solar cells for vehicle use and estimate they could add meaningful driving range.",
+   "why": "Promising lab progress, not yet on the road.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/the-solar-car-was-an-appealing-idea-now-its-a-plausible-one/?utm_source=rss&utm_medium=rss&utm_campaign=solar-panels-on-ev-range",
+   "score": 6,
+   "category": "Energy",
+   "region": "Global",
+   "published": "2026-12-17T13:00:38Z",
+   "continent": "Global",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Les cèl·lules solars apilades acosten els cotxes amb energia solar",
+     "summary": "Investigadors han millorat l'estabilitat de cèl·lules solars apilades de perovskita i silici per a ús en vehicles, i estimen que podrien afegir una autonomia de conducció considerable.",
+     "why": "Progrés prometedor en laboratori, encara no aplicat a la carretera."
+    },
+    "fr": {
+     "title": "Des cellules solaires superposées rapprochent les voitures solaires de la réalité",
+     "summary": "Des chercheurs ont amélioré la stabilité de cellules solaires superposées pérovskite-silicium destinées aux véhicules, et estiment qu'elles pourraient apporter une autonomie de conduite non négligeable.",
+     "why": "Avancée prometteuse en laboratoire, pas encore sur la route."
+    },
+    "ru": {
+     "title": "Многослойные солнечные элементы приближают автомобили на солнечной энергии",
+     "summary": "Исследователи повысили стабильность многослойных перовскит-кремниевых солнечных элементов для автомобилей и считают, что они могут заметно увеличить запас хода.",
+     "why": "Перспективный прогресс в лабораторных условиях, но пока не на дорогах."
+    }
+   }
+  },
   {
    "id": "gnn-andes-church-murals-reopen-bolivia",
    "title": "Restored 17th-century Andean church with historic murals reopens in Bolivia",
@@ -108,6 +450,37 @@
    }
   },
   {
+   "id": "mb-borneo-logged-forest-birds-regrowth",
+   "title": "Natural regrowth helps birds more in logged Borneo forests",
+   "summary": "A study in Malaysian Borneo found passive natural regeneration supports bird communities better than active planting in logged forests.",
+   "why": "Useful, low-cost guidance for forest recovery.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Borneo, Malaysia",
+   "published": "2026-12-17T03:30:52Z",
+   "continent": "Asia",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "La regeneració natural beneficia més els ocells en els boscos talats de Borneo",
+     "summary": "Un estudi realitzat al Borneo malaisi revela que la regeneració natural passiva sosté les comunitats d'ocells millor que la plantació activa en els boscos talats.",
+     "why": "Orientació útil i de baix cost per a la recuperació dels boscos."
+    },
+    "fr": {
+     "title": "La régénération naturelle profite davantage aux oiseaux dans les forêts exploitées de Bornéo",
+     "summary": "Une étude menée dans le Bornéo malaisien montre que la régénération naturelle passive soutient mieux les communautés d'oiseaux que la plantation active dans les forêts exploitées.",
+     "why": "Conseil utile et peu coûteux pour la restauration forestière."
+    },
+    "ru": {
+     "title": "На вырубках Борнео птицам лучше помогает естественное восстановление леса",
+     "summary": "Исследование в малайзийской части Борнео показало, что пассивное естественное возобновление леса поддерживает сообщества птиц лучше, чем активная посадка деревьев на вырубках.",
+     "why": "Полезная и недорогая рекомендация по восстановлению лесов."
+    }
+   }
+  },
+  {
    "id": "tbi-sidekick-affordable-dog-wheelchairs",
    "title": "Indian engineer builds affordable wheelchairs for disabled dogs",
    "summary": "Gurugram startup Sidekick, founded by engineer Sabhya Arora, makes mobility aids for dogs, with wheelchairs starting at Rs 12,990.",
@@ -135,6 +508,99 @@
      "title": "Индийский инженер создаёт доступные инвалидные коляски для собак с ограниченными возможностями",
      "summary": "Стартап Sidekick из Гургаона, основанный инженером Сабхьей Аророй, производит средства передвижения для собак; инвалидные коляски стоят от Rs 12,990.",
      "why": "Помогает отдельным животным; масштаб небольшой, но практичность высокая."
+    }
+   }
+  },
+  {
+   "id": "an-zimbabwe-food-relief-2027",
+   "title": "Zimbabwe approves food relief plan for 2027 hunger",
+   "summary": "Zimbabwe approved a food relief plan as more than two million people face hunger in 2027.",
+   "why": "Response to a crisis, but the hunger itself is the bad news.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/16/zimbabwe-approves-food-relief-plan-as-more-than-two-million-face-hunger-in-2027/",
+   "score": 4,
+   "category": "Society",
+   "region": "Zimbabwe",
+   "published": "2026-12-16T20:38:40Z",
+   "continent": "Africa",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Zimbabwe aprova un pla d'ajuda alimentària per a la fam del 2027",
+     "summary": "Zimbabwe ha aprovat un pla d'ajuda alimentària perquè més de dos milions de persones s'enfronten a la fam el 2027.",
+     "why": "Resposta a una crisi, però la fam en si és la mala notícia."
+    },
+    "fr": {
+     "title": "Le Zimbabwe approuve un plan d'aide alimentaire face à la faim en 2027",
+     "summary": "Le Zimbabwe a approuvé un plan d'aide alimentaire alors que plus de deux millions de personnes sont confrontées à la faim en 2027.",
+     "why": "Réponse à une crise, mais la faim elle-même reste la mauvaise nouvelle."
+    },
+    "ru": {
+     "title": "Зимбабве утвердило план продовольственной помощи из-за угрозы голода в 2027 году",
+     "summary": "Зимбабве утвердило план продовольственной помощи: более двух миллионов человек столкнутся с голодом в 2027 году.",
+     "why": "Ответ на кризис, однако сам голод — тревожная новость."
+    }
+   }
+  },
+  {
+   "id": "an-mozambique-climate-smart-farming",
+   "title": "Mozambique farmers adopt climate-smart methods and better seeds",
+   "summary": "Farmers in Mozambique are turning to climate-smart technology and improved seeds as El Nino threatens harvests.",
+   "why": "Adaptation that helps livelihoods against climate risk.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/16/mozambique-farmers-turn-to-climate-smart-technology-and-improved-seeds-as-el-nino-threaten/",
+   "score": 6,
+   "category": "Society",
+   "region": "Mozambique",
+   "published": "2026-12-16T16:25:01Z",
+   "continent": "Africa",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Pagesos de Moçambic adopten mètodes i llavors millorades adaptats al clima",
+     "summary": "Pagesos de Moçambic recorren a tecnologies adaptades al clima i a llavors millorades mentre El Niño amenaça les collites.",
+     "why": "Adaptació que ajuda els mitjans de vida davant del risc climàtic."
+    },
+    "fr": {
+     "title": "Des agriculteurs du Mozambique adoptent des méthodes et des semences adaptées au climat",
+     "summary": "Au Mozambique, les agriculteurs se tournent vers des technologies adaptées au climat et des semences améliorées, alors qu'El Niño menace les récoltes.",
+     "why": "Adaptation qui soutient les moyens de subsistance face aux risques climatiques."
+    },
+    "ru": {
+     "title": "Фермеры Мозамбика переходят на климатически устойчивые методы и улучшенные семена",
+     "summary": "Фермеры Мозамбика внедряют климатически устойчивые технологии и улучшенные семена, поскольку Эль-Ниньо угрожает урожаю.",
+     "why": "Адаптация, которая помогает сохранить средства к существованию в условиях климатических рисков."
+    }
+   }
+  },
+  {
+   "id": "rtbc-serbia-fog-catchers-peatland",
+   "title": "Fog catchers help restore an endangered Serbian peatland",
+   "summary": "A Serbian effort uses fog catchers to restore an endangered peatland, with early signs of recovery.",
+   "why": "Small, creative restoration with early results.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Serbia",
+   "published": "2026-12-16T14:47:20Z",
+   "continent": "Europe",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Captadors de boira ajuden a restaurar una torbera serbia en perill",
+     "summary": "A Sèrbia, una iniciativa utilitza captadors de boira per restaurar una torbera en perill, amb primers signes de recuperació.",
+     "why": "Restauració petita i creativa amb resultats inicials."
+    },
+    "fr": {
+     "title": "Des capteurs de brouillard aident à restaurer une tourbière serbe menacée",
+     "summary": "En Serbie, une initiative utilise des capteurs de brouillard pour restaurer une tourbière menacée, avec les premiers signes d'un rétablissement.",
+     "why": "Restauration modeste et ingénieuse, aux premiers résultats encourageants."
+    },
+    "ru": {
+     "title": "Уловители тумана помогают восстановить исчезающее торфяное болото в Сербии",
+     "summary": "В Сербии с помощью уловителей тумана восстанавливают находящееся под угрозой торфяное болото; первые признаки восстановления уже заметны.",
+     "why": "Небольшая, но творческая реставрация с первыми результатами."
     }
    }
   },
@@ -631,6 +1097,37 @@
      "title": "Документальный фильм о гонках проволочных машинок в небольшом южноафриканском городке получил «Эмми»",
      "summary": "В Филипстауне каждый год проходят гонки моделей машин из скрученной проволоки, а документальный фильм об этом событии получил Международную премию «Эмми».",
      "why": "Признание местной культуры и юных мастеров."
+    }
+   }
+  },
+  {
+   "id": "gnn-tobacco-relative-makes-chemo-drug",
+   "title": "Researchers engineer a tobacco relative to make a chemotherapy drug",
+   "summary": "University of Copenhagen researchers engineered a tobacco relative to produce paclitaxel, a widely used chemotherapy drug.",
+   "why": "Early lab result that could ease supply of a key cancer drug.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
+   "score": 6,
+   "category": "Science",
+   "region": "Denmark",
+   "published": "2026-12-15T19:30:52Z",
+   "continent": "Europe",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors modifiquen una planta emparentada amb el tabac per produir un fàrmac de quimioteràpia",
+     "summary": "Investigadors de la Universitat de Copenhaguen han modificat genèticament una planta emparentada amb el tabac perquè produeixi paclitaxel, un fàrmac de quimioteràpia molt utilitzat.",
+     "why": "Resultat inicial de laboratori que podria alleujar el subministrament d'un fàrmac clau contra el càncer."
+    },
+    "fr": {
+     "title": "Des chercheurs modifient un parent du tabac pour produire un médicament de chimiothérapie",
+     "summary": "Des chercheurs de l'Université de Copenhague ont modifié un parent du tabac pour qu'il produise du paclitaxel, un médicament de chimiothérapie largement utilisé.",
+     "why": "Résultat encourageant en laboratoire, qui pourrait faciliter l'approvisionnement d'un médicament anticancéreux essentiel."
+    },
+    "ru": {
+     "title": "Учёные изменили родственника табака, чтобы он производил химиотерапевтический препарат",
+     "summary": "Исследователи Копенгагенского университета модифицировали растение, родственное табаку, чтобы оно вырабатывало паклитаксел — широко применяемый химиотерапевтический препарат.",
+     "why": "Ранний лабораторный результат, который может облегчить поставки важного противоракового препарата."
     }
    }
   },
@@ -1720,6 +2217,37 @@
    }
   },
   {
+   "id": "gnn-la-wildlife-crossing-opens",
+   "title": "California opens huge wildlife crossing over Highway 101",
+   "summary": "California opened the Wallis Annenberg Wildlife Crossing, an overpass spanning ten lanes of Highway 101 near Los Angeles, to reconnect animal habitat.",
+   "why": "Concrete infrastructure that should reduce roadkill and genetic isolation.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
+   "score": 7,
+   "category": "Animals",
+   "region": "California, USA",
+   "published": "2026-12-13T15:00:18Z",
+   "continent": "North America",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Califòrnia obre un gran pas per a la fauna sobre l'autopista 101",
+     "summary": "Califòrnia ha obert el Wallis Annenberg Wildlife Crossing, un pas elevat que travessa deu carrils de l'autopista 101 prop de Los Angeles, per reconnectar l'hàbitat dels animals.",
+     "why": "Infraestructura de formigó que hauria de reduir els atropellaments i l'aïllament genètic."
+    },
+    "fr": {
+     "title": "La Californie inaugure un vaste passage à faune au-dessus de la Highway 101",
+     "summary": "La Californie a inauguré le Wallis Annenberg Wildlife Crossing, un pont surplombant dix voies de la Highway 101 près de Los Angeles, afin de reconnecter les habitats animaux.",
+     "why": "Infrastructure en béton qui devrait réduire les collisions routières et l'isolement génétique."
+    },
+    "ru": {
+     "title": "В Калифорнии открыли огромный переход для диких животных через шоссе 101",
+     "summary": "В Калифорнии открыт Wallis Annenberg Wildlife Crossing — надземный переход над десятью полосами шоссе 101 недалеко от Лос-Анджелеса, призванный восстановить связь между местами обитания животных.",
+     "why": "Бетонная инфраструктура, которая должна сократить количество наездов на животных и генетическую изоляцию популяций."
+    }
+   }
+  },
+  {
    "id": "an-maasai-warriors-swap-hunting-for-sports-medals",
    "title": "Maasai warriors swap hunting for sports at the Maasai Olympics",
    "summary": "At Kenya's Kimana Conservancy, warriors compete in athletics instead of hunting lions, which has shifted local attitudes toward wildlife.",
@@ -2119,6 +2647,68 @@
      "title": "В холмах Дима-Хасао в Ассаме открыт новый вид гекконов",
      "summary": "Исследователи из Университета Мизорама описали новый вид гекконов с изогнутыми пальцами, Cyrtodactylus dimaensis, после семи ночей поисков в холмах Ассама.",
      "why": "Расширяет известное биоразнообразие богатого в этом отношении региона."
+    }
+   }
+  },
+  {
+   "id": "gnn-england-freshwater-fish-increase",
+   "title": "Freshwater fish populations in England have grown over 25 years",
+   "summary": "A Queen Mary University of London study found fish populations in England's rivers have increased over the past quarter century.",
+   "why": "Encouraging river recovery evidence across a whole country.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+   "score": 7,
+   "category": "Environment",
+   "region": "England",
+   "published": "2026-12-12T19:00:25Z",
+   "continent": "Europe",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Les poblacions de peixos d'aigua dolça a Anglaterra han crescut en 25 anys",
+     "summary": "Un estudi de la Queen Mary University of London ha constatat que les poblacions de peixos dels rius d'Anglaterra han augmentat durant l'últim quart de segle.",
+     "why": "Indicis esperançadors de recuperació dels rius en tot un país."
+    },
+    "fr": {
+     "title": "Les populations de poissons d'eau douce ont augmenté en Angleterre depuis 25 ans",
+     "summary": "Une étude de la Queen Mary University of London révèle que les populations de poissons des rivières d'Angleterre ont augmenté au cours du dernier quart de siècle.",
+     "why": "Signes encourageants de la reconquête des rivières à l'échelle d'un pays entier."
+    },
+    "ru": {
+     "title": "Популяции пресноводных рыб в Англии выросли за 25 лет",
+     "summary": "Исследование Лондонского университета Королевы Марии показало, что популяции рыб в реках Англии увеличились за последнюю четверть века.",
+     "why": "Обнадеживающие данные о восстановлении рек на всей территории страны."
+    }
+   }
+  },
+  {
+   "id": "gnn-breast-cancer-cryoablation-trial",
+   "title": "Phase III trial supports freezing early breast tumours instead of surgery",
+   "summary": "A phase III trial reported success for an outpatient procedure that freezes early-stage breast tumours as an alternative to surgery.",
+   "why": "Promising option for many patients, but limited to early-stage tumours.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+   "score": 7,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-12T13:00:14Z",
+   "continent": "Global",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Un assaig de fase III avala congelar tumors de mama en fase inicial en lloc de cirurgia",
+     "summary": "Un assaig de fase III ha registrat resultats positius amb un procediment ambulatori que congela tumors de mama en fase inicial, com a alternativa a la cirurgia.",
+     "why": "Opció prometedora per a molts pacients, però limitada als tumors en fase inicial."
+    },
+    "fr": {
+     "title": "Un essai de phase III soutient la congélation des tumeurs du sein précoces plutôt que la chirurgie",
+     "summary": "Un essai de phase III a fait état de succès pour une intervention ambulatoire qui congèle les tumeurs du sein à un stade précoce, comme alternative à la chirurgie.",
+     "why": "Option prometteuse pour de nombreux patients, mais limitée aux tumeurs à un stade précoce."
+    },
+    "ru": {
+     "title": "Исследование III фазы подтверждает: ранние опухоли молочной железы можно заморозить вместо операции",
+     "summary": "Исследование III фазы сообщило об успехе амбулаторной процедуры, при которой замораживаются опухоли молочной железы на ранней стадии, как альтернатива хирургическому вмешательству.",
+     "why": "Перспективный вариант для многих пациентов, но применимый только к опухолям на ранней стадии."
     }
    }
   },
@@ -2867,6 +3457,37 @@
    }
   },
   {
+   "id": "gnn-thailand-elephant-calf-rescue",
+   "title": "Rangers in Thailand free elephant calf trapped in crevice",
+   "summary": "Rangers at Phu Wua Wildlife Sanctuary freed an elephant calf trapped in a narrow crevice and reunited it with its mother.",
+   "why": "Feel-good rescue of one animal.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Thailand",
+   "published": "2026-12-10T20:30:15Z",
+   "continent": "Asia",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Guardes forestals de Tailàndia alliberen una cria d'elefant atrapada en una esquerda",
+     "summary": "Els guardes del santuari de fauna de Phu Wua han alliberat una cria d'elefant atrapada en una estreta esquerda i l'han reunit amb la mare.",
+     "why": "Rescat emotiu d'un sol animal."
+    },
+    "fr": {
+     "title": "Des gardes thaïlandais libèrent un éléphanteau coincé dans une crevasse",
+     "summary": "Les gardes du sanctuaire de faune sauvage de Phu Wua ont libéré un éléphanteau coincé dans une étroite crevasse et l'ont réuni avec sa mère.",
+     "why": "Sauvetage touchant, celui d'un seul animal."
+    },
+    "ru": {
+     "title": "Лесники в Таиланде вызволили слонёнка, застрявшего в расщелине",
+     "summary": "Лесники заповедника дикой природы Пхуа Ву освободили слонёнка, застрявшего в узкой расщелине, и вернули его матери.",
+     "why": "Трогательное спасение одного животного."
+    }
+   }
+  },
+  {
    "id": "mb-bambara-groundnut-planting",
    "title": "Scientists predict best planting time for bambara groundnuts",
    "summary": "A study aims to advise farmers in Southern Africa on the best time to plant bambara groundnuts, an underused native crop.",
@@ -3018,6 +3639,37 @@
      "title": "Экологическая ДНК показывает возвращение жизни в восстановленный колумбийский тропический лес",
      "summary": "Учёные использовали ДНК из почвы и воды в природном заповеднике Эль-Силенсио в Колумбии, чтобы проследить, как виды восстанавливаются в восстановленном тропическом лесу.",
      "why": "Свидетельство того, что восстановление работает, но на примере одного заповедника."
+    }
+   }
+  },
+  {
+   "id": "gnn-lithuania-old-growth-oak-saved",
+   "title": "Lithuanian old-growth oak forest saved from logging",
+   "summary": "Activists in Lithuania quickly raised money to protect a rare old-growth oak forest from logging.",
+   "why": "Rare forest protected, a local-scale win driven by citizens.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Lithuania",
+   "published": "2026-12-10T16:00:57Z",
+   "continent": "Europe",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Salven de la tala un bosc de roures madurs a Lituània",
+     "summary": "Activistes de Lituània van recaptar diners amb rapidesa per protegir de la tala un bosc de roures madurs, dels pocs que queden al país.",
+     "why": "Bosc rar protegit, una victòria a escala local impulsada per la ciutadania."
+    },
+    "fr": {
+     "title": "Une forêt de chênes anciens de Lituanie sauvée de l'exploitation forestière",
+     "summary": "Des militants lituaniens ont rapidement levé des fonds pour protéger de l'abattage une rare forêt de chênes anciens.",
+     "why": "Forêt rare préservée, une victoire à l'échelle locale rendue possible par la mobilisation citoyenne."
+    },
+    "ru": {
+     "title": "В Литве спасли от вырубки старовозрастный дубовый лес",
+     "summary": "Активисты в Литве быстро собрали деньги, чтобы защитить от вырубки редкий старовозрастный дубовый лес — один из немногих сохранившихся в стране.",
+     "why": "Спасён редкий лес — локальная победа, достигнутая благодаря усилиям граждан."
     }
    }
   },
@@ -3642,6 +4294,37 @@
    }
   },
   {
+   "id": "gnn-emory-1000-transplants",
+   "title": "Atlanta hospital performs 1,000 transplants in a single year",
+   "summary": "Emory University Hospital became the first in the US to perform 1,000 transplants in one year.",
+   "why": "Milestone that means many more patients receive organs.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+   "score": 7,
+   "category": "Health",
+   "region": "Georgia, USA",
+   "published": "2026-12-09T12:30:04Z",
+   "continent": "North America",
+   "added": "2026-12-19T05:15:00Z",
+   "i18n": {
+    "ca": {
+     "title": "Un hospital d'Atlanta fa 1.000 trasplantaments en un sol any",
+     "summary": "L'Emory University Hospital ha estat el primer hospital dels Estats Units a realitzar 1.000 trasplantaments en un any.",
+     "why": "Fita que significa que més pacients reben òrgans."
+    },
+    "fr": {
+     "title": "Un hôpital d'Atlanta réalise 1 000 greffes en une seule année",
+     "summary": "L'hôpital universitaire Emory est le premier des États-Unis à avoir réalisé 1 000 greffes en une seule année.",
+     "why": "Étape importante qui permet à davantage de patients de recevoir un organe."
+    },
+    "ru": {
+     "title": "Клиника в Атланте впервые в истории США провела 1000 трансплантаций за один год",
+     "summary": "Университетская больница Эмори стала первой в США, которая провела 1000 трансплантаций за один год.",
+     "why": "Важная веха: благодаря ей больше пациентов получают органы."
+    }
+   }
+  },
+  {
    "id": "am-birds-dense-cities-gothenburg",
    "title": "Study finds building density does not cut city bird diversity",
    "summary": "A study in Gothenburg found that building density did not change bird species counts, while nearby green space and connected habitat mattered more.",
@@ -3886,347 +4569,6 @@
      "title": "Прибрежную деревню Калк-Бэй под Кейптауном назвали одним из самых модных районов мира",
      "summary": "Калк-Бэй, примерно в 30 километрах от Кейптауна, вошёл в число самых модных районов мира. Он известен историческими постройками, рыбацкой гаванью и творческим сообществом.",
      "why": "Признание наследия и творческой жизни местной общины."
-    }
-   }
-  },
-  {
-   "id": "an-poland-bison-rescued-from-mud",
-   "title": "Rescuers free nine European bison trapped in a Polish swamp",
-   "summary": "Nine European bison were rescued near Lake Gniewosz after becoming stuck in a muddy swamp. Firefighters and conservationists worked for about three hours to free them.",
-   "why": "A successful rescue of an endangered species after a few hours of effort.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Lake Gniewosz, Poland",
-   "published": "2026-12-08T21:57:53Z",
-   "continent": "Europe",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Rescatadors alliberen nou bisons europeus atrapats en un pantà polonès",
-     "summary": "Nou bisons europeus van ser rescatats prop del llac Gniewosz després de quedar atrapats en un pantà fangós. Els bombers i els conservacionistes van treballar unes tres hores per alliberar-los.",
-     "why": "Un rescat reeixit d'una espècie amenaçada després de poques hores d'esforç."
-    },
-    "fr": {
-     "title": "Des secouristes libèrent neuf bisons d'Europe piégés dans un marais polonais",
-     "summary": "Neuf bisons d'Europe ont été secourus près du lac Gniewosz après s'être retrouvés coincés dans un marécage boueux. Pompiers et défenseurs de la nature ont travaillé environ trois heures pour les libérer.",
-     "why": "Un sauvetage réussi d'une espèce menacée après quelques heures d'efforts."
-    },
-    "ru": {
-     "title": "Спасатели вытащили девять европейских зубров, застрявших в польском болоте",
-     "summary": "Девять европейских зубров спасли возле озера Гнежоз, где они застряли в топком болоте. Пожарные и природоохранники около трёх часов работали над их освобождением.",
-     "why": "Успешное спасение редкого вида за несколько часов работы."
-    }
-   }
-  },
-  {
-   "id": "an-kengo-kuma-copenhagen-baths",
-   "title": "Kengo Kuma-designed bathing complex opens in Copenhagen",
-   "summary": "A swimming and wellness complex designed by architect Kengo Kuma, inspired by Japanese bathing culture, opened on Copenhagen's waterfront.",
-   "why": "New public amenity; neutral cultural news.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Copenhagen, Denmark",
-   "published": "2026-12-08T21:29:16Z",
-   "continent": "Europe",
-   "added": "2026-12-11T05:12:36Z",
-   "i18n": {
-    "ca": {
-     "title": "Obre a Copenhaguen un complex de banys dissenyat per Kengo Kuma",
-     "summary": "Un complex de natació i benestar dissenyat per l'arquitecte Kengo Kuma, inspirat en la cultura japonesa dels banys, ha obert a la costa de Copenhaguen.",
-     "why": "Nou equipament públic; notícia cultural neutra."
-    },
-    "fr": {
-     "title": "Un complexe de bains conçu par Kengo Kuma ouvre à Copenhague",
-     "summary": "Un complexe de natation et de bien-être conçu par l'architecte Kengo Kuma, inspiré de la culture japonaise des bains, a ouvert sur le front de mer de Copenhague.",
-     "why": "Nouvel équipement public ; actualité culturelle neutre."
-    },
-    "ru": {
-     "title": "В Копенгагене открылся банный комплекс по проекту Кенго Кумы",
-     "summary": "Комплекс для плавания и отдыха по проекту архитектора Кенго Кумы, вдохновлённый японской банной культурой, открылся на копенгагенской набережной.",
-     "why": "Новый общественный объект; нейтральная культурная новость."
-    }
-   }
-  },
-  {
-   "id": "mb-blind-snake-named-for-enslaved-forest-planter",
-   "title": "New blind snake species named after an enslaved woman who helped restore Rio's forest",
-   "summary": "Researchers described a new caecilian species limited to Rio de Janeiro state. Its name honours one of 11 enslaved people who planted trees in the Tijuca Forest in the 1860s and 1870s.",
-   "why": "A new species, plus recognition of forest restorers from history.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Rio de Janeiro, Brazil",
-   "published": "2026-12-08T20:38:13Z",
-   "continent": "South America",
-   "added": "2026-12-09T05:13:05Z",
-   "i18n": {
-    "ca": {
-     "title": "Una nova espècie de serp cega porta el nom d'una dona esclavitzada que va ajudar a restaurar el bosc de Rio",
-     "summary": "Els investigadors han descrit una nova espècie de cecília limitada a l'estat de Rio de Janeiro. El nom honora una de les 11 persones esclavitzades que van plantar arbres al bosc de Tijuca als anys 1860 i 1870.",
-     "why": "Una espècie nova, i reconeixement de la història dels restauradors del bosc."
-    },
-    "fr": {
-     "title": "Une nouvelle espèce de « serpent aveugle » porte le nom d'une femme réduite en esclavage qui a aidé à restaurer la forêt de Rio",
-     "summary": "Des chercheurs ont décrit une nouvelle espèce de cécilie, limitée à l'État de Rio de Janeiro. Son nom honore l'une des 11 personnes réduites en esclavage qui ont planté des arbres dans la forêt de Tijuca dans les années 1860 et 1870.",
-     "why": "Une nouvelle espèce, et la reconnaissance de restaurateurs de la forêt dans l'histoire."
-    },
-    "ru": {
-     "title": "Новый вид цецилий назван в честь порабощённой женщины, помогавшей восстанавливать лес Рио",
-     "summary": "Исследователи описали новый вид цецилий, безногих земноводных, обитающих только в штате Рио-де-Жанейро. Название увековечивает одного из 11 порабощённых людей, сажавших деревья в лесу Тижука в 1860–1870-х годах.",
-     "why": "Новый вид и признание исторических лесовосстановителей."
-    }
-   }
-  },
-  {
-   "id": "gnn-acorns-restore-appalachian-oak-forests",
-   "title": "Nearly 200,000 acorns gathered to regrow oak forests hit by Hurricane Helene",
-   "summary": "Volunteers and agencies collected close to 200,000 acorns in October to restore oak woodlands in Appalachia damaged by Hurricane Helene.",
-   "why": "A practical restoration effort that could rebuild forests for decades.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Appalachia, USA",
-   "published": "2026-12-08T19:30:55Z",
-   "continent": "North America",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Recullen gairebé 200.000 glans per regenerar boscos de roures afectats per l'huracà Helene",
-     "summary": "Voluntaris i agències van recollir prop de 200.000 glans l'octubre per restaurar boscos de roures dels Apalatxes danyats per l'huracà Helene.",
-     "why": "Un esforç de restauració pràctic que pot ajudar a regenerar boscos durant dècades."
-    },
-    "fr": {
-     "title": "Près de 200 000 glands récoltés pour reboiser les chênaies touchées par l'ouragan Helene",
-     "summary": "Des bénévoles et des agences ont récolté près de 200 000 glands en octobre pour restaurer les chênaies des Appalaches endommagées par l'ouragan Helene.",
-     "why": "Un effort de restauration concret qui peut aider à reconstituer des forêts pendant des décennies."
-    },
-    "ru": {
-     "title": "Почти 200 000 желудей собрали для восстановления дубрав, пострадавших от урагана «Хелен»",
-     "summary": "В октябре волонтёры и ведомства собрали почти 200 000 желудей, чтобы восстановить дубовые леса в Аппалачах, пострадавшие от урагана «Хелен».",
-     "why": "Практическая мера по восстановлению, которая может помочь лесам восстановиться на десятилетия."
-    }
-   }
-  },
-  {
-   "id": "mb-smooth-coated-otters-return-klang-river",
-   "title": "Smooth-coated otters return to Kuala Lumpur's Klang River",
-   "summary": "Smooth-coated otters are being seen more often along the Klang River in Kuala Lumpur, a sign that water quality is improving after cleanup efforts.",
-   "why": "Wildlife returning to an urban river signals real pollution progress.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Kuala Lumpur, Malaysia",
-   "published": "2026-12-08T15:55:18Z",
-   "continent": "Asia",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Les llúdries de pelatge llis tornen al riu Klang de Kuala Lumpur",
-     "summary": "Les llúdries de pelatge llis es veuen cada cop més sovint al llarg del riu Klang, a Kuala Lumpur, un senyal que l'aigua millora després dels treballs de neteja.",
-     "why": "La fauna que torna a un riu urbà indica un progrés real contra la contaminació."
-    },
-    "fr": {
-     "title": "Des loutres à poil lisse reviennent dans la rivière Klang à Kuala Lumpur",
-     "summary": "Les loutres à poil lisse sont de plus en plus souvent observées le long de la rivière Klang, à Kuala Lumpur, signe que la qualité de l'eau s'améliore après les opérations de nettoyage.",
-     "why": "Le retour de la faune dans une rivière urbaine montre un vrai progrès contre la pollution."
-    },
-    "ru": {
-     "title": "Гладкошёрстные выдры возвращаются к реке Кланг в Куала-Лумпуре",
-     "summary": "Гладкошёрстных выдр всё чаще замечают вдоль реки Кланг в Куала-Лумпуре — это признак улучшения качества воды после работ по очистке.",
-     "why": "Возвращение дикой природы в городскую реку говорит о реальном прогрессе в борьбе с загрязнением."
-    }
-   }
-  },
-  {
-   "id": "am-dryer-lint-battery-graphite",
-   "title": "Recycled dryer lint may yield a battery graphite substitute",
-   "summary": "A life cycle analysis suggests that heating wet laundry microfibers can produce graphite-like material. This could reduce microplastic release and replace energy-intensive production.",
-   "why": "Turns a waste stream into a possible low-impact material, though it is still at the analysis stage.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/researchers-found-a-possible-new-source-for-battery-graphite-its-recycled-dryer-lint/",
-   "score": 6,
-   "category": "Energy",
-   "region": "Global",
-   "published": "2026-12-08T14:00:34Z",
-   "continent": "Global",
-   "added": "2026-12-10T05:12:27Z",
-   "i18n": {
-    "ca": {
-     "title": "La pelusa de la rentadora podria ser una nova font de grafit per a bateries",
-     "summary": "Una anàlisi del cicle de vida suggereix que escalfar microfibres de roba humida pot produir un material semblant al grafit. Això podria reduir l'alliberament de microplàstics i substituir una producció intensiva en energia.",
-     "why": "Converteix un residu en un possible material de baix impacte, tot i que encara és en fase d'anàlisi."
-    },
-    "fr": {
-     "title": "Les peluches de sèche-linge pourraient fournir du graphite pour batteries",
-     "summary": "Une analyse du cycle de vie suggère que le chauffage de microfibres de linge humide peut produire un matériau proche du graphite. Cela pourrait réduire le rejet de microplastiques et remplacer une production énergivore.",
-     "why": "Transforme un déchet en matériau possible à faible impact, bien que l'étude en soit encore au stade de l'analyse."
-    },
-    "ru": {
-     "title": "Пыль из сушилок может стать источником графита для батарей",
-     "summary": "Анализ жизненного цикла показывает, что нагрев влажных микроволокон от стирки может дать материал, похожий на графит. Это может снизить выброс микропластика и заменить энергоёмкое производство.",
-     "why": "Превращает отходы в возможный материал с низким воздействием, хотя исследование пока на стадии анализа."
-    }
-   }
-  },
-  {
-   "id": "gnn-sahel-rainfall-restores-water-and-wildlife",
-   "title": "Decades of rising rainfall restore water to rivers, lakes and aquifers in the Sahel",
-   "summary": "Rainfall in the Sahel has risen for decades, refilling rivers, lakes and aquifers. Farmers and endangered wildlife are benefiting from the change.",
-   "why": "Rare good news from Africa's climate, with clear benefits for farms and wildlife.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Sahel",
-   "published": "2026-12-08T14:00:29Z",
-   "continent": "Africa",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Dècades de pluges en augment retornen l'aigua a rius, llacs i aqüífers del Sahel",
-     "summary": "Les pluges al Sahel han augmentat durant dècades, cosa que ha reomplert rius, llacs i aqüífers. Els agricultors i la fauna amenaçada se'n beneficien.",
-     "why": "Notícia positiva poc habitual sobre el clima africà, amb beneficis clars per a camps i fauna."
-    },
-    "fr": {
-     "title": "Des décennies de pluies en hausse rendent l'eau aux rivières, lacs et nappes du Sahel",
-     "summary": "Les précipitations au Sahel augmentent depuis des décennies, ce qui a rempli rivières, lacs et nappes phréatiques. Agriculteurs et espèces menacées en profitent.",
-     "why": "Une bonne nouvelle climatique rare pour l'Afrique, avec des bénéfices clairs pour les cultures et la faune."
-    },
-    "ru": {
-     "title": "Десятилетия роста осадков вернули воду рекам, озёрам и водоносным горизонтам Сахеля",
-     "summary": "Осадки в Сахеле растут уже несколько десятилетий, пополняя реки, озёра и водоносные горизонты. От этого выигрывают фермеры и исчезающие виды животных.",
-     "why": "Редкая хорошая новость о климате Африки с явной пользой для фермеров и дикой природы."
-    }
-   }
-  },
-  {
-   "id": "gnn-queensland-farmers-harvest-firefighters-barley",
-   "title": "Queensland farmers harvest barley for an injured firefighter who is also a farmer",
-   "summary": "After a firefighter was hurt battling crop fires, dozens of farmers in Queensland, Australia, volunteered to harvest his barley.",
-   "why": "Community support in a hard season.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
-   "score": 6,
-   "category": "Society",
-   "region": "Queensland, Australia",
-   "published": "2026-12-08T12:30:08Z",
-   "continent": "Oceania",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "Pagesos de Queensland recullen l'ordi d'un bomber ferit que també és pagès",
-     "summary": "Després que un bomber resultés ferit lluitant contra incendis en conreus, desenes de pagesos de Queensland, a Austràlia, es van oferir voluntaris per collir-li l'ordi.",
-     "why": "Suport comunitari en un moment difícil."
-    },
-    "fr": {
-     "title": "Des agriculteurs du Queensland moissonnent l'orge d'un pompier blessé, lui-même agriculteur",
-     "summary": "Après qu'un pompier a été blessé en combattant des incendies de cultures, des dizaines d'agriculteurs du Queensland, en Australie, se sont portés volontaires pour moissonner son orge.",
-     "why": "Solidarité communautaire dans une période difficile."
-    },
-    "ru": {
-     "title": "Фермеры Квинсленда убрали урожай ячменя пострадавшего пожарного, который сам фермер",
-     "summary": "После того как пожарный получил травмы, тушя пожары на полях, десятки фермеров в австралийском Квинсленде вызвались убрать его ячмень. Он тоже фермер.",
-     "why": "Поддержка общины в трудное время."
-    }
-   }
-  },
-  {
-   "id": "an-eu-drops-namibia-financial-crime-list",
-   "title": "EU removes Namibia and three other African countries from high-risk financial crime list",
-   "summary": "The European Union dropped Namibia, Algeria, Côte d'Ivoire and DR Congo from its list of high-risk countries for money laundering and terrorist financing.",
-   "why": "A concrete step that may ease financial dealings for four countries.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/08/eu-drops-namibia-three-other-african-countries-from-high-risk-financial-crime-list/",
-   "score": 6,
-   "category": "Society",
-   "region": "Namibia, Algeria, Côte d'Ivoire, DR Congo",
-   "published": "2026-12-08T12:11:58Z",
-   "continent": "Africa",
-   "added": "2026-12-09T05:12:01Z",
-   "i18n": {
-    "ca": {
-     "title": "La UE treu Namíbia i altres tres països africans de la llista de risc alt de delictes financers",
-     "summary": "La Unió Europea ha retirat Namíbia, Algèria, Costa d'Ivori i la RD del Congo de la seva llista de països d'alt risc per blanqueig de capitals i finançament del terrorisme.",
-     "why": "Un pas concret que pot facilitar les operacions financeres de quatre països."
-    },
-    "fr": {
-     "title": "L'UE retire la Namibie et trois autres pays africains de sa liste à haut risque de criminalité financière",
-     "summary": "L'Union européenne a retiré la Namibie, l'Algérie, la Côte d'Ivoire et la RD Congo de sa liste des pays à haut risque de blanchiment de capitaux et de financement du terrorisme.",
-     "why": "Une mesure concrète qui peut faciliter les transactions financières de quatre pays."
-    },
-    "ru": {
-     "title": "ЕС исключил Намибию и ещё три африканские страны из списка высокого риска финансовых преступлений",
-     "summary": "Европейский союз исключил Намибию, Алжир, Кот-д’Ивуар и ДР Конго из списка стран высокого риска отмывания денег и финансирования терроризма.",
-     "why": "Конкретный шаг, который может облегчить финансовые операции для четырёх стран."
-    }
-   }
-  },
-  {
-   "id": "sd-inflammation-off-switch",
-   "title": "Researchers find body's natural off switch for inflammation",
-   "summary": "University College London researchers found that fat-derived molecules called epoxy-oxylipins help switch off inflammation.",
-   "why": "Basic research that may eventually inform treatments.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "United Kingdom",
-   "published": "2026-12-08T11:16:57Z",
-   "continent": "Europe",
-   "added": "2026-12-11T05:12:36Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors descobreixen l'interruptor natural de la inflamació del cos",
-     "summary": "Investigadors del University College London han descobert que unes molècules derivades dels greixos, anomenades epoxi-oxilipines, ajuden a apagar la inflamació.",
-     "why": "Recerca bàsica que potser acabarà informant tractaments."
-    },
-    "fr": {
-     "title": "Des chercheurs découvrent l'interrupteur naturel de l'inflammation dans l'organisme",
-     "summary": "Des chercheurs de l'University College London ont découvert que des molécules dérivées des graisses, appelées époxy-oxylipines, contribuent à éteindre l'inflammation.",
-     "why": "Recherche fondamentale qui pourrait, à terme, éclairer des traitements."
-    },
-    "ru": {
-     "title": "Учёные нашли природный механизм выключения воспаления в организме",
-     "summary": "Исследователи из Университетского колледжа Лондона выяснили, что производные жиров — эпоксиоксилипины — помогают выключать воспаление.",
-     "why": "Фундаментальное исследование, которое со временем может повлиять на методы лечения."
-    }
-   }
-  },
-  {
-   "id": "an-senegal-beat-mali-u17-semifinals",
-   "title": "Senegal reach Under-17 World Cup semi-finals after penalty win",
-   "summary": "Senegal beat Mali 6-5 on penalties at the Under-17 World Cup in Qatar. The result sends Senegal into the semi-finals.",
-   "why": "A sporting success for young players and their country.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/08/senegal-stun-mali-in-dramatic-penalty-shootout-to-reach-u17-world-cup-semifinals/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Senegal",
-   "published": "2026-12-08T11:10:22Z",
-   "continent": "Africa",
-   "added": "2026-12-10T05:12:27Z",
-   "i18n": {
-    "ca": {
-     "title": "Senegal arriba a les semifinals del Mundial sub-17 després de guanyar als penals",
-     "summary": "Senegal va vèncer Mali 6-5 als penals en el Mundial sub-17 de Qatar. El resultat porta Senegal a les semifinals.",
-     "why": "Un èxit esportiu per als jugadors joves i per al país."
-    },
-    "fr": {
-     "title": "Le Sénégal qualifié pour les demi-finales de la Coupe du monde U17 après les tirs au but",
-     "summary": "Le Sénégal a battu le Mali 6-5 aux tirs au but lors de la Coupe du monde U17 au Qatar. Ce résultat qualifie le Sénégal pour les demi-finales.",
-     "why": "Un succès sportif pour de jeunes joueurs et pour leur pays."
-    },
-    "ru": {
-     "title": "Сенегал вышел в полуфинал чемпионата мира U-17 после победы в серии пенальти",
-     "summary": "Сенегал обыграл Мали со счётом 6:5 в серии пенальти на чемпионате мира U-17 в Катаре. Этот результат выводит сборную Сенегала в полуфинал.",
-     "why": "Спортивный успех молодых игроков и их страны."
     }
    }
   }
