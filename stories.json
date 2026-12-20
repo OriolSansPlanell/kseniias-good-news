@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:15:00Z",
+ "updated": "2026-12-20T05:13:46Z",
  "sources": [
   "Positive News",
   "Good News Network",
@@ -11,10 +11,41 @@
   "Grist",
   "Africanews"
  ],
- "count": 147,
- "last_run": "run-20261219T0515Z.json",
- "note": "22 new, 30 skipped, 11 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 144,
+ "last_run": "run-20261220T0513Z.json",
+ "note": "15 new, 52 skipped, 18 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-odisha-horseshoe-crab-women",
+   "title": "Women in an Odisha village free horseshoe crabs from fishing nets",
+   "summary": "Women and fishers in Dublagadi free horseshoe crabs trapped in ghost nets and protect their breeding areas, helping a 450-million-year-old species.",
+   "why": "Local conservation of an ancient species, limited to one area.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+   "score": 7,
+   "category": "Animals",
+   "region": "Odisha, India",
+   "published": "2026-12-19T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Dones d'un poble d'Odisha alliberen crancs de ferradura de les xarxes de pesca",
+     "summary": "Dones i pescadors de Dublagadi alliberen crancs de ferradura atrapats en xarxes fantasma i protegeixen les seves zones de reproducció, en benefici d'una espècie de 450 milions d'anys.",
+     "why": "Conservació local d'una espècie antiga, limitada a una sola zona."
+    },
+    "fr": {
+     "title": "Des femmes d'un village de l'Odisha libèrent des limules des filets de pêche",
+     "summary": "Des femmes et des pêcheurs de Dublagadi libèrent les limules prises dans des filets fantômes et protègent leurs zones de reproduction, contribuant ainsi à la survie d'une espèce vieille de 450 millions d'années.",
+     "why": "Conservation locale d'une espèce ancienne, limitée à une seule zone."
+    },
+    "ru": {
+     "title": "Женщины из деревни в Одише освобождают мечехвостов из рыболовных сетей",
+     "summary": "Женщины и рыбаки из Дублагади освобождают мечехвостов, запутавшихся в «призрачных» сетях, и защищают места их размножения, помогая виду, существующему 450 миллионов лет.",
+     "why": "Местная охрана древнего вида, ограниченная одним районом."
+    }
+   }
+  },
   {
    "id": "tbi-odisha-tribal-women-homestays",
    "title": "Tribal women in Odisha turn wildlife tourism into livelihoods",
@@ -136,6 +167,254 @@
      "title": "Колумбия выпустила 19 крокодилов Ориноко, находящихся под угрозой исчезновения",
      "summary": "Колумбийские власти выпустили в реку 19 взрослых крокодилов Ориноко — впервые в ходе реинтродукции крупных взрослых особей этого вида.",
      "why": "Знаковый выпуск для вида, находящегося под угрозой исчезновения, хотя восстановление популяции только начинается."
+    }
+   }
+  },
+  {
+   "id": "sd-australian-frog-colour-shift",
+   "title": "Endangered Australian frog found to shift its skin between blue and green",
+   "summary": "Researchers found an endangered Australian frog whose skin shifts between blue and green, which may help explain how frogs use colour.",
+   "why": "Interesting basic science with no direct conservation gain yet.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+   "score": 5,
+   "category": "Animals",
+   "region": "Australia",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Oceania",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Una granota australiana amenaçada canvia la pell entre blau i verd",
+     "summary": "Investigadors han descobert que una granota australiana amenaçada canvia la pell entre blau i verd, cosa que podria ajudar a explicar com les granotes utilitzen el color.",
+     "why": "Ciència bàsica interessant, sense benefici directe per a la conservació de moment."
+    },
+    "fr": {
+     "title": "Une grenouille australienne menacée change la couleur de sa peau entre le bleu et le vert",
+     "summary": "Des chercheurs ont constaté qu'une grenouille australienne menacée d'extinction fait varier la couleur de sa peau entre le bleu et le vert, ce qui pourrait aider à expliquer comment les grenouilles utilisent la couleur.",
+     "why": "Science fondamentale intéressante, sans gain direct pour la conservation pour l'instant."
+    },
+    "ru": {
+     "title": "У исчезающей австралийской лягушки кожа меняется между синим и зелёным",
+     "summary": "Исследователи обнаружили, что кожа исчезающей австралийской лягушки меняет цвет между синим и зелёным, что может помочь объяснить, как лягушки используют окраску.",
+     "why": "Интересная фундаментальная наука, но прямой пользы для охраны природы пока нет."
+    }
+   }
+  },
+  {
+   "id": "mb-prague-imperfect-christmas-trees",
+   "title": "Prague shoppers buy 'imperfect' Christmas trees from Czech forests",
+   "summary": "Misshapen trees left over from forest thinning are being sold in Prague at a fraction of the price of farm-grown trees.",
+   "why": "A small, sensible use of forestry by-products.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Czech Republic",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Els compradors de Praga adquireixen arbres de Nadal «imperfectes» procedents de boscos txecs",
+     "summary": "A Praga es venen arbres de Nadal deformats, sobrants de les clarejades forestals, a una fracció del preu dels arbres de conreu.",
+     "why": "Un aprofitament petit i sensat dels subproductes forestals."
+    },
+    "fr": {
+     "title": "À Prague, les acheteurs se procurent des sapins de Noël « imparfaits » venus des forêts tchèques",
+     "summary": "À Prague, des arbres de Noël difformes, issus des éclaircies forestières, se vendent à une fraction du prix des sapins cultivés en exploitation.",
+     "why": "Une utilisation modeste mais judicieuse des sous-produits forestiers."
+    },
+    "ru": {
+     "title": "Жители Праги покупают «несовершенные» рождественские ёлки из чешских лесов",
+     "summary": "В Праге продаются деформированные ёлки, оставшиеся после прореживания леса, по цене, которая составляет малую долю стоимости деревьев, выращенных на фермах.",
+     "why": "Небольшое, разумное использование лесохозяйственных отходов."
+    }
+   }
+  },
+  {
+   "id": "mb-sri-lankan-salt-pot-microplastics",
+   "title": "Traditional Sri Lankan salt pot may reduce microplastics in salt",
+   "summary": "A lab study found coconut-shell salt containers cut microplastics in salt by about 73% over three months.",
+   "why": "Low-cost idea, but only a lab result so far.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Sri Lanka",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Un recipient tradicional de sal de Sri Lanka podria reduir els microplàstics de la sal",
+     "summary": "Un estudi de laboratori va constatar que els recipients de sal de closca de coco redueixen en un 73 % els microplàstics de la sal al cap de tres mesos.",
+     "why": "Idea de baix cost, però de moment només és un resultat de laboratori."
+    },
+    "fr": {
+     "title": "Un pot à sel traditionnel du Sri Lanka pourrait réduire les microplastiques présents dans le sel",
+     "summary": "Une étude en laboratoire a montré que des récipients à sel en coque de noix de coco réduisent d'environ 73 % les microplastiques présents dans le sel au bout de trois mois.",
+     "why": "Une idée peu coûteuse, mais qui ne repose pour l'instant que sur un résultat de laboratoire."
+    },
+    "ru": {
+     "title": "Традиционный шри-ланкийский горшок для соли может сократить количество микропластика в соли",
+     "summary": "Лабораторное исследование показало, что контейнеры для соли из кокосовой скорлупы за три месяца снижают содержание микропластика в соли примерно на 73%.",
+     "why": "Недорогая идея, но пока это только результат лабораторного исследования."
+    }
+   }
+  },
+  {
+   "id": "mb-global-wildlife-seizures-139-countries",
+   "title": "Global operation across 139 countries seizes over 60,000 wildlife specimens",
+   "summary": "INTERPOL and the World Customs Organization reported seizures of wildlife, rhino horns, pangolin scales and timber in an annual coordinated operation.",
+   "why": "Enforcement success, though trafficking continues.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Global",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Una operació mundial en 139 països confisca més de 60.000 exemplars de fauna salvatge",
+     "summary": "INTERPOL i l'Organització Mundial de Duanes han informat de confiscacions de fauna salvatge, banyes de rinoceront, escames de pangolí i fusta en una operació anual coordinada.",
+     "why": "Èxit en l'aplicació de la llei, tot i que el tràfic continua."
+    },
+    "fr": {
+     "title": "Une opération mondiale menée dans 139 pays saisit plus de 60 000 spécimens d'espèces sauvages",
+     "summary": "INTERPOL et l'Organisation mondiale des douanes ont fait état de saisies d'animaux sauvages, de cornes de rhinocéros, d'écailles de pangolin et de bois dans le cadre d'une opération annuelle coordonnée.",
+     "why": "Une réussite en matière d'application de la loi, même si le trafic se poursuit."
+    },
+    "ru": {
+     "title": "Глобальная операция в 139 странах изъяла более 60 000 экземпляров диких животных и растений",
+     "summary": "ИНТЕРПОЛ и Всемирная таможенная организация сообщили об изъятии диких животных, рогов носорогов, чешуи панголинов и древесины в ходе ежегодной скоординированной операции.",
+     "why": "Успех в правоохранительной деятельности, хотя незаконная торговля дикой природой продолжается."
+    }
+   }
+  },
+  {
+   "id": "mb-afro-brazilian-sacred-groves-cooling",
+   "title": "Afro-Brazilian sacred groves help cool a Brazilian city",
+   "summary": "A study of a terreiro in Salvador found its tree cover lowered temperatures by up to 1.5°C, with cooling extending into surrounding areas.",
+   "why": "Shows a local, community-held green space delivering real benefits.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Salvador, Brazil",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Els boscos sagrats afrobrasilers ajuden a refredar una ciutat brasilera",
+     "summary": "Un estudi d'un terreiro a Salvador va constatar que la seva coberta arbòria va reduir les temperatures fins a 1,5 °C, i el refredament s'estenia a les zones veïnes.",
+     "why": "Mostra un espai verd local, gestionat per la comunitat, que aporta beneficis reals."
+    },
+    "fr": {
+     "title": "Les bosquets sacrés afro-brésiliens contribuent à rafraîchir une ville brésilienne",
+     "summary": "Une étude menée sur un terreiro de Salvador a montré que son couvert arboré abaisse les températures jusqu'à 1,5 °C, et que ce rafraîchissement s'étend aux zones environnantes.",
+     "why": "Un espace vert local, géré par la communauté, qui apporte des bénéfices concrets."
+    },
+    "ru": {
+     "title": "Священные рощи афро-бразильских общин помогают охладить город в Бразилии",
+     "summary": "Исследование терейру в Салвадоре показало, что древесный покров снижает температуру до 1,5°C, и эффект охлаждения распространяется и на прилегающие территории.",
+     "why": "Показывает, что местное зелёное пространство, находящееся в управлении общины, приносит реальную пользу."
+    }
+   }
+  },
+  {
+   "id": "am-cacao-farms-peru-forest-mosaic",
+   "title": "Peruvian cacao farms mixing forest and crops can balance chocolate and rainforest",
+   "summary": "A study of 28 small cacao farms in the Peruvian Amazon found a mosaic of forest, orchards and crops can support wildlife while producing cacao.",
+   "why": "Useful evidence for farmers and conservation, from a limited sample.",
+   "source": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/2026/12/farming-cacao-with-birds-bats-and-bugs-could-save-the-amazon/?utm_source=rss&utm_medium=rss&utm_campaign=farming-cacao-with-birds-bats-and-bugs-could-save-the-amazon",
+   "score": 7,
+   "category": "Environment",
+   "region": "Peru",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Les plantacions de cacau del Perú que combinen bosc i conreus poden conciliar xocolata i selva",
+     "summary": "Un estudi de 28 petites plantacions de cacau de l'Amazònia peruana va constatar que un mosaic de bosc, horts i conreus pot acollir fauna salvatge mentre es produeix cacau.",
+     "why": "Dades útils per a pagesos i per a la conservació, a partir d'una mostra limitada."
+    },
+    "fr": {
+     "title": "Au Pérou, les cacaoyères associant forêt et cultures peuvent concilier chocolat et forêt tropicale",
+     "summary": "Une étude portant sur 28 petites cacaoyères de l'Amazonie péruvienne a montré qu'une mosaïque de forêt, de vergers et de cultures peut accueillir la faune sauvage tout en produisant du cacao.",
+     "why": "Des données utiles pour les agriculteurs comme pour la conservation, mais issues d'un échantillon limité."
+    },
+    "ru": {
+     "title": "Перуанские какао-плантации, сочетающие лес и культуры, могут совместить шоколад и тропический лес",
+     "summary": "Исследование 28 небольших какао-плантаций в перуанской Амазонии показало, что мозаика из леса, садов и культур может поддерживать дикую природу и при этом давать какао.",
+     "why": "Полезные данные для фермеров и для охраны природы, но выборка ограничена."
+    }
+   }
+  },
+  {
+   "id": "rtbc-palestinian-nature-traveling-museum",
+   "title": "Mobile museum brings Palestinian natural history to rural West Bank",
+   "summary": "The Palestine Museum of Natural History's traveling exhibit takes nature education to rural communities in the West Bank.",
+   "why": "Education reaching underserved communities.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+   "score": 6,
+   "category": "Culture",
+   "region": "West Bank",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Un museu itinerant porta la història natural palestina a les zones rurals de Cisjordània",
+     "summary": "L'exposició itinerant del Museu Palestí d'Història Natural porta l'educació sobre la natura a comunitats rurals de Cisjordània.",
+     "why": "Educació que arriba a comunitats desateses."
+    },
+    "fr": {
+     "title": "Un musée itinérant fait découvrir l'histoire naturelle palestinienne dans les zones rurales de Cisjordanie",
+     "summary": "L'exposition itinérante du Musée palestinien d'histoire naturelle apporte l'éducation à la nature à des communautés rurales de Cisjordanie.",
+     "why": "Une éducation qui atteint des communautés mal desservies."
+    },
+    "ru": {
+     "title": "Передвижной музей знакомит сельские районы Западного берега с природной историей Палестины",
+     "summary": "Передвижная выставка Палестинского музея естественной истории приносит экологическое просвещение в сельские общины Западного берега.",
+     "why": "Образование, которое доходит до обделённых вниманием общин."
+    }
+   }
+  },
+  {
+   "id": "an-chagos-roadmap-mauritius-uk",
+   "title": "Mauritius and UK agree roadmap on the future of the Chagos Islands",
+   "summary": "Mauritius and Britain agreed a roadmap towards Mauritius reclaiming the Chagos Islands, which host a joint military base.",
+   "why": "A diplomatic step toward settling a long-running dispute.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future/",
+   "score": 6,
+   "category": "Society",
+   "region": "Mauritius",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Maurici i el Regne Unit acorden un full de ruta sobre el futur de les illes Chagos",
+     "summary": "Maurici i el Regne Unit han acordat un full de ruta perquè Maurici recuperi les illes Chagos, on hi ha una base militar conjunta.",
+     "why": "Un pas diplomàtic cap a la resolució d'una disputa de llarga durada."
+    },
+    "fr": {
+     "title": "Maurice et le Royaume-Uni s'accordent sur une feuille de route pour l'avenir des îles Chagos",
+     "summary": "Maurice et le Royaume-Uni ont conclu une feuille de route en vue de la restitution des îles Chagos à Maurice, qui accueillent une base militaire conjointe.",
+     "why": "Une avancée diplomatique vers le règlement d'un différend de longue date."
+    },
+    "ru": {
+     "title": "Маврикий и Великобритания договорились о дорожной карте будущего Чагосских островов",
+     "summary": "Маврикий и Великобритания договорились о дорожной карте, предусматривающей возвращение Чагосских островов Маврикию; на островах расположена совместная военная база.",
+     "why": "Дипломатический шаг к урегулированию давнего спора."
     }
    }
   },
@@ -353,6 +632,99 @@
      "title": "Многослойные солнечные элементы приближают автомобили на солнечной энергии",
      "summary": "Исследователи повысили стабильность многослойных перовскит-кремниевых солнечных элементов для автомобилей и считают, что они могут заметно увеличить запас хода.",
      "why": "Перспективный прогресс в лабораторных условиях, но пока не на дорогах."
+    }
+   }
+  },
+  {
+   "id": "gnn-pet-shelters-donation-law",
+   "title": "Congress protects donations of surplus pet supplies to shelters",
+   "summary": "A new US federal law gives liability protection to good-faith donations of expired or secondhand pet supplies, so shelters can receive items that would otherwise be thrown away.",
+   "why": "Practical help for shelters across the US, though modest in scale.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+   "score": 6,
+   "category": "Society",
+   "region": "United States",
+   "published": "2026-12-17T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "El Congrés protegeix les donacions d'excedents de productes per a mascotes als refugis",
+     "summary": "Una nova llei federal dels Estats Units ofereix protecció de responsabilitat a les donacions de bona fe de productes per a mascotes caducats o de segona mà, perquè els refugis puguin rebre articles que altrament es llençarien.",
+     "why": "Ajuda pràctica per als refugis de tot el país, tot i que de dimensions modestes."
+    },
+    "fr": {
+     "title": "Le Congrès protège les dons de fournitures pour animaux de compagnie aux refuges",
+     "summary": "Une nouvelle loi fédérale américaine accorde une protection en responsabilité civile aux dons de bonne foi de fournitures pour animaux périmées ou d'occasion, afin que les refuges puissent recevoir des articles qui seraient autrement jetés.",
+     "why": "Une aide concrète pour les refuges à travers les États-Unis, bien que d'une portée modeste."
+    },
+    "ru": {
+     "title": "Конгресс защищает пожертвования излишков зоотоваров приютам",
+     "summary": "Новый федеральный закон США защищает от ответственности добросовестные пожертвования просроченных или бывших в употреблении зоотоваров, чтобы приюты могли получать вещи, которые иначе были бы выброшены.",
+     "why": "Практическая помощь приютам по всей стране, хотя и скромного масштаба."
+    }
+   }
+  },
+  {
+   "id": "mb-nigerian-activist-oil-pollution",
+   "title": "Young Nigerian activist trains communities to document oil pollution",
+   "summary": "Jethro Christopher's group Tech4Rural trains Niger Delta youth and communities to record oil pollution so its toll becomes visible.",
+   "why": "Community action on a serious problem, with the pollution itself ongoing.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Niger Delta, Nigeria",
+   "published": "2026-12-17T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Un jove activista nigerià forma comunitats a documentar la contaminació per petroli",
+     "summary": "El grup Tech4Rural, de Jethro Christopher, forma joves i comunitats del delta del Níger per registrar la contaminació per petroli perquè les seves conseqüències siguin visibles.",
+     "why": "Acció comunitària davant d'un problema greu, mentre la contaminació continua."
+    },
+    "fr": {
+     "title": "Un jeune militant nigérian forme des communautés à documenter la pollution pétrolière",
+     "summary": "Le groupe Tech4Rural de Jethro Christopher forme des jeunes et des communautés du delta du Niger à enregistrer la pollution pétrolière afin de rendre visibles ses conséquences.",
+     "why": "Action communautaire face à un problème grave, alors que la pollution se poursuit."
+    },
+    "ru": {
+     "title": "Молодой нигерийский активист учит общины документировать загрязнение нефтью",
+     "summary": "Группа Tech4Rural, которую возглавляет Джетро Кристофер, обучает молодёжь и местные общины дельты Нигера фиксировать загрязнение нефтью, чтобы его последствия стали видимыми.",
+     "why": "Общественные действия по серьёзной проблеме, при том что загрязнение продолжается."
+    }
+   }
+  },
+  {
+   "id": "tbi-india-zika-vaccine-phase1",
+   "title": "Indian-developed Zika vaccine candidate heads toward first human trials",
+   "summary": "A Zika vaccine candidate from Indian Immunologicals and Griffith University has been cleared by an expert committee for phase 1 human trials.",
+   "why": "Early-stage step toward protection against a serious virus.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
+   "score": 6,
+   "category": "Health",
+   "region": "India",
+   "published": "2026-12-17T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Una candidata a vacuna contra el zika desenvolupada a l'Índia s'acosta als primers assaigs en humans",
+     "summary": "Una candidata a vacuna contra el zika d'Indian Immunologicals i la Universitat Griffith ha estat aprovada per un comitè d'experts per als assaigs de fase 1 en humans.",
+     "why": "Pas inicial cap a la protecció contra un virus greu."
+    },
+    "fr": {
+     "title": "Un candidat vaccin contre le Zika développé en Inde se rapproche des premiers essais sur l'humain",
+     "summary": "Un candidat vaccin contre le virus Zika mis au point par Indian Immunologicals et l'université Griffith a été validé par un comité d'experts pour des essais cliniques de phase 1 sur l'humain.",
+     "why": "Une étape précoce vers la protection contre un virus grave."
+    },
+    "ru": {
+     "title": "Индийский кандидат в вакцины от Зика приближается к первым испытаниям на людях",
+     "summary": "Кандидат в вакцины от вируса Зика, разработанный компанией Indian Immunologicals и Университетом Гриффита, одобрен экспертным комитетом для испытаний первой фазы на людях.",
+     "why": "Ранний этап на пути к защите от опасного вируса."
     }
    }
   },
@@ -632,6 +1004,99 @@
      "title": "Каменные орудия из центрального Китая датированы 146 000 лет назад",
      "summary": "Датировка сложных каменных орудий в центральном Китае указывает на то, что древние люди в этом регионе обладали развитыми техническими навыками гораздо раньше, чем считалось.",
      "why": "Интересное научное открытие без прямой практической пользы."
+    }
+   }
+  },
+  {
+   "id": "gnn-nevada-tunnel-rescue",
+   "title": "Responders rescue drivers from a Nevada tunnel pile-up before fire",
+   "summary": "Emergency crews pulled drivers from a 15-car pile-up inside a road tunnel in Nevada moments before fire engulfed it.",
+   "why": "Lives were saved, though the crash itself was a harm.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+   "score": 6,
+   "category": "Society",
+   "region": "Nevada, United States",
+   "published": "2026-12-16T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Equips de rescat treuen conductors d'un encadenament de xocs en un túnel de Nevada abans de l'incendi",
+     "summary": "Els equips d'emergència van treure conductors d'un encadenament de xocs de 15 cotxes dins d'un túnel de carretera a Nevada, just uns moments abans que el foc l'envoltés.",
+     "why": "S'han salvat vides, tot i que l'accident en si és un dany."
+    },
+    "fr": {
+     "title": "Des secours sortent des automobilistes d'un carambolage dans un tunnel du Nevada juste avant l'incendie",
+     "summary": "Les équipes de secours ont extrait des conducteurs d'un carambolage de 15 véhicules à l'intérieur d'un tunnel routier du Nevada, quelques instants avant que le feu ne l'envahisse.",
+     "why": "Des vies ont été sauvées, même si l'accident lui-même constitue un préjudice."
+    },
+    "ru": {
+     "title": "Спасатели вывели водителей из тоннеля в Неваде перед тем, как его охватил пожар",
+     "summary": "Спасатели вытащили водителей из массовой аварии с участием 15 автомобилей внутри автодорожного тоннеля в Неваде за считанные мгновения до того, как огонь охватил его.",
+     "why": "Жизни спасены, хотя сама авария стала бедой."
+    }
+   }
+  },
+  {
+   "id": "sd-herculaneum-scrolls-xray-ai",
+   "title": "X-ray imaging and AI may let researchers read Herculaneum scrolls",
+   "summary": "Researchers say X-ray imaging combined with AI, helped by lead in the ink, may make it possible to read Roman scrolls buried by Vesuvius without unrolling them.",
+   "why": "A promising method for cultural heritage, still developing.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Italy",
+   "published": "2026-12-16T12:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "La radiografia i la IA podrien permetre llegir els rotlles d'Herculà",
+     "summary": "Investigadors afirmen que la imatge per raigs X combinada amb la IA, afavorida pel plom de la tinta, podria permetre llegir rotlles romans enterrats pel Vesuvi sense desenrotllar-los.",
+     "why": "Mètode prometedor per al patrimoni cultural, encara en desenvolupament."
+    },
+    "fr": {
+     "title": "La radiographie par rayons X et l'IA pourraient permettre de lire les rouleaux d'Herculanum",
+     "summary": "Des chercheurs affirment que l'imagerie par rayons X associée à l'IA, grâce à la présence de plomb dans l'encre, pourrait permettre de lire des rouleaux romains ensevelis par le Vésuve sans les dérouler.",
+     "why": "Une méthode prometteuse pour le patrimoine culturel, encore en développement."
+    },
+    "ru": {
+     "title": "Рентгеновская визуализация и ИИ могут помочь прочитать свитки из Геркуланума",
+     "summary": "Исследователи считают, что рентгеновская визуализация в сочетании с ИИ, которому помогает свинец в чернилах, может позволить читать римские свитки, погребённые под Везувием, без их разворачивания.",
+     "why": "Перспективный метод для объектов культурного наследия, который пока находится в разработке."
+    }
+   }
+  },
+  {
+   "id": "tbi-gujarat-village-community-kitchen",
+   "title": "Gujarat village runs a shared kitchen so no elder eats alone",
+   "summary": "In Chandanki, where many older residents have returned after retirement, a community kitchen means nobody has to cook or eat alone.",
+   "why": "A warm community model for loneliness, in a single village.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/culture/chandanki-gujarat-village-community-kitchen-elderly-watch-video-12911456",
+   "score": 7,
+   "category": "Society",
+   "region": "Gujarat, India",
+   "published": "2026-12-16T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-20T05:13:46Z",
+   "i18n": {
+    "ca": {
+     "title": "Un poble de Gujarat té una cuina comunitària perquè cap gran mengi sol",
+     "summary": "A Chandanki, on molts residents grans han tornat després de jubilar-se, una cuina comunitària fa que ningú no hagi de cuinar ni menjar sol.",
+     "why": "Un model comunitari càlid contra la solitud, en un únic poble."
+    },
+    "fr": {
+     "title": "Un village du Gujarat gère une cuisine partagée pour qu'aucune personne âgée ne mange seule",
+     "summary": "À Chandanki, où nombreux sont les anciens qui sont revenus s'installer après leur retraite, une cuisine communautaire permet à chacun de ne plus avoir à cuisiner ni manger seul.",
+     "why": "Un modèle communautaire chaleureux face à l'isolement, dans un seul village."
+    },
+    "ru": {
+     "title": "В деревне в Гуджарате работает общая кухня, чтобы пожилые люди не ели в одиночку",
+     "summary": "В Чанданки, куда многие пожилые жители вернулись после выхода на пенсию, общая кухня избавляет от необходимости готовить и есть в одиночку.",
+     "why": "Тёплая общинная модель борьбы с одиночеством, в одной деревне."
     }
    }
   },
@@ -4011,564 +4476,6 @@
      "title": "Социальная экономика Йорка может вот-вот пойти в рост",
      "summary": "Усилия по созданию общинного богатства в Йорке помогают социальным предприятиям добиваться успеха при ведущей роли местных организаций.",
      "why": "Местная модель общинного богатства, показывающая первые успехи."
-    }
-   }
-  },
-  {
-   "id": "mb-ghana-leaf-forest-finance",
-   "title": "Ghana qualifies for climate finance over reduced deforestation",
-   "summary": "Ghana became the first African country to qualify for payments through the LEAF Coalition for verified reductions in deforestation, which could bring in millions of dollars.",
-   "why": "Rewards forest protection with money, but payments depend on continued results.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Ghana",
-   "published": "2026-12-10T05:15:52Z",
-   "continent": "Africa",
-   "added": "2026-12-11T05:12:36Z",
-   "i18n": {
-    "ca": {
-     "title": "Ghana es qualifica per a finançament climàtic per la reducció de la desforestació",
-     "summary": "Ghana s'ha convertit en el primer país africà que es qualifica per rebre pagaments a través de la LEAF Coalition per reduccions verificades de la desforestació, que podrien aportar milions de dòlars.",
-     "why": "Recompensa la protecció forestal amb diners, però els pagaments depenen que els resultats es mantinguin."
-    },
-    "fr": {
-     "title": "Le Ghana se qualifie pour un financement climatique grâce à la réduction de la déforestation",
-     "summary": "Le Ghana est devenu le premier pays africain à se qualifier pour des paiements versés par la LEAF Coalition au titre de réductions vérifiées de la déforestation, qui pourraient rapporter plusieurs millions de dollars.",
-     "why": "Récompense la protection des forêts par de l'argent, mais les paiements dépendent de la poursuite des résultats."
-    },
-    "ru": {
-     "title": "Гана получила право на климатическое финансирование за сокращение вырубки лесов",
-     "summary": "Гана стала первой африканской страной, получившей право на выплаты через Коалицию LEAF за подтверждённое сокращение вырубки лесов, что может принести миллионы долларов.",
-     "why": "Вознаграждает защиту лесов деньгами, но выплаты зависят от сохранения результатов."
-    }
-   }
-  },
-  {
-   "id": "an-girls-football-project-brazil-womens-world-cup",
-   "title": "Girls in Brazil football project look ahead to 2027 Women's World Cup",
-   "summary": "Girls in Daminhas da Bola, a football project near Rio, are looking forward to the 2027 FIFA Women's World Cup being held in Brazil.",
-   "why": "A community sports story with local, modest impact.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/10/brazils-football-loving-girls-dream-big-as-womens-world-cup-approaches/",
-   "score": 6,
-   "category": "Society",
-   "region": "Brazil",
-   "published": "2026-12-10T00:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-13T05:12:52Z",
-   "i18n": {
-    "ca": {
-     "title": "Les noies del projecte de futbol del Brasil miren cap al Mundial femení de 2027",
-     "summary": "Les noies de Daminhas da Bola, un projecte de futbol als voltants de Rio, esperen amb il·lusió el Mundial femení de futbol de la FIFA de 2027, que se celebrarà al Brasil.",
-     "why": "Una història esportiva comunitària, amb un impacte local i modest."
-    },
-    "fr": {
-     "title": "Des filles du projet football brésilien se projettent vers la Coupe du monde féminine 2027",
-     "summary": "Les filles de Daminhas da Bola, un projet de football près de Rio, attendent avec impatience la Coupe du monde féminine de la FIFA 2027, qui se tiendra au Brésil.",
-     "why": "Une histoire sportive communautaire, à l'impact local et modeste."
-    },
-    "ru": {
-     "title": "Девочки из бразильского футбольного проекта готовятся к женскому чемпионату мира 2027 года",
-     "summary": "Девочки из проекта Daminhas da Bola неподалёку от Рио-де-Жанейро с нетерпением ждут женского чемпионата мира по футболу ФИФА 2027 года, который пройдёт в Бразилии.",
-     "why": "История о спорте в местном сообществе с небольшим, локальным эффектом."
-    }
-   }
-  },
-  {
-   "id": "sd-disappearing-planet-discovered-tilted-orbit",
-   "title": "Astronomers find first known 'disappearing planet'",
-   "summary": "A hot giant planet's orbit is being tilted by an unseen companion, so it will likely vanish from transit observations for decades.",
-   "why": "Interesting astronomy with no direct benefit.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-10T00:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-13T05:12:52Z",
-   "i18n": {
-    "ca": {
-     "title": "Astrònoms descobreixen el primer «planeta que desapareix» conegut",
-     "summary": "L'òrbita d'un planeta gegant calent és inclinada per un company invisible, cosa que farà que probablement desaparegui de les observacions de trànsit durant dècades.",
-     "why": "Astronomia interessant, sense cap benefici directe."
-    },
-    "fr": {
-     "title": "Des astronomes découvrent la première « planète qui disparaît » connue",
-     "summary": "L'orbite d'une planète géante chaude est inclinée par un compagnon invisible, si bien qu'elle disparaîtra probablement des observations de transit pendant des décennies.",
-     "why": "Astronomie intéressante, sans bénéfice direct."
-    },
-    "ru": {
-     "title": "Астрономы нашли первую известную «исчезающую планету»",
-     "summary": "Орбиту горячей гигантской планеты наклоняет невидимый спутник, поэтому, вероятно, на несколько десятилетий она перестанет наблюдаться в транзитах.",
-     "why": "Интересное астрономическое открытие без прямой пользы."
-    }
-   }
-  },
-  {
-   "id": "mb-dugongs-marine-carbon-storage",
-   "title": "Study suggests dugongs help seagrass meadows store more carbon",
-   "summary": "A Frontiers in Marine Science study argues that large grazers such as dugongs affect how much carbon seagrass meadows store. Current carbon models typically leave them out.",
-   "why": "A useful correction to carbon models, though the finding is a study rather than a measured large-scale effect.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-09T20:37:08Z",
-   "continent": "Global",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi suggereix que els dugongs ajuden les praderies de posidònia a emmagatzemar més carboni",
-     "summary": "Un estudi de Frontiers in Marine Science sosté que els grans herbívors com els dugongs afecten la quantitat de carboni que emmagatzemen les praderies marines. Els models de carboni actuals els solen deixar de banda.",
-     "why": "Una correcció útil dels models de carboni, tot i que es tracta d'un estudi i no d'un efecte mesurat a gran escala."
-    },
-    "fr": {
-     "title": "Une étude suggère que les dugongs aident les herbiers à stocker davantage de carbone",
-     "summary": "Une étude de Frontiers in Marine Science affirme que les grands herbivores comme les dugongs influent sur la quantité de carbone stockée par les herbiers. Les modèles actuels les omettent généralement.",
-     "why": "Une correction utile des modèles de carbone, même s'il s'agit d'une étude et non d'un effet mesuré à grande échelle."
-    },
-    "ru": {
-     "title": "Исследование: дюгони помогают морским травам запасать больше углерода",
-     "summary": "Исследование в журнале Frontiers in Marine Science утверждает, что крупные травоядные, такие как дюгони, влияют на объём углерода, который накапливают морские луга. В текущих моделях углерода их обычно не учитывают.",
-     "why": "Полезная поправка к моделям углерода, хотя это исследование, а не измеренный эффект в больших масштабах."
-    }
-   }
-  },
-  {
-   "id": "mb-hawaii-reef-insurance-payout",
-   "title": "Hawaiian coral reefs receive first payout from reef insurance policy",
-   "summary": "After Hurricane Lala damaged West Hawai'i reefs, a U.S. coral reef insurance policy bought by The Nature Conservancy paid out for the first time. The $200,000 will fund reef restoration.",
-   "why": "A new insurance model is funding reef recovery quickly after a storm.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Hawaii, USA",
-   "published": "2026-12-09T16:32:10Z",
-   "continent": "North America",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Els esculls de corall de Hawaii reben el primer pagament d'una pòlissa d'assegurança",
-     "summary": "Després que l'huracà Lala danyés els esculls de l'oest de Hawaii, una pòlissa d'assegurança de corall dels EUA comprada per The Nature Conservancy va pagar per primera vegada. Els 200.000 dòlars financiaran la restauració dels esculls.",
-     "why": "Un model d'assegurança nou finança la recuperació dels esculls amb rapidesa després d'una tempesta."
-    },
-    "fr": {
-     "title": "Les récifs coralliens d'Hawaï reçoivent le premier versement d'une assurance récifs",
-     "summary": "Après les dégâts de l'ouragan Lala sur les récifs de l'ouest de Hawaï, une police d'assurance récifs américaine souscrite par The Nature Conservancy a versé pour la première fois une indemnité. Les 200 000 dollars financeront la restauration des récifs.",
-     "why": "Un nouveau modèle d'assurance finance rapidement la reconstitution des récifs après une tempête."
-    },
-    "ru": {
-     "title": "Коралловые рифы Гавайев впервые получили выплату по страховке",
-     "summary": "После ущерба, нанесённого рифам западной части Гавайев ураганом Лала, страховой полис для коралловых рифов в США, оформленный The Nature Conservancy, выплатил компенсацию впервые. Сумма в 200 000 долларов пойдёт на восстановление рифов.",
-     "why": "Новая страховая модель быстро финансирует восстановление рифов после шторма."
-    }
-   }
-  },
-  {
-   "id": "tbi-visually-impaired-writer-memoir",
-   "title": "A young man with retinitis pigmentosa writes a memoir about his vision loss",
-   "summary": "Rishabh Gupta, 26, from Raipur, describes hiding his degenerative eye condition from his family for years. His memoir grew out of recorded reflections he made in 2024.",
-   "why": "A personal story of openness and creative recovery, with a modest community benefit.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/changemakers/rishabh-gupta-retinitis-pigmentosa-eye-condition-what-i-see-now-memoir-12881129",
-   "score": 6,
-   "category": "Society",
-   "region": "Raipur, India",
-   "published": "2026-12-09T15:25:13Z",
-   "continent": "Asia",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Un jove amb retinosi pigmentària escriu una memòria sobre la seva pèrdua de visió",
-     "summary": "Rishabh Gupta, de 26 anys, de Raipur, explica que va amagar la seva malaltia ocular degenerativa a la família durant anys. La memòria va sorgir de reflexions gravades el 2024.",
-     "why": "Una història personal d'obertura i recuperació creativa, amb un benefici comunitari modest."
-    },
-    "fr": {
-     "title": "Un jeune homme atteint de rétinite pigmentaire publie un mémoire sur sa perte de vision",
-     "summary": "Rishabh Gupta, 26 ans, de Raipur, raconte avoir caché sa maladie oculaire dégénérative à sa famille pendant des années. Son mémoire est né de réflexions enregistrées en 2024.",
-     "why": "Un récit personnel d'ouverture et de reconstruction créative, avec un bénéfice communautaire modeste."
-    },
-    "ru": {
-     "title": "Молодой человек с пигментной дистрофией сетчатки написал мемуары о потере зрения",
-     "summary": "26-летний Ришабх Гупта из Райпура рассказывает, что много лет скрывал от семьи прогрессирующее заболевание глаз. Мемуары выросли из записанных им в 2024 году размышлений.",
-     "why": "Личная история открытости и творческого восстановления с умеренной пользой для общества."
-    }
-   }
-  },
-  {
-   "id": "mb-women-ranger-units-zimbabwe-south-africa",
-   "title": "Women ranger units in Zimbabwe and South Africa agree to share training",
-   "summary": "Zimbabwe's Akashinga and South Africa's Black Mambas, both women-led antipoaching units, announced a partnership for joint training and exchange visits. The first exchange is planned for 2027.",
-   "why": "Two proven community conservation teams are sharing skills, which can strengthen protection across the region.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
-   "score": 7,
-   "category": "Society",
-   "region": "Zimbabwe and South Africa",
-   "published": "2026-12-09T14:42:58Z",
-   "continent": "Africa",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Unitats de guardaparcs dones de Zimbabwe i Sud-àfrica acorden compartir formació",
-     "summary": "Akashinga, de Zimbabwe, i Black Mambas, de Sud-àfrica, dues unitats antipoaching liderades per dones, han anunciat un acord per a formació conjunta i visites d'intercanvi. El primer intercanvi està previst per al 2027.",
-     "why": "Dos equips comunitaris de conservació ja provats comparteixen competències, cosa que pot reforçar la protecció a la regió."
-    },
-    "fr": {
-     "title": "Des unités de rangers féminines au Zimbabwe et en Afrique du Sud s'associent pour partager leur formation",
-     "summary": "Akashinga (Zimbabwe) et Black Mambas (Afrique du Sud), deux unités antibraconnage dirigées par des femmes, ont annoncé un partenariat pour une formation commune et des échanges. Le premier échange est prévu en 2027.",
-     "why": "Deux équipes communautaires de conservation éprouvées partagent leurs savoir-faire, ce qui peut renforcer la protection dans la région."
-    },
-    "ru": {
-     "title": "Женские отряды рейнджеров в Зимбабве и ЮАР объединяются для обмена опытом",
-     "summary": "Akashinga из Зимбабве и Black Mambas из ЮАР, два отряда борьбы с браконьерством во главе с женщинами, объявили о партнёрстве для совместного обучения и обменных визитов. Первый обмен запланирован на 2027 год.",
-     "why": "Два проверенных общинных природоохранных отряда делятся навыками, что может укрепить защиту в регионе."
-    }
-   }
-  },
-  {
-   "id": "mb-samauma-community-restoration-brazil",
-   "title": "Community-led mangrove restoration gains ground in Brazil",
-   "summary": "The nonprofit SamaÚma supports mangrove and ecosystem restoration with local communities such as fishers in Tutóia. Its approach starts with land use and relationships with residents.",
-   "why": "Restoration led by communities tends to last, and it benefits both nature and local livelihoods.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Tutóia, Maranhão, Brazil",
-   "published": "2026-12-09T14:00:39Z",
-   "continent": "South America",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "La restauració de manglars liderada per comunitats guanya terreny al Brasil",
-     "summary": "L'ONG SamaÚma dona suport a la restauració de manglars i d'altres ecosistemes amb comunitats locals, com els pescadors de Tutóia. El seu enfocament comença per l'ús del territori i per la relació amb els residents.",
-     "why": "La restauració liderada per les comunitats tendeix a durar i beneficia tant la natura com els mitjans de vida locals."
-    },
-    "fr": {
-     "title": "La restauration des mangroves menée par les communautés progresse au Brésil",
-     "summary": "L'ONG SamaÚma soutient la restauration des mangroves et d'autres écosystèmes avec des communautés locales, comme les pêcheurs de Tutóia. Son approche commence par l'usage des terres et les relations avec les habitants.",
-     "why": "La restauration menée par les communautés tend à durer et profite à la fois à la nature et aux moyens de subsistance locaux."
-    },
-    "ru": {
-     "title": "Восстановление мангровых лесов силами общин набирает обороты в Бразилии",
-     "summary": "Некоммерческая организация SamaÚma поддерживает восстановление мангров и других экосистем вместе с местными общинами, например с рыбаками из Тутоии. Её подход начинается с землепользования и отношений с жителями.",
-     "why": "Восстановление, которым руководят общины, как правило, более устойчиво и приносит пользу и природе, и местной экономике."
-    }
-   }
-  },
-  {
-   "id": "an-who-malaria-progress-slowing",
-   "title": "WHO warns that progress against malaria is slowing",
-   "summary": "The WHO head said progress against malaria has slowed and is reversing in some places. The warning came in a new report.",
-   "why": "A useful warning rather than good news, as progress has stalled.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/09/global-progress-against-malaria-slowing-who-warns-in-new-report/",
-   "score": 4,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-09T13:16:22Z",
-   "continent": "Global",
-   "added": "2026-12-10T05:12:27Z",
-   "i18n": {
-    "ca": {
-     "title": "L'OMS avisa que el progrés contra la malària s'alenteix",
-     "summary": "El director de l'OMS ha advertit que el progrés contra la malària s'ha alentit i que en alguns llocs s'està revertint. L'avís apareix en un nou informe.",
-     "why": "Més aviat un avís que no pas una bona notícia, perquè el progrés s'ha estancat."
-    },
-    "fr": {
-     "title": "L'OMS alerte sur le ralentissement des progrès contre le paludisme",
-     "summary": "Le directeur de l'OMS a averti que les progrès contre le paludisme ralentissent et s'inversent dans certains endroits. Cet avertissement figure dans un nouveau rapport.",
-     "why": "Un avertissement utile plutôt qu'une bonne nouvelle, car les progrès se sont ralentis."
-    },
-    "ru": {
-     "title": "ВОЗ предупреждает о замедлении борьбы с малярией",
-     "summary": "Глава ВОЗ заявил, что прогресс в борьбе с малярией замедлился и в некоторых местах сменился откатом. Предупреждение содержится в новом докладе.",
-     "why": "Скорее полезное предупреждение, чем хорошая новость, поскольку прогресс остановился."
-    }
-   }
-  },
-  {
-   "id": "gnn-emory-1000-transplants",
-   "title": "Atlanta hospital performs 1,000 transplants in a single year",
-   "summary": "Emory University Hospital became the first in the US to perform 1,000 transplants in one year.",
-   "why": "Milestone that means many more patients receive organs.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
-   "score": 7,
-   "category": "Health",
-   "region": "Georgia, USA",
-   "published": "2026-12-09T12:30:04Z",
-   "continent": "North America",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Un hospital d'Atlanta fa 1.000 trasplantaments en un sol any",
-     "summary": "L'Emory University Hospital ha estat el primer hospital dels Estats Units a realitzar 1.000 trasplantaments en un any.",
-     "why": "Fita que significa que més pacients reben òrgans."
-    },
-    "fr": {
-     "title": "Un hôpital d'Atlanta réalise 1 000 greffes en une seule année",
-     "summary": "L'hôpital universitaire Emory est le premier des États-Unis à avoir réalisé 1 000 greffes en une seule année.",
-     "why": "Étape importante qui permet à davantage de patients de recevoir un organe."
-    },
-    "ru": {
-     "title": "Клиника в Атланте впервые в истории США провела 1000 трансплантаций за один год",
-     "summary": "Университетская больница Эмори стала первой в США, которая провела 1000 трансплантаций за один год.",
-     "why": "Важная веха: благодаря ей больше пациентов получают органы."
-    }
-   }
-  },
-  {
-   "id": "am-birds-dense-cities-gothenburg",
-   "title": "Study finds building density does not cut city bird diversity",
-   "summary": "A study in Gothenburg found that building density did not change bird species counts, while nearby green space and connected habitat mattered more.",
-   "why": "Useful guidance for designing cities that keep wildlife.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/birds-may-not-mind-crowded-cities-as-much-as-we-thought/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Gothenburg, Sweden",
-   "published": "2026-12-09T12:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-12T05:12:25Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi revela que la densitat d'edificis no redueix la diversitat d'ocells de les ciutats",
-     "summary": "Un estudi a Gothenburg ha constatat que la densitat d'edificis no va modificar el nombre d'espècies d'ocells, mentre que els espais verds propers i l'hàbitat connectat hi tenien més pes.",
-     "why": "Orientació útil per dissenyar ciutats que conserven la fauna."
-    },
-    "fr": {
-     "title": "Une étude montre que la densité du bâti ne réduit pas la diversité des oiseaux urbains",
-     "summary": "Une étude menée à Gothenburg révèle que la densité du bâti n'a pas modifié le nombre d'espèces d'oiseaux, tandis que les espaces verts proches et les habitats connectés ont joué un rôle plus important.",
-     "why": "Des repères utiles pour concevoir des villes qui préservent la faune."
-    },
-    "ru": {
-     "title": "Исследование: плотность застройки не снижает разнообразие птиц в городах",
-     "summary": "Исследование в Гётеборге показало, что плотность застройки не влияет на количество видов птиц, тогда как более значимую роль играют близлежащие зелёные зоны и связанные между собой места обитания.",
-     "why": "Полезные рекомендации для проектирования городов, где сохраняется дикая природа."
-    }
-   }
-  },
-  {
-   "id": "mb-sea-cucumbers-live-longer",
-   "title": "Two Great Barrier Reef sea cucumber species may live decades longer than assumed",
-   "summary": "Two studies suggest leopardfish and black teatfish sea cucumbers live much longer than fisheries models assumed. Lifespan estimates are key inputs for managing these fisheries.",
-   "why": "Better lifespan data can lead to more sustainable fishery limits for these species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
-   "score": 5,
-   "category": "Animals",
-   "region": "Great Barrier Reef, Australia",
-   "published": "2026-12-09T11:35:56Z",
-   "continent": "Oceania",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Dues espècies de cogombres de mar del Gran Barrier de Corall podrien viure dècades més del que es creia",
-     "summary": "Dos estudis suggereixen que els cogombres de mar leopardfish i black teatfish viuen molt més temps del que suposaven els models de pesqueries. Les estimacions de l'edat de vida són claus per gestionar aquestes pesqueries.",
-     "why": "Dades més precises sobre l'edat de vida poden portar a límits de pesca més sostenibles per a aquestes espècies."
-    },
-    "fr": {
-     "title": "Deux espèces de concombres de mer de la Grande Barrière pourraient vivre des décennies de plus que prévu",
-     "summary": "Deux études suggèrent que les concombres de mer leopardfish et black teatfish vivent bien plus longtemps que ne le supposaient les modèles de pêcheries. Les estimations de longévité sont essentielles pour gérer ces pêcheries.",
-     "why": "De meilleures données sur la longévité peuvent conduire à des limites de pêche plus durables pour ces espèces."
-    },
-    "ru": {
-     "title": "Два вида морских огурцов Большого Барьерного рифа могут жить на десятки лет дольше, чем считалось",
-     "summary": "Два исследования показывают, что морские огурцы leopardfish и black teatfish живут гораздо дольше, чем предполагали модели промысла. Оценки продолжительности жизни важны для управления промыслом.",
-     "why": "Более точные данные о продолжительности жизни могут привести к более устойчивым лимитам вылова этих видов."
-    }
-   }
-  },
-  {
-   "id": "tbi-india-small-wild-cats-conservation",
-   "title": "Profile of India's nine small wild cats and their conservation",
-   "summary": "The article covers habitats, conservation status and threats for India's nine small wild cat species. It notes a Field Manual on Small Cats released in November 2026.",
-   "why": "Public attention and a new field manual support conservation of little-studied cats.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/indias-nine-small-wild-cats-fishing-cat-caracal-12879753",
-   "score": 5,
-   "category": "Animals",
-   "region": "India",
-   "published": "2026-12-09T11:30:37Z",
-   "continent": "Asia",
-   "added": "2026-12-10T05:12:27Z",
-   "i18n": {
-    "ca": {
-     "title": "Les nou espècies de petits felins de l'Índia i com es conserven",
-     "summary": "L'article descriu els hàbitats, l'estat de conservació i les amenaces de les nou espècies de felins petits de l'Índia. Esmenta un manual de camp sobre felins petits publicat el novembre del 2026.",
-     "why": "L'atenció pública i un nou manual de camp donen suport a la conservació de felins poc estudiats."
-    },
-    "fr": {
-     "title": "Les neuf petits félins de l'Inde et leur conservation",
-     "summary": "L'article présente les habitats, le statut de conservation et les menaces pesant sur les neuf espèces de petits félins de l'Inde. Il mentionne un manuel de terrain sur les petits félins publié en novembre 2026.",
-     "why": "L'attention du public et un nouveau manuel de terrain soutiennent la conservation de félins peu étudiés."
-    },
-    "ru": {
-     "title": "Девять малых диких кошек Индии и их охрана",
-     "summary": "Статья описывает среду обитания, статус охраны и угрозы для девяти видов малых диких кошек Индии. Упоминается полевое руководство по малым кошкам, выпущенное в ноябре 2026 года.",
-     "why": "Внимание общества и новое полевое руководство помогают охране мало изученных кошек."
-    }
-   }
-  },
-  {
-   "id": "an-benin-guinea-ivory-coast-artefacts-return",
-   "title": "Benin, Guinea and Côte d'Ivoire seek return of artefacts from France",
-   "summary": "Benin, Côte d'Ivoire and Guinea are requesting the return of artefacts taken from their countries during the French colonial era.",
-   "why": "A step toward returning cultural heritage, though the outcome is still pending.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/09/benin-guinea-and-cote-divoire-request-return-of-looted-artefacts-from-france/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Benin, Guinea, Côte d'Ivoire",
-   "published": "2026-12-09T11:23:30Z",
-   "continent": "Africa",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Benín, Guinea i Costa d'Ivori demanen la devolució d'artefactes de França",
-     "summary": "Benín, Costa d'Ivori i Guinea reclamen la devolució d'artefactes emportats dels seus països durant l'època colonial francesa.",
-     "why": "Un pas cap a la devolució del patrimoni cultural, tot i que el resultat encara està pendent."
-    },
-    "fr": {
-     "title": "Le Bénin, la Guinée et la Côte d'Ivoire demandent la restitution d'objets à la France",
-     "summary": "Le Bénin, la Côte d'Ivoire et la Guinée réclament la restitution d'objets emportés de leurs pays pendant la période coloniale française.",
-     "why": "Un pas vers la restitution du patrimoine culturel, même si le résultat reste en suspens."
-    },
-    "ru": {
-     "title": "Бенин, Гвинея и Кот-д'Ивуар требуют вернуть у Франции артефакты",
-     "summary": "Бенин, Кот-д'Ивуар и Гвинея добиваются возвращения артефактов, вывезенных из их стран в период французской колонизации.",
-     "why": "Шаг к возвращению культурного наследия, хотя результат пока не определён."
-    }
-   }
-  },
-  {
-   "id": "sd-new-garter-snake-species",
-   "title": "1965 museum snake identified as new garter snake species",
-   "summary": "A snake specimen collected in 1965 was identified as a new garter snake species after a student noticed it differed from known species.",
-   "why": "Interesting discovery with little direct impact.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Mexico",
-   "published": "2026-12-09T11:23:12Z",
-   "continent": "North America",
-   "added": "2026-12-11T05:12:36Z",
-   "i18n": {
-    "ca": {
-     "title": "Una serp de museu del 1965 identificada com una nova espècie de serp jarretera",
-     "summary": "Un exemplar de serp recollit el 1965 ha estat identificat com una nova espècie de serp jarretera després que un estudiant notés que es diferenciava de les espècies conegudes.",
-     "why": "Descobriment interessant amb poc impacte directe."
-    },
-    "fr": {
-     "title": "Un serpent de musée de 1965 identifié comme une nouvelle espèce de couleuvre-jarretière",
-     "summary": "Un spécimen de serpent collecté en 1965 a été identifié comme une nouvelle espèce de couleuvre-jarretière après qu'un étudiant a remarqué qu'il différait des espèces connues.",
-     "why": "Découverte intéressante, sans effet direct notable."
-    },
-    "ru": {
-     "title": "Музейную змею 1965 года определили как новый вид подвязочного ужа",
-     "summary": "Экземпляр змеи, собранный в 1965 году, определили как новый вид подвязочного ужа после того, как студент заметил его отличия от известных видов.",
-     "why": "Интересное открытие с небольшим прямым влиянием."
-    }
-   }
-  },
-  {
-   "id": "pn-thinking-long-term-short-term-world",
-   "title": "Historical examples show communities planning beyond their own lifetimes",
-   "summary": "Positive News draws on examples from Indigenous traditions and citizens' assemblies to show communities making decisions for future generations. The piece argues long-term thinking is practical.",
-   "why": "Useful examples of long-term planning that offer a constructive model.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/society/education/how-to-think-long-term-in-a-short-term-world/",
-   "score": 6,
-   "category": "Society",
-   "region": "Global",
-   "published": "2026-12-09T10:19:50Z",
-   "continent": "Global",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "Exemples històrics mostren comunitats que planifiquen més enllà de la seva pròpia vida",
-     "summary": "Positive News recull exemples de tradicions indígenes i d'assemblees ciutadanes per mostrar com comunitats prenen decisions pensant en les generacions futures. L'article sosté que pensar a llarg termini és pràctic.",
-     "why": "Exemples útils de planificació a llarg termini que ofereixen un model constructiu."
-    },
-    "fr": {
-     "title": "Des exemples historiques montrent des communautés qui planifient au-delà de leur propre vie",
-     "summary": "Positive News s'appuie sur des exemples issus de traditions autochtones et d'assemblées citoyennes pour montrer des communautés qui prennent des décisions pour les générations futures. L'article soutient que la vision à long terme est pragmatique.",
-     "why": "Des exemples utiles de planification à long terme qui offrent un modèle constructif."
-    },
-    "ru": {
-     "title": "Исторические примеры показывают общины, которые планируют дальше собственной жизни",
-     "summary": "Positive News приводит примеры из традиций коренных народов и граждански ассамблей, показывая, как общины принимают решения для будущих поколений. Автор утверждает, что долгосрочное мышление практично.",
-     "why": "Полезные примеры долгосрочного планирования, которые предлагают конструктивную модель."
-    }
-   }
-  },
-  {
-   "id": "sd-sun-sound-waves-solar-atmosphere",
-   "title": "Hidden sound waves may explain the Sun's hot outer atmosphere",
-   "summary": "Astronomers suggest hidden sound waves help heat the Sun's outer atmosphere and launch the solar wind alongside magnetic waves, addressing a 50-year-old puzzle.",
-   "why": "Progress on a long-standing science question.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-09T10:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-12T05:12:25Z",
-   "i18n": {
-    "ca": {
-     "title": "Unes ones sonores ocultes podrien explicar la calor de l'atmosfera exterior del Sol",
-     "summary": "Astrònoms suggereixen que unes ones sonores ocultes ajuden a escalfar l'atmosfera exterior del Sol i a impulsar el vent solar juntament amb les ones magnètiques, i així resolen un enigma de fa 50 anys.",
-     "why": "Avenç en una qüestió científica de llarga data."
-    },
-    "fr": {
-     "title": "Des ondes sonores cachées pourraient expliquer la chaleur de l'atmosphère externe du Soleil",
-     "summary": "Des astronomes avancent que des ondes sonores cachées contribuent à chauffer l'atmosphère externe du Soleil et à propulser le vent solaire, avec les ondes magnétiques, ce qui apporte une réponse à une énigme vieille de 50 ans.",
-     "why": "Progrès sur une question scientifique de longue date."
-    },
-    "ru": {
-     "title": "Скрытые звуковые волны, возможно, объясняют нагрев внешней атмосферы Солнца",
-     "summary": "Астрономы предполагают, что скрытые звуковые волны помогают нагревать внешнюю атмосферу Солнца и запускать солнечный ветер наряду с магнитными волнами. Так может решаться 50-летняя загадка.",
-     "why": "Продвижение в решении давнего научного вопроса."
-    }
-   }
-  },
-  {
-   "id": "an-kalk-bay-coolest-neighbourhood",
-   "title": "Cape Town coastal village Kalk Bay named among the world's coolest neighbourhoods",
-   "summary": "Kalk Bay, about 30 kilometres from Cape Town, has been named among the world's coolest neighbourhoods. It is known for historic architecture, its fishing harbour and an artistic community.",
-   "why": "Recognition for a local community's heritage and creative life.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/08/cape-town-coastal-village-named-among-worlds-coolest-neighbourhoods/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Kalk Bay, South Africa",
-   "published": "2026-12-09T09:01:11Z",
-   "continent": "Africa",
-   "added": "2026-12-10T05:11:19Z",
-   "i18n": {
-    "ca": {
-     "title": "El poblet costaner de Kalk Bay, a prop de Ciutat del Cap, és nomenat un dels barris més genials del món",
-     "summary": "Kalk Bay, a uns 30 quilòmetres de Ciutat del Cap, ha estat inclòs entre els barris més genials del món. És conegut per la seva arquitectura històrica, el port pesquer i la comunitat artística.",
-     "why": "Reconeixement del patrimoni i de la vida creativa d'una comunitat local."
-    },
-    "fr": {
-     "title": "Le village côtier de Kalk Bay, près du Cap, figure parmi les quartiers les plus cool du monde",
-     "summary": "Kalk Bay, à environ 30 kilomètres du Cap, a été classé parmi les quartiers les plus cool du monde. Il est réputé pour son architecture historique, son port de pêche et sa communauté artistique.",
-     "why": "Une reconnaissance du patrimoine et de la vie créative d'une communauté locale."
-    },
-    "ru": {
-     "title": "Прибрежную деревню Калк-Бэй под Кейптауном назвали одним из самых модных районов мира",
-     "summary": "Калк-Бэй, примерно в 30 километрах от Кейптауна, вошёл в число самых модных районов мира. Он известен историческими постройками, рыбацкой гаванью и творческим сообществом.",
-     "why": "Признание наследия и творческой жизни местной общины."
     }
    }
   }
