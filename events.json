@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:00:06Z",
+ "updated": "2026-12-21T09:05:07Z",
  "events": [
   {
    "id": "christmas-markets-2026",
@@ -30,61 +30,6 @@
    }
   },
   {
-   "id": "hanukkah-2026",
-   "date": "2026-12-04",
-   "end": "2026-12-12",
-   "category": "Culture",
-   "importance": 4,
-   "title": "Hanukkah, the Festival of Lights",
-   "summary": "Eight nights of light, from sundown on 4 December. Each evening families light one more candle on the menorah, play dreidel and eat latkes and doughnuts fried in oil.",
-   "where": "Jewish communities worldwide",
-   "link": "https://www.hebcal.com/holidays/hanukkah-2026",
-   "i18n": {
-    "ca": {
-     "title": "Hanukkà, la festa de les llums",
-     "summary": "Vuit nits de llum, a partir de la posta de sol del 4 de desembre. Cada vespre les famílies encenen una espelma més a la menorà, juguen al dreidel i mengen latkes i bunyols fregits amb oli.",
-     "where": "Comunitats jueves de tot el món"
-    },
-    "fr": {
-     "title": "Hanoukka, la fête des Lumières",
-     "summary": "Huit nuits de lumière, à partir du coucher du soleil le 4 décembre. Chaque soir, les familles allument une bougie de plus sur la hanoukkia, jouent à la toupie et mangent latkes et beignets frits dans l'huile.",
-     "where": "Communautés juives du monde entier"
-    },
-    "ru": {
-     "title": "Ханука, праздник огней",
-     "summary": "Восемь вечеров света, начиная с заката 4 декабря. Каждый вечер семьи зажигают на ханукии ещё одну свечу, играют в волчок и едят латкес и пончики, жаренные в масле.",
-     "where": "Еврейские общины по всему миру"
-    }
-   }
-  },
-  {
-   "id": "guadalupe-2026",
-   "date": "2026-12-12",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Our Lady of Guadalupe",
-   "summary": "Millions of pilgrims travel to the Basilica of Guadalupe in Mexico City, one of the world's most visited shrines, with mariachi serenades at midnight, flowers and traditional dances.",
-   "where": "Mexico and the Americas",
-   "link": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Guadalupe",
-   "i18n": {
-    "ca": {
-     "title": "Mare de Déu de Guadalupe",
-     "summary": "Milions de pelegrins arriben a la basílica de Guadalupe, a Ciutat de Mèxic, un dels santuaris més visitats del món, amb serenates de mariachis a mitjanit, flors i danses tradicionals.",
-     "where": "Mèxic i les Amèriques"
-    },
-    "fr": {
-     "title": "Notre-Dame de Guadalupe",
-     "summary": "Des millions de pèlerins se rendent à la basilique de Guadalupe, à Mexico, l'un des sanctuaires les plus visités au monde, avec sérénades de mariachis à minuit, fleurs et danses traditionnelles.",
-     "where": "Mexique et Amériques"
-    },
-    "ru": {
-     "title": "День Девы Марии Гваделупской",
-     "summary": "Миллионы паломников приходят в базилику Гваделупы в Мехико — одну из самых посещаемых святынь мира. В полночь звучат серенады мариачи, повсюду цветы и народные танцы.",
-     "where": "Мексика и Америка"
-    }
-   }
-  },
-  {
    "id": "yule-lads-2026",
    "date": "2026-12-12",
    "end": "2026-12-24",
@@ -109,56 +54,6 @@
      "title": "В Исландию приходят Йольские парни",
      "summary": "Тринадцать озорных Йольских парней спускаются с гор, по одному за ночь, и оставляют в детских ботинках на подоконнике маленькие подарки, а непослушным — сырую картофелину.",
      "where": "Исландия"
-    }
-   }
-  },
-  {
-   "id": "geminids-2026",
-   "date": "2026-12-13",
-   "end": "2026-12-14",
-   "category": "Sky",
-   "title": "Geminid meteor shower peaks",
-   "summary": "Often the best shower of the year, with up to about 120 meteors an hour under dark skies.",
-   "link": "https://starwalk.space/en/news/astronomy-calendar-2026",
-   "i18n": {
-    "ca": {
-     "title": "Màxim de les Gemínides",
-     "summary": "Sovint la millor pluja d'estels de l'any, amb fins a uns 120 meteors per hora sota cels foscos."
-    },
-    "fr": {
-     "title": "Pic des Géminides",
-     "summary": "Souvent la plus belle pluie d'étoiles filantes de l'année, jusqu'à environ 120 météores par heure sous un ciel sombre."
-    },
-    "ru": {
-     "title": "Пик метеорного потока Геминиды",
-     "summary": "Часто лучший звездопад года: до 120 метеоров в час под тёмным небом."
-    }
-   }
-  },
-  {
-   "id": "st-lucia-2026",
-   "date": "2026-12-13",
-   "category": "Culture",
-   "importance": 3,
-   "title": "St Lucia's Day",
-   "summary": "In the darkest weeks of the year, processions led by a girl in a crown of candles sing in schools, churches and homes, with saffron buns and gingerbread.",
-   "where": "Sweden, Norway and Finland",
-   "link": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day",
-   "i18n": {
-    "ca": {
-     "title": "Santa Llúcia",
-     "summary": "En les setmanes més fosques de l'any, processons encapçalades per una noia amb una corona d'espelmes canten a escoles, esglésies i cases, amb brioixos de safrà i galetes de gingebre.",
-     "where": "Suècia, Noruega i Finlàndia"
-    },
-    "fr": {
-     "title": "La Sainte-Lucie",
-     "summary": "Au cœur des semaines les plus sombres de l'année, des cortèges menés par une jeune fille couronnée de bougies chantent dans les écoles, les églises et les maisons, avec brioches au safran et pains d'épices.",
-     "where": "Suède, Norvège et Finlande"
-    },
-    "ru": {
-     "title": "День святой Люсии",
-     "summary": "В самые тёмные недели года процессии во главе с девушкой в венце из свечей поют в школах, церквях и домах, а к столу подают шафрановые булочки и имбирное печенье.",
-     "where": "Швеция, Норвегия и Финляндия"
     }
    }
   },
@@ -215,28 +110,6 @@
      "title": "Симбанг Габи",
      "summary": "Перед Рождеством филиппинцы посещают девять предрассветных месс, а после собираются у церквей за рисовыми пирожками бибингка и путо бумбонг под светящимися фонарями-звёздами парол.",
      "where": "Филиппины"
-    }
-   }
-  },
-  {
-   "id": "migrants-day-2026",
-   "date": "2026-12-18",
-   "category": "Society",
-   "title": "International Migrants Day",
-   "summary": "A day recognising the contributions of migrants around the world to the communities they join and the ones they left.",
-   "link": "https://www.un.org/en/observances/migrants-day",
-   "i18n": {
-    "ca": {
-     "title": "Dia Internacional dels Migrants",
-     "summary": "Un dia per reconèixer l'aportació dels migrants de tot el món a les comunitats que els acullen i a les que han deixat."
-    },
-    "fr": {
-     "title": "Journée internationale des migrants",
-     "summary": "Une journée pour reconnaître l'apport des migrants du monde entier aux communautés qu'ils rejoignent et à celles qu'ils ont quittées."
-    },
-    "ru": {
-     "title": "Международный день мигрантов",
-     "summary": "День признания вклада мигрантов со всего мира в сообщества, куда они приезжают, и те, что они покинули."
     }
    }
   },
@@ -2794,8 +2667,63 @@
      "where": "Мусульманские общины по всему миру"
     }
    }
+  },
+  {
+   "id": "nowruz-2027",
+   "date": "2027-03-20",
+   "end": "2027-03-21",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Nowruz, the Persian and Central Asian New Year",
+   "summary": "Families set the Haft-Sin table with seven symbolic items, jump over bonfires, clean house, wear new clothes and visit relatives to welcome spring at the equinox.",
+   "where": "Iran, Afghanistan, Central Asia, Caucasus, Kurdistan",
+   "link": "https://www.officeholidays.com/amp/holidays/iran/novruz",
+   "i18n": {
+    "ca": {
+     "title": "Nowruz, l'Any Nou persa i centreasiàtic",
+     "summary": "Les famílies preparen la taula del Haft-Sin amb set objectes simbòlics, salten fogueres, netegen la casa, es posen roba nova i visiten parents per donar la benvinguda a la primavera amb l'equinocci.",
+     "where": "Iran, Afganistan, Àsia Central, Caucas, Kurdistan"
+    },
+    "fr": {
+     "title": "Nowruz, le Nouvel An persan et d'Asie centrale",
+     "summary": "Les familles dressent la table du Haft-Sin avec sept objets symboliques, sautent par-dessus des feux de joie, font le ménage, portent des vêtements neufs et rendent visite à leurs proches pour accueillir le printemps à l'équinoxe.",
+     "where": "Iran, Afghanistan, Asie centrale, Caucase, Kurdistan"
+    },
+    "ru": {
+     "title": "Новруз, персидский и среднеазиатский Новый год",
+     "summary": "Семьи накрывают стол «Хафт-син» с семью символическими предметами, прыгают через костры, убирают дом, надевают новую одежду и навещают родственников, встречая весну в день равноденствия.",
+     "where": "Иран, Афганистан, Средняя Азия, Кавказ, Курдистан"
+    }
+   }
+  },
+  {
+   "id": "shunbun-2027",
+   "date": "2027-03-21",
+   "category": "Culture",
+   "importance": 2,
+   "title": "Shunbun no Hi: Japan's spring equinox holiday",
+   "summary": "Families visit ancestors' graves, offer ohagi rice cakes and enjoy the first warm days, often with early cherry blossom picnics as the Higan week of Buddhist observance peaks.",
+   "where": "Japan",
+   "link": "https://www.officeholidays.com/amp/holidays/japan/vernal-equinox-day",
+   "i18n": {
+    "ca": {
+     "title": "Shunbun no Hi: festa de l'equinocci de primavera al Japó",
+     "summary": "Les famílies visiten les tombes dels avantpassats, ofereixen pastissos d'arròs ohagi i gaudeixen dels primers dies càlids, sovint amb pícnics sota els primers cirerers en flor, quan arriba el màxim de la setmana Higan d'observança budista.",
+     "where": "Japó"
+    },
+    "fr": {
+     "title": "Shunbun no Hi : fête de l'équinoxe de printemps au Japon",
+     "summary": "Les familles rendent visite aux tombes de leurs ancêtres, offrent des gâteaux de riz ohagi et profitent des premiers jours doux, souvent avec des pique-niques sous les cerisiers en fleurs, alors que la semaine bouddhiste de Higan atteint son apogée.",
+     "where": "Japon"
+    },
+    "ru": {
+     "title": "Сюнбун-но-хи: праздник весеннего равноденствия в Японии",
+     "summary": "Семьи навещают могилы предков, угощаются рисовыми пирожками охаги и наслаждаются первыми тёплыми днями, часто устраивая пикники под первой цветущей сакурой в разгар буддийской недели Хиган.",
+     "where": "Япония"
+    }
+   }
   }
  ],
  "source_file": "events-20261123T0653Z.json",
- "changes_through": "calendar-20261214T0653Z.json"
+ "changes_through": "calendar-20261221T0653Z.json"
 }
