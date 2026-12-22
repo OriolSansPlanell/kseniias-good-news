@@ -1,20 +1,206 @@
 {
- "updated": "2026-12-21T05:12:41Z",
+ "updated": "2026-12-22T05:12:03Z",
  "sources": [
-  "Positive News",
   "Good News Network",
-  "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Anthropocene Magazine",
   "Grist",
-  "Africanews"
+  "Africanews",
+  "Positive News",
+  "Reasons to be Cheerful",
+  "Anthropocene Magazine"
  ],
- "count": 127,
- "last_run": "run-20261221T0512Z.json",
- "note": "15 new, 52 skipped, 32 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 132,
+ "last_run": "run-20261222T0512Z.json",
+ "note": "15 new, 52 skipped, 10 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "gnn-canberra-man-recycles-million-cans",
+   "title": "Canberra man recycles over one million cans and bottles for charity",
+   "summary": "Ryan Gilligan, a non-verbal autistic man in Canberra, has recycled more than a million containers through his social enterprise RecycleAbilities, raising about $32,000 for charity.",
+   "why": "Employment, recycling and charity gains from one community enterprise.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+   "score": 7,
+   "category": "Society",
+   "region": "Canberra, Australia",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "Oceania",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Un home de Canberra recicla més d'un milió de llaunes i ampolles per a una entitat benèfica",
+     "summary": "Ryan Gilligan, un home autista no verbal de Canberra, ha reciclat més d'un milió d'envasos a través de la seva empresa social RecycleAbilities i ha recaptat uns $32,000 per a una entitat benèfica.",
+     "why": "Ocupació, reciclatge i recaptació per a entitats benèfiques gràcies a una mateixa empresa comunitària."
+    },
+    "fr": {
+     "title": "Un habitant de Canberra a recyclé plus d'un million de canettes et de bouteilles au profit d'une œuvre caritative",
+     "summary": "Ryan Gilligan, un homme autiste non verbal de Canberra, a recyclé plus d'un million de contenants grâce à son entreprise sociale RecycleAbilities, collectant environ 32 000 $ au profit d'une association caritative.",
+     "why": "Emploi, recyclage et dons à une œuvre caritative grâce à une seule entreprise communautaire."
+    },
+    "ru": {
+     "title": "Житель Канберры переработал более миллиона банок и бутылок в пользу благотворительности",
+     "summary": "Райан Гиллиган, невербальный аутист из Канберры, переработал более миллиона емкостей через свое социальное предприятие RecycleAbilities и собрал около 32 000 $ для благотворительности.",
+     "why": "Трудоустройство, переработка отходов и благотворительные поступления благодаря одному общественному предприятию."
+    }
+   }
+  },
+  {
+   "id": "gnn-prague-children-drawings-christmas-lights",
+   "title": "Prague turns children's drawings into Christmas lights",
+   "summary": "Prague's third district now displays twelve festive light designs copied from kindergarten children's drawings, seven of them new this year.",
+   "why": "A charming local tradition with small but real community value.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Prague, Czechia",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Praga converteix els dibuixos dels infants en llums de Nadal",
+     "summary": "El tercer districte de Praga mostra ara dotze dissenys de llums festius copiats de dibuixos de nens i nenes de parvulari, set dels quals són nous aquest any.",
+     "why": "Una tradició local encantadora amb un valor comunitari petit però real."
+    },
+    "fr": {
+     "title": "Prague transforme les dessins d'enfants en illuminations de Noël",
+     "summary": "Le troisième arrondissement de Prague présente désormais douze motifs lumineux festifs, reproduits à partir de dessins d'enfants de maternelle, dont sept sont nouveaux cette année.",
+     "why": "Une tradition locale charmante, à la valeur communautaire modeste mais réelle."
+    },
+    "ru": {
+     "title": "Прага превращает детские рисунки в рождественские огни",
+     "summary": "Третий район Праги теперь демонстрирует двенадцать праздничных световых композиций, скопированных с рисунков детей из детского сада, семь из которых появились в этом году.",
+     "why": "Очаровательная местная традиция с небольшой, но реальной пользой для общины."
+    }
+   }
+  },
+  {
+   "id": "mb-thailand-million-rooftop-solar-push",
+   "title": "Thailand aims for a million rooftop solar homes within a year",
+   "summary": "Thailand's 50 billion baht People's Solar programme targets rooftop solar on a million households and 10 GW, though cost and other constraints may slow it.",
+   "why": "Large clean-energy goal, but delivery is uncertain.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
+   "score": 6,
+   "category": "Energy",
+   "region": "Thailand",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Tailàndia es proposa tenir un milió de llars amb energia solar a la teulada en un any",
+     "summary": "El programa «People's Solar» de Tailàndia, dotat amb 50.000 milions de baht, té com a objectiu instal·lar energia solar a les teulades d'un milió de llars i arribar a 10 GW, tot i que el cost i altres limitacions poden alentir-lo.",
+     "why": "Un objectiu gran d'energia neta, però la seva realització és incerta."
+    },
+    "fr": {
+     "title": "La Thaïlande vise un million de foyers équipés de panneaux solaires en toiture en un an",
+     "summary": "Le programme « People's Solar » de la Thaïlande, doté de 50 milliards de bahts, vise des panneaux solaires en toiture sur un million de foyers et 10 GW, mais le coût et d'autres contraintes pourraient ralentir sa mise en œuvre.",
+     "why": "Un objectif énergétique propre ambitieux, mais dont la réalisation est incertaine."
+    },
+    "ru": {
+     "title": "Таиланд нацелился на установку солнечных крыш в миллионе домов в течение года",
+     "summary": "Программа «People's Solar» Таиланда, на которую выделено 50 млрд бат, предусматривает установку солнечных панелей на крышах миллиона домохозяйств и мощность 10 ГВт, однако стоимость и другие ограничения могут замедлить ее реализацию.",
+     "why": "Крупная цель в сфере чистой энергетики, но ее выполнение под вопросом."
+    }
+   }
+  },
+  {
+   "id": "mb-taiwan-forest-grandma-runs-to-save-woodland",
+   "title": "Taiwan's 83-year-old 'Forest Grandma' runs for council to protect woodland",
+   "summary": "A former factory worker is standing for a Kaohsiung City Council seat to defend the 154-hectare Ciaotou Woodland from a government development plan.",
+   "why": "Local grassroots conservation effort with an uncertain outcome.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Kaohsiung, Taiwan",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "La «àvia del bosc» de Taiwan, de 83 anys, es presenta al consell municipal per salvar un bosc urbà",
+     "summary": "Una antiga treballadora de fàbrica es presenta a un escó del Consell Municipal de la ciutat de Kaohsiung per defensar el bosc de Ciaotou, de 154 hectàrees, d'un pla de desenvolupament del govern.",
+     "why": "Iniciativa de conservació de base local amb un resultat incert."
+    },
+    "fr": {
+     "title": "« Grand-mère de la forêt » à Taïwan, 83 ans, se présente aux élections municipales pour protéger un bois urbain",
+     "summary": "Ancienne ouvrière d'usine, elle se présente à un siège du conseil municipal de Kaohsiung pour défendre les 154 hectares du bois de Ciaotou contre un projet d'aménagement du gouvernement.",
+     "why": "Effort local de conservation dont l'issue est incertaine."
+    },
+    "ru": {
+     "title": "83-летняя «бабушка-лес» с Тайваня баллотируется в городской совет, чтобы защитить лесной массив",
+     "summary": "Бывшая работница фабрики баллотируется на место в городском совете Гаосюна, чтобы защитить 154-гектарный лесной массив Цяотоу от плана развития, предложенного властями.",
+     "why": "Местная общественная инициатива по охране природы с неопределенным результатом."
+    }
+   }
+  },
+  {
+   "id": "tbi-veena-devi-momsmade-thekua-business",
+   "title": "Bihar woman grows home snack-making into a Rs 75 crore business",
+   "summary": "Veena Devi, 49, built the MomsMade brand from family-recipe orders for traditional snacks like thekua and gujiya; the article says it now reaches about 3 lakh households.",
+   "why": "Entrepreneurship story with local economic benefit.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
+   "score": 6,
+   "category": "Society",
+   "region": "Bihar, India",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Una dona de Bihar converteix la preparació de llaminadures a casa en un negoci de 75 crore de rupies",
+     "summary": "Veena Devi, de 49 anys, ha construït la marca MomsMade a partir de comandes de llaminadures tradicionals amb receptes familiars, com el thekua i el gujiya; segons l'article, ara arriba a unes 300.000 llars.",
+     "why": "Història d'emprenedoria amb un benefici econòmic local."
+    },
+    "fr": {
+     "title": "Une femme du Bihar transforme la préparation de snacks à domicile en une entreprise de 75 crore de roupies",
+     "summary": "Veena Devi, 49 ans, a bâti la marque MomsMade à partir de commandes de snacks traditionnels, comme le thekua et le gujiya, préparés selon des recettes familiales ; selon l'article, la marque touche désormais 300 000 foyers.",
+     "why": "Histoire d'entrepreneuriat ayant un effet économique local."
+    },
+    "ru": {
+     "title": "Женщина из Бихара превратила домашнее приготовление закусок в бизнес на 75 крор рупий",
+     "summary": "Вина Деви, 49 лет, создала бренд MomsMade на основе заказов традиционных закусок, тхекуа и гуджии, по семейным рецептам; по данным статьи, сейчас он охватывает около 300 000 домохозяйств.",
+     "why": "История предпринимательства с местным экономическим эффектом."
+    }
+   }
+  },
+  {
+   "id": "tbi-nellore-four-visits-land-dispute-initiative",
+   "title": "Nellore district officials resolve land disputes village by village",
+   "summary": "Under the 'One Month, One Village, Four Visits' initiative, officials revisit villages to register, verify and settle land grievances; 26 of 110 villages are now problem-free.",
+   "why": "Practical governance improvement, still partial coverage.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/governance/ias-officer-nellore-land-dispute-resolution-four-visits-village-initiative-12933535",
+   "score": 7,
+   "category": "Society",
+   "region": "Nellore, India",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Els funcionaris del districte de Nellore resolen els conflictes de terres poble a poble",
+     "summary": "Amb la iniciativa «Un mes, un poble, quatre visites», els funcionaris tornen als pobles per registrar, verificar i resoldre les queixes sobre terres; 26 dels 110 pobles ja estan lliures de problemes.",
+     "why": "Millora pràctica de la governança, amb una cobertura encara parcial."
+    },
+    "fr": {
+     "title": "Les fonctionnaires du district de Nellore règlent les litiges fonciers village par village",
+     "summary": "Dans le cadre de l'initiative « Un mois, un village, quatre visites », les fonctionnaires reviennent dans les villages pour enregistrer, vérifier et régler les litiges fonciers ; 26 des 110 villages sont désormais sans problème.",
+     "why": "Amélioration concrète de la gouvernance, mais couverture encore partielle."
+    },
+    "ru": {
+     "title": "Чиновники округа Неллор урегулируют земельные споры деревня за деревней",
+     "summary": "В рамках инициативы «Один месяц, одна деревня, четыре визита» чиновники возвращаются в деревни, чтобы зарегистрировать, проверить и урегулировать земельные жалобы; 26 из 110 деревень уже не имеют проблем.",
+     "why": "Практическое улучшение госуправления, но охват пока частичный."
+    }
+   }
+  },
   {
    "id": "tbi-village-women-mental-health",
    "title": "Village women bring mental healthcare to thousands of rural doorsteps in India",
@@ -43,6 +229,130 @@
      "title": "Женщины из деревень доносят помощь в сфере психического здоровья до тысяч сельских домов в Индии",
      "summary": "Фонд Parivartan Trust в Махараштре обучает работников здравоохранения из местных общин, чтобы те оказывали помощь в сфере психического здоровья в сельских домах, опровергая мифы о проклятиях и призраках.",
      "why": "Масштабируемая модель работы местных общин, охватывающая множество домохозяйств."
+    }
+   }
+  },
+  {
+   "id": "gnn-walnuts-linked-lower-diabetes-risk",
+   "title": "Harvard study links regular walnut eating to lower diabetes risk",
+   "summary": "Researchers found regular walnut consumption is associated with particular gut microbes that are in turn linked to a lower risk of diabetes.",
+   "why": "Observational finding; promising but not proof of cause.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+   "score": 5,
+   "category": "Health",
+   "region": "United States",
+   "published": "2026-12-20T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi de Harvard relaciona el consum regular de nous amb un menor risc de diabetis",
+     "summary": "Els investigadors han constatat que el consum regular de nous s'associa a determinats microbis intestinals, que al seu torn es relacionen amb un menor risc de diabetis.",
+     "why": "Troballa observacional; prometedora, però no demostra causa."
+    },
+    "fr": {
+     "title": "Une étude de Harvard associe la consommation régulière de noix à un risque plus faible de diabète",
+     "summary": "Des chercheurs ont constaté que la consommation régulière de noix est associée à certains microbes intestinaux, eux-mêmes liés à un risque moindre de diabète.",
+     "why": "Constat observationnel : prometteur, mais ne prouve pas de lien de causalité."
+    },
+    "ru": {
+     "title": "Исследование Гарвардского университета связывает регулярное употребление грецких орехов с меньшим риском диабета",
+     "summary": "Исследователи обнаружили, что регулярное употребление грецких орехов связано с определенными кишечными микроорганизмами, которые, в свою очередь, связаны с меньшим риском диабета.",
+     "why": "Наблюдательное исследование: перспективно, но не доказывает причинной связи."
+    }
+   }
+  },
+  {
+   "id": "an-burundi-sacred-drum-festival-tenth-edition",
+   "title": "Burundi holds tenth traditional drumming festival",
+   "summary": "Burundi celebrated its cultural heritage with the tenth edition of its sacred drum dance festival, bringing together drummers, artists and spectators.",
+   "why": "Cultural heritage celebrated by a community.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/20/burundi-celebrates-cultural-heritage-at-traditional-drumming-festival/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Burundi",
+   "published": "2026-12-20T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Burundi celebra el desè festival tradicional de tambors",
+     "summary": "Burundi ha celebrat el seu patrimoni cultural amb la desena edició del festival de danses sagrades de tambor, que ha reunit tamborers, artistes i espectadors.",
+     "why": "Patrimoni cultural celebrat per una comunitat."
+    },
+    "fr": {
+     "title": "Le Burundi organise la dixième édition de son festival traditionnel de tambours",
+     "summary": "Le Burundi a célébré son patrimoine culturel avec la dixième édition de son festival de danses sacrées au tambour, réunissant tambourinaires, artistes et spectateurs.",
+     "why": "Patrimoine culturel mis à l'honneur par une communauté."
+    },
+    "ru": {
+     "title": "В Бурунди прошел десятый традиционный фестиваль барабанщиков",
+     "summary": "Бурунди отметила свое культурное наследие десятым фестивалем священных барабанных танцев, который собрал барабанщиков, артистов и зрителей.",
+     "why": "Культурное наследие, которое отмечает местное сообщество."
+    }
+   }
+  },
+  {
+   "id": "an-nairobi-first-christmas-market",
+   "title": "Nairobi opens its first immersive Christmas market",
+   "summary": "Nairobi launched a month-long Christmas market combining entertainment, shopping and dining for the holiday season.",
+   "why": "Pleasant local event; limited wider impact.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/20/kenyans-celebrate-holiday-season-at-nairobis-first-christmas-market/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Nairobi, Kenya",
+   "published": "2026-12-20T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Nairobi inaugura el seu primer mercat de Nadal immersiu",
+     "summary": "Nairobi ha llançat un mercat de Nadal d'un mes de durada que combina entreteniment, compres i restauració per a la temporada festiva.",
+     "why": "Esdeveniment local agradable; impacte més ampli limitat."
+    },
+    "fr": {
+     "title": "Nairobi ouvre son premier marché de Noël immersif",
+     "summary": "Nairobi a lancé un marché de Noël d'un mois, alliant divertissements, shopping et restauration pour la saison des fêtes.",
+     "why": "Événement local agréable, à l'impact plus large limité."
+    },
+    "ru": {
+     "title": "В Найроби открылась первая иммерсивная рождественская ярмарка",
+     "summary": "В Найроби стартовала месячная рождественская ярмарка, сочетающая развлечения, шопинг и гастрономию к праздничному сезону.",
+     "why": "Приятное местное событие с ограниченным более широким влиянием."
+    }
+   }
+  },
+  {
+   "id": "gr-newton-county-indiana-ends-renewables-moratorium",
+   "title": "Rural Indiana county ends moratorium on wind and solar",
+   "summary": "Newton County adopted a new ordinance ending its renewables moratorium, though some local supporters say the wind setback and property-value rules are too restrictive.",
+   "why": "Opens the door to renewables, with strict conditions.",
+   "source": "Grist",
+   "url": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county/",
+   "score": 5,
+   "category": "Energy",
+   "region": "Newton County, Indiana, United States",
+   "published": "2026-12-20T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Un comtat rural d'Indiana posa fi a la moratòria sobre l'eòlica i la solar",
+     "summary": "El comtat de Newton ha aprovat una nova ordenança que posa fi a la moratòria sobre les energies renovables, tot i que alguns partidaris locals consideren que les normes de distància dels aerogeneradors i de valor immobiliari són massa restrictives.",
+     "why": "Obre la porta a les energies renovables, amb condicions estrictes."
+    },
+    "fr": {
+     "title": "Un comté rural de l'Indiana met fin à son moratoire sur l'éolien et le solaire",
+     "summary": "Le comté de Newton a adopté une nouvelle ordonnance mettant fin à son moratoire sur les énergies renouvelables, bien que certains partisans locaux jugent trop restrictives les règles de recul des éoliennes et de valeur immobilière.",
+     "why": "Ouvre la voie aux énergies renouvelables, sous conditions strictes."
+    },
+    "ru": {
+     "title": "Сельский округ в Индиане снимает мораторий на ветровую и солнечную энергетику",
+     "summary": "В округе Ньютон принят новый нормативный акт, отменяющий мораторий на возобновляемую энергетику, однако некоторые местные сторонники считают правила об отступе ветрогенераторов и защите стоимости недвижимости слишком жесткими.",
+     "why": "Открывает путь для возобновляемой энергетики при строгих условиях."
     }
    }
   },
@@ -136,6 +446,37 @@
      "title": "Женщины из деревни в Одише освобождают мечехвостов из рыболовных сетей",
      "summary": "Женщины и рыбаки из Дублагади освобождают мечехвостов, запутавшихся в «призрачных» сетях, и защищают места их размножения, помогая виду, существующему 450 миллионов лет.",
      "why": "Местная охрана древнего вида, ограниченная одним районом."
+    }
+   }
+  },
+  {
+   "id": "an-cuba-solar-power-drive-gains-momentum",
+   "title": "Cuba reports 1,500 MW of solar capacity and 190,000 solar homes",
+   "summary": "Cuba says it has installed 1,500 MW of solar capacity by the end of 2026, with over 190,000 homes using panels, as it copes with a US oil blockade.",
+   "why": "Real clean-energy progress born of a crisis.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
+   "score": 7,
+   "category": "Energy",
+   "region": "Cuba",
+   "published": "2026-12-19T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Cuba informa de 1.500 MW d'energia solar i 190.000 llars amb plaques solars",
+     "summary": "Cuba diu que ha instal·lat 1.500 MW de capacitat solar fins a finals del 2026, i que més de 190.000 llars utilitzen plaques, en un context de bloqueig petrolier dels Estats Units.",
+     "why": "Progrés real en energia neta nascut d'una crisi."
+    },
+    "fr": {
+     "title": "Cuba annonce 1 500 MW de capacité solaire et 190 000 foyers équipés de panneaux solaires",
+     "summary": "Cuba affirme avoir installé 1 500 MW de capacité solaire d'ici la fin de 2026, et plus de 190 000 foyers utilisent désormais des panneaux, face au blocus pétrolier imposé par les États-Unis.",
+     "why": "Progrès réel dans l'énergie propre, né d'une crise."
+    },
+    "ru": {
+     "title": "Куба сообщает о 1500 МВт солнечной мощности и 190 000 домов с солнечными панелями",
+     "summary": "Куба заявляет, что к концу 2026 года установила 1500 МВт солнечных мощностей, а более 190 000 домов используют панели, несмотря на нефтяную блокаду со стороны США.",
+     "why": "Реальный прогресс в сфере чистой энергетики, рожденный кризисом."
     }
    }
   },
@@ -632,6 +973,130 @@
      "title": "Маврикий и Великобритания договорились о дорожной карте будущего Чагосских островов",
      "summary": "Маврикий и Великобритания договорились о дорожной карте, предусматривающей возвращение Чагосских островов Маврикию; на островах расположена совместная военная база.",
      "why": "Дипломатический шаг к урегулированию давнего спора."
+    }
+   }
+  },
+  {
+   "id": "gnn-ridgeway-500000-christmas-cards",
+   "title": "Girl who asked for Christmas cards in 1960 received over half a million",
+   "summary": "In 1960 nine-year-old Dorothy Ridgeway, thought to be dying, asked for Christmas cards and received more than 500,000 from around the world; she survived and now tells the story.",
+   "why": "Heartwarming kindness story, with limited wider impact.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+   "score": 6,
+   "category": "Society",
+   "region": "Virginia, United States",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Una nena que va demanar targetes de Nadal el 1960 n'ha rebut més de mig milió",
+     "summary": "El 1960, Dorothy Ridgeway, de nou anys, que es creia que es moria, va demanar targetes de Nadal i en va rebre més de 500.000 de tot el món; va sobreviure i ara explica la història.",
+     "why": "Història commovedora d'amabilitat, amb un impacte més ampli limitat."
+    },
+    "fr": {
+     "title": "Une fillette qui avait demandé des cartes de Noël en 1960 en a reçu plus d'un demi-million",
+     "summary": "En 1960, Dorothy Ridgeway, âgée de neuf ans et considérée comme mourante, a demandé des cartes de Noël et en a reçu plus de 500 000 du monde entier ; elle a survécu et raconte aujourd'hui cette histoire.",
+     "why": "Histoire touchante de générosité, à l'impact plus large restreint."
+    },
+    "ru": {
+     "title": "Девочка, попросившая рождественские открытки в 1960 году, получила более полумиллиона",
+     "summary": "В 1960 году девятилетняя Дороти Ридгуэй, которую считали умирающей, попросила рождественские открытки и получила более 500 000 из разных стран мира; она выжила и теперь рассказывает эту историю.",
+     "why": "Трогательная история доброты с ограниченным более широким эффектом."
+    }
+   }
+  },
+  {
+   "id": "sd-tardigrades-could-survive-mars-1000-years",
+   "title": "Study suggests tardigrades could survive on Mars for over 1,000 years",
+   "summary": "Modelling indicates dormant tardigrades could last more than a millennium on Mars if shielded from ultraviolet radiation, though they are surprisingly vulnerable without such protection.",
+   "why": "Interesting basic science with no direct benefit yet.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi suggereix que els tardigrads podrien sobreviure a Mart durant més de 1.000 anys",
+     "summary": "Els models indiquen que els tardigrads en estat latent podrien durar més d'un mil·lenni a Mart si estan protegits de la radiació ultraviolada, tot i que són sorprenentment vulnerables sense aquesta protecció.",
+     "why": "Ciència bàsica interessant, sense benefici directe encara."
+    },
+    "fr": {
+     "title": "Une étude suggère que les tardigrades pourraient survivre plus de 1 000 ans sur Mars",
+     "summary": "Selon des modélisations, des tardigrades en dormance pourraient survivre plus d'un millénaire sur Mars si elles sont protégées des rayons ultraviolets, bien qu'elles soient étonnamment vulnérables sans cette protection.",
+     "why": "Science fondamentale intéressante, sans bénéfice direct pour l'instant."
+    },
+    "ru": {
+     "title": "Исследование: тихоходки могут выживать на Марсе более 1000 лет",
+     "summary": "Моделирование показывает, что тихоходки в состоянии покоя могут прожить на Марсе более тысячелетия, если защищены от ультрафиолетового излучения, однако без такой защиты они удивительно уязвимы.",
+     "why": "Интересная фундаментальная наука без прямой пользы пока что."
+    }
+   }
+  },
+  {
+   "id": "an-carthage-film-festival-turns-60",
+   "title": "Carthage Film Festival marks 60 years with 160 films",
+   "summary": "The 37th Carthage Film Festival in Tunis marked its 60th anniversary, screening 160 films from 43 countries before closing on 19 December.",
+   "why": "Milestone for African and Arab cinema.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/18/jcc-2026-carthage-turns-60-between-memory-and-new-voices/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Tunis, Tunisia",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "El Festival de Cinema de Cartago celebra 60 anys amb 160 pel·lícules",
+     "summary": "La 37a edició del Festival de Cinema de Cartago, a Tunis, ha commemorat el seu 60è aniversari amb la projecció de 160 pel·lícules de 43 països abans de clausurar-se el 19 de desembre.",
+     "why": "Fita per al cinema africà i àrab."
+    },
+    "fr": {
+     "title": "Le Festival du film de Carthage fête ses 60 ans avec 160 films",
+     "summary": "La 37e édition du Festival du film de Carthage, à Tunis, a marqué son 60e anniversaire en projetant 160 films venus de 43 pays avant sa clôture le 19 décembre.",
+     "why": "Étape marquante pour le cinéma africain et arabe."
+    },
+    "ru": {
+     "title": "Карфагенский кинофестиваль отмечает 60-летие: 160 фильмов",
+     "summary": "37-й Карфагенский кинофестиваль в Тунисе, посвященный 60-летию, показал 160 фильмов из 43 стран и завершился 19 декабря.",
+     "why": "Важная веха для африканского и арабского кино."
+    }
+   }
+  },
+  {
+   "id": "an-kakuma-doctor-sees-aid-cuts-impact",
+   "title": "Refugee-turned-doctor finds Kakuma camp hit hard by aid cuts",
+   "summary": "Elijah Ajang Bul, who grew up in Kenya's Kakuma refugee camp, returned as a doctor and found the camp badly affected by cuts to aid.",
+   "why": "A hopeful personal story set against a worsening situation.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
+   "score": 4,
+   "category": "Society",
+   "region": "Kakuma, Kenya",
+   "published": "2026-12-18T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-22T05:12:03Z",
+   "i18n": {
+    "ca": {
+     "title": "Un metge que havia estat refugiat constata l'impacte de les retallades d'ajuda al campament de Kakuma",
+     "summary": "Elijah Ajang Bul, que va créixer al campament de refugiats de Kakuma, a Kenya, hi ha tornat com a metge i ha constatat que el campament ha estat molt afectat per les retallades de l'ajuda.",
+     "why": "Una història personal esperançadora en un context que empitjora."
+    },
+    "fr": {
+     "title": "Ancien réfugié devenu médecin, il constate les effets lourds des coupes dans l'aide au camp de Kakuma",
+     "summary": "Elijah Ajang Bul, qui a grandi dans le camp de réfugiés de Kakuma, au Kenya, y est revenu en tant que médecin et a constaté que le camp était durement touché par les coupes dans l'aide.",
+     "why": "Une histoire personnelle porteuse d'espoir, sur fond de situation qui se dégrade."
+    },
+    "ru": {
+     "title": "Бывший беженец, ставший врачом, видит, как сокращение помощи ударило по лагерю Какума",
+     "summary": "Элайджа Аджанг Бул, выросший в лагере для беженцев Какума в Кении, вернулся туда врачом и обнаружил, что лагерь сильно пострадал от сокращения помощи.",
+     "why": "Обнадеживающая личная история на фоне ухудшающейся ситуации."
     }
    }
   },
@@ -3639,316 +4104,6 @@
      "title": "Исследование III фазы подтверждает: ранние опухоли молочной железы можно заморозить вместо операции",
      "summary": "Исследование III фазы сообщило об успехе амбулаторной процедуры, при которой замораживаются опухоли молочной железы на ранней стадии, как альтернатива хирургическому вмешательству.",
      "why": "Перспективный вариант для многих пациентов, но применимый только к опухолям на ранней стадии."
-    }
-   }
-  },
-  {
-   "id": "tbi-haffkine-plague-vaccine-mumbai",
-   "title": "Remembering Haffkine, who tested his plague vaccine on himself in Mumbai",
-   "summary": "The story recounts how Waldemar Haffkine injected himself with an experimental plague preparation in Bombay in 1897 and the vaccine work that followed.",
-   "why": "Historical profile of a life-saving scientific effort.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/health-care/waldemar-haffkine-plague-vaccine-mumbai-institute-history-12899173",
-   "score": 6,
-   "category": "Health",
-   "region": "Mumbai, India",
-   "published": "2026-12-12T03:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-12T05:12:25Z",
-   "i18n": {
-    "ca": {
-     "title": "En memòria de Haffkine, que va provar la seva vacuna contra la pesta en si mateix a Mumbai",
-     "summary": "La història explica com Waldemar Haffkine es va injectar una preparació experimental contra la pesta a Bombay el 1897, i recull el treball amb la vacuna que va seguir.",
-     "why": "Perfil històric d'un esforç científic que va salvar vides."
-    },
-    "fr": {
-     "title": "Hommage à Haffkine, qui a testé sur lui-même son vaccin contre la peste à Mumbai",
-     "summary": "Ce récit raconte comment Waldemar Haffkine s'est injecté une préparation expérimentale contre la peste à Bombay en 1897, ainsi que les travaux sur le vaccin qui ont suivi.",
-     "why": "Portrait historique d'un effort scientifique qui a sauvé des vies."
-    },
-    "ru": {
-     "title": "Вспоминая Хаффкина, который испытал свою противочумную вакцину на себе в Мумбаи",
-     "summary": "История рассказывает о том, как Вальдемар Хаффкин ввёл себе экспериментальный противочумный препарат в Бомбее в 1897 году, и о последовавшей работе над вакциной.",
-     "why": "Исторический очерк о научных усилиях, которые спасли жизни."
-    }
-   }
-  },
-  {
-   "id": "mb-benin-ranks-second-on-new-nature-index",
-   "title": "Benin ranks second on new Nature Relationship Index",
-   "summary": "Benin placed just behind Finland on a new index measuring conditions in which people and nature can both thrive, ahead of nearly all industrialised countries.",
-   "why": "A small African country leads on a new nature measure, though the index is new.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Benin",
-   "published": "2026-12-12T00:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-13T05:12:52Z",
-   "i18n": {
-    "ca": {
-     "title": "El Benin ocupa el segon lloc al nou Nature Relationship Index",
-     "summary": "El Benin es va situar just per darrere de Finlàndia en un nou índex que mesura les condicions en què les persones i la natura poden prosperar alhora, per davant de gairebé tots els països industrialitzats.",
-     "why": "Un petit país africà encapçala una nova mesura sobre la natura, tot i que l'índex és nou."
-    },
-    "fr": {
-     "title": "Le Bénin se classe deuxième du nouvel indice Nature Relationship Index",
-     "summary": "Le Bénin se place juste derrière la Finlande dans un nouvel indice qui mesure les conditions permettant aux personnes et à la nature de prospérer ensemble, devant presque tous les pays industrialisés.",
-     "why": "Un petit pays africain arrive en tête d'une nouvelle mesure de la nature, bien que l'indice soit récent."
-    },
-    "ru": {
-     "title": "Бенин на втором месте в новом индексе Nature Relationship Index",
-     "summary": "Бенин расположился сразу за Финляндией в новом индексе, который измеряет условия, в которых люди и природа могут процветать вместе, опередив почти все промышленно развитые страны.",
-     "why": "Небольшая африканская страна лидирует по новому показателю состояния природы, хотя сам индекс новый."
-    }
-   }
-  },
-  {
-   "id": "sd-cameras-on-whale-sharks-show-flexible-feeding",
-   "title": "Cameras on whale sharks show flexible feeding habits",
-   "summary": "Cameras attached to whale sharks show the animals feed in varied ways, including at depths not previously documented, which could help protect the species.",
-   "why": "New knowledge about a threatened species may help conservation, but is early research.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-   "score": 6,
-   "category": "Animals",
-   "region": "Open ocean",
-   "published": "2026-12-12T00:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-13T05:12:52Z",
-   "i18n": {
-    "ca": {
-     "title": "Càmeres col·locades en taurons balena revelen hàbits d'alimentació flexibles",
-     "summary": "Les càmeres adherides a taurons balena mostren que els animals s'alimenten de diverses maneres, inclosa a profunditats no documentades abans, cosa que podria ajudar a protegir l'espècie.",
-     "why": "Coneixement nou sobre una espècie amenaçada que pot ajudar la conservació, però es tracta de recerca inicial."
-    },
-    "fr": {
-     "title": "Des caméras fixées sur des requins-baleines révèlent une alimentation flexible",
-     "summary": "Des caméras fixées sur des requins-baleines montrent que ces animaux se nourrissent de diverses façons, y compris à des profondeurs jusqu'alors non documentées, ce qui pourrait aider à protéger l'espèce.",
-     "why": "Des connaissances nouvelles sur une espèce menacée, qui peuvent aider à sa conservation, mais il s'agit de recherches préliminaires."
-    },
-    "ru": {
-     "title": "Камеры на китовых акулах показали гибкие пищевые привычки",
-     "summary": "Камеры, прикреплённые к китовым акулам, показывают, что животные питаются по-разному, в том числе на глубинах, которые ранее не были задокументированы, и это может помочь защитить вид.",
-     "why": "Новые знания о находящемся под угрозой виде могут помочь охране, но это пока ранние исследования."
-    }
-   }
-  },
-  {
-   "id": "sd-roman-telescope-billion-pixel-carina-nebula",
-   "title": "Roman telescope images 2 million stars in Carina Nebula",
-   "summary": "NASA's Roman Space Telescope produced a billion-pixel panorama of the Carina Nebula Complex, showing more than 2 million stars, captured in nine hours.",
-   "why": "An impressive science milestone with no immediate effect on daily life.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-12T00:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-13T05:12:52Z",
-   "i18n": {
-    "ca": {
-     "title": "El telescopi Roman fotografia més de 2 milions d'estrelles a la nebulosa de la Carina",
-     "summary": "El Telescopi Espacial Roman de la NASA ha produït una panoràmica de mil milions de píxels del Complex de la Nebulosa de la Carina, que mostra més de 2 milions d'estrelles, captada en nou hores.",
-     "why": "Una fita científica important, sense efecte immediat en la vida quotidiana."
-    },
-    "fr": {
-     "title": "Le télescope Roman photographie 2 millions d'étoiles dans la nébuleuse de la Carène",
-     "summary": "Le télescope spatial Roman de la NASA a réalisé un panorama d'un milliard de pixels du complexe de la nébuleuse de la Carène, montrant plus de 2 millions d'étoiles, capturé en neuf heures.",
-     "why": "Une avancée scientifique impressionnante, sans effet immédiat sur la vie quotidienne."
-    },
-    "ru": {
-     "title": "Телескоп «Роман» снял более 2 миллионов звёзд в туманности Киля",
-     "summary": "Космический телескоп NASA «Роман» создал панораму комплекса туманности Киля размером в миллиард пикселей, на которой видно более 2 миллионов звёзд; съёмка заняла девять часов.",
-     "why": "Впечатляющее научное достижение без непосредственного влияния на повседневную жизнь."
-    }
-   }
-  },
-  {
-   "id": "tbi-whole-home-air-purifier-aqi-zero-india",
-   "title": "Indian founders build whole-home air filtration used in 150 homes",
-   "summary": "Two fathers in Gurugram developed a positive-pressure system that filters outdoor air and supplies it throughout a home. It is now installed in more than 150 homes.",
-   "why": "A practical response to air pollution, but limited to those who can afford it.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/innovation/whole-home-air-purifier-aqi-zero-gurugram-india-12881287",
-   "score": 6,
-   "category": "Health",
-   "region": "Gurugram, India",
-   "published": "2026-12-12T00:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-13T05:12:52Z",
-   "i18n": {
-    "ca": {
-     "title": "Dos fundadors indis construeixen un sistema de filtració d'aire per a tota la casa, ja instal·lat en 150 llars",
-     "summary": "Dos pares de família de Gurugram han desenvolupat un sistema de pressió positiva que filtra l'aire exterior i el distribueix per tota la casa. Ja està instal·lat en més de 150 llars.",
-     "why": "Una resposta pràctica a la contaminació de l'aire, però limitada a qui s'ho pot permetre."
-    },
-    "fr": {
-     "title": "Deux fondateurs indiens conçoivent une filtration d'air pour toute la maison, déjà installée dans 150 foyers",
-     "summary": "Deux pères de famille de Gurugram ont mis au point un système à pression positive qui filtre l'air extérieur et le diffuse dans toute la maison. Il est désormais installé dans plus de 150 foyers.",
-     "why": "Une réponse concrète à la pollution de l'air, mais réservée à ceux qui peuvent se la permettre."
-    },
-    "ru": {
-     "title": "Индийские основатели создали систему фильтрации воздуха для всего дома, которую уже установили в 150 домах",
-     "summary": "Два отца семейств из Гургаона разработали систему с положительным давлением, которая фильтрует наружный воздух и подаёт его по всему дому. Сейчас она установлена более чем в 150 домах.",
-     "why": "Практичный ответ на загрязнение воздуха, но доступный лишь тем, кто может себе это позволить."
-    }
-   }
-  },
-  {
-   "id": "mb-sharks-unknown-to-science-fishers",
-   "title": "Marine biologist works with fishers to identify unknown shark species",
-   "summary": "David Ebert describes how collaborating with local fishers helps him identify little-studied shark species that are unknown to science.",
-   "why": "Collaboration advancing knowledge of marine life.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-12-11T12:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Un biòleg marí treballa amb pescadors per identificar espècies de taurons desconegudes per la ciència",
-     "summary": "David Ebert explica com la col·laboració amb pescadors locals li permet identificar espècies de tauró poc estudiades i desconegudes per la ciència.",
-     "why": "La col·laboració fa avançar el coneixement de la vida marina."
-    },
-    "fr": {
-     "title": "Un biologiste marin travaille avec des pêcheurs pour identifier des espèces de requins inconnues de la science",
-     "summary": "David Ebert décrit comment la collaboration avec des pêcheurs locaux l'aide à identifier des espèces de requins peu étudiées et inconnues de la science.",
-     "why": "Une collaboration qui fait progresser la connaissance de la vie marine."
-    },
-    "ru": {
-     "title": "Морской биолог работает с рыбаками, чтобы выявить неизвестные науке виды акул",
-     "summary": "Дэвид Эберт рассказывает, как сотрудничество с местными рыбаками помогает ему определять малоизученные виды акул, неизвестные науке.",
-     "why": "Сотрудничество способствует расширению знаний о морской жизни."
-    }
-   }
-  },
-  {
-   "id": "an-lula-reelection-certified",
-   "title": "Brazil's electoral court certifies Lula's re-election",
-   "summary": "Brazil's electoral court formally certified the re-election of Lula and Alckmin, clearing them to take office at the January inauguration.",
-   "why": "Orderly democratic process, though routine.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/11/brazil-lulas-re-election-formally-certified-ahead-of-january-inauguration/",
-   "score": 5,
-   "category": "Society",
-   "region": "Brazil",
-   "published": "2026-12-11T12:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "El tribunal electoral del Brasil certifica la reelecció de Lula",
-     "summary": "El tribunal electoral del Brasil ha certificat formalment la reelecció de Lula i Alckmin, cosa que els permet assumir el càrrec en la investidura de gener.",
-     "why": "Procés democràtic ordenat, tot i que rutinari."
-    },
-    "fr": {
-     "title": "La justice électorale brésilienne certifie la réélection de Lula",
-     "summary": "La Cour électorale brésilienne a officiellement certifié la réélection de Lula et d'Alckmin, qui pourront ainsi prendre leurs fonctions lors de l'investiture de janvier.",
-     "why": "Processus démocratique ordonné, bien que de routine."
-    },
-    "ru": {
-     "title": "Избирательный суд Бразилии утвердил переизбрание Лулы",
-     "summary": "Избирательный суд Бразилии официально утвердил переизбрание Лулы и Алькмина, что позволяет им приступить к исполнению обязанностей на январской инаугурации.",
-     "why": "Упорядоченный демократический процесс, хотя и рутинный."
-    }
-   }
-  },
-  {
-   "id": "an-oldest-elephant-butchery-ethiopia",
-   "title": "Oldest known elephant butchery for food found in Ethiopia",
-   "summary": "Stone tools found beside an elephant skeleton in Ethiopia suggest early humans butchered the animal for food more than 2.5 million years ago.",
-   "why": "Interesting find about early human diets.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/11/oldest-know-butchery-of-an-elephant-for-food-found-in-ethiopia/",
-   "score": 5,
-   "category": "Science",
-   "region": "Ethiopia",
-   "published": "2026-12-11T10:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-12T05:12:25Z",
-   "i18n": {
-    "ca": {
-     "title": "Troben a Etiòpia la carnisseria d'elefant més antiga coneguda per a consum",
-     "summary": "Eines de pedra trobades al costat d'un esquelet d'elefant a Etiòpia suggereixen que els primers humans van esquarterar l'animal per menjar fa més de 2,5 milions d'anys.",
-     "why": "Descobriment interessant sobre la dieta dels primers humans."
-    },
-    "fr": {
-     "title": "La plus ancienne boucherie d'éléphant connue à des fins alimentaires découverte en Éthiopie",
-     "summary": "Des outils en pierre trouvés à côté d'un squelette d'éléphant en Éthiopie suggèrent que des humains primitifs ont découpé l'animal pour se nourrir il y a plus de 2,5 millions d'années.",
-     "why": "Découverte intéressante sur l'alimentation des premiers humains."
-    },
-    "ru": {
-     "title": "В Эфиопии найдены самые древние следы разделки слона ради мяса",
-     "summary": "Каменные орудия, найденные рядом со скелетом слона в Эфиопии, указывают на то, что древние люди разделывали животное на мясо более 2,5 миллиона лет назад.",
-     "why": "Интересная находка о питании древних людей."
-    }
-   }
-  },
-  {
-   "id": "an-cyclone-kaani-maldives-landfall",
-   "title": "Cyclone Kaani hits the Maldives with no major damage reported",
-   "summary": "Cyclone Kaani made a rare direct landfall in the Maldives, the first in about 150 years, bringing rain and wind but no significant damage.",
-   "why": "A feared storm caused little harm after disaster preparations.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
-   "score": 5,
-   "category": "Environment",
-   "region": "Maldives",
-   "published": "2026-12-11T10:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-12T05:12:25Z",
-   "i18n": {
-    "ca": {
-     "title": "El cicló Kaani toca terra a les Maldives sense danys importants",
-     "summary": "El cicló Kaani va tocar terra de manera directa i poc habitual a les Maldives, la primera vegada en uns 150 anys, i va portar pluja i vent però no va causar danys importants.",
-     "why": "Una tempesta molt temuda va causar pocs danys gràcies als preparatius."
-    },
-    "fr": {
-     "title": "Le cyclone Kaani frappe les Maldives sans dégâts majeurs signalés",
-     "summary": "Le cyclone Kaani a touché terre directement et rarement aux Maldives, une première depuis environ 150 ans, apportant pluie et vent mais sans dégâts importants.",
-     "why": "Une tempête redoutée a causé peu de dégâts après les mesures de préparation."
-    },
-    "ru": {
-     "title": "Циклон «Каани» обрушился на Мальдивы без значительного ущерба",
-     "summary": "Циклон «Каани» впервые за примерно 150 лет напрямую обрушился на Мальдивы. Он принёс дождь и ветер, но серьёзных разрушений не вызвал.",
-     "why": "Опасавшийся шторм нанёс мало вреда благодаря мерам подготовки."
-    }
-   }
-  },
-  {
-   "id": "mb-latin-america-soil-friendly-farming",
-   "title": "Latin American farmers shift to soil-focused food growing",
-   "summary": "A Brazilian farmer describes moving from chemical-intensive grain farming to biological, soil-focused methods, part of a wider regional shift.",
-   "why": "Farmer-led change toward healthier soil.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Brazil",
-   "published": "2026-12-11T10:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-12T05:12:25Z",
-   "i18n": {
-    "ca": {
-     "title": "Agricultors d'Amèrica Llatina passen a cultius centrats en el sòl",
-     "summary": "Un agricultor brasiler explica el pas de la producció de cereals amb molts productes químics a mètodes biològics centrats en el sòl, com a part d'un canvi més ampli a la regió.",
-     "why": "Canvi impulsat pels agricultors cap a un sòl més sa."
-    },
-    "fr": {
-     "title": "En Amérique latine, des agriculteurs se tournent vers une production alimentaire centrée sur les sols",
-     "summary": "Un agriculteur brésilien décrit son passage d'une culture céréalière à forte intensité chimique à des méthodes biologiques centrées sur le sol, dans le cadre d'un mouvement plus large dans la région.",
-     "why": "Un changement mené par les agriculteurs pour des sols plus sains."
-    },
-    "ru": {
-     "title": "Фермеры Латинской Америки переходят к выращиванию продуктов с заботой о почве",
-     "summary": "Бразильский фермер рассказывает о переходе от зернового земледелия с интенсивным применением химикатов к биологическим методам, ориентированным на почву, что является частью более широкого регионального сдвига.",
-     "why": "Перемены, инициированные фермерами, для более здоровой почвы."
     }
    }
   }
