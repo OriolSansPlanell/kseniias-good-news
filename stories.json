@@ -1,20 +1,175 @@
 {
- "updated": "2026-12-22T05:12:03Z",
+ "updated": "2026-12-23T05:11:47Z",
  "sources": [
+  "Positive News",
   "Good News Network",
+  "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Grist",
   "Africanews",
-  "Positive News",
-  "Reasons to be Cheerful",
   "Anthropocene Magazine"
  ],
- "count": 132,
- "last_run": "run-20261222T0512Z.json",
- "note": "15 new, 52 skipped, 10 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 137,
+ "last_run": "run-20261223T0511Z.json",
+ "note": "15 new, 45 skipped, 10 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-ekosight-portable-soil-test-kit",
+   "title": "Portable soil test kit gives Indian farmers results in one hour",
+   "summary": "Ekosight Technologies built a portable kit that tests soil in about an hour, helping over 20,000 farmers choose the right fertilisers.",
+   "why": "Practical tool already reaching many farmers.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
+   "score": 7,
+   "category": "Society",
+   "region": "India",
+   "published": "2026-12-23T03:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Un kit portàtil d'anàlisi del sòl dona resultats als agricultors indis en una hora",
+     "summary": "Ekosight Technologies ha desenvolupat un kit portàtil que analitza el sòl en una hora aproximadament i ajuda més de 20.000 agricultors a triar els fertilitzants adequats.",
+     "why": "Eina pràctica que ja arriba a molts agricultors."
+    },
+    "fr": {
+     "title": "Un kit portable d'analyse des sols donne des résultats aux agriculteurs indiens en une heure",
+     "summary": "Ekosight Technologies a mis au point un kit portable qui analyse le sol en une heure environ et aide plus de 20 000 agriculteurs à choisir les engrais adaptés.",
+     "why": "Outil pratique qui touche déjà de nombreux agriculteurs."
+    },
+    "ru": {
+     "title": "Портативный набор для анализа почвы дает индийским фермерам результаты за один час",
+     "summary": "Компания Ekosight Technologies создала портативный набор, который анализирует почву примерно за час и помогает более чем 20 000 фермеров выбирать подходящие удобрения.",
+     "why": "Практичный инструмент, который уже помогает многим фермерам."
+    }
+   }
+  },
+  {
+   "id": "gnn-new-york-bans-surveillance-pricing",
+   "title": "New York City bans surveillance pricing",
+   "summary": "New York City became the second US city to prohibit online retailers from using personal data to set individualized prices.",
+   "why": "Consumer protection law, though limited to one city.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+   "score": 6,
+   "category": "Society",
+   "region": "New York, USA",
+   "published": "2026-12-22T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Nova York prohibeix la fixació de preus basada en la vigilància",
+     "summary": "La ciutat de Nova York es converteix en la segona ciutat dels Estats Units que prohibeix als minoristes en línia utilitzar dades personals per fixar preus individualitzats.",
+     "why": "Llei de protecció del consumidor, tot i que limitada a una sola ciutat."
+    },
+    "fr": {
+     "title": "New York interdit la tarification fondée sur la surveillance",
+     "summary": "La ville de New York devient la deuxième ville américaine à interdire aux détaillants en ligne d'utiliser des données personnelles pour fixer des prix individualisés.",
+     "why": "Loi de protection des consommateurs, mais limitée à une seule ville."
+    },
+    "ru": {
+     "title": "В Нью-Йорке запретили ценообразование на основе слежки",
+     "summary": "Нью-Йорк стал вторым городом в США, запретившим интернет-ритейлерам использовать персональные данные для установления индивидуальных цен.",
+     "why": "Закон о защите потребителей, однако он ограничен одним городом."
+    }
+   }
+  },
+  {
+   "id": "an-saqqara-tomb-ramses-ii-family",
+   "title": "Archaeologists find tomb linked to Ramses II's family at Saqqara",
+   "summary": "Egyptian archaeologists uncovered a new burial site tied to the royal family of Ramses II at the Saqqara necropolis.",
+   "why": "Interesting heritage discovery with limited wider impact.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/",
+   "score": 5,
+   "category": "Culture",
+   "region": "Egypt",
+   "published": "2026-12-22T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Arqueòlegs descobreixen una tomba vinculada a la família de Ramsès II a Saqqara",
+     "summary": "Arqueòlegs egipcis han descobert un nou jaciment funerari vinculat a la família reial de Ramsès II a la necròpolis de Saqqara.",
+     "why": "Descobriment patrimonial interessant amb un impacte més ampli limitat."
+    },
+    "fr": {
+     "title": "Des archéologues découvrent une tombe liée à la famille de Ramsès II à Saqqarah",
+     "summary": "Des archéologues égyptiens ont mis au jour un nouveau site funéraire lié à la famille royale de Ramsès II, dans la nécropole de Saqqarah.",
+     "why": "Découverte patrimoniale intéressante, à portée plus large limitée."
+    },
+    "ru": {
+     "title": "Археологи нашли гробницу, связанную с семьей Рамсеса II, в Саккаре",
+     "summary": "Египетские археологи обнаружили новое погребальное место, связанное с царской семьей Рамсеса II, в некрополе Саккара.",
+     "why": "Интересное археологическое открытие с ограниченным более широким значением."
+    }
+   }
+  },
+  {
+   "id": "mb-new-flying-frog-sulawesi-lake",
+   "title": "New flying frog species found at a Sulawesi mountain lake",
+   "summary": "Scientists described Rhacophorus kurniatiae, a new flying frog from high in Sulawesi's rainforest mountains that lays eggs in a jelly-like mass.",
+   "why": "New species discovery adds to knowledge of biodiversity.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Sulawesi, Indonesia",
+   "published": "2026-12-22T06:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Descobreixen una nova espècie de granota voladora en un llac de muntanya de Sulawesi",
+     "summary": "Els científics han descrit Rhacophorus kurniatiae, una nova granota voladora que viu a la selva de les muntanyes de Sulawesi i que pon els ous en una massa gelatinosa.",
+     "why": "El descobriment d'una nova espècie amplia el coneixement de la biodiversitat."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce de grenouille volante découverte près d'un lac de montagne à Sulawesi",
+     "summary": "Des scientifiques ont décrit Rhacophorus kurniatiae, une nouvelle grenouille volante vivant en haute altitude dans la forêt tropicale des montagnes de Sulawesi, qui pond ses œufs dans une masse gélatineuse.",
+     "why": "La découverte d'une nouvelle espèce enrichit les connaissances sur la biodiversité."
+    },
+    "ru": {
+     "title": "В горном озере на Сулавеси обнаружен новый вид летающих лягушек",
+     "summary": "Учёные описали Rhacophorus kurniatiae — новую летающую лягушку, обитающую высоко в горных тропических лесах Сулавеси и откладывающую яйца в студенистую массу.",
+     "why": "Открытие нового вида расширяет знания о биоразнообразии."
+    }
+   }
+  },
+  {
+   "id": "tbi-pune-scientist-farm-waste-biochar-kiln",
+   "title": "Pune scientist turns farm waste into cooking fuel",
+   "summary": "Dr Priyadarshini Karve developed a kiln that converts dry organic waste into biochar fuel for cooking, offering an alternative to burning leaves.",
+   "why": "Useful local innovation reducing burning, scale still modest.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+   "score": 6,
+   "category": "Environment",
+   "region": "Pune, India",
+   "published": "2026-12-22T06:00:00Z",
+   "continent": "Asia",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Una científica de Pune converteix residus agrícoles en combustible per cuinar",
+     "summary": "La doctora Priyadarshini Karve ha desenvolupat un forn que converteix residus orgànics secs en biocarbó com a combustible per cuinar, com a alternativa a cremar les fulles.",
+     "why": "Innovació local útil que redueix la crema de residus; l'escala encara és modesta."
+    },
+    "fr": {
+     "title": "Une scientifique de Pune transforme les déchets agricoles en combustible de cuisson",
+     "summary": "La Dr Priyadarshini Karve a mis au point un four qui transforme les déchets organiques secs en biocharbon destiné à la cuisson, comme alternative au brûlage des feuilles.",
+     "why": "Innovation locale utile qui réduit le brûlage, mais dont l'échelle reste modeste."
+    },
+    "ru": {
+     "title": "Учёная из Пуны превращает сельскохозяйственные отходы в топливо для готовки",
+     "summary": "Доктор Приядаршини Карве разработала печь, которая превращает сухие органические отходы в биоуголь — топливо для готовки, альтернативу сжиганию листвы.",
+     "why": "Полезная местная инновация, сокращающая сжигание отходов; масштаб пока небольшой."
+    }
+   }
+  },
   {
    "id": "gnn-canberra-man-recycles-million-cans",
    "title": "Canberra man recycles over one million cans and bottles for charity",
@@ -198,6 +353,316 @@
      "title": "Чиновники округа Неллор урегулируют земельные споры деревня за деревней",
      "summary": "В рамках инициативы «Один месяц, одна деревня, четыре визита» чиновники возвращаются в деревни, чтобы зарегистрировать, проверить и урегулировать земельные жалобы; 26 из 110 деревень уже не имеют проблем.",
      "why": "Практическое улучшение госуправления, но охват пока частичный."
+    }
+   }
+  },
+  {
+   "id": "gnn-floating-solar-ohio-water-plant",
+   "title": "Floating solar array powers Ohio water treatment plant",
+   "summary": "An Ohio city installed a 2-megawatt floating solar array on a reservoir to power its water utility operations.",
+   "why": "Practical clean energy that also saves land.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+   "score": 6,
+   "category": "Energy",
+   "region": "Ohio, USA",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Una instal·lació solar flotant alimenta una planta de tractament d'aigua a Ohio",
+     "summary": "Una ciutat d'Ohio ha instal·lat una matriu solar flotant de 2 megawatts sobre un embassament per alimentar les operacions de la seva empresa d'aigua.",
+     "why": "Energia neta pràctica que a més estalvia terreny."
+    },
+    "fr": {
+     "title": "Un champ solaire flottant alimente une station de traitement d'eau dans l'Ohio",
+     "summary": "Une ville de l'Ohio a installé un champ solaire flottant de 2 mégawatts sur un réservoir pour alimenter les activités de son service des eaux.",
+     "why": "Énergie propre et concrète, qui permet aussi d'économiser du foncier."
+    },
+    "ru": {
+     "title": "Плавучая солнечная электростанция питает водоочистную станцию в Огайо",
+     "summary": "Город в Огайо установил плавающую солнечную батарею мощностью 2 мегаватта на водохранилище, чтобы обеспечивать работу своей водопроводной службы.",
+     "why": "Практичная возобновляемая энергетика, которая также позволяет сберечь землю."
+    }
+   }
+  },
+  {
+   "id": "gnn-sao-paulo-barber-hairpieces-children",
+   "title": "São Paulo barber makes hairpieces for injured children",
+   "summary": "A barber in São Paulo has spent nine years making custom hair prostheses for children affected by burns and other injuries, helping over 200 so far.",
+   "why": "Direct, lasting benefit for hundreds of children.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+   "score": 7,
+   "category": "Society",
+   "region": "São Paulo, Brazil",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Un barber de São Paulo fa perruques per a nens ferits",
+     "summary": "Un barber de São Paulo porta nou anys fabricant pròtesis capil·lars a mida per a nens afectats per cremades i altres lesions, i fins ara n'ha ajudat més de 200.",
+     "why": "Benefici directe i duradora per a centenars de nens."
+    },
+    "fr": {
+     "title": "Un coiffeur de São Paulo fabrique des prothèses capillaires pour des enfants blessés",
+     "summary": "Un coiffeur de São Paulo fabrique depuis neuf ans des prothèses capillaires sur mesure pour des enfants victimes de brûlures et d'autres blessures, et en a déjà aidé plus de 200.",
+     "why": "Bénéfice direct et durable pour des centaines d'enfants."
+    },
+    "ru": {
+     "title": "Парикмахер из Сан-Паулу делает накладные волосы для детей, пострадавших от травм",
+     "summary": "Парикмахер из Сан-Паулу уже девять лет изготавливает индивидуальные волосяные протезы для детей, получивших ожоги и другие травмы, и уже помог более чем 200 детям.",
+     "why": "Прямая и долгосрочная польза для сотен детей."
+    }
+   }
+  },
+  {
+   "id": "rtbc-bogota-streets-paint-plants",
+   "title": "Bogotá makes dangerous junctions safer with paint and plants",
+   "summary": "Residents in Bogotá's San Felipe neighbourhood report a once-dangerous junction is now safer after a low-cost street redesign using paint and planters.",
+   "why": "Cheap, replicable road-safety fix for a community.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+   "score": 7,
+   "category": "Society",
+   "region": "Bogotá, Colombia",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Bogotà fa més segurs els perillosos encreuaments amb pintura i plantes",
+     "summary": "Els veïns del barri de San Felipe, a Bogotà, afirmen que un encreuament abans perillós és ara més segur després d'una reforma viària de baix cost amb pintura i jardineres.",
+     "why": "Solució barata i replicable per a la seguretat viària d'una comunitat."
+    },
+    "fr": {
+     "title": "À Bogota, de la peinture et des plantes rendent des carrefours dangereux plus sûrs",
+     "summary": "Les habitants du quartier de San Felipe, à Bogota, affirment qu'un carrefour autrefois dangereux est désormais plus sûr grâce à un réaménagement de rue peu coûteux utilisant de la peinture et des bacs à plantes.",
+     "why": "Solution peu coûteuse et reproductible pour la sécurité routière d'une communauté."
+    },
+    "ru": {
+     "title": "Богота делает опасные перекрестки безопаснее с помощью краски и растений",
+     "summary": "Жители района Сан-Фелипе в Боготе утверждают, что некогда опасный перекресток стал безопаснее после недорогой перепланировки улицы с использованием краски и цветочных кашпо.",
+     "why": "Дешевое и легко тиражируемое решение для безопасности дорожного движения в общине."
+    }
+   }
+  },
+  {
+   "id": "an-libyan-students-return-teachers-strike-ends",
+   "title": "Libyan students return to class as teachers' strike ends",
+   "summary": "Students across Libya went back to classrooms after a months-long nationwide teachers' strike came to an end.",
+   "why": "Schooling resumes for many children after a long disruption.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/21/libyan-students-return-to-class-after-teachers-strike-ends/",
+   "score": 6,
+   "category": "Society",
+   "region": "Libya",
+   "published": "2026-12-21T12:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Els alumnes de Líbia tornen a classe quan acaba la vaga de mestres",
+     "summary": "Els alumnes de tot Líbia han tornat a les aules després que acabés una vaga nacional de mestres que va durar mesos.",
+     "why": "La escolarització es reprèn per a molts nens després d'una llarga interrupció."
+    },
+    "fr": {
+     "title": "Les élèves libyens retournent en classe après la fin de la grève des enseignants",
+     "summary": "Les élèves de toute la Libye ont repris le chemin de l'école après la fin d'une grève nationale des enseignants qui avait duré plusieurs mois.",
+     "why": "La scolarité reprend pour de nombreux enfants après une longue interruption."
+    },
+    "ru": {
+     "title": "Школьники Ливии вернулись к занятиям после окончания забастовки учителей",
+     "summary": "Школьники по всей Ливии вернулись в классы после окончания общенациональной забастовки учителей, которая длилась несколько месяцев.",
+     "why": "Обучение возобновляется для многих детей после долгого перерыва."
+    }
+   }
+  },
+  {
+   "id": "pn-wee-cycling-festival-urine-tree-fertiliser",
+   "title": "Bristol startup tests festival urine as tree fertiliser",
+   "summary": "A Bristol startup is running a three-year trial using urine collected at festivals as fertiliser to grow thousands of native trees.",
+   "why": "Small circular-economy trial with promising but unproven results.",
+   "source": "Positive News",
+   "url": "https://www.positive.news/society/wee-cycling-the-startup-feeding-trees-with-festival-waste/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Bristol, UK",
+   "published": "2026-12-21T08:00:00Z",
+   "continent": "Europe",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Una startup de Bristol prova l'orina de festivals com a fertilitzant per als arbres",
+     "summary": "Una startup de Bristol du a terme una prova de tres anys que utilitza orina recollida als festivals com a fertilitzant per fer créixer milers d'arbres autòctons.",
+     "why": "Petita prova d'economia circular amb resultats prometedors però encara no demostrats."
+    },
+    "fr": {
+     "title": "Une start-up de Bristol teste l'urine de festival comme engrais pour arbres",
+     "summary": "Une start-up de Bristol mène un essai de trois ans utilisant l'urine collectée lors de festivals comme engrais pour faire pousser des milliers d'arbres indigènes.",
+     "why": "Petit essai d'économie circulaire aux résultats prometteurs mais non encore démontrés."
+    },
+    "ru": {
+     "title": "Стартап из Бристоля испытывает мочу с фестивалей как удобрение для деревьев",
+     "summary": "Стартап из Бристоля проводит трехлетний эксперимент, в ходе которого моча, собранная на фестивалях, используется как удобрение для выращивания тысяч местных деревьев.",
+     "why": "Небольшой эксперимент в рамках циркулярной экономики с многообещающими, но пока не подтвержденными результатами."
+    }
+   }
+  },
+  {
+   "id": "sd-missing-pollen-nutrients-honeybee-colonies",
+   "title": "Supplying missing nutrients lets honeybee colonies raise far more young",
+   "summary": "Researchers identified nutrients missing from pollen and, by supplying them, boosted honeybee colonies' brood production up to 15-fold, with later field trials following.",
+   "why": "Promising for pollinator health, but early-stage research.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "score": 7,
+   "category": "Animals",
+   "region": "Global",
+   "published": "2026-12-21T06:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Subministrar nutrients que falten permet a les colònies d'abelles produir moltes més cries",
+     "summary": "Investigadors han identificat nutrients que falten al pol·len i, en subministrar-los, han augmentat fins a 15 vegades la producció de cria de les colònies d'abelles de la mel, amb assajos de camp posteriors.",
+     "why": "Prometedor per a la salut dels pol·linitzadors, però és una recerca en fase inicial."
+    },
+    "fr": {
+     "title": "Apporter les nutriments manquants permet aux colonies d'abeilles d'élever bien plus de couvain",
+     "summary": "Des chercheurs ont identifié des nutriments absents du pollen et, en les apportant, ont multiplié par 15 au maximum la production de couvain des colonies d'abeilles ; des essais de terrain ont suivi.",
+     "why": "Prometteur pour la santé des pollinisateurs, mais recherche encore au stade précoce."
+    },
+    "ru": {
+     "title": "Добавление недостающих питательных веществ позволяет пчелиным семьям выращивать гораздо больше расплода",
+     "summary": "Исследователи выявили питательные вещества, которых не хватает в пыльце, и, добавив их, увеличили производство расплода в пчелиных семьях до 15 раз; затем были проведены полевые испытания.",
+     "why": "Перспективно для здоровья опылителей, но это ранний этап исследований."
+    }
+   }
+  },
+  {
+   "id": "sd-antarctic-ozone-hole-among-largest",
+   "title": "Antarctic ozone hole is among the largest in nearly 50 years",
+   "summary": "The ozone hole over Antarctica has grown to one of its largest sizes in about 50 years, driven by a strong, long-lasting weather pattern.",
+   "why": "Setback in a long recovery, though the cause is mainly natural variability.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "score": 3,
+   "category": "Environment",
+   "region": "Antarctica",
+   "published": "2026-12-21T06:00:00Z",
+   "continent": "Antarctica",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "El forat de la capa d'ozó antàrtic és dels més grans en gairebé 50 anys",
+     "summary": "El forat de la capa d'ozó sobre l'Antàrtida ha arribat a una de les seves mides més grans en uns 50 anys, impulsat per un patró meteorològic intens i de llarga durada.",
+     "why": "Revés en una llarga recuperació, tot i que la causa és sobretot la variabilitat natural."
+    },
+    "fr": {
+     "title": "Le trou dans la couche d'ozone antarctique compte parmi les plus grands depuis près de 50 ans",
+     "summary": "Le trou dans la couche d'ozone au-dessus de l'Antarctique a atteint l'une de ses plus grandes tailles depuis environ 50 ans, sous l'effet d'un régime météorologique fort et persistant.",
+     "why": "Revers dans une longue phase de rétablissement, même si la cause est surtout naturelle."
+    },
+    "ru": {
+     "title": "Озоновая дыра над Антарктидой входит в число крупнейших почти за 50 лет",
+     "summary": "Озоновая дыра над Антарктидой достигла одного из самых больших размеров примерно за 50 лет, что вызвано сильным и продолжительным погодным явлением.",
+     "why": "Откат в долгом процессе восстановления, хотя причина в основном естественная изменчивость."
+    }
+   }
+  },
+  {
+   "id": "mb-colorado-shrew-new-us-land-mammal",
+   "title": "Tiny Colorado shrew is first new US land mammal named in 88 years",
+   "summary": "Researchers described Sorex miipuvuchi, a very small shrew from southwestern Colorado, the first new US land mammal species named in 88 years.",
+   "why": "Notable discovery, though it mainly adds knowledge.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Colorado, USA",
+   "published": "2026-12-21T06:00:00Z",
+   "continent": "North America",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "La petita musaranya de Colorado és el primer mamífer terrestre nou dels EUA en 88 anys",
+     "summary": "Els investigadors han descrit Sorex miipuvuchi, una musaranya molt petita del sud-oest de Colorado, la primera espècie nova de mamífer terrestre nomenada als Estats Units en 88 anys.",
+     "why": "Descobriment notable, tot i que aporta sobretot coneixement."
+    },
+    "fr": {
+     "title": "Une minuscule musaraigne du Colorado est le premier nouveau mammifère terrestre américain décrit depuis 88 ans",
+     "summary": "Des chercheurs ont décrit Sorex miipuvuchi, une très petite musaraigne du sud-ouest du Colorado, première nouvelle espèce de mammifère terrestre nommée aux États-Unis depuis 88 ans.",
+     "why": "Découverte notable, qui apporte surtout des connaissances."
+    },
+    "ru": {
+     "title": "Крошечная землеройка из Колорадо стала первым новым наземным млекопитающим США, описанным за 88 лет",
+     "summary": "Исследователи описали Sorex miipuvuchi — очень мелкую землеройку с юго-запада Колорадо, первый новый вид наземных млекопитающих, названный в США за 88 лет.",
+     "why": "Заметное открытие, которое в основном расширяет знания."
+    }
+   }
+  },
+  {
+   "id": "mb-galapagos-brujo-flycatcher-recovery",
+   "title": "Galápagos flycatcher recovers from near extinction on Santa Cruz",
+   "summary": "The brujo flycatcher, once nearly extinct on Santa Cruz Island, has recovered to about 100 birds with the help of conservation work.",
+   "why": "Conservation success for a small, still fragile population.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Galápagos, Ecuador",
+   "published": "2026-12-21T06:00:00Z",
+   "continent": "South America",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "El mosquer brujo de Galápagos es recupera de la quasi extinció a l'illa de Santa Cruz",
+     "summary": "El mosquer brujo, gairebé extingit a l'illa de Santa Cruz, s'ha recuperat fins a unes 100 aus gràcies a les tasques de conservació.",
+     "why": "Èxit de conservació per a una població petita encara fràgil."
+    },
+    "fr": {
+     "title": "Le moucherolle brujo des Galápagos se remet de sa quasi-extinction à Santa Cruz",
+     "summary": "Le moucherolle brujo, presque disparu de l'île de Santa Cruz, est revenu à environ 100 oiseaux grâce à des actions de conservation.",
+     "why": "Succès de conservation pour une population réduite et encore fragile."
+    },
+    "ru": {
+     "title": "Галапагосская мухоловка брухо восстанавливается после почти полного исчезновения на острове Санта-Крус",
+     "summary": "Мухоловка брухо, некогда почти вымершая на острове Санта-Крус, восстановила численность примерно до 100 птиц благодаря природоохранным мерам.",
+     "why": "Успех в охране природы для небольшой, но всё ещё уязвимой популяции."
+    }
+   }
+  },
+  {
+   "id": "mb-maasai-women-grassland-restoration",
+   "title": "Maasai women's finance group restores grassland to withstand drought",
+   "summary": "About 150 Maasai women in northern Tanzania are restoring degraded grazing land after drought killed livestock, aiming to protect their incomes.",
+   "why": "Community-led restoration that builds resilience.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Tanzania",
+   "published": "2026-12-21T06:00:00Z",
+   "continent": "Africa",
+   "added": "2026-12-23T05:11:47Z",
+   "i18n": {
+    "ca": {
+     "title": "Un grup financer de dones maasai restaura pastures per resistir les sequeres",
+     "summary": "Unes 150 dones maasai del nord de Tanzània estan restaurant terres de pastura degradades després que la sequera matés el bestiar, amb l'objectiu de protegir els seus ingressos.",
+     "why": "Restauració liderada per la comunitat que enforteix la resiliència."
+    },
+    "fr": {
+     "title": "Un groupe financier de femmes maasaïs restaure des prairies pour résister aux sécheresses",
+     "summary": "Environ 150 femmes maasaïs du nord de la Tanzanie restaurent des pâturages dégradés après que la sécheresse a décimé leur bétail, afin de protéger leurs revenus.",
+     "why": "Restauration menée par la communauté, qui renforce la résilience."
+    },
+    "ru": {
+     "title": "Финансовая группа маасайских женщин восстанавливает пастбища, чтобы противостоять засухам",
+     "summary": "Около 150 маасайских женщин на севере Танзании восстанавливают деградировавшие пастбища после того, как засуха уничтожила скот, стремясь защитить свои доходы.",
+     "why": "Восстановление природы под руководством общины, повышающее устойчивость."
     }
    }
   },
@@ -3794,316 +4259,6 @@
      "title": "Музей д'Орсе отмечает 40-летие вечеринкой в стиле 1980-х",
      "summary": "Парижский музей отпраздновал 40-летие диско-вечеринкой в духе 80-х, поставленной Томасом Жолли, художественным руководителем Парижа-2024.",
      "why": "Приятная культурная новость с ограниченным влиянием."
-    }
-   }
-  },
-  {
-   "id": "sd-taxol-pathway-engineered-tobacco",
-   "title": "Researchers map the pathway to make cancer drug taxol in plants",
-   "summary": "Scientists mapped the full biological pathway for producing taxol and engineered tobacco plants to make it, pointing to a more sustainable supply of the cancer drug.",
-   "why": "Promising for drug supply, but still at research stage.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-   "score": 7,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors cartografien la ruta per produir el fàrmac contra el càncer taxol en plantes",
-     "summary": "Científics han cartografiat la ruta biològica completa per produir taxol i han modificat plantes de tabac per fabricar-lo, cosa que apunta cap a un subministrament més sostenible del fàrmac contra el càncer.",
-     "why": "Prometedor per al subministrament de medicaments, però encara en fase de recerca."
-    },
-    "fr": {
-     "title": "Des chercheurs cartographient la voie de production du taxol, médicament anticancéreux, dans les plantes",
-     "summary": "Des scientifiques ont cartographié la voie biologique complète de production du taxol et ont modifié des plants de tabac pour le fabriquer, ouvrant la voie à un approvisionnement plus durable du médicament contre le cancer.",
-     "why": "Prometteur pour l'approvisionnement en médicaments, mais encore au stade de la recherche."
-    },
-    "ru": {
-     "title": "Учёные расшифровали путь синтеза противоракового препарата таксола в растениях",
-     "summary": "Учёные полностью расшифровали биологический путь производства таксола и вывели трансгенные растения табака, способные его вырабатывать, что указывает на возможность более устойчивых поставок противоракового препарата.",
-     "why": "Перспективно для обеспечения лекарствами, но пока на стадии исследований."
-    }
-   }
-  },
-  {
-   "id": "sd-plesiosaur-fossil-vomit",
-   "title": "Fossilized vomit reveals hunting habits of Jurassic plesiosaurs",
-   "summary": "Fossilized vomit suggests plesiosaurs hunted in deep water, then moved near shore to expel indigestible remains, offering new insight into their lives.",
-   "why": "Interesting discovery with no direct human benefit.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Vòmit fossilitzat revela els hàbits de caça dels plesiosaures del Juràssic",
-     "summary": "Un vòmit fossilitzat indica que els plesiosaures caçaven en aigües profundes i després s'apropaven a la costa per expulsar les restes no digeribles, cosa que aporta noves dades sobre la seva vida.",
-     "why": "Descoberta interessant sense benefici directe per a les persones."
-    },
-    "fr": {
-     "title": "Un vomi fossilisé révèle les habitudes de chasse des plésiosaures jurassiques",
-     "summary": "Un vomi fossilisé suggère que les plésiosaures chassaient en eau profonde, puis se rapprochaient du rivage pour rejeter les restes indigestes, ce qui apporte un nouvel éclairage sur leur mode de vie.",
-     "why": "Découverte intéressante, sans bénéfice direct pour l'humain."
-    },
-    "ru": {
-     "title": "Окаменевшая рвотная масса раскрыла охотничьи привычки юрских плезиозавров",
-     "summary": "Окаменевшие остатки рвоты указывают на то, что плезиозавры охотились на больших глубинах, а затем приближались к берегу, чтобы выбросить непереваримые останки, что даёт новое представление об их образе жизни.",
-     "why": "Интересное открытие без прямой пользы для человека."
-    }
-   }
-  },
-  {
-   "id": "sd-creatine-muscle-without-exercise",
-   "title": "Creatine may build muscle and strength even without exercise",
-   "summary": "A 12-week study found creatine helped middle-aged adults gain lean tissue and strength without a structured exercise programme.",
-   "why": "Useful finding for healthy ageing, from a single short study.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "La creatina pot augmentar la massa muscular i la força fins i tot sense exercici",
-     "summary": "Un estudi de 12 setmanes ha constatat que la creatina ajudava adults de mitjana edat a guanyar teixit magre i força sense un programa d'exercici estructurat.",
-     "why": "Resultat útil per a un envelliment saludable, però basat en un sol estudi de curta durada."
-    },
-    "fr": {
-     "title": "La créatine pourrait renforcer les muscles et la force même sans exercice physique",
-     "summary": "Une étude de douze semaines a montré que la créatine aidait des adultes d'âge moyen à gagner en masse maigre et en force, sans programme d'entraînement structuré.",
-     "why": "Résultat utile pour un vieillissement en bonne santé, mais issu d'une seule étude de courte durée."
-    },
-    "ru": {
-     "title": "Креатин может наращивать мышечную массу и силу даже без физических упражнений",
-     "summary": "Двенадцатинедельное исследование показало, что креатин помогал людям среднего возраста набирать мышечную массу и силу без систематических физических упражнений.",
-     "why": "Полезный результат для здорового старения, но основан на одном кратком исследовании."
-    }
-   }
-  },
-  {
-   "id": "sd-overlooked-ovarian-structure",
-   "title": "Overlooked ovarian structure may help explain infertility and cancer",
-   "summary": "A long-overlooked ovarian structure was found to contribute to cells that protect and nourish developing eggs, which could inform fertility and cancer research.",
-   "why": "Early basic research with potential long-term health value.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Una estructura ovàrica oblidada podria ajudar a explicar la infertilitat i el càncer",
-     "summary": "S'ha descobert que una estructura de l'ovari, durant molt de temps ignorada, contribueix a les cèl·lules que protegeixen i nodreixen els òvuls en desenvolupament, cosa que podria orientar la recerca sobre fertilitat i càncer.",
-     "why": "Recerca bàsica inicial amb un potencial valor per a la salut a llarg termini."
-    },
-    "fr": {
-     "title": "Une structure ovarienne longtemps négligée pourrait aider à expliquer l'infertilité et le cancer",
-     "summary": "Une structure ovarienne longtemps ignorée contribue aux cellules qui protègent et nourrissent les ovocytes en développement, ce qui pourrait éclairer la recherche sur la fertilité et le cancer.",
-     "why": "Recherche fondamentale précoce, avec un potentiel de bénéfices à long terme pour la santé."
-    },
-    "ru": {
-     "title": "Давно не замечавшаяся структура яичника может помочь объяснить бесплодие и рак",
-     "summary": "Выяснилось, что давно остававшаяся без внимания структура яичника участвует в формировании клеток, которые защищают и питают развивающиеся яйцеклетки, что может быть полезно для исследований фертильности и рака.",
-     "why": "Ранние фундаментальные исследования с потенциальной долгосрочной пользой для здоровья."
-    }
-   }
-  },
-  {
-   "id": "sd-roman-telescope-10-million-stars",
-   "title": "Roman Space Telescope images over 10 million stars in a neighbouring galaxy",
-   "summary": "NASA's Roman Space Telescope observed more than 10 million stars in a nearby galaxy, including stars that brighten and dim rhythmically.",
-   "why": "Impressive science milestone, indirect benefit.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "El telescopi espacial Roman capta més de 10 milions d'estrelles d'una galàxia veïna",
-     "summary": "El telescopi espacial Roman de la NASA ha observat més de 10 milions d'estrelles en una galàxia propera, incloses estrelles que s'il·luminen i s'esvaeixen de manera rítmica.",
-     "why": "Un gran avenç científic amb un benefici indirecte."
-    },
-    "fr": {
-     "title": "Le télescope spatial Roman photographie plus de 10 millions d'étoiles dans une galaxie voisine",
-     "summary": "Le télescope spatial Roman de la NASA a observé plus de 10 millions d'étoiles dans une galaxie proche, dont certaines dont la luminosité varie de façon rythmée.",
-     "why": "Une avancée scientifique impressionnante, aux retombées indirectes."
-    },
-    "ru": {
-     "title": "Космический телескоп Roman получил снимки более 10 миллионов звёзд в соседней галактике",
-     "summary": "Космический телескоп Roman NASA наблюдал более 10 миллионов звёзд в близкой галактике, в том числе звёзды, яркость которых периодически меняется.",
-     "why": "Впечатляющее научное достижение с косвенной пользой."
-    }
-   }
-  },
-  {
-   "id": "sd-fossil-fuel-emissions-falling-2026",
-   "title": "Fossil fuel emissions expected to fall in 2026, but land-use emissions rise",
-   "summary": "Fossil fuel CO2 emissions are projected to fall in 2026, though rising land-use emissions push total output higher.",
-   "why": "A hopeful turning point offset by a significant catch.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-   "score": 5,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Es preveu que les emissions de combustibles fòssils baixin el 2026, però les emissions per canvi d'ús del sòl augmenten",
-     "summary": "Les emissions de CO2 dels combustibles fòssils es projecten a la baixa el 2026, però l'augment de les emissions per canvi d'ús del sòl fa que el total pugi.",
-     "why": "Un punt d'inflexió esperançador, compensat per un inconvenient important."
-    },
-    "fr": {
-     "title": "Les émissions de combustibles fossiles devraient baisser en 2026, mais celles liées à l'usage des terres augmentent",
-     "summary": "Les émissions de CO2 issues des combustibles fossiles devraient diminuer en 2026, mais la hausse des émissions liées à l'usage des terres fait grimper le total.",
-     "why": "Un tournant encourageant, mais contrebalancé par un revers notable."
-    },
-    "ru": {
-     "title": "Выбросы от ископаемого топлива в 2026 году должны снизиться, но выбросы от землепользования растут",
-     "summary": "Прогнозируется снижение выбросов CO2 от ископаемого топлива в 2026 году, однако рост выбросов от землепользования повышает общий объём.",
-     "why": "Обнадёживающий поворотный момент, но с серьёзной оговоркой."
-    }
-   }
-  },
-  {
-   "id": "sd-closest-supermassive-black-hole-pair",
-   "title": "Astronomers find closest confirmed pair of supermassive black holes from the early universe",
-   "summary": "Using the Chandra telescope, astronomers found a record-breaking close pair of supermassive black holes dating from the early universe.",
-   "why": "Science milestone with no direct human impact.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Astrònoms troben el parell de forats negres supermassius confirmat més proper de l'univers primerenc",
-     "summary": "Amb el telescopi Chandra, els astrònoms han trobat un parell de forats negres supermassius molt proper, amb un rècord, que data de l'univers primerenc.",
-     "why": "Fita científica sense impacte humà directe."
-    },
-    "fr": {
-     "title": "Des astronomes découvrent la paire de trous noirs supermassifs confirmée la plus proche de l'univers primitif",
-     "summary": "Grâce au télescope Chandra, des astronomes ont identifié une paire de trous noirs supermassifs particulièrement rapprochés, un record, datant des premiers temps de l'univers.",
-     "why": "Jalon scientifique sans impact direct sur l'humain."
-    },
-    "ru": {
-     "title": "Астрономы нашли самую близкую из подтверждённых пар сверхмассивных чёрных дыр ранней Вселенной",
-     "summary": "С помощью телескопа Chandra астрономы обнаружили рекордно близкую пару сверхмассивных чёрных дыр, относящуюся к ранней Вселенной.",
-     "why": "Научная веха без прямого влияния на людей."
-    }
-   }
-  },
-  {
-   "id": "tbi-new-gecko-species-assam",
-   "title": "New gecko species discovered in Assam's Dima Hasao hills",
-   "summary": "Researchers from Mizoram University described a new bent-toed gecko species, Cyrtodactylus dimaensis, after seven nights of searching in Assam's hills.",
-   "why": "Adds to documented biodiversity in a rich region.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
-   "score": 6,
-   "category": "Animals",
-   "region": "Assam, India",
-   "published": "2026-12-13T08:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Descobreixen una nova espècie de gecko a les colines de Dima Hasao, a Assam",
-     "summary": "Investigadors de la Universitat de Mizoram han descrit una nova espècie de gecko de dits corbats, Cyrtodactylus dimaensis, després de set nits de recerca a les colines d'Assam.",
-     "why": "Amplia la biodiversitat documentada en una regió rica."
-    },
-    "fr": {
-     "title": "Une nouvelle espèce de gecko découverte dans les collines de Dima Hasao, en Assam",
-     "summary": "Des chercheurs de l'université de Mizoram ont décrit une nouvelle espèce de gecko à doigts recourbés, Cyrtodactylus dimaensis, après sept nuits de recherches dans les collines de l'Assam.",
-     "why": "Contribue à la biodiversité documentée d'une région riche."
-    },
-    "ru": {
-     "title": "В холмах Дима-Хасао в Ассаме открыт новый вид гекконов",
-     "summary": "Исследователи из Университета Мизорама описали новый вид гекконов с изогнутыми пальцами, Cyrtodactylus dimaensis, после семи ночей поисков в холмах Ассама.",
-     "why": "Расширяет известное биоразнообразие богатого в этом отношении региона."
-    }
-   }
-  },
-  {
-   "id": "gnn-england-freshwater-fish-increase",
-   "title": "Freshwater fish populations in England have grown over 25 years",
-   "summary": "A Queen Mary University of London study found fish populations in England's rivers have increased over the past quarter century.",
-   "why": "Encouraging river recovery evidence across a whole country.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
-   "score": 7,
-   "category": "Environment",
-   "region": "England",
-   "published": "2026-12-12T19:00:25Z",
-   "continent": "Europe",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Les poblacions de peixos d'aigua dolça a Anglaterra han crescut en 25 anys",
-     "summary": "Un estudi de la Queen Mary University of London ha constatat que les poblacions de peixos dels rius d'Anglaterra han augmentat durant l'últim quart de segle.",
-     "why": "Indicis esperançadors de recuperació dels rius en tot un país."
-    },
-    "fr": {
-     "title": "Les populations de poissons d'eau douce ont augmenté en Angleterre depuis 25 ans",
-     "summary": "Une étude de la Queen Mary University of London révèle que les populations de poissons des rivières d'Angleterre ont augmenté au cours du dernier quart de siècle.",
-     "why": "Signes encourageants de la reconquête des rivières à l'échelle d'un pays entier."
-    },
-    "ru": {
-     "title": "Популяции пресноводных рыб в Англии выросли за 25 лет",
-     "summary": "Исследование Лондонского университета Королевы Марии показало, что популяции рыб в реках Англии увеличились за последнюю четверть века.",
-     "why": "Обнадеживающие данные о восстановлении рек на всей территории страны."
-    }
-   }
-  },
-  {
-   "id": "gnn-breast-cancer-cryoablation-trial",
-   "title": "Phase III trial supports freezing early breast tumours instead of surgery",
-   "summary": "A phase III trial reported success for an outpatient procedure that freezes early-stage breast tumours as an alternative to surgery.",
-   "why": "Promising option for many patients, but limited to early-stage tumours.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
-   "score": 7,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-12T13:00:14Z",
-   "continent": "Global",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Un assaig de fase III avala congelar tumors de mama en fase inicial en lloc de cirurgia",
-     "summary": "Un assaig de fase III ha registrat resultats positius amb un procediment ambulatori que congela tumors de mama en fase inicial, com a alternativa a la cirurgia.",
-     "why": "Opció prometedora per a molts pacients, però limitada als tumors en fase inicial."
-    },
-    "fr": {
-     "title": "Un essai de phase III soutient la congélation des tumeurs du sein précoces plutôt que la chirurgie",
-     "summary": "Un essai de phase III a fait état de succès pour une intervention ambulatoire qui congèle les tumeurs du sein à un stade précoce, comme alternative à la chirurgie.",
-     "why": "Option prometteuse pour de nombreux patients, mais limitée aux tumeurs à un stade précoce."
-    },
-    "ru": {
-     "title": "Исследование III фазы подтверждает: ранние опухоли молочной железы можно заморозить вместо операции",
-     "summary": "Исследование III фазы сообщило об успехе амбулаторной процедуры, при которой замораживаются опухоли молочной железы на ранней стадии, как альтернатива хирургическому вмешательству.",
-     "why": "Перспективный вариант для многих пациентов, но применимый только к опухолям на ранней стадии."
     }
    }
   }
