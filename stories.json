@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:11:47Z",
+ "updated": "2026-12-24T05:12:04Z",
  "sources": [
   "Positive News",
   "Good News Network",
@@ -7,14 +7,293 @@
   "ScienceDaily",
   "Mongabay",
   "The Better India",
+  "Anthropocene Magazine",
   "Grist",
-  "Africanews",
-  "Anthropocene Magazine"
+  "Africanews"
  ],
- "count": 137,
- "last_run": "run-20261223T0511Z.json",
- "note": "15 new, 45 skipped, 10 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 139,
+ "last_run": "run-20261224T0512Z.json",
+ "note": "15 new, 45 skipped, 13 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "an-kenya-declared-ebola-free-after-42-days-without-ne",
+   "title": "Kenya declared Ebola-free after 42 days without new cases",
+   "summary": "Kenya's government declared the country free of Ebola after 42 days with no new infections following the last patient's discharge.",
+   "why": "The outbreak has ended in Kenya, though it continues elsewhere.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
+   "score": 8,
+   "category": "Health",
+   "region": "Kenya",
+   "published": "2026-12-23T16:48:59Z",
+   "continent": "Africa",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Kenya es declara lliure d'ebola després de 42 dies sense casos nous",
+     "summary": "El govern de Kenya ha declarat el país lliure d'ebola després de 42 dies sense noves infeccions des de l'alta de l'últim pacient.",
+     "why": "El brot ha acabat a Kenya, tot i que continua en altres països."
+    },
+    "fr": {
+     "title": "Le Kenya déclaré exempt d'Ebola après 42 jours sans nouveaux cas",
+     "summary": "Le gouvernement kényan a déclaré le pays exempt d'Ebola après 42 jours sans nouvelle infection depuis la sortie du dernier patient.",
+     "why": "L'épidémie est terminée au Kenya, bien qu'elle se poursuive ailleurs."
+    },
+    "ru": {
+     "title": "Кения объявлена свободной от Эболы после 42 дней без новых случаев",
+     "summary": "Правительство Кении объявило страну свободной от Эболы после 42 дней без новых инфекций с момента выписки последнего пациента.",
+     "why": "Вспышка в Кении завершилась, хотя в других странах она продолжается."
+    }
+   }
+  },
+  {
+   "id": "tbi-fishers-and-women-along-bihar-s-gandak-river-help",
+   "title": "Fishers and women along Bihar's Gandak River help gharials recover",
+   "summary": "Local fishermen and women have helped the gharial population recover along the Gandak River through community conservation.",
+   "why": "Community-driven recovery of a critically endangered reptile.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
+   "score": 8,
+   "category": "Animals",
+   "region": "Bihar, India",
+   "published": "2026-12-23T13:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Pescadors i dones al llarg del riu Gandak, a Bihar, ajuden a recuperar els gavials",
+     "summary": "Pescadors i dones locals han ajudat a recuperar la població de gavials al llarg del riu Gandak mitjançant la conservació comunitària.",
+     "why": "Recuperació impulsada per la comunitat d'un rèptil en perill crític."
+    },
+    "fr": {
+     "title": "Pêcheurs et femmes du Gandak, dans le Bihar, aident les gavials à se rétablir",
+     "summary": "Des pêcheurs et des femmes locaux ont contribué au rétablissement de la population de gavials le long du fleuve Gandak grâce à une conservation menée par la communauté.",
+     "why": "Un rétablissement d'un reptile en danger critique, porté par les communautés."
+    },
+    "ru": {
+     "title": "Рыбаки и женщины на реке Гандак в Бихаре помогают восстанавливать популяцию гавиалов",
+     "summary": "Местные рыбаки и женщины помогли восстановить популяцию гавиалов вдоль реки Гандак благодаря природоохранной работе общины.",
+     "why": "Восстановление исчезающей рептилии, которое движется силами местного сообщества."
+    }
+   }
+  },
+  {
+   "id": "gnn-east-anglia-three-offshore-wind-farm-begins-supply",
+   "title": "East Anglia Three offshore wind farm begins supplying power",
+   "summary": "The East Anglia Three project has started generating electricity from its first 85 turbines and is billed as the world's largest offshore wind farm, set to power about one million UK homes.",
+   "why": "Large clean-energy capacity coming online, though full output is still ramping up.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+   "score": 7,
+   "category": "Energy",
+   "region": "United Kingdom",
+   "published": "2026-12-23T12:30:38Z",
+   "continent": "Europe",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "El parc eòlic marí East Anglia Three comença a subministrar electricitat",
+     "summary": "El projecte East Anglia Three ha començat a generar electricitat amb els seus primers 85 aerogeneradors i es presenta com el parc eòlic marí més gran del món, que ha de subministrar energia a un milió de llars del Regne Unit aproximadament.",
+     "why": "Entra en funcionament una gran capacitat d'energia neta, tot i que la producció completa encara s'està incrementant."
+    },
+    "fr": {
+     "title": "Le parc éolien offshore East Anglia Three commence à alimenter le réseau",
+     "summary": "Le projet East Anglia Three a commencé à produire de l'électricité grâce à ses 85 premières éoliennes ; présenté comme le plus grand parc éolien offshore au monde, il doit alimenter environ un million de foyers britanniques.",
+     "why": "Une grande capacité d'énergie propre entre en service, même si la production complète est encore en cours de montée en puissance."
+    },
+    "ru": {
+     "title": "Морская ветроэлектростанция East Anglia Three начала поставки электроэнергии",
+     "summary": "Проект East Anglia Three начал вырабатывать электроэнергию с помощью первых 85 турбин; его называют крупнейшей морской ветроэлектростанцией в мире, и она должна снабжать электричеством около миллиона домов в Великобритании.",
+     "why": "Вводится в строй крупная мощность чистой энергетики, хотя полная выработка ещё выходит на проектный уровень."
+    }
+   }
+  },
+  {
+   "id": "tbi-village-assemblies-in-india-use-legal-powers-to-pr",
+   "title": "Village assemblies in India use legal powers to protect forests",
+   "summary": "Gram sabhas in Odisha and elsewhere are using forest-rights law, as Niyamgiri villages did in rejecting a bauxite mine in 2013, and some now earn income from forest produce.",
+   "why": "Shows communities securing both forests and income.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/governance/gram-sabha-powers-odisha-telangana-mining-forest-rights-12939781",
+   "score": 7,
+   "category": "Society",
+   "region": "Odisha, India",
+   "published": "2026-12-23T11:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Les assemblees de pobles de l'Índia utilitzen poders legals per protegir els boscos",
+     "summary": "Les gram sabhas d'Odisha i d'altres llocs utilitzen la llei de drets forestals, com van fer els pobles de Niyamgiri el 2013 en rebutjar una mina de bauxita, i algunes ara obtenen ingressos dels productes forestals.",
+     "why": "Mostra com les comunitats aconsegueixen tant protegir els boscos com obtenir ingressos."
+    },
+    "fr": {
+     "title": "Les assemblées villageoises indiennes utilisent leurs pouvoirs juridiques pour protéger les forêts",
+     "summary": "Les gram sabhas d'Odisha et d'autres régions s'appuient sur la loi sur les droits forestiers, comme l'ont fait les villages de Niyamgiri en 2013 en rejetant une mine de bauxite, et certaines en tirent aujourd'hui des revenus grâce aux produits forestiers.",
+     "why": "Montre que les communautés parviennent à la fois à protéger les forêts et à en tirer un revenu."
+    },
+    "ru": {
+     "title": "Сельские собрания в Индии используют свои законные полномочия для защиты лесов",
+     "summary": "Грам-сабхи в Одише и других штатах опираются на закон о лесных правах, как это сделали жители деревень Ниямгири в 2013 году, отвергнув строительство бокситового рудника; некоторые из них теперь получают доход от лесной продукции.",
+     "why": "Показывает, что общины обеспечивают и сохранность лесов, и собственный доход."
+    }
+   }
+  },
+  {
+   "id": "mb-communities-in-mali-grow-native-forage-plant-to-fe",
+   "title": "Communities in Mali grow native forage plant to feed herds",
+   "summary": "Villages along Mali's Niger River are cultivating bourgou, a native aquatic plant, to feed their livestock.",
+   "why": "A local, nature-based solution supporting herders' livelihoods.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Mali",
+   "published": "2026-12-23T10:47:32Z",
+   "continent": "Africa",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Comunitats de Mali cultiven una planta forrera autòctona per alimentar els ramats",
+     "summary": "Pobles al llarg del riu Níger, a Mali, cultiven el bourgou, una planta aquàtica autòctona, per alimentar el seu bestiar.",
+     "why": "Una solució local basada en la natura que dona suport als mitjans de vida dels ramaders."
+    },
+    "fr": {
+     "title": "Des communautés du Mali cultivent une plante fourragère locale pour nourrir leurs troupeaux",
+     "summary": "Des villages le long du fleuve Niger, au Mali, cultivent le bourgou, une plante aquatique indigène, pour nourrir leur bétail.",
+     "why": "Une solution locale fondée sur la nature qui soutient les moyens de subsistance des éleveurs."
+    },
+    "ru": {
+     "title": "Общины в Мали выращивают местное кормовое растение для скота",
+     "summary": "Деревни на берегу реки Нигер в Мали выращивают бургу — местное водное растение — чтобы кормить свой скот.",
+     "why": "Местное решение на основе природы, которое поддерживает средства к существованию пастухов."
+    }
+   }
+  },
+  {
+   "id": "gr-climate-change-is-boosting-tree-photosynthesis-stu",
+   "title": "Climate change is boosting tree photosynthesis, study finds",
+   "summary": "A study estimates global tree photosynthesis rose about 25 percent from 1901 to 2014, helped by rising carbon dioxide.",
+   "why": "Some natural help absorbing carbon, but not a fix for warming.",
+   "source": "Grist",
+   "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-23T09:00:00Z",
+   "continent": "Global",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "El canvi climàtic potencia la fotosíntesi dels arbres, segons un estudi",
+     "summary": "Un estudi estima que la fotosíntesi dels arbres a escala mundial va augmentar un 25 per cent entre 1901 i 2014, afavorida per l'augment del diòxid de carboni.",
+     "why": "Una mica d'ajuda natural per absorbir carboni, però no és una solució per a l'escalfament."
+    },
+    "fr": {
+     "title": "Le changement climatique stimule la photosynthèse des arbres, selon une étude",
+     "summary": "Une étude estime que la photosynthèse des arbres à l'échelle mondiale a augmenté d'environ 25 % entre 1901 et 2014, grâce à la hausse du dioxyde de carbone.",
+     "why": "Une aide naturelle pour absorber le carbone, mais pas une solution au réchauffement."
+    },
+    "ru": {
+     "title": "Изменение климата усиливает фотосинтез деревьев, показало исследование",
+     "summary": "По оценкам исследования, глобальный фотосинтез деревьев вырос примерно на 25 процентов в период с 1901 по 2014 год, что связано с ростом содержания углекислого газа в атмосфере.",
+     "why": "Некоторая природная помощь в поглощении углерода, но не решение проблемы потепления."
+    }
+   }
+  },
+  {
+   "id": "tbi-native-bees-raise-mustard-seed-yields-in-west-beng",
+   "title": "Native bees raise mustard seed yields in West Bengal study",
+   "summary": "A 2026 West Bengal study found that native bees, including stingless bees, can increase mustard seed yield.",
+   "why": "Useful evidence linking pollinator protection to farm output.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/how-bees-improve-mustard-crop-yield-india-pollination-12939402",
+   "score": 6,
+   "category": "Environment",
+   "region": "West Bengal, India",
+   "published": "2026-12-23T08:25:57Z",
+   "continent": "Asia",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Les abelles autòctones augmenten el rendiment de la llavor de mostassa, segons un estudi a Bengala Occidental",
+     "summary": "Un estudi del 2026 a Bengala Occidental ha descobert que les abelles autòctones, incloses les abelles sense fibló, poden augmentar el rendiment de la llavor de mostassa.",
+     "why": "Evidència útil que vincula la protecció dels pol·linitzadors amb la producció agrícola."
+    },
+    "fr": {
+     "title": "Les abeilles indigènes augmentent le rendement des graines de moutarde, selon une étude au Bengale-Occidental",
+     "summary": "Une étude de 2026 menée au Bengale-Occidental a montré que les abeilles indigènes, y compris les abeilles sans dard, peuvent accroître le rendement des graines de moutarde.",
+     "why": "Des données utiles qui relient la protection des pollinisateurs à la production agricole."
+    },
+    "ru": {
+     "title": "Местные пчёлы повышают урожайность семян горчицы, показало исследование в Западной Бенгалии",
+     "summary": "Исследование 2026 года в Западной Бенгалии показало, что местные пчёлы, в том числе безжальные пчёлы, могут повысить урожайность семян горчицы.",
+     "why": "Полезные данные, связывающие защиту опылителей с сельскохозяйственным производством."
+    }
+   }
+  },
+  {
+   "id": "tbi-uttar-pradesh-school-teaches-farming-and-academics",
+   "title": "Uttar Pradesh school teaches farming and academics to 75 girls",
+   "summary": "The Good Harvest School in Paschim Gaon teaches girls both academics and farming, including seed banks and poultry.",
+   "why": "A small local school expanding girls' skills and opportunities.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
+   "score": 6,
+   "category": "Society",
+   "region": "Uttar Pradesh, India",
+   "published": "2026-12-23T06:30:38Z",
+   "continent": "Asia",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Una escola de l'Uttar Pradesh ensenya agricultura i matèries acadèmiques a 75 noies",
+     "summary": "La Good Harvest School de Paschim Gaon ensenya a les noies tant matèries acadèmiques com agricultura, incloent-hi bancs de llavors i avicultura.",
+     "why": "Una petita escola local que amplia les habilitats i les oportunitats de les noies."
+    },
+    "fr": {
+     "title": "Une école de l'Uttar Pradesh enseigne l'agriculture et les matières académiques à 75 filles",
+     "summary": "La Good Harvest School de Paschim Gaon enseigne aux filles à la fois les matières académiques et l'agriculture, notamment les banques de semences et l'élevage de volailles.",
+     "why": "Une petite école locale qui élargit les compétences et les perspectives des filles."
+    },
+    "ru": {
+     "title": "Школа в Уттар-Прадеше обучает 75 девочек земледелию и школьным предметам",
+     "summary": "Школа Good Harvest в Пасчим-Гаоне обучает девочек и общеобразовательным предметам, и сельскому хозяйству, включая банки семян и птицеводство.",
+     "why": "Небольшая местная школа, которая расширяет навыки и возможности девочек."
+    }
+   }
+  },
+  {
+   "id": "mb-former-shark-hunters-in-eastern-indonesia-become-s",
+   "title": "Former shark hunters in eastern Indonesia become shark guardians",
+   "summary": "Thresher Shark Indonesia works with coastal fishers who once hunted sharks to protect them instead.",
+   "why": "Community-led conservation that shifts livelihoods away from hunting.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Indonesia",
+   "published": "2026-12-23T03:00:21Z",
+   "continent": "Asia",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Antics caçadors de taurons de l'est d'Indonèsia es converteixen en guardians dels taurons",
+     "summary": "Thresher Shark Indonesia treballa amb pescadors costaners que antigament caçaven taurons per protegir-los en lloc de caçar-los.",
+     "why": "Conservació liderada per la comunitat que canvia els mitjans de vida lluny de la caça."
+    },
+    "fr": {
+     "title": "D'anciens chasseurs de requins de l'est de l'Indonésie deviennent gardiens des requins",
+     "summary": "Thresher Shark Indonesia travaille avec des pêcheurs côtiers qui chassaient autrefois les requins pour les protéger à la place.",
+     "why": "Une conservation menée par les communautés, qui détourne les moyens de subsistance de la chasse."
+    },
+    "ru": {
+     "title": "Бывшие охотники на акул на востоке Индонезии становятся их защитниками",
+     "summary": "Thresher Shark Indonesia работает с прибрежными рыбаками, которые раньше охотились на акул, чтобы вместо этого защищать их.",
+     "why": "Природоохранная работа, которую ведёт местное сообщество и которая переводит средства к существованию с охоты на другие занятия."
+    }
+   }
+  },
   {
    "id": "tbi-ekosight-portable-soil-test-kit",
    "title": "Portable soil test kit gives Indian farmers results in one hour",
@@ -43,6 +322,130 @@
      "title": "Портативный набор для анализа почвы дает индийским фермерам результаты за один час",
      "summary": "Компания Ekosight Technologies создала портативный набор, который анализирует почву примерно за час и помогает более чем 20 000 фермеров выбирать подходящие удобрения.",
      "why": "Практичный инструмент, который уже помогает многим фермерам."
+    }
+   }
+  },
+  {
+   "id": "mb-bangladesh-dove-numbers-rise-after-air-rifle-ban",
+   "title": "Bangladesh dove numbers rise after air rifle ban",
+   "summary": "Dove populations in Bangladesh have grown since the government banned airguns in December 2021, though hunting and conflict continue.",
+   "why": "A policy visibly helping birds, with problems remaining.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Bangladesh",
+   "published": "2026-12-23T02:41:29Z",
+   "continent": "Asia",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Augmenta el nombre de tórtores a Bangladesh després de la prohibició de les carabines d'aire comprimit",
+     "summary": "Les poblacions de tórtores a Bangladesh han crescut des que el govern va prohibir les carabines d'aire comprimit el desembre del 2021, tot i que la caça i els conflictes continuen.",
+     "why": "Una política que ajuda visiblement els ocells, amb problemes que encara persisteixen."
+    },
+    "fr": {
+     "title": "Les populations de tourterelles augmentent au Bangladesh après l'interdiction des carabines à air comprimé",
+     "summary": "Les populations de tourterelles du Bangladesh ont augmenté depuis que le gouvernement a interdit les carabines à air comprimé en décembre 2021, bien que la chasse et les conflits se poursuivent.",
+     "why": "Une politique qui aide visiblement les oiseaux, même si des problèmes subsistent."
+    },
+    "ru": {
+     "title": "Численность голубей в Бангладеш растёт после запрета пневматических винтовок",
+     "summary": "Популяции голубей в Бангладеш выросли с тех пор, как в декабре 2021 года правительство запретило пневматическое оружие, однако охота и конфликты продолжаются.",
+     "why": "Политика, которая заметно помогает птицам, хотя проблемы сохраняются."
+    }
+   }
+  },
+  {
+   "id": "gnn-drowned-ancient-forests-off-mozambique-now-shelter",
+   "title": "Drowned ancient forests off Mozambique now shelter marine life",
+   "summary": "Forests that grew on Mozambique's coast thousands of years ago now lie under the sea and have become peat reefs with rich fish diversity.",
+   "why": "A surprising new habitat for marine life, but a discovery rather than a protection effort.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Mozambique",
+   "published": "2026-12-22T19:30:06Z",
+   "continent": "Africa",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Els antics boscos submergits davant Moçambic ara acullen la vida marina",
+     "summary": "Els boscos que van créixer fa milers d'anys a la costa de Moçambic ara són sota el mar i s'han convertit en esculls de torba amb una gran diversitat de peixos.",
+     "why": "Un hàbitat sorprenent per a la vida marina, però és un descobriment i no pas una iniciativa de protecció."
+    },
+    "fr": {
+     "title": "Les anciennes forêts submergées au large du Mozambique abritent désormais la vie marine",
+     "summary": "Les forêts qui poussaient sur la côte du Mozambique il y a des milliers d'années se trouvent aujourd'hui sous la mer et sont devenues des récifs de tourbe riches en diversité de poissons.",
+     "why": "Un habitat inattendu pour la vie marine, mais il s'agit d'une découverte et non d'une démarche de protection."
+    },
+    "ru": {
+     "title": "Затопленные древние леса у побережья Мозамбика стали убежищем морских организмов",
+     "summary": "Леса, которые тысячи лет назад росли на побережье Мозамбика, теперь находятся под водой и превратились в торфяные рифы с богатым разнообразием рыб.",
+     "why": "Неожиданная новая среда обитания морских организмов, но это открытие, а не результат природоохранных мер."
+    }
+   }
+  },
+  {
+   "id": "mb-young-maasai-warriors-compete-in-olympic-style-gam",
+   "title": "Young Maasai warriors compete in Olympic-style games instead of hunting lions",
+   "summary": "At least 140 young Maasai took part in the seventh Maasai Olympics in Kimana, Kenya, an event that replaces lion killing as a test of prowess.",
+   "why": "A cultural shift that protects lions and keeps tradition alive.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+   "score": 7,
+   "category": "Culture",
+   "region": "Kenya",
+   "published": "2026-12-22T18:34:59Z",
+   "continent": "Africa",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Joves guerrers masai competeixen en uns jocs d'estil olímpic en lloc de caçar lleons",
+     "summary": "Almenys 140 joves masai van participar en la setena edició dels Jocs Olímpics Masai a Kimana (Kenya), un esdeveniment que substitueix la caça de lleons com a prova de destresa.",
+     "why": "Un canvi cultural que protegeix els lleons i manté viva la tradició."
+    },
+    "fr": {
+     "title": "De jeunes guerriers maasaï s'affrontent lors de jeux de type olympique au lieu de chasser les lions",
+     "summary": "Au moins 140 jeunes Maasaï ont participé à la septième édition des Jeux olympiques maasaï à Kimana, au Kenya, un événement qui remplace la mise à mort de lions comme épreuve d'habileté.",
+     "why": "Un changement culturel qui protège les lions et préserve la tradition."
+    },
+    "ru": {
+     "title": "Молодые воины масаи соревнуются в играх по образцу Олимпиады вместо охоты на львов",
+     "summary": "Не менее 140 молодых масаи приняли участие в седьмых Олимпийских играх масаи в Кимане (Кения) — мероприятии, которое заменяет убийство львов как испытание доблести.",
+     "why": "Культурный сдвиг, который защищает львов и сохраняет традицию."
+    }
+   }
+  },
+  {
+   "id": "mb-new-forestry-rules-may-help-tasmania-s-critically",
+   "title": "New forestry rules may help Tasmania's critically threatened swift parrot",
+   "summary": "The swift parrot nests only in hollow-bearing Tasmanian trees; new forestry rules could change its prospects, though it is unclear how much.",
+   "why": "Species still at risk, with some chance of improved protection.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Tasmania, Australia",
+   "published": "2026-12-22T15:08:59Z",
+   "continent": "Oceania",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Les noves normes forestals poden beneficiar el lloro veloç de Tasmània, en perill crític",
+     "summary": "El lloro veloç només nia en arbres de Tasmània amb cavitats; les noves normes forestals podrien canviar-ne les perspectives, tot i que no està clar fins a quin punt.",
+     "why": "Una espècie encara en risc, amb alguna possibilitat de millorar la protecció."
+    },
+    "fr": {
+     "title": "De nouvelles règles forestières pourraient aider la perruche rapide, en danger critique en Tasmanie",
+     "summary": "La perruche rapide ne niche que dans les arbres à cavités de Tasmanie ; de nouvelles règles forestières pourraient modifier ses perspectives, mais on ignore dans quelle mesure.",
+     "why": "Une espèce toujours menacée, avec une certaine chance d'une meilleure protection."
+    },
+    "ru": {
+     "title": "Новые лесные правила могут помочь исчезающему попугаю-стрижу на Тасмании",
+     "summary": "Попугай-стриж гнездится только в дуплистых деревьях Тасмании; новые лесные правила могут изменить его перспективы, но неясно, насколько существенно.",
+     "why": "Вид по-прежнему находится под угрозой, но есть шанс на улучшение защиты."
     }
    }
   },
@@ -167,6 +570,68 @@
      "title": "Учёная из Пуны превращает сельскохозяйственные отходы в топливо для готовки",
      "summary": "Доктор Приядаршини Карве разработала печь, которая превращает сухие органические отходы в биоуголь — топливо для готовки, альтернативу сжиганию листвы.",
      "why": "Полезная местная инновация, сокращающая сжигание отходов; масштаб пока небольшой."
+    }
+   }
+  },
+  {
+   "id": "mb-giant-african-rats-trained-to-sniff-out-wildlife-t",
+   "title": "Giant African rats trained to sniff out wildlife trafficking",
+   "summary": "APOPO is training African giant pouched rats to detect wildlife products at ports and airports, and demonstrated their skills at a California zoo.",
+   "why": "A promising tool against trafficking, still being rolled out.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
+   "score": 6,
+   "category": "Animals",
+   "region": "California, USA",
+   "published": "2026-12-21T21:03:42Z",
+   "continent": "North America",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Rates gegantes africanes entrenades per detectar el tràfic de fauna salvatge",
+     "summary": "APOPO entrena rates gegants africanes amb bossa per detectar productes de fauna salvatge als ports i aeroports, i n'ha demostrat les habilitats en un zoo de Califòrnia.",
+     "why": "Una eina prometedora contra el tràfic, encara en procés d'implantació."
+    },
+    "fr": {
+     "title": "Des rats géants d'Afrique dressés pour détecter le trafic d'espèces sauvages",
+     "summary": "APOPO dresse des rats géants d'Afrique à pochette pour détecter des produits issus de la faune sauvage dans les ports et les aéroports, et en a fait la démonstration dans un zoo de Californie.",
+     "why": "Un outil prometteur contre le trafic, encore en cours de déploiement."
+    },
+    "ru": {
+     "title": "Гигантских африканских крыс обучают находить контрабанду дикой фауны",
+     "summary": "APOPO обучает гигантских африканских сумчатых крыс обнаруживать продукцию из диких животных в портах и аэропортах и продемонстрировала их навыки в зоопарке Калифорнии.",
+     "why": "Перспективный инструмент борьбы с контрабандой, который пока внедряется."
+    }
+   }
+  },
+  {
+   "id": "sd-boosting-one-protein-helps-mouse-brains-clear-alzh",
+   "title": "Boosting one protein helps mouse brains clear Alzheimer's plaques",
+   "summary": "In mice, raising levels of a single protein led the brain's support cells to remove existing Alzheimer's-related plaques.",
+   "why": "Promising but only in mice, so human benefit is distant.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-21T12:31:27Z",
+   "continent": "Global",
+   "added": "2026-12-24T05:12:04Z",
+   "i18n": {
+    "ca": {
+     "title": "Potenciar una sola proteïna ajuda els cervells de ratolí a eliminar les plaques d'Alzheimer",
+     "summary": "En ratolins, l'augment dels nivells d'una sola proteïna va fer que les cèl·lules de suport del cervell eliminessin les plaques existents relacionades amb l'Alzheimer.",
+     "why": "Prometedor però només en ratolins, de manera que el benefici per a les persones encara és lluny."
+    },
+    "fr": {
+     "title": "Booster une seule protéine aide le cerveau de souris à éliminer les plaques d'Alzheimer",
+     "summary": "Chez la souris, l'augmentation du taux d'une seule protéine a conduit les cellules de soutien du cerveau à éliminer les plaques existantes liées à la maladie d'Alzheimer.",
+     "why": "Prometteur, mais uniquement chez la souris ; le bénéfice pour l'humain reste lointain."
+    },
+    "ru": {
+     "title": "Повышение уровня одного белка помогает мозгу мышей очищаться от бляшек Альцгеймера",
+     "summary": "У мышей повышение уровня одного белка заставило клетки поддержки мозга удалять существующие бляшки, связанные с болезнью Альцгеймера.",
+     "why": "Перспективно, но пока только на мышах, поэтому польза для людей пока далека."
     }
    }
   },
@@ -3856,409 +4321,6 @@
      "title": "Заповедник тигров Вальмики в Бихаре отмечен наградой: численность тигров выросла с 10 до 54",
      "summary": "Заповедник тигров Вальмики занял второе место в национальной номинации по сохранению коридоров на премии TOFT 2026; за это время популяция тигров выросла с 10 до 54 особей.",
      "why": "Явное восстановление популяции исчезающего вида благодаря охране."
-    }
-   }
-  },
-  {
-   "id": "an-kivu-fashion-week-ebola-awareness",
-   "title": "Kivu Fashion Week designer uses runway to raise Ebola awareness",
-   "summary": "At Kivu Fashion Week in Goma, designer Junior Dibizo showed outfits designed to raise awareness of Ebola.",
-   "why": "Creative public-health awareness, with a serious backdrop.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/14/designer-turns-dr-congos-kivu-fashion-week-runway-into-ebola-warning/",
-   "score": 5,
-   "category": "Health",
-   "region": "DR Congo",
-   "published": "2026-12-14T11:04:26Z",
-   "continent": "Africa",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Un dissenyador de la Kivu Fashion Week fa servir la passarel·la per sensibilitzar sobre l'ebola",
-     "summary": "A la Kivu Fashion Week de Goma, el dissenyador Junior Dibizo va presentar vestits pensats per sensibilitzar sobre l'ebola.",
-     "why": "Sensibilització creativa en salut pública, amb un rerefons greu."
-    },
-    "fr": {
-     "title": "Lors de la Kivu Fashion Week, un créateur utilise le défilé pour sensibiliser à Ebola",
-     "summary": "À la Kivu Fashion Week de Goma, le créateur Junior Dibizo a présenté des tenues conçues pour sensibiliser à la maladie à virus Ebola.",
-     "why": "Sensibilisation créative à la santé publique, dans un contexte grave."
-    },
-    "ru": {
-     "title": "Дизайнер Kivu Fashion Week использует подиум, чтобы привлечь внимание к Эболе",
-     "summary": "На Kivu Fashion Week в Гоме дизайнер Жюниор Дибизо показал наряды, созданные для повышения осведомлённости об Эболе.",
-     "why": "Творческое информирование в области общественного здравоохранения на фоне серьёзной ситуации."
-    }
-   }
-  },
-  {
-   "id": "an-lagos-pet-carnival",
-   "title": "Lagos pet carnival highlights changing attitudes toward animals",
-   "summary": "Hundreds of Nigerians brought dogs, cats, snakes, birds and horses to a pet event in Lagos.",
-   "why": "Small but positive cultural shift.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/14/lagos-pet-carnival-spotlights-changing-attitudes-toward-animals/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Lagos, Nigeria",
-   "published": "2026-12-14T10:08:17Z",
-   "continent": "Africa",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "El carnaval de mascotes de Lagos reflecteix un canvi d'actitud envers els animals",
-     "summary": "Centenars de nigerians van portar gossos, gats, serps, ocells i cavalls a un esdeveniment de mascotes a Lagos.",
-     "why": "Un canvi cultural petit però positiu."
-    },
-    "fr": {
-     "title": "Un carnaval des animaux de compagnie à Lagos met en lumière l'évolution des mentalités envers les animaux",
-     "summary": "Des centaines de Nigérians ont amené chiens, chats, serpents, oiseaux et chevaux à un événement consacré aux animaux de compagnie à Lagos.",
-     "why": "Un changement culturel modeste mais positif."
-    },
-    "ru": {
-     "title": "Карнавал домашних животных в Лагосе отражает меняющееся отношение к животным",
-     "summary": "Сотни нигерийцев привели собак, кошек, змей, птиц и лошадей на мероприятие для домашних животных в Лагосе.",
-     "why": "Небольшой, но позитивный культурный сдвиг."
-    }
-   }
-  },
-  {
-   "id": "an-somali-airlines-resumes-flying",
-   "title": "Somali Airlines resumes flights after 35 years",
-   "summary": "Somalia's flag carrier has resumed flying, 35 years after operations stopped when civil war began.",
-   "why": "A symbolic step in national recovery.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/14/somali-airlines-resumes-flying-after-a-35-year-absence/",
-   "score": 7,
-   "category": "Society",
-   "region": "Somalia",
-   "published": "2026-12-14T08:54:09Z",
-   "continent": "Africa",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Somali Airlines reprèn els vols després de 35 anys",
-     "summary": "La companyia de bandera de Somàlia ha reprès els vols, 35 anys després que s'aturessin les operacions quan va començar la guerra civil.",
-     "why": "Un pas simbòlic en la recuperació nacional."
-    },
-    "fr": {
-     "title": "Somali Airlines reprend ses vols après 35 ans d'interruption",
-     "summary": "La compagnie aérienne nationale de Somalie a repris ses vols, 35 ans après l'arrêt de ses activités au début de la guerre civile.",
-     "why": "Une étape symbolique dans le relèvement du pays."
-    },
-    "ru": {
-     "title": "Somali Airlines возобновила полёты спустя 35 лет",
-     "summary": "Национальный авиаперевозчик Сомали возобновил полёты через 35 лет после прекращения деятельности с началом гражданской войны.",
-     "why": "Символический шаг в восстановлении страны."
-    }
-   }
-  },
-  {
-   "id": "gnn-koalas-return-brisbane-reserve",
-   "title": "Koalas thrive again in a Brisbane reserve after reintroduction",
-   "summary": "A University of Queensland program introduced female koalas to a Brisbane reserve, and the population has grown since.",
-   "why": "A local conservation success for a threatened species.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Queensland, Australia",
-   "published": "2026-12-14T08:00:00Z",
-   "continent": "Oceania",
-   "added": "2026-12-18T05:12:20Z",
-   "i18n": {
-    "ca": {
-     "title": "Els coales tornen a prosperar en una reserva de Brisbane després de la reintroducció",
-     "summary": "Un programa de la Universitat de Queensland va introduir coales femelles en una reserva de Brisbane, i la població ha crescut des de llavors.",
-     "why": "Un èxit de conservació local per a una espècie amenaçada."
-    },
-    "fr": {
-     "title": "Les koalas prospèrent à nouveau dans une réserve de Brisbane après leur réintroduction",
-     "summary": "Un programme de l'Université du Queensland a introduit des koalas femelles dans une réserve de Brisbane, et la population a depuis augmenté.",
-     "why": "Un succès local de conservation pour une espèce menacée."
-    },
-    "ru": {
-     "title": "Коалы вновь процветают в заказнике Брисбена после реинтродукции",
-     "summary": "Программа Квинслендского университета выпустила самок коал в заказник Брисбена, и с тех пор их популяция выросла.",
-     "why": "Местный успех в охране находящегося под угрозой вида."
-    }
-   }
-  },
-  {
-   "id": "gnn-hanalei-ridge-permanent-preserve",
-   "title": "Hanalei Bay ridge once planned for a resort becomes a permanent preserve",
-   "summary": "A ridge above Hanalei Bay on Kauai, once slated for an 86-unit resort, is now permanently protected, safeguarding a fishpond and its surroundings.",
-   "why": "Permanent protection of a culturally and ecologically important site.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Hawaii, USA",
-   "published": "2026-12-14T08:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-18T05:12:20Z",
-   "i18n": {
-    "ca": {
-     "title": "La carena sobre la badia de Hanalei, prevista per a un hotel, esdevé una reserva permanent",
-     "summary": "Una carena sobre la badia de Hanalei, a Kauai, que estava destinada a un complex de 86 unitats, queda ara protegida de manera permanent i salvaguarda un estany de pesca i el seu entorn.",
-     "why": "Protecció permanent d'un lloc de gran importància cultural i ecològica."
-    },
-    "fr": {
-     "title": "Une crête surplombant la baie de Hanalei, prévue pour un complexe hôtelier, devient une réserve permanente",
-     "summary": "Une crête au-dessus de la baie de Hanalei, à Kauai, initialement destinée à un complexe de 86 unités, est désormais protégée de manière permanente, préservant un vivier traditionnel et ses alentours.",
-     "why": "Protection permanente d'un site d'une grande importance culturelle et écologique."
-    },
-    "ru": {
-     "title": "Хребет над бухтой Ханалеи, который планировали отдать под курорт, становится постоянным заповедником",
-     "summary": "Хребет над бухтой Ханалеи на Кауаи, где планировался курорт на 86 номеров, теперь находится под постоянной охраной, что защищает рыбный пруд и его окрестности.",
-     "why": "Постоянная защита объекта большого культурного и экологического значения."
-    }
-   }
-  },
-  {
-   "id": "mb-long-lost-crab-durban-mangrove",
-   "title": "Long-lost crab recorded in a Durban mangrove reserve",
-   "summary": "Camera traps recorded the inverse fiddler crab in a Durban mangrove reserve, the first confirmed sighting in South Africa in years, suggesting restoration is working.",
-   "why": "A recovery sign for mangrove habitat.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
-   "score": 7,
-   "category": "Environment",
-   "region": "South Africa",
-   "published": "2026-12-14T06:22:27Z",
-   "continent": "Africa",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Un cranc desaparegut fa temps és registrat en una reserva de manglars de Durban",
-     "summary": "Càmeres de fototrampeig han registrat el cranc violinista invers en una reserva de manglars de Durban, el primer avistament confirmat a Sud-àfrica en anys, cosa que suggereix que la restauració funciona.",
-     "why": "Un senyal de recuperació de l'hàbitat de manglar."
-    },
-    "fr": {
-     "title": "Un crabe longtemps disparu repéré dans une réserve de mangroves à Durban",
-     "summary": "Des pièges photographiques ont enregistré le crabe-violon inverse dans une réserve de mangroves de Durban, première observation confirmée en Afrique du Sud depuis des années, ce qui laisse penser que la restauration porte ses fruits.",
-     "why": "Signe de rétablissement pour l'habitat des mangroves."
-    },
-    "ru": {
-     "title": "Давно пропавший краб зафиксирован в мангровом заповеднике Дурбана",
-     "summary": "Фотоловушки зафиксировали инверсного краба-скрипача в мангровом заповеднике Дурбана — первое подтверждённое наблюдение в ЮАР за несколько лет, что указывает на успешность восстановления.",
-     "why": "Признак восстановления мангровой среды обитания."
-    }
-   }
-  },
-  {
-   "id": "tbi-telangana-bharosa-centres",
-   "title": "Telangana's Bharosa centres support a young abuse survivor",
-   "summary": "A 21-year-old survivor of childhood abuse received counselling and legal support through Telangana's Bharosa centres, which back survivors beyond filing a police report.",
-   "why": "Local support system helping survivors, though scale is limited.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
-   "score": 7,
-   "category": "Society",
-   "region": "Telangana, India",
-   "published": "2026-12-14T00:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-14T05:12:18Z",
-   "i18n": {
-    "ca": {
-     "title": "Els centres Bharosa de Telangana donen suport a una persona jove supervivent d'abusos infantils",
-     "summary": "Una persona de 21 anys, supervivent d'abusos infantils, ha rebut assessorament i suport legal dels centres Bharosa de Telangana, que ofereixen acompanyament més enllà de la denúncia policial.",
-     "why": "Sistema de suport local que ajuda les víctimes, tot i que el seu abast és limitat."
-    },
-    "fr": {
-     "title": "Les centres Bharosa du Telangana soutiennent un jeune survivant d'abus",
-     "summary": "Un survivant d'abus subis pendant l'enfance, âgé de 21 ans, a bénéficié de conseils et d'une aide juridique grâce aux centres Bharosa du Telangana, qui accompagnent les victimes au-delà du dépôt de plainte.",
-     "why": "Dispositif local qui aide les survivants, mais dont la portée reste limitée."
-    },
-    "ru": {
-     "title": "Центры Bharosa в Телангане оказывают поддержку человеку, пережившему насилие в детстве",
-     "summary": "Человеку в возрасте 21 года, пережившему насилие в детстве, центры Bharosa в Телангане оказали консультации и юридическую поддержку, выходящую за рамки подачи заявления в полицию.",
-     "why": "Местная система поддержки, помогающая пострадавшим, но её масштаб ограничен."
-    }
-   }
-  },
-  {
-   "id": "gnn-la-wildlife-crossing-opens",
-   "title": "California opens huge wildlife crossing over Highway 101",
-   "summary": "California opened the Wallis Annenberg Wildlife Crossing, an overpass spanning ten lanes of Highway 101 near Los Angeles, to reconnect animal habitat.",
-   "why": "Concrete infrastructure that should reduce roadkill and genetic isolation.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
-   "score": 7,
-   "category": "Animals",
-   "region": "California, USA",
-   "published": "2026-12-13T15:00:18Z",
-   "continent": "North America",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Califòrnia obre un gran pas per a la fauna sobre l'autopista 101",
-     "summary": "Califòrnia ha obert el Wallis Annenberg Wildlife Crossing, un pas elevat que travessa deu carrils de l'autopista 101 prop de Los Angeles, per reconnectar l'hàbitat dels animals.",
-     "why": "Infraestructura de formigó que hauria de reduir els atropellaments i l'aïllament genètic."
-    },
-    "fr": {
-     "title": "La Californie inaugure un vaste passage à faune au-dessus de la Highway 101",
-     "summary": "La Californie a inauguré le Wallis Annenberg Wildlife Crossing, un pont surplombant dix voies de la Highway 101 près de Los Angeles, afin de reconnecter les habitats animaux.",
-     "why": "Infrastructure en béton qui devrait réduire les collisions routières et l'isolement génétique."
-    },
-    "ru": {
-     "title": "В Калифорнии открыли огромный переход для диких животных через шоссе 101",
-     "summary": "В Калифорнии открыт Wallis Annenberg Wildlife Crossing — надземный переход над десятью полосами шоссе 101 недалеко от Лос-Анджелеса, призванный восстановить связь между местами обитания животных.",
-     "why": "Бетонная инфраструктура, которая должна сократить количество наездов на животных и генетическую изоляцию популяций."
-    }
-   }
-  },
-  {
-   "id": "an-maasai-warriors-swap-hunting-for-sports-medals",
-   "title": "Maasai warriors swap hunting for sports at the Maasai Olympics",
-   "summary": "At Kenya's Kimana Conservancy, warriors compete in athletics instead of hunting lions, which has shifted local attitudes toward wildlife.",
-   "why": "Community-led conservation with local effect.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/13/maasai-warriors-trading-hunting-for-sports-medals-in-conservation-push/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Kenya",
-   "published": "2026-12-13T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Guerrers masai canvien la caça per l'esport als Maasai Olympics",
-     "summary": "Al Kimana Conservancy de Kenya, els guerrers competeixen en atletisme en lloc de caçar lleons, cosa que ha canviat l'actitud de la comunitat local envers la fauna.",
-     "why": "Conservació liderada per la comunitat, amb efecte local."
-    },
-    "fr": {
-     "title": "Des guerriers maasaï troquent la chasse contre le sport lors des Maasai Olympics",
-     "summary": "Dans la Kimana Conservancy au Kenya, des guerriers participent à des épreuves d'athlétisme plutôt que de chasser les lions, ce qui a fait évoluer les mentalités locales envers la faune.",
-     "why": "Conservation menée par la communauté, avec un effet local."
-    },
-    "ru": {
-     "title": "Воины масаи променяли охоту на спорт на «Олимпиаде масаи»",
-     "summary": "В заповеднике Кимана в Кении воины соревнуются в лёгкой атлетике вместо охоты на львов, что изменило отношение местных жителей к диким животным.",
-     "why": "Сохранение природы, которое инициирует община, с ощутимым местным эффектом."
-    }
-   }
-  },
-  {
-   "id": "an-rabat-promotes-reading-world-book-capital",
-   "title": "Rabat sets up small public libraries as World Book Capital",
-   "summary": "After being named UNESCO World Book Capital 2026, Rabat placed small public libraries across the city to encourage reading.",
-   "why": "Positive cultural initiative with modest reach.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/13/reading-takes-over-rabat-unesco-world-book-capital-2026/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Morocco",
-   "published": "2026-12-13T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Rabat instal·la petites biblioteques públiques com a Capital Mundial del Llibre",
-     "summary": "Després de ser nomenada Capital Mundial del Llibre 2026 per la UNESCO, Rabat ha distribuït petites biblioteques públiques per la ciutat per fomentar la lectura.",
-     "why": "Iniciativa cultural positiva, amb un abast modest."
-    },
-    "fr": {
-     "title": "Rabat installe de petites bibliothèques publiques en tant que Capitale mondiale du livre",
-     "summary": "Après avoir été nommée Capitale mondiale du livre 2026 par l'UNESCO, Rabat a installé de petites bibliothèques publiques dans toute la ville pour encourager la lecture.",
-     "why": "Initiative culturelle positive, à portée modeste."
-    },
-    "ru": {
-     "title": "Рабат открывает небольшие общественные библиотеки в статусе Всемирной столицы книги",
-     "summary": "Получив звание Всемирной столицы книги 2026 по версии ЮНЕСКО, Рабат разместил по всему городу небольшие общественные библиотеки, чтобы поощрять чтение.",
-     "why": "Позитивная культурная инициатива с ограниченным охватом."
-    }
-   }
-  },
-  {
-   "id": "an-serbia-volunteer-vets-care-for-rescued-dogs",
-   "title": "Volunteer vets treat dogs rescued after Serbian factory blasts",
-   "summary": "Volunteer veterinarians are caring for dogs rescued from Barič after explosions at the Prva Iskra factory that killed 13 people.",
-   "why": "Kindness after a tragedy, but the event itself was deadly.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Serbia",
-   "published": "2026-12-13T12:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Veterinaris voluntaris tracten gossos rescatats després de les explosions en una fàbrica de Sèrbia",
-     "summary": "Veterinaris voluntaris cuiden gossos rescatats a Barič després de les explosions a la fàbrica Prva Iskra, que van causar la mort de 13 persones.",
-     "why": "Gest de solidaritat després d'una tragèdia, però el succés va ser mortal."
-    },
-    "fr": {
-     "title": "Des vétérinaires bénévoles soignent des chiens sauvés après les explosions d'une usine serbe",
-     "summary": "Des vétérinaires bénévoles s'occupent de chiens recueillis à Barič après les explosions de l'usine Prva Iskra, qui ont fait 13 morts.",
-     "why": "Un geste de solidarité après un drame, mais l'événement a été meurtrier."
-    },
-    "ru": {
-     "title": "Волонтёры-ветеринары выхаживают собак, спасённых после взрывов на сербском заводе",
-     "summary": "Волонтёры-ветеринары ухаживают за собаками, спасёнными в Бариче после взрывов на заводе «Прва Искра», в которых погибли 13 человек.",
-     "why": "Проявление доброты после трагедии, но само событие унесло жизни."
-    }
-   }
-  },
-  {
-   "id": "an-budapest-santa-speedo-run-charity",
-   "title": "Runners in Santa hats and swimwear raise money in Budapest",
-   "summary": "About 100 people took part in the 23rd Santa Speedo Run through Budapest, a charity event held in the cold.",
-   "why": "Cheerful local charity event.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest/",
-   "score": 6,
-   "category": "Society",
-   "region": "Hungary",
-   "published": "2026-12-13T12:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Corredors amb barrets de Pare Noel i banyadors recapten diners a Budapest",
-     "summary": "Unes 100 persones van participar en la 23a Santa Speedo Run per Budapest, una cursa benèfica que es va celebrar amb fred.",
-     "why": "Acte benèfic local i alegre."
-    },
-    "fr": {
-     "title": "Des coureurs en bonnets de Père Noël et en maillot de bain collectent des fonds à Budapest",
-     "summary": "Environ 100 personnes ont participé à la 23e Santa Speedo Run à travers Budapest, une course caritative organisée malgré le froid.",
-     "why": "Événement caritatif local et joyeux."
-    },
-    "ru": {
-     "title": "Бегуны в шапках Санта-Клауса и купальниках собирают деньги в Будапеште",
-     "summary": "Около 100 человек приняли участие в 23-м забеге Santa Speedo Run по Будапешту, благотворительном мероприятии, которое прошло на холоде.",
-     "why": "Весёлое местное благотворительное мероприятие."
-    }
-   }
-  },
-  {
-   "id": "an-musee-dorsay-40th-anniversary-party",
-   "title": "Musée d'Orsay marks 40 years with a 1980s-themed party",
-   "summary": "The Paris museum celebrated its 40th anniversary with an 80s disco event staged by Thomas Jolly, the Paris 2024 artistic director.",
-   "why": "Pleasant cultural news with limited impact.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party/",
-   "score": 5,
-   "category": "Culture",
-   "region": "France",
-   "published": "2026-12-13T12:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "El Museu d'Orsay celebra 40 anys amb una festa d'estil dels vuitanta",
-     "summary": "El museu parisenc va celebrar el seu 40è aniversari amb un esdeveniment de discoteca dels vuitanta a càrrec de Thomas Jolly, director artístic de París 2024.",
-     "why": "Notícia cultural agradable, amb un impacte limitat."
-    },
-    "fr": {
-     "title": "Le musée d'Orsay fête ses 40 ans avec une soirée à thème années 1980",
-     "summary": "Le musée parisien a célébré son 40e anniversaire avec une soirée disco des années 80 mise en scène par Thomas Jolly, directeur artistique de Paris 2024.",
-     "why": "Actualité culturelle agréable, à l'impact limité."
-    },
-    "ru": {
-     "title": "Музей д'Орсе отмечает 40-летие вечеринкой в стиле 1980-х",
-     "summary": "Парижский музей отпраздновал 40-летие диско-вечеринкой в духе 80-х, поставленной Томасом Жолли, художественным руководителем Парижа-2024.",
-     "why": "Приятная культурная новость с ограниченным влиянием."
     }
    }
   }
