@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:12:04Z",
+ "updated": "2026-12-25T05:12:26Z",
  "sources": [
   "Positive News",
   "Good News Network",
@@ -12,9 +12,288 @@
   "Africanews"
  ],
  "count": 139,
- "last_run": "run-20261224T0512Z.json",
- "note": "15 new, 45 skipped, 13 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "last_run": "run-20261225T0512Z.json",
+ "note": "15 new, 45 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "an-morocco-zoo-hyacinth-macaw-hatch",
+   "title": "Moroccan zoo marks first hatching of an endangered hyacinth macaw",
+   "summary": "A zoo in Morocco has recorded its first-ever hatching of a hyacinth macaw, an endangered parrot, and hopes it will support wider breeding efforts.",
+   "why": "Small but concrete step for an endangered species.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Morocco",
+   "published": "2026-12-24T17:47:12Z",
+   "continent": "Africa",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Un zoo del Marroc celebra per primera vegada l'eclosió d'un ara jacint, espècie en perill",
+     "summary": "Un zoo del Marroc ha registrat la primera eclosió mai feta d'un ara jacint, un lloro en perill d'extinció, i espera que ajudi a impulsar la cria d'aquesta espècie.",
+     "why": "Un pas petit però concret per a una espècie en perill."
+    },
+    "fr": {
+     "title": "Un zoo marocain célèbre la première éclosion d'un ara hyacinthe, espèce menacée",
+     "summary": "Un zoo du Maroc a enregistré sa toute première éclosion d'un ara hyacinthe, un perroquet en danger, et espère qu'elle favorisera des efforts de reproduction plus larges.",
+     "why": "Un pas modeste mais concret pour une espèce menacée."
+    },
+    "ru": {
+     "title": "Зоопарк в Марокко отметил первое вылупление гиацинтового ара, исчезающего попугая",
+     "summary": "Зоопарк в Марокко впервые зафиксировал вылупление гиацинтового ара — исчезающего попугая — и надеется, что это поможет более широким программам разведения.",
+     "why": "Небольшой, но конкретный шаг для исчезающего вида."
+    }
+   }
+  },
+  {
+   "id": "gnn-seoul-otters-return",
+   "title": "Eurasian otters return to Seoul's Han River",
+   "summary": "Eurasian otters have gradually come back to the Han River in Seoul over the past decade, and scientists have recorded them after roughly three decades of absence.",
+   "why": "A wild species recovering inside a major city signals a healthier river.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Seoul, South Korea",
+   "published": "2026-12-24T16:30:59Z",
+   "continent": "Asia",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Les llúdrigues eurasiàtiques tornen al riu Han de Seül",
+     "summary": "Les llúdrigues eurasiàtiques han tornat de manera gradual al riu Han de Seül durant l'última dècada, i els científics les han registrat després de gairebé tres dècades d'absència.",
+     "why": "Una espècie salvatge que es recupera dins d'una gran ciutat indica que el riu està més sa."
+    },
+    "fr": {
+     "title": "Les loutres eurasiennes reviennent dans le fleuve Han à Séoul",
+     "summary": "Les loutres eurasiennes sont progressivement revenues dans le fleuve Han, à Séoul, au cours de la dernière décennie, et des scientifiques les ont observées après une absence d'environ trois décennies.",
+     "why": "Le retour d'une espèce sauvage au cœur d'une grande ville est le signe d'un fleuve en meilleure santé."
+    },
+    "ru": {
+     "title": "Выдры возвращаются в реку Хан в Сеуле",
+     "summary": "За последнее десятилетие евразийские выдры постепенно вернулись в реку Хан в Сеуле, а учёные зафиксировали их спустя примерно три десятилетия отсутствия.",
+     "why": "Восстановление дикого вида в крупном городе свидетельствует о том, что река становится здоровее."
+    }
+   }
+  },
+  {
+   "id": "gnn-kentucky-inmates-rescue-family",
+   "title": "Inmates on work detail rescue two children and grandmother from burning home",
+   "summary": "Three Logan County Detention Center inmates in Kentucky saw smoke on their way to work, ran into a burning house and got two children and their grandmother out.",
+   "why": "Lives saved by quick action, though limited to one household.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+   "score": 6,
+   "category": "Society",
+   "region": "Kentucky, United States",
+   "published": "2026-12-24T15:00:26Z",
+   "continent": "North America",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Presos en un destacament de treball rescaten dos nens i la seva àvia d'una casa en flames",
+     "summary": "Tres reclusos del Centre de Detenció del Comtat de Logan, a Kentucky, van veure fum pel camí cap a la feina, van entrar en una casa en flames i van treure'n dos nens i la seva àvia.",
+     "why": "Vides salvades gràcies a una actuació ràpida, tot i que només afecta una llar."
+    },
+    "fr": {
+     "title": "Des détenus en mission de travail sauvent deux enfants et leur grand-mère d'une maison en feu",
+     "summary": "Trois détenus du centre de détention du comté de Logan, au Kentucky, ont vu de la fumée sur le chemin de leur travail, sont entrés dans une maison en feu et en ont sorti deux enfants et leur grand-mère.",
+     "why": "Des vies sauvées grâce à une action rapide, même si cela ne concerne qu'un seul foyer."
+    },
+    "ru": {
+     "title": "Заключённые на работах спасли из горящего дома двоих детей и их бабушку",
+     "summary": "Трое заключённых исправительного центра округа Логан в Кентукки заметили дым по дороге на работу, вбежали в горящий дом и вывели оттуда двоих детей и их бабушку.",
+     "why": "Спасённые жизни благодаря быстрым действиям, хотя это касается лишь одного домохозяйства."
+    }
+   }
+  },
+  {
+   "id": "tbi-pune-school-farming-lessons",
+   "title": "Pune school teaches farming to all students from nursery to Class 8",
+   "summary": "Deep Griha Academy in Pune includes farming lessons for all 176 of its students, aiming to change how children see agriculture.",
+   "why": "Positive school initiative reaching a small number of children.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
+   "score": 6,
+   "category": "Society",
+   "region": "Pune, India",
+   "published": "2026-12-24T14:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Una escola de Pune ensenya agricultura a tots els alumnes, des de parvulari fins a 8è",
+     "summary": "La Deep Griha Academy de Pune inclou classes d'agricultura per als 176 alumnes, amb l'objectiu de canviar la manera com els infants veuen l'agricultura.",
+     "why": "Iniciativa escolar positiva que arriba a un nombre reduït de nens."
+    },
+    "fr": {
+     "title": "Une école de Pune enseigne l'agriculture à tous ses élèves, de la maternelle à la classe de 8e",
+     "summary": "La Deep Griha Academy de Pune propose des cours d'agriculture à l'ensemble de ses 176 élèves, dans le but de changer la façon dont les enfants perçoivent l'agriculture.",
+     "why": "Initiative scolaire positive touchant un nombre restreint d'enfants."
+    },
+    "ru": {
+     "title": "Школа в Пуне учит всех учеников земледелию от яслей до 8 класса",
+     "summary": "В школе Deep Griha Academy в Пуне занятия по сельскому хозяйству проходят для всех 176 учеников; цель — изменить представления детей о сельском хозяйстве.",
+     "why": "Позитивная школьная инициатива, охватывающая небольшое число детей."
+    }
+   }
+  },
+  {
+   "id": "tbi-kam-foundation-sanitation-workers",
+   "title": "Foundation trains sanitation workers for safer, steadier incomes",
+   "summary": "Kam Foundation trains sanitation workers in safety, protective equipment and mechanised methods, helping around 1.5 lakh people move toward more stable incomes.",
+   "why": "Helps a large group of workers in a hazardous job.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
+   "score": 7,
+   "category": "Society",
+   "region": "India",
+   "published": "2026-12-24T13:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Una fundació forma treballadors de la neteja per a ingressos més segurs i estables",
+     "summary": "La Fundació Kam forma treballadors de la neteja en seguretat, equips de protecció i mètodes mecanitzats, i ajuda unes 1,5 lakh de persones a avançar cap a ingressos més estables.",
+     "why": "Ajuda a un gran grup de treballadors que fan una feina perillosa."
+    },
+    "fr": {
+     "title": "Une fondation forme les agents de salubrité à une activité plus sûre et à des revenus plus stables",
+     "summary": "La Fondation Kam forme les agents de salubrité à la sécurité, aux équipements de protection et aux méthodes mécanisées, aidant environ 1,5 lakh de personnes à accéder à des revenus plus stables.",
+     "why": "Aide un grand nombre de travailleurs exerçant un métier dangereux."
+    },
+    "ru": {
+     "title": "Фонд обучает работников санитарной службы, чтобы их доходы стали безопаснее и стабильнее",
+     "summary": "Фонд Kam обучает работников санитарной службы технике безопасности, использованию средств защиты и механизированным методам работы, помогая примерно 1,5 лакха людей перейти к более стабильному доходу.",
+     "why": "Помогает большой группе работников, занятых на опасной работе."
+    }
+   }
+  },
+  {
+   "id": "gnn-texas-nicu-twins-home",
+   "title": "Twins born at 23 weeks spend first Christmas together after 509 days in hospital",
+   "summary": "Twins Case and Cooper Brown, born four months early in Katy, Texas, are celebrating their first Christmas together after 509 days in intensive care.",
+   "why": "Good outcome for one family and a sign of progress in neonatal care.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+   "score": 6,
+   "category": "Health",
+   "region": "Texas, United States",
+   "published": "2026-12-24T13:00:09Z",
+   "continent": "North America",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Bessons nascuts a les 23 setmanes passen el primer Nadal junts després de 509 dies a l'hospital",
+     "summary": "Els bessons Case i Cooper Brown, nascuts quatre mesos abans de termini a Katy, Texas, celebren el seu primer Nadal junts després de 509 dies a cures intensives.",
+     "why": "Bon desenllaç per a una família i un senyal de progrés en la cura neonatal."
+    },
+    "fr": {
+     "title": "Des jumeaux nés à 23 semaines passent leur premier Noël ensemble après 509 jours à l'hôpital",
+     "summary": "Les jumeaux Case et Cooper Brown, nés quatre mois avant terme à Katy, au Texas, fêtent leur premier Noël ensemble après 509 jours passés en soins intensifs.",
+     "why": "Une issue heureuse pour une famille et un signe de progrès dans les soins néonatals."
+    },
+    "ru": {
+     "title": "Близнецы, родившиеся на 23-й неделе, впервые встречают Рождество вместе после 509 дней в больнице",
+     "summary": "Близнецы Кейс и Купер Браун, родившиеся на четыре месяца раньше срока в Кати, штат Техас, празднуют первое Рождество вместе после 509 дней в отделении интенсивной терапии.",
+     "why": "Благополучный исход для одной семьи и признак прогресса в неонатальной медицине."
+    }
+   }
+  },
+  {
+   "id": "an-goma-santas-village-children",
+   "title": "Santa's Village gives children in war-hit Goma a festive break",
+   "summary": "A Christmas Santa's Village, the first since rebels took control of Goma, offered children sweets, games and entertainment amid the ongoing conflict.",
+   "why": "A brief moment of joy that does not change the conflict.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/24/santas-village-brings-rare-smiles-to-children-in-war-hit-goma/",
+   "score": 5,
+   "category": "Society",
+   "region": "Goma, DR Congo",
+   "published": "2026-12-24T11:28:26Z",
+   "continent": "Africa",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "El Poble de Pare Noel ofereix a nens de Goma, castigada per la guerra, un respir festiu",
+     "summary": "Un Poble de Pare Noel de Nadal, el primer des que els rebels van prendre el control de Goma, va oferir als infants dolços, jocs i entreteniment enmig del conflicte en curs.",
+     "why": "Un moment breu d'alegria que no canvia el conflicte."
+    },
+    "fr": {
+     "title": "Le village du Père Noël apporte un moment de joie aux enfants de Goma, ravagée par la guerre",
+     "summary": "Un village du Père Noël organisé pour Noël, le premier depuis que les rebelles ont pris le contrôle de Goma, a offert aux enfants bonbons, jeux et divertissements au milieu du conflit en cours.",
+     "why": "Un bref moment de joie qui ne change rien au conflit."
+    },
+    "ru": {
+     "title": "«Деревня Санта-Клауса» подарила детям Гомы, пострадавшей от войны, праздничный отдых",
+     "summary": "Рождественская «Деревня Санта-Клауса» — первая с тех пор, как повстанцы взяли под контроль Гому, — угостила детей сладостями, организовала игры и развлечения на фоне продолжающегося конфликта.",
+     "why": "Короткий момент радости, который не меняет конфликт."
+    }
+   }
+  },
+  {
+   "id": "gnn-portugal-coast-plastic-cleanup",
+   "title": "Volunteer clears 1.6 tons of plastic from Portugal's coast",
+   "summary": "Andreas Noe finished a seven-year solo project collecting about 1.6 tons of plastic and a million cigarette butts along Portugal's coastline.",
+   "why": "Real cleanup by one person, but a small share of the wider problem.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Portugal",
+   "published": "2026-12-23T19:30:49Z",
+   "continent": "Europe",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Un voluntari retira 1,6 tones de plàstic de la costa portuguesa",
+     "summary": "Andreas Noe ha completat un projecte en solitari de set anys que ha recollit unes 1,6 tones de plàstic i un milió de burilles de cigarret al llarg de la costa de Portugal.",
+     "why": "Una neteja real feta per una sola persona, però una petita part del problema més ampli."
+    },
+    "fr": {
+     "title": "Un bénévole retire 1,6 tonne de plastique du littoral portugais",
+     "summary": "Andreas Noe a achevé un projet solitaire de sept ans consistant à collecter environ 1,6 tonne de plastique et un million de mégots le long du littoral portugais.",
+     "why": "Un nettoyage concret mené par une seule personne, mais qui ne représente qu'une petite part du problème global."
+    },
+    "ru": {
+     "title": "Волонтёр очистил побережье Португалии от 1,6 тонны пластика",
+     "summary": "Андреас Ное завершил семилетний самостоятельный проект: вдоль побережья Португалии он собрал около 1,6 тонны пластика и миллион окурков.",
+     "why": "Реальная очистка, проведённая одним человеком, но лишь небольшая часть более широкой проблемы."
+    }
+   }
+  },
+  {
+   "id": "sd-transparent-flexible-wood-sweden",
+   "title": "Swedish researchers turn wood into a transparent, flexible material",
+   "summary": "Researchers in Sweden transformed lightweight wood into a transparent, flexible material whose strength compared with its weight rivals that of aluminum.",
+   "why": "Renewable material with potential uses, still at research stage.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Sweden",
+   "published": "2026-12-23T17:27:40Z",
+   "continent": "Europe",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors suecs converteixen la fusta en un material transparent i flexible",
+     "summary": "Investigadors de Suècia han transformat fusta lleugera en un material transparent i flexible, la resistència del qual en relació amb el seu pes és comparable a la de l'alumini.",
+     "why": "Material renovable amb possibles usos, encara en fase de recerca."
+    },
+    "fr": {
+     "title": "Des chercheurs suédois transforment le bois en matériau transparent et flexible",
+     "summary": "Des chercheurs suédois ont transformé du bois léger en un matériau transparent et flexible dont la résistance par rapport à son poids rivalise avec celle de l'aluminium.",
+     "why": "Matériau renouvelable aux usages potentiels, encore au stade de la recherche."
+    },
+    "ru": {
+     "title": "Шведские исследователи превратили древесину в прозрачный гибкий материал",
+     "summary": "Исследователи из Швеции превратили лёгкую древесину в прозрачный гибкий материал, прочность которого по отношению к массе сопоставима с прочностью алюминия.",
+     "why": "Возобновляемый материал с возможными применениями, пока на стадии исследований."
+    }
+   }
+  },
   {
    "id": "an-kenya-declared-ebola-free-after-42-days-without-ne",
    "title": "Kenya declared Ebola-free after 42 days without new cases",
@@ -43,6 +322,99 @@
      "title": "Кения объявлена свободной от Эболы после 42 дней без новых случаев",
      "summary": "Правительство Кении объявило страну свободной от Эболы после 42 дней без новых инфекций с момента выписки последнего пациента.",
      "why": "Вспышка в Кении завершилась, хотя в других странах она продолжается."
+    }
+   }
+  },
+  {
+   "id": "gnn-memphis-judge-frees-hayes",
+   "title": "Memphis judge overturns conviction of man held nearly 20 years",
+   "summary": "Judge Javier Bailey II overturned the conviction of Andrew Hayes, who spent almost two decades in prison for a crime he did not commit.",
+   "why": "Justice for one man after a long wrongful imprisonment.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+   "score": 6,
+   "category": "Society",
+   "region": "Memphis, United States",
+   "published": "2026-12-23T16:30:13Z",
+   "continent": "North America",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Un jutge de Memphis anul·la la condemna d'un home que va passar gairebé 20 anys a la presó",
+     "summary": "El jutge Javier Bailey II ha anul·lat la condemna d'Andrew Hayes, que va passar gairebé dues dècades a la presó per un delicte que no va cometre.",
+     "why": "Justícia per a un home després d'un llarg empresonament injust."
+    },
+    "fr": {
+     "title": "Un juge de Memphis annule la condamnation d'un homme détenu depuis près de 20 ans",
+     "summary": "Le juge Javier Bailey II a annulé la condamnation d'Andrew Hayes, qui a passé presque deux décennies en prison pour un crime qu'il n'avait pas commis.",
+     "why": "Justice rendue à un homme après une longue détention injustifiée."
+    },
+    "ru": {
+     "title": "Судья в Мемфисе отменил приговор мужчине, который провёл в заключении почти 20 лет",
+     "summary": "Судья Хавьер Бейли II отменил приговор Эндрю Хейсу, который почти два десятилетия провёл в тюрьме за преступление, которого не совершал.",
+     "why": "Восстановление справедливости для одного человека после долгого незаконного заключения."
+    }
+   }
+  },
+  {
+   "id": "gnn-christmas-drop-record-bundles",
+   "title": "Operation Christmas Drop delivers a record number of bundles to remote Pacific islands",
+   "summary": "The long-running humanitarian airdrop mission delivered gift and supply bundles to remote Pacific islands, reaching a record of about 300 bundles this year.",
+   "why": "Reliable aid to isolated communities, benefiting a limited number of people.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+   "score": 6,
+   "category": "Society",
+   "region": "Pacific Islands",
+   "published": "2026-12-23T16:00:04Z",
+   "continent": "Oceania",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "L'operació Christmas Drop lliura un nombre rècord de paquets a illes remotes del Pacífic",
+     "summary": "La missió humanitària de llarga trajectòria ha lliurat paquets de regals i subministraments a illes remotes del Pacífic, amb un rècord unes 300 paquets aquest any.",
+     "why": "Ajuda fiable per a comunitats aïllades, que beneficia un nombre limitat de persones."
+    },
+    "fr": {
+     "title": "L'opération Christmas Drop livre un nombre record de colis aux îles isolées du Pacifique",
+     "summary": "Cette mission humanitaire de longue date a largué des colis de cadeaux et de produits de première nécessité sur des îles isolées du Pacifique, atteignant un record d'environ 300 colis cette année.",
+     "why": "Une aide fiable aux communautés isolées, qui profite à un nombre limité de personnes."
+    },
+    "ru": {
+     "title": "Операция «Рождественская посылка» доставила рекордное число пакетов на удалённые острова Тихого океана",
+     "summary": "Долгосрочная гуманитарная операция по сбросу грузов с воздуха доставила подарочные и продовольственные наборы на удалённые острова Тихого океана; в этом году их рекордное число — около 300.",
+     "why": "Надёжная помощь изолированным общинам, которая приносит пользу ограниченному числу людей."
+    }
+   }
+  },
+  {
+   "id": "mb-wolf-gut-helps-blueberries-grow",
+   "title": "Blueberry seeds sprout faster after passing through wolves",
+   "summary": "A study in Biology Letters found blueberry seeds from wolf droppings germinated faster and more often, suggesting wolves help spread the plants.",
+   "why": "Shows a hidden benefit of predators, a neutral-to-positive finding.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
+   "score": 6,
+   "category": "Animals",
+   "region": "North America",
+   "published": "2026-12-23T14:00:21Z",
+   "continent": "North America",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Les llavors de nabiu germinen més ràpid després de passar per l'intestí dels llops",
+     "summary": "Un estudi publicat a Biology Letters ha constatat que les llavors de nabiu trobades en excrements de llop van germinar més ràpid i en més proporció, cosa que suggereix que els llops ajuden a dispersar la planta.",
+     "why": "Mostra un benefici ocult dels depredadors, un resultat neutre o positiu."
+    },
+    "fr": {
+     "title": "Les graines de myrtille germent plus vite après être passées dans le tube digestif des loups",
+     "summary": "Une étude publiée dans Biology Letters révèle que les graines de myrtille trouvées dans les crottes de loups germent plus vite et plus souvent, ce qui suggère que les loups contribuent à disperser ces plantes.",
+     "why": "Révèle un bénéfice méconnu des prédateurs, un constat neutre à positif."
+    },
+    "ru": {
+     "title": "Семена черники прорастают быстрее после прохождения через волков",
+     "summary": "Исследование, опубликованное в Biology Letters, показало, что семена черники из волчьего помёта прорастали быстрее и чаще, что говорит о роли волков в распространении растений.",
+     "why": "Показывает скрытую пользу хищников; результат нейтрального или положительного характера."
     }
    }
   },
@@ -419,6 +791,37 @@
    }
   },
   {
+   "id": "sd-stanford-sea-squirt-plasmalogens",
+   "title": "Sea squirt compounds improve memory in early aging research",
+   "summary": "Stanford researchers found plasmalogens, compounds naturally found in sea squirts, improved memory and reduced brain inflammation in experiments on aging.",
+   "why": "Promising but early result, not yet shown in people.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "United States",
+   "published": "2026-12-22T15:37:12Z",
+   "continent": "North America",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Compostos de les ascídies milloren la memòria en una recerca inicial sobre l'envelliment",
+     "summary": "Investigadors de Stanford han descobert que els plasmalògens, compostos que es troben de manera natural a les ascídies, van millorar la memòria i van reduir la inflamació cerebral en experiments sobre l'envelliment.",
+     "why": "Resultat prometedor però inicial, encara no demostrat en persones."
+    },
+    "fr": {
+     "title": "Des composés d'ascidies améliorent la mémoire dans une recherche précoce sur le vieillissement",
+     "summary": "Des chercheurs de Stanford ont constaté que les plasmalogènes, des composés naturellement présents chez les ascidies, ont amélioré la mémoire et réduit l'inflammation cérébrale lors d'expériences sur le vieillissement.",
+     "why": "Résultat prometteur mais précoce, pas encore démontré chez l'humain."
+    },
+    "ru": {
+     "title": "Соединения асцидий улучшают память в ранних исследованиях старения",
+     "summary": "Исследователи Стэнфордского университета обнаружили, что плазмалогены — соединения, естественно содержащиеся в асцидиях, — улучшили память и уменьшили воспаление в мозге в экспериментах по старению.",
+     "why": "Перспективный, но предварительный результат, пока не подтверждённый на людях."
+    }
+   }
+  },
+  {
    "id": "mb-new-forestry-rules-may-help-tasmania-s-critically",
    "title": "New forestry rules may help Tasmania's critically threatened swift parrot",
    "summary": "The swift parrot nests only in hollow-bearing Tasmanian trees; new forestry rules could change its prospects, though it is unclear how much.",
@@ -508,6 +911,68 @@
      "title": "Археологи нашли гробницу, связанную с семьей Рамсеса II, в Саккаре",
      "summary": "Египетские археологи обнаружили новое погребальное место, связанное с царской семьей Рамсеса II, в некрополе Саккара.",
      "why": "Интересное археологическое открытие с ограниченным более широким значением."
+    }
+   }
+  },
+  {
+   "id": "sd-drowned-forests-become-reefs",
+   "title": "Forests drowned by rising seas became thriving underwater peat reefs",
+   "summary": "Forests swallowed by rising seas thousands of years ago have turned into underwater peat reefs that support marine life on a scale comparable to coral reefs.",
+   "why": "Interesting finding about marine habitat with a hopeful angle.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+   "score": 6,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-22T11:51:55Z",
+   "continent": "Global",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Boscos inundats per l'augment del nivell del mar es converteixen en arrecifs de torba submarins",
+     "summary": "Els boscos engolits pel mar en pujar fa milers d'anys s'han convertit en arrecifs de torba submarins que sostenen la vida marina en una escala comparable a la dels arrecifs de coral.",
+     "why": "Descobriment interessant sobre un hàbitat marí amb un enfocament esperançador."
+    },
+    "fr": {
+     "title": "Des forêts submergées par la montée des mers sont devenues des récifs de tourbe sous-marins prospères",
+     "summary": "Des forêts englouties par la montée des mers il y a des milliers d'années se sont transformées en récifs de tourbe sous-marins qui abritent une vie marine d'une ampleur comparable à celle des récifs coralliens.",
+     "why": "Découverte intéressante sur un habitat marin, porteuse d'un message d'espoir."
+    },
+    "ru": {
+     "title": "Леса, затопленные поднявшимся морем, превратились в богатые подводные торфяные рифы",
+     "summary": "Леса, поглощённые морем тысячи лет назад, превратились в подводные торфяные рифы, которые поддерживают морскую жизнь в масштабах, сопоставимых с коралловыми рифами.",
+     "why": "Интересное открытие о морской среде обитания с обнадёживающим аспектом."
+    }
+   }
+  },
+  {
+   "id": "mb-hong-kong-sparrow-census-low",
+   "title": "Hong Kong census finds record-low urban sparrow population",
+   "summary": "The annual bird census estimates about 208,000 Eurasian tree sparrows in Hong Kong, the lowest recorded number, a warning about urban wildlife decline.",
+   "why": "Bad trend, but census data gives a basis for action.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
+   "score": 3,
+   "category": "Animals",
+   "region": "Hong Kong",
+   "published": "2026-12-22T06:42:36Z",
+   "continent": "Asia",
+   "added": "2026-12-25T05:12:26Z",
+   "i18n": {
+    "ca": {
+     "title": "Un cens de Hong Kong constata el mínim històric de pardals urbans",
+     "summary": "El cens anual d'aus estima unes 208.000 pardals xarrecs a Hong Kong, la xifra més baixa registrada, un avís del declivi de la fauna urbana.",
+     "why": "Tendència negativa, però les dades del cens ofereixen una base per actuar."
+    },
+    "fr": {
+     "title": "Un recensement à Hong Kong révèle un niveau historiquement bas de moineaux urbains",
+     "summary": "Le recensement annuel des oiseaux estime à environ 208 000 le nombre de moineaux friquets à Hong Kong, le plus bas jamais enregistré, un signal d'alerte sur le déclin de la faune urbaine.",
+     "why": "Tendance négative, mais les données du recensement offrent une base pour agir."
+    },
+    "ru": {
+     "title": "Перепись в Гонконге зафиксировала рекордно низкую численность городских воробьёв",
+     "summary": "Ежегодный учёт птиц оценивает численность полевых воробьёв в Гонконге примерно в 208 000 особей — это самый низкий зафиксированный показатель, сигнал о сокращении городской фауны.",
+     "why": "Негативная тенденция, но данные учёта дают основу для действий."
     }
    }
   },
@@ -3856,471 +4321,6 @@
      "title": "Женщины из народа чинантеков выслеживают ягуаров в тропических лесах Чинантлы в Мексике",
      "summary": "Женщины народа чинантеков с помощью фотоловушек и местных знаний фиксируют не менее 24 видов млекопитающих, включая ягуаров, в некоторых из последних тропических лесов Мексики.",
      "why": "Природоохранная работа под руководством общины, приносящая местную пользу."
-    }
-   }
-  },
-  {
-   "id": "tbi-injured-olive-ridley-turtle-gets-prosthetic-flipper",
-   "title": "Injured sea turtle swims again with a silicone prosthetic flipper",
-   "summary": "An artist in Maharashtra helped develop a silicone flipper for an olive ridley turtle rescued off the coast in 2020, letting it swim again.",
-   "why": "Helps one animal and shows a workable rescue method.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
-   "score": 7,
-   "category": "Animals",
-   "region": "Maharashtra, India",
-   "published": "2026-12-15T05:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Una tortuga marina ferida torna a nedar amb una aleta protèsica de silicona",
-     "summary": "Un artista de Maharashtra va ajudar a desenvolupar una aleta de silicona per a una tortuga olivàcia rescatada a la costa el 2020, cosa que li ha permès tornar a nedar.",
-     "why": "Ajuda un animal i mostra un mètode de rescat viable."
-    },
-    "fr": {
-     "title": "Une tortue marine blessée nage à nouveau grâce à une nageoire prothétique en silicone",
-     "summary": "Un artiste du Maharashtra a contribué à concevoir une nageoire en silicone pour une tortue olivâtre recueillie au large de la côte en 2020, ce qui lui permet de nouveau de nager.",
-     "why": "Elle aide un animal et montre une méthode de sauvetage applicable."
-    },
-    "ru": {
-     "title": "Раненая морская черепаха снова плавает благодаря силиконовому протезу ласты",
-     "summary": "Художник из Махараштры помог создать силиконовую ласту для оливковой ридлеевой черепахи, спасённой у побережья в 2020 году, благодаря чему она снова может плавать.",
-     "why": "Помогает одному животному и демонстрирует работоспособный метод спасения."
-    }
-   }
-  },
-  {
-   "id": "sd-fire-amoeba-hot-springs",
-   "title": "New amoeba reproduces at temperatures once thought impossible for complex life",
-   "summary": "A newly described amoeba from California hot springs reproduces at about 145°F and survives 158°F by forming a protective cyst.",
-   "why": "Interesting discovery that widens the known limits of life.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "California, USA",
-   "published": "2026-12-15T03:49:38Z",
-   "continent": "North America",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Una nova amiba es reprodueix a temperatures que es creien impossibles per a la vida complexa",
-     "summary": "Una amiba descrita recentment a les fonts termals de Califòrnia es reprodueix a uns 145 °F i sobreviu a 158 °F formant un quist protector.",
-     "why": "Descoberta interessant que amplia els límits coneguts de la vida."
-    },
-    "fr": {
-     "title": "Une nouvelle amibe se reproduit à des températures jugées impossibles pour la vie complexe",
-     "summary": "Une amibe récemment décrite, issue de sources chaudes de Californie, se reproduit à environ 145 °F et survit à 158 °F en formant un kyste protecteur.",
-     "why": "Découverte intéressante qui élargit les limites connues du vivant."
-    },
-    "ru": {
-     "title": "Новая амёба размножается при температурах, которые считались невозможными для сложной жизни",
-     "summary": "Недавно описанная амёба из калифорнийских горячих источников размножается примерно при 145 °F и выживает при 158 °F, образуя защитную цисту.",
-     "why": "Интересное открытие, расширяющее известные границы существования жизни."
-    }
-   }
-  },
-  {
-   "id": "mb-monkey-day-species-discoveries",
-   "title": "Monkey Day roundup highlights new species and hopeful signs for rare primates",
-   "summary": "A World Monkey Day roundup notes that over 40% of primate species are threatened, and highlights new discoveries and conservation progress.",
-   "why": "Some hope amid a serious extinction risk.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-12-14T21:46:48Z",
-   "continent": "Global",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Resum del Dia Mundial dels Simis destaca noves espècies i senyals d'esperança per als primats rars",
-     "summary": "Un resum del Dia Mundial dels Simis indica que més del 40% de les espècies de primats estan amenaçades, i destaca noves descobertes i avenços en la conservació.",
-     "why": "Motiu d'esperança enmig d'un risc d'extinció greu."
-    },
-    "fr": {
-     "title": "Journée mondiale des singes : nouvelles espèces et signes encourageants pour les primates rares",
-     "summary": "Un bilan publié à l'occasion de la Journée mondiale des singes indique que plus de 40 % des espèces de primates sont menacées, et met en lumière de nouvelles découvertes et des progrès en matière de conservation.",
-     "why": "Un motif d'espoir face à un grave risque d'extinction."
-    },
-    "ru": {
-     "title": "Обзор ко Всемирному дню обезьян: новые виды и обнадёживающие признаки для редких приматов",
-     "summary": "В обзоре ко Всемирному дню обезьян отмечается, что более 40% видов приматов находятся под угрозой, и рассказывается о новых открытиях и успехах в сохранении видов.",
-     "why": "Повод для надежды на фоне серьёзной угрозы вымирания."
-    }
-   }
-  },
-  {
-   "id": "mb-rio-pink-amazon-rhodolith-reef",
-   "title": "Fishers and a biologist document a hidden rhodolith reef near Rio",
-   "summary": "A biologist and local fishers are mapping rhodolith beds, calcareous algae habitats on the seafloor near Rio de Janeiro.",
-   "why": "Community science that builds support for protecting a little-known habitat.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Rio de Janeiro, Brazil",
-   "published": "2026-12-14T18:24:04Z",
-   "continent": "South America",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Pescadors i un biòleg documenten un arrecife de ròdolits amagat prop de Rio",
-     "summary": "Un biòleg i pescadors locals estan cartografiant els llits de ròdolits, hàbitats d'algues calcàries del fons marí prop de Rio de Janeiro.",
-     "why": "Ciència comunitària que dona suport a la protecció d'un hàbitat poc conegut."
-    },
-    "fr": {
-     "title": "Des pêcheurs et un biologiste documentent un récif de rhodolithes caché près de Rio",
-     "summary": "Un biologiste et des pêcheurs locaux cartographient les lits de rhodolithes, des habitats d'algues calcaires sur le fond marin près de Rio de Janeiro.",
-     "why": "Science participative qui renforce le soutien à la protection d'un habitat peu connu."
-    },
-    "ru": {
-     "title": "Рыбаки и биолог задокументировали скрытый родолитовый риф близ Рио",
-     "summary": "Биолог и местные рыбаки картографируют родолитовые банки — известковые водоросли, образующие среду обитания на морском дне близ Рио-де-Жанейро.",
-     "why": "Научные наблюдения с участием местных жителей помогают отстаивать защиту малоизученной среды обитания."
-    }
-   }
-  },
-  {
-   "id": "mb-sloths-electrocuted-bahia",
-   "title": "Endangered sloths are being electrocuted in a Brazilian beach town",
-   "summary": "Northern maned sloths near Praia do Forte, Bahia, are dying from shocks on power lines as displaced animals cross them.",
-   "why": "Bad for an endangered species, but the cause is fixable.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
-   "score": 3,
-   "category": "Animals",
-   "region": "Bahia, Brazil",
-   "published": "2026-12-14T16:20:52Z",
-   "continent": "South America",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Els peresosos en perill d'extinció moren electrocutats en una població costanera del Brasil",
-     "summary": "Els peresosos de crinera del nord prop de Praia do Forte, a Bahia, moren per descàrregues en les línies elèctriques quan els animals desplaçats les travessen.",
-     "why": "Greu per a una espècie amenaçada, però la causa es pot solucionar."
-    },
-    "fr": {
-     "title": "Des paresseux menacés d'extinction électrocutés dans une station balnéaire brésilienne",
-     "summary": "Les paresseux à crinière du Nord, près de Praia do Forte, dans l'État de Bahia, meurent électrocutés sur les lignes électriques lorsque des animaux déplacés les traversent.",
-     "why": "Grave pour une espèce menacée, mais la cause peut être corrigée."
-    },
-    "ru": {
-     "title": "Исчезающие ленивцы гибнут от удара током в бразильском курортном городке",
-     "summary": "Северные гривистые ленивцы близ Прайя-ду-Форте в штате Баия гибнут от разрядов на линиях электропередачи, когда через них переходят перемещённые животные.",
-     "why": "Плохо для вымирающего вида, но причину можно устранить."
-    }
-   }
-  },
-  {
-   "id": "mb-erect-crested-penguin-survey",
-   "title": "Survey of erect-crested penguins finds boom and bust on sub-Antarctic islands",
-   "summary": "Scientists counted erect-crested penguins on the Bounty and Antipodes Islands using drones and on-foot surveys, giving rare data on a poorly known species.",
-   "why": "Better data helps conservation, though the picture is mixed.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/",
-   "score": 5,
-   "category": "Animals",
-   "region": "Bounty and Antipodes Islands, New Zealand",
-   "published": "2026-12-14T16:03:11Z",
-   "continent": "Oceania",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Un cens de pingüins de cresta erecta revela alts i baixos a les illes subantàrtiques",
-     "summary": "Científics han comptat pingüins de cresta erecta a les illes Bounty i Antipodes amb drons i censos a peu, aportant dades poc habituals sobre una espècie poc coneguda.",
-     "why": "Millors dades ajuden a la conservació, tot i que el panorama és variat."
-    },
-    "fr": {
-     "title": "Un recensement des gorfous de Sclater révèle des hausses et des baisses sur les îles subantarctiques",
-     "summary": "Des scientifiques ont dénombré des gorfous de Sclater sur les îles Bounty et Antipodes à l'aide de drones et de relevés à pied, fournissant des données rares sur une espèce mal connue.",
-     "why": "De meilleures données aident à la conservation, même si le tableau est contrasté."
-    },
-    "ru": {
-     "title": "Обследование пингвинов Склейтера выявило подъёмы и спады на субантарктических островах",
-     "summary": "Учёные подсчитали пингвинов Склейтера на островах Баунти и Антиподов с помощью дронов и наземных наблюдений, получив редкие данные о малоизученном виде.",
-     "why": "Более точные данные помогают сохранению, хотя картина неоднозначная."
-    }
-   }
-  },
-  {
-   "id": "mb-wolves-netherlands-comeback",
-   "title": "Wolves in the Netherlands reach an estimated 131 animals",
-   "summary": "Wolves returned to the Netherlands from 2015 and numbered an estimated 131 by 2025, while coexistence with farmers remains contested.",
-   "why": "Wildlife recovery with ongoing human conflict.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/wolves-in-the-netherlands-comeback-contempt-and-coexistence/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Netherlands",
-   "published": "2026-12-14T14:43:02Z",
-   "continent": "Europe",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Els llops als Països Baixos arriben a uns 131 exemplars",
-     "summary": "Els llops han tornat als Països Baixos des de 2015 i el 2025 n'hi havia uns 131, mentre que la convivència amb els ramaders continua sent motiu de controvèrsia.",
-     "why": "Recuperació de la fauna salvatge amb conflicte humà persistent."
-    },
-    "fr": {
-     "title": "Les loups aux Pays-Bas atteignent un effectif estimé à 131 animaux",
-     "summary": "Les loups sont revenus aux Pays-Bas à partir de 2015 et comptaient environ 131 individus en 2025, tandis que la cohabitation avec les agriculteurs reste contestée.",
-     "why": "Retour d'une espèce sauvage, avec des conflits humains persistants."
-    },
-    "ru": {
-     "title": "Численность волков в Нидерландах, по оценкам, достигла 131 особи",
-     "summary": "Волки вернулись в Нидерланды начиная с 2015 года, а к 2025 году их численность оценивалась примерно в 131 особь, при этом сосуществование с фермерами остаётся спорным.",
-     "why": "Восстановление популяции диких животных при сохраняющихся конфликтах с людьми."
-    }
-   }
-  },
-  {
-   "id": "rtbc-teachers-bring-food-into-classrooms",
-   "title": "Teachers use food and nutrition to teach school subjects",
-   "summary": "Teachers in the US are using cooking and food to teach subjects such as science and literature, helped by groups like Pilot Light and new food education programs.",
-   "why": "Practical classroom approach spreading, though still limited in reach.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
-   "score": 6,
-   "category": "Society",
-   "region": "United States",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Els docents fan servir l'alimentació i la nutrició per ensenyar matèries escolars",
-     "summary": "Als Estats Units, els docents fan servir la cuina i els aliments per ensenyar matèries com ciències i literatura, amb l'ajuda de grups com Pilot Light i de nous programes d'educació alimentària.",
-     "why": "L'enfocament pràctic a l'aula s'estén, tot i que encara té un abast limitat."
-    },
-    "fr": {
-     "title": "Des enseignants utilisent l'alimentation et la nutrition pour enseigner des matières scolaires",
-     "summary": "Aux États-Unis, des enseignants utilisent la cuisine et l'alimentation pour enseigner des matières comme les sciences et la littérature, avec l'aide de groupes comme Pilot Light et de nouveaux programmes d'éducation alimentaire.",
-     "why": "Cette approche concrète en classe se répand, mais sa portée reste limitée."
-    },
-    "ru": {
-     "title": "Учителя используют еду и питание для преподавания школьных предметов",
-     "summary": "В США учителя используют приготовление пищи и продукты для преподавания таких предметов, как естественные науки и литература, при поддержке таких групп, как Pilot Light, и новых программ по пищевому образованию.",
-     "why": "Практический подход к обучению в классе распространяется, хотя его охват пока ограничен."
-    }
-   }
-  },
-  {
-   "id": "sd-ancient-australians-hunted-varied-animals",
-   "title": "Bones show ancient Australians hunted many animal types deliberately",
-   "summary": "Animal remains from nearly 50,000 years ago suggest people in Australia hunted a wide range of species on purpose, challenging the view that diets only broadened later.",
-   "why": "Interesting research that improves understanding of human history.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Australia",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "Oceania",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Els ossos demostren que els antics australians caçaven deliberadament molts tipus d'animals",
-     "summary": "Restes animals de fa gairebé 50.000 anys suggereixen que a Austràlia la gent caçava intencionadament una àmplia varietat d'espècies, cosa que qüestiona la idea que la dieta només es va ampliar més tard.",
-     "why": "Recerca interessant que millora la comprensió de la història humana."
-    },
-    "fr": {
-     "title": "Des ossements montrent que les anciens Australiens chassaient délibérément de nombreuses espèces animales",
-     "summary": "Des restes animaux vieux de près de 50 000 ans suggèrent qu'en Australie, les humains chassaient intentionnellement une grande variété d'espèces, ce qui remet en cause l'idée que le régime alimentaire ne s'est diversifié que plus tard.",
-     "why": "Une recherche intéressante qui améliore la compréhension de l'histoire humaine."
-    },
-    "ru": {
-     "title": "Кости показывают, что древние австралийцы намеренно охотились на множество видов животных",
-     "summary": "Остатки животных возрастом почти 50 000 лет указывают на то, что жители Австралии целенаправленно охотились на широкий круг видов, что ставит под сомнение представление о том, что рацион расширился лишь позднее.",
-     "why": "Интересное исследование, которое углубляет понимание истории человечества."
-    }
-   }
-  },
-  {
-   "id": "sd-language-logic-predict-childrens-math",
-   "title": "Language and reasoning skills strongly predict children's maths ability",
-   "summary": "Researchers found language comprehension and logical reasoning predict maths skill, a finding that could change how educators support children who struggle.",
-   "why": "Useful finding for teaching, not yet applied in classrooms.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Global",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "La comprensió lingüística i el raonament lògic prediuen fortament la capacitat matemàtica dels infants",
-     "summary": "Els investigadors han constatat que la comprensió del llenguatge i el raonament lògic prediuen el nivell en matemàtiques, una troballa que podria canviar la manera com els educadors ajuden els infants que tenen dificultats.",
-     "why": "Troballa útil per a l'ensenyament, encara no aplicada a les aules."
-    },
-    "fr": {
-     "title": "La compréhension du langage et le raisonnement prédisent fortement les capacités en mathématiques des enfants",
-     "summary": "Des chercheurs ont constaté que la compréhension du langage et le raisonnement logique prédisent le niveau en mathématiques, une découverte susceptible de changer la façon dont les éducateurs soutiennent les enfants en difficulté.",
-     "why": "Résultat utile pour l'enseignement, mais pas encore appliqué dans les classes."
-    },
-    "ru": {
-     "title": "Понимание языка и логическое мышление во многом предсказывают способности детей к математике",
-     "summary": "Исследователи выяснили, что понимание речи и логическое рассуждение предсказывают успехи в математике. Это открытие может изменить подход педагогов к поддержке детей, которым математика даётся с трудом.",
-     "why": "Полезный для преподавания результат, который пока не внедрён в классах."
-    }
-   }
-  },
-  {
-   "id": "sd-roman-telescope-deep-galaxy-image",
-   "title": "Roman Space Telescope image shows thousands of galaxies",
-   "summary": "NASA's Roman Space Telescope captured a single image spanning billions of light-years, revealing thousands of galaxies, collisions and gravitational lensing.",
-   "why": "A scientific milestone with wide public interest.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Una imatge del telescopi espacial Roman mostra milers de galàxies",
-     "summary": "El telescopi espacial Roman de la NASA ha captat una única imatge que abasta milers de milions d'anys llum i mostra milers de galàxies, col·lisions i lents gravitatòries.",
-     "why": "Una fita científica amb un gran interès públic."
-    },
-    "fr": {
-     "title": "Une image du télescope spatial Roman montre des milliers de galaxies",
-     "summary": "Le télescope spatial Roman de la NASA a capturé une seule image couvrant des milliards d'années-lumière, qui révèle des milliers de galaxies, des collisions et des effets de lentille gravitationnelle.",
-     "why": "Une étape scientifique qui suscite un large intérêt du public."
-    },
-    "ru": {
-     "title": "Снимок телескопа «Роман» показывает тысячи галактик",
-     "summary": "Космический телескоп «Роман» NASA получил единый снимок, охватывающий миллиарды световых лет, на котором видны тысячи галактик, их столкновения и гравитационное линзирование.",
-     "why": "Научная веха, вызывающая большой интерес у широкой публики."
-    }
-   }
-  },
-  {
-   "id": "mb-himalayan-frog-rediscovered-after-40-years",
-   "title": "Himalayan frog not seen since 1985 is found again in India",
-   "summary": "Researchers confirmed the Dehradun stream frog in Uttarakhand for the first time in over 40 years, though only two individuals were found across 14 surveys.",
-   "why": "Encouraging rediscovery, but the species remains very rare.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Uttarakhand, India",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Una granota himalaiana no vista des del 1985 torna a ser trobada a l'Índia",
-     "summary": "Els investigadors han confirmat la presència de la granota de rierol de Dehradun a Uttarakhand per primera vegada en més de 40 anys, tot i que només es van trobar dos exemplars en 14 prospeccions.",
-     "why": "Redescoberta esperançadora, però l'espècie continua sent molt rara."
-    },
-    "fr": {
-     "title": "Une grenouille de l'Himalaya non observée depuis 1985 retrouvée en Inde",
-     "summary": "Des chercheurs ont confirmé la présence de la grenouille de ruisseau de Dehradun dans l'Uttarakhand pour la première fois depuis plus de 40 ans, mais seuls deux individus ont été trouvés lors de 14 relevés.",
-     "why": "Une redécouverte encourageante, mais l'espèce reste très rare."
-    },
-    "ru": {
-     "title": "Гималайская лягушка, не виденная с 1985 года, вновь найдена в Индии",
-     "summary": "Исследователи впервые за более чем 40 лет подтвердили наличие дехрадунской ручьевой лягушки в Уттаракханде, однако за 14 обследований были найдены всего две особи.",
-     "why": "Обнадеживающая повторная находка, но вид остаётся очень редким."
-    }
-   }
-  },
-  {
-   "id": "tbi-rajasthan-hunar-tribe-tyre-upcycling-livelihoods",
-   "title": "Rajasthan initiative turns old tyres into furniture and sculptures, creating income",
-   "summary": "The Hunar Tribe project trains tribal youth to make furniture, sculptures and playgrounds from discarded tyres, metal and plastic, with over 100 people earning from it.",
-   "why": "Local jobs and less waste, at community scale.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
-   "score": 7,
-   "category": "Society",
-   "region": "Rajasthan, India",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Una iniciativa del Rajasthan transforma pneumàtics vells en mobles i escultures i genera ingressos",
-     "summary": "El projecte Hunar Tribe forma joves de comunitats tribals perquè fabriquin mobles, escultures i parcs infantils amb pneumàtics, metall i plàstic descartats, i més de 100 persones en obtenen ingressos.",
-     "why": "Ocupació local i menys residus, a escala comunitària."
-    },
-    "fr": {
-     "title": "Une initiative du Rajasthan transforme de vieux pneus en meubles et sculptures, créant des revenus",
-     "summary": "Le projet Hunar Tribe forme des jeunes de communautés tribales à fabriquer meubles, sculptures et aires de jeux à partir de pneus, de métal et de plastique mis au rebut, et plus de 100 personnes en tirent un revenu.",
-     "why": "Des emplois locaux et moins de déchets, à l'échelle d'une communauté."
-    },
-    "ru": {
-     "title": "В Раджастхане старые шины превращают в мебель и скульптуры, создавая источник дохода",
-     "summary": "Проект Hunar Tribe обучает молодёжь из племенных общин изготавливать мебель, скульптуры и игровые площадки из выброшенных шин, металла и пластика; более 100 человек уже получают от этого доход.",
-     "why": "Местные рабочие места и меньше отходов в масштабах общины."
-    }
-   }
-  },
-  {
-   "id": "tbi-teen-builds-satellite-weather-receiver-himalayan-villages",
-   "title": "Teen builds offline weather receiver for Himalayan villages",
-   "summary": "A Class 12 student in Hyderabad built SummitSathi, a device that receives satellite cloud images without internet, planned for use in ten Himalayan villages.",
-   "why": "Promising local innovation, not yet deployed widely.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/innovation/aagam-jain-summitsathi-satellite-weather-receiver-12907538",
-   "score": 7,
-   "category": "Science",
-   "region": "Hyderabad, India",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Un adolescent construeix un receptor meteorològic sense connexió per a viles de l'Himàlaia",
-     "summary": "Un estudiant de l'últim curs de secundària d'Hyderabad ha construït SummitSathi, un dispositiu que rep imatges satel·litàries de núvols sense necessitat d'internet, previst per a deu viles de l'Himàlaia.",
-     "why": "Innovació local prometedora, encara no desplegada gaire."
-    },
-    "fr": {
-     "title": "Un adolescent conçoit un récepteur météo hors ligne pour des villages de l'Himalaya",
-     "summary": "Un élève de terminale de Hyderabad a conçu SummitSathi, un appareil qui reçoit des images satellite de nuages sans connexion internet, destiné à dix villages de l'Himalaya.",
-     "why": "Une innovation locale prometteuse, pas encore largement déployée."
-    },
-    "ru": {
-     "title": "Подросток создал автономный приёмник метеоснимков для гималайских деревень",
-     "summary": "Ученик 12 класса из Хайдарабада создал SummitSathi, устройство, которое принимает спутниковые снимки облачности без доступа к интернету; его планируют установить в десяти гималайских деревнях.",
-     "why": "Перспективная местная разработка, которая пока не внедрена широко."
-    }
-   }
-  },
-  {
-   "id": "tbi-valmiki-tiger-reserve-tigers-rise-10-to-54",
-   "title": "Valmiki Tiger Reserve in Bihar recognised as tiger numbers rise from 10 to 54",
-   "summary": "Valmiki Tiger Reserve won runner-up in a national corridor conservation category at the 2026 TOFT awards, with its tiger population growing from 10 to 54.",
-   "why": "Clear conservation recovery of an endangered species.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
-   "score": 8,
-   "category": "Animals",
-   "region": "Bihar, India",
-   "published": "2026-12-14T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-15T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "La reserva de tigres de Valmiki, a Bihar, és reconeguda mentre el nombre de tigres puja de 10 a 54",
-     "summary": "La reserva de tigres de Valmiki va obtenir el segon lloc en la categoria nacional de conservació de corredors dels premis TOFT 2026, amb una població de tigres que ha crescut de 10 a 54.",
-     "why": "Recuperació clara de la conservació d'una espècie amenaçada."
-    },
-    "fr": {
-     "title": "La réserve de tigres de Valmiki, au Bihar, est récompensée alors que la population de tigres passe de 10 à 54",
-     "summary": "La réserve de tigres de Valmiki a obtenu la deuxième place dans la catégorie nationale de conservation des corridors lors des TOFT Awards 2026, sa population de tigres étant passée de 10 à 54.",
-     "why": "Un rétablissement clair de la conservation d'une espèce menacée."
-    },
-    "ru": {
-     "title": "Заповедник тигров Вальмики в Бихаре отмечен наградой: численность тигров выросла с 10 до 54",
-     "summary": "Заповедник тигров Вальмики занял второе место в национальной номинации по сохранению коридоров на премии TOFT 2026; за это время популяция тигров выросла с 10 до 54 особей.",
-     "why": "Явное восстановление популяции исчезающего вида благодаря охране."
     }
    }
   }
