@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-25T05:12:26Z",
+ "updated": "2026-12-26T05:12:30Z",
  "sources": [
   "Positive News",
   "Good News Network",
-  "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
@@ -11,10 +10,351 @@
   "Grist",
   "Africanews"
  ],
- "count": 139,
- "last_run": "run-20261225T0512Z.json",
- "note": "15 new, 45 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 134,
+ "last_run": "run-20261226T0512Z.json",
+ "note": "15 new, 30 skipped, 20 pruned, 0 translations added, failed feeds: Reasons to be Cheerful, The Optimist Daily",
  "stories": [
+  {
+   "id": "gnn-bhutan-certified-malaria-free-by-the-who",
+   "title": "Bhutan certified malaria-free by the WHO",
+   "summary": "The World Health Organization certified Bhutan as malaria-free after about six decades of effort, making it the 48th country to eliminate the disease.",
+   "why": "A whole country eliminates a major disease, a durable public-health gain.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "score": 9,
+   "category": "Health",
+   "region": "Bhutan",
+   "published": "2026-12-25T16:30:16Z",
+   "continent": "Asia",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "L'OMS certifica Bhutan com a lliure de malària",
+     "summary": "L'Organització Mundial de la Salut ha certificat Bhutan com a lliure de malària després d'unes sis dècades d'esforços, i es converteix en el 48è país a eliminar la malaltia.",
+     "why": "Un país sencer elimina una malaltia important, un avenç durador per a la salut pública."
+    },
+    "fr": {
+     "title": "L'OMS certifie le Bhoutan exempt de paludisme",
+     "summary": "L'Organisation mondiale de la santé a certifié le Bhoutan exempt de paludisme après environ six décennies d'efforts, faisant du pays le 48e à éliminer la maladie.",
+     "why": "Un pays entier élimine une grande maladie, un gain durable pour la santé publique."
+    },
+    "ru": {
+     "title": "ВОЗ сертифицировала Бутан как страну, свободную от малярии",
+     "summary": "Всемирная организация здравоохранения сертифицировала Бутан как свободный от малярии после примерно шести десятилетий усилий; это 48-я страна, ликвидировавшая эту болезнь.",
+     "why": "Целая страна ликвидировала серьёзное заболевание, что является устойчивым достижением в области общественного здравоохранения."
+    }
+   }
+  },
+  {
+   "id": "an-chinese-astronaut-sets-record-for-days-in-orbit",
+   "title": "Chinese astronaut sets record for days in orbit",
+   "summary": "Zhu Yangzhu has spent 215 consecutive days in orbit, passing the previous record of 210 days held by a Shenzhou crew member.",
+   "why": "A milestone for spaceflight endurance with limited wider benefit.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/25/chinese-astronaut-sets-new-record-for-number-of-consecutive-days-in-orbit/",
+   "score": 5,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-25T15:04:36Z",
+   "continent": "Global",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Un astronauta xinès bat el rècord de dies consecutius en òrbita",
+     "summary": "Zhu Yangzhu ha passat 215 dies consecutius en òrbita, superant el rècord anterior de 210 dies d'un membre de la tripulació d'una nau Shenzhou.",
+     "why": "Una fita en la resistència en vol espacial, amb un benefici més ampli limitat."
+    },
+    "fr": {
+     "title": "Un astronaute chinois établit le record de jours consécutifs en orbite",
+     "summary": "Zhu Yangzhu a passé 215 jours consécutifs en orbite, dépassant le précédent record de 210 jours détenu par un membre d'équipage de Shenzhou.",
+     "why": "Une étape dans l'endurance spatiale, avec des retombées plus larges limitées."
+    },
+    "ru": {
+     "title": "Китайский космонавт установил рекорд по числу суток на орбите",
+     "summary": "Чжу Янчжу провёл на орбите 215 суток подряд, превзойдя предыдущий рекорд в 210 суток, принадлежавший члену экипажа «Шэньчжоу».",
+     "why": "Веха в области длительности космических полётов с ограниченной более широкой пользой."
+    }
+   }
+  },
+  {
+   "id": "gnn-teenager-gathers-over-20-000-winter-items-in-a-dec",
+   "title": "Teenager gathers over 20,000 winter items in a decade",
+   "summary": "Aiden Silverton of Fort Thomas, Kentucky, is finishing his last clothing drive after collecting more than 20,000 winter items for people in need.",
+   "why": "Sustained local generosity helping many people, though limited in scale.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "score": 6,
+   "category": "Society",
+   "region": "Kentucky, USA",
+   "published": "2026-12-25T14:00:48Z",
+   "continent": "North America",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Un adolescent reuneix més de 20.000 articles d'hivern en una dècada",
+     "summary": "Aiden Silverton, de Fort Thomas (Kentucky), està acabant la seva última campanya de recollida de roba després d'haver reunit més de 20.000 articles d'hivern per a persones necessitades.",
+     "why": "Una generositat local sostinguda que ajuda moltes persones, tot i que a una escala limitada."
+    },
+    "fr": {
+     "title": "Un adolescent rassemble plus de 20 000 articles d'hiver en une décennie",
+     "summary": "Aiden Silverton, de Fort Thomas, dans le Kentucky, termine sa dernière collecte de vêtements après avoir recueilli plus de 20 000 articles d'hiver pour des personnes dans le besoin.",
+     "why": "Une générosité locale durable qui aide de nombreuses personnes, même si son ampleur reste limitée."
+    },
+    "ru": {
+     "title": "Подросток за десять лет собрал более 20 000 зимних вещей",
+     "summary": "Эйден Сильвертон из Форт-Томаса, штат Кентукки, завершает свою последнюю акцию по сбору одежды, собрав более 20 000 зимних вещей для нуждающихся.",
+     "why": "Длительная местная отзывчивость помогает многим людям, хотя и в ограниченном масштабе."
+    }
+   }
+  },
+  {
+   "id": "an-tripoli-airport-reopens-after-12-years",
+   "title": "Tripoli airport reopens after 12 years",
+   "summary": "Libya reopened Tripoli's airport, which was closed in 2014 after being destroyed during the country's conflict.",
+   "why": "A tangible step in rebuilding infrastructure after years of conflict.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/",
+   "score": 6,
+   "category": "Society",
+   "region": "Libya",
+   "published": "2026-12-25T13:00:43Z",
+   "continent": "Africa",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "L'aeroport de Trípoli reobre després de 12 anys",
+     "summary": "Líbia ha reobert l'aeroport de Trípoli, que va tancar el 2014 després de ser destruït durant el conflicte del país.",
+     "why": "Un pas tangible en la reconstrucció d'infraestructures després d'anys de conflicte."
+    },
+    "fr": {
+     "title": "L'aéroport de Tripoli rouvre après 12 ans",
+     "summary": "La Libye a rouvert l'aéroport de Tripoli, fermé en 2014 après avoir été détruit pendant le conflit du pays.",
+     "why": "Une étape concrète dans la reconstruction des infrastructures après des années de conflit."
+    },
+    "ru": {
+     "title": "Аэропорт Триполи возобновил работу после 12 лет простоя",
+     "summary": "Ливия возобновила работу аэропорта Триполи, закрытого в 2014 году после разрушения в ходе конфликта в стране.",
+     "why": "Конкретный шаг в восстановлении инфраструктуры после многих лет конфликта."
+    }
+   }
+  },
+  {
+   "id": "an-port-au-prince-residents-return-to-a-public-park",
+   "title": "Port-au-Prince residents return to a public park",
+   "summary": "Residents are gathering again at Champ de Mars in Port-au-Prince as security improves, seeing it as a sign of recovery.",
+   "why": "A modest sign of recovering public life in a troubled city.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/25/haiti-port-au-prince-residents-reclaim-public-park-as-security-improves/",
+   "score": 6,
+   "category": "Society",
+   "region": "Haiti",
+   "published": "2026-12-25T12:04:37Z",
+   "continent": "North America",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Els residents de Port-au-Prince tornen a un parc públic",
+     "summary": "Els residents tornen a reunir-se al Camp de Mart de Port-au-Prince a mesura que la seguretat millora, i ho veuen com un senyal de recuperació.",
+     "why": "Un signe modest de recuperació de la vida pública en una ciutat amb problemes."
+    },
+    "fr": {
+     "title": "Les habitants de Port-au-Prince retrouvent un parc public",
+     "summary": "Les habitants se retrouvent à nouveau au Champ-de-Mars, à Port-au-Prince, alors que la sécurité s'améliore, et y voient un signe de redressement.",
+     "why": "Un signe modeste du retour de la vie publique dans une ville en difficulté."
+    },
+    "ru": {
+     "title": "Жители Порт-о-Пренса вновь собираются в общественном парке",
+     "summary": "По мере улучшения ситуации с безопасностью жители снова собираются на Шан-де-Марсе в Порт-о-Пренсе и видят в этом признак восстановления.",
+     "why": "Скромный признак возвращения общественной жизни в город, переживающий трудности."
+    }
+   }
+  },
+  {
+   "id": "mb-rescued-gorilla-joins-wild-group-in-virunga",
+   "title": "Rescued gorilla joins wild group in Virunga",
+   "summary": "A rescued gorilla named Lulingu was released into a Grauer's gorilla group in Virunga National Park and has settled in.",
+   "why": "A successful reintroduction offers hope for an endangered species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+   "score": 6,
+   "category": "Animals",
+   "region": "DR Congo",
+   "published": "2026-12-25T09:22:07Z",
+   "continent": "Africa",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Un goril·la rescatat s'uneix a un grup salvatge al Virunga",
+     "summary": "Un goril·la rescatat anomenat Lulingu ha estat alliberat en un grup de goril·les de Grauer del Parc Nacional de Virunga i s'hi ha adaptat.",
+     "why": "Una reintroducció reeixida que dona esperança per a una espècie en perill."
+    },
+    "fr": {
+     "title": "Un gorille sauvé rejoint un groupe sauvage dans le Virunga",
+     "summary": "Un gorille sauvé nommé Lulingu a été relâché dans un groupe de gorilles de Grauer du parc national des Virunga, où il s'est bien intégré.",
+     "why": "Une réintroduction réussie qui donne de l'espoir pour une espèce menacée."
+    },
+    "ru": {
+     "title": "Спасённая горилла присоединилась к дикой группе в Вирунге",
+     "summary": "Спасённую гориллу по имени Лулингу выпустили в группу горилл Грауэра в национальном парке Вирунга, и она уже освоилась.",
+     "why": "Успешная реинтродукция вселяет надежду для исчезающего вида."
+    }
+   }
+  },
+  {
+   "id": "mb-manatees-reappear-across-the-caribbean",
+   "title": "Manatees reappear across the Caribbean",
+   "summary": "A rehabilitated manatee was seen in Guadeloupe in 2025, the first free-ranging one there in years, and conservationists urge regional cooperation.",
+   "why": "Signs of recovery for a threatened species, with more coordination still needed.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Caribbean",
+   "published": "2026-12-25T07:00:39Z",
+   "continent": "North America",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Els manatins reapareixen per tot el Carib",
+     "summary": "El 2025 es va observar un manatí rehabilitat a Guadeloupe, el primer en llibertat en aquell lloc des de fa anys, i els conservacionistes insten a la cooperació regional.",
+     "why": "Senyals de recuperació d'una espècie amenaçada, tot i que encara cal més coordinació."
+    },
+    "fr": {
+     "title": "Les lamantins réapparaissent dans toute la Caraïbe",
+     "summary": "Un lamantin réhabilité a été observé en Guadeloupe en 2025, le premier en liberté dans la région depuis des années, et les défenseurs de la nature appellent à une coopération régionale.",
+     "why": "Signes de rétablissement pour une espèce menacée, mais une coordination plus forte reste nécessaire."
+    },
+    "ru": {
+     "title": "Ламантины возвращаются в Карибский бассейн",
+     "summary": "В 2025 году на Гваделупе видели реабилитированного ламантина — первого свободно живущего там за несколько лет, и природоохранники призывают к региональному сотрудничеству.",
+     "why": "Признаки восстановления для находящегося под угрозой вида, однако координация по-прежнему необходима."
+    }
+   }
+  },
+  {
+   "id": "mb-indigenous-hunters-help-detect-caribou-disease-in",
+   "title": "Indigenous hunters help detect caribou disease in Nunavut",
+   "summary": "Hunters in Kugluktuk found diseased Bluenose-East caribou and alerted wildlife officials, helping scientists spot an illness likely worsened by climate change.",
+   "why": "Community knowledge aids monitoring, but the disease itself is a worrying sign.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+   "score": 4,
+   "category": "Environment",
+   "region": "Nunavut, Canada",
+   "published": "2026-12-25T04:37:44Z",
+   "continent": "North America",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Caçadors indígenes ajuden a detectar una malaltia del caribú a Nunavut",
+     "summary": "Caçadors de Kugluktuk han trobat caribús Bluenose-East malalts i han avisat les autoritats de fauna, cosa que ha ajudat els científics a detectar una malaltia probablement agreujada pel canvi climàtic.",
+     "why": "El coneixement de la comunitat ajuda al seguiment, però la malaltia en si és un senyal preocupant."
+    },
+    "fr": {
+     "title": "Des chasseurs autochtones aident à détecter une maladie du caribou au Nunavut",
+     "summary": "Des chasseurs de Kugluktuk ont trouvé des caribous Bluenose-East malades et ont alerté les autorités de la faune, aidant les scientifiques à repérer une maladie probablement aggravée par le changement climatique.",
+     "why": "Le savoir des communautés facilite le suivi, mais la maladie elle-même est un signe préoccupant."
+    },
+    "ru": {
+     "title": "Охотники из числа коренных народов помогли выявить болезнь карибу в Нунавуте",
+     "summary": "Охотники из Куглуктука обнаружили больных карибу популяции Bluenose-East и сообщили сотрудникам службы дикой природы, что помогло учёным заметить болезнь, вероятно, усугублённую изменением климата.",
+     "why": "Знания местного сообщества помогают мониторингу, но сама болезнь — тревожный признак."
+    }
+   }
+  },
+  {
+   "id": "mb-rangers-observations-map-elephant-foraging-in-sri",
+   "title": "Rangers' observations map elephant foraging in Sri Lanka",
+   "summary": "A study used wildlife rangers' field observations to map where Asian elephants forage, which could help people and elephants coexist.",
+   "why": "Practical knowledge that may reduce human-elephant conflict.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+   "score": 6,
+   "category": "Animals",
+   "region": "Sri Lanka",
+   "published": "2026-12-24T22:55:12Z",
+   "continent": "Asia",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Les observacions dels guardaparcs situen l'alimentació dels elefants a Sri Lanka",
+     "summary": "Un estudi ha utilitzat les observacions de camp dels guardaparcs per situar els llocs on els elefants asiàtics s'alimenten, cosa que podria ajudar persones i elefants a conviure.",
+     "why": "Coneixement pràctic que pot reduir el conflicte entre humans i elefants."
+    },
+    "fr": {
+     "title": "Les observations de gardes du parc cartographient l'alimentation des éléphants au Sri Lanka",
+     "summary": "Une étude a utilisé les observations de terrain des gardes forestiers pour cartographier les zones où les éléphants d'Asie se nourrissent, ce qui pourrait favoriser la cohabitation entre humains et éléphants.",
+     "why": "Un savoir pratique susceptible de réduire le conflit entre humains et éléphants."
+    },
+    "ru": {
+     "title": "Наблюдения егерей позволили картировать места кормёжки слонов на Шри-Ланке",
+     "summary": "В исследовании наблюдения егерей в полевых условиях использовались для картирования мест, где кормятся азиатские слоны; это может помочь людям и слонам сосуществовать.",
+     "why": "Практические знания, которые могут снизить конфликт между людьми и слонами."
+    }
+   }
+  },
+  {
+   "id": "mb-new-orchid-species-described-in-tanzania-s-udzungw",
+   "title": "New orchid species described in Tanzania's Udzungwa Mountains",
+   "summary": "Botanists described the magenta orchid Cynorkis ronchiniana, found only in two valleys of the Udzungwa Mountains.",
+   "why": "A new species discovery highlights rich biodiversity, though its range is tiny.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+   "score": 6,
+   "category": "Science",
+   "region": "Tanzania",
+   "published": "2026-12-24T21:12:24Z",
+   "continent": "Africa",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Descrita una nova espècie d'orquídia a les muntanyes Udzungwa de Tanzània",
+     "summary": "Els botànics han descrit l'orquídia magenta Cynorkis ronchiniana, que només es troba en dues valls de les muntanyes Udzungwa.",
+     "why": "El descobriment d'una nova espècie destaca la rica biodiversitat, tot i que la seva àrea de distribució és molt petita."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce d'orchidée décrite dans les monts Udzungwa en Tanzanie",
+     "summary": "Des botanistes ont décrit l'orchidée magenta Cynorkis ronchiniana, qui ne se trouve que dans deux vallées des monts Udzungwa.",
+     "why": "Cette découverte d'une nouvelle espèce souligne la richesse de la biodiversité, même si son aire de répartition est très réduite."
+    },
+    "ru": {
+     "title": "В горах Удзунгва в Танзании описан новый вид орхидей",
+     "summary": "Ботаники описали пурпурную орхидею Cynorkis ronchiniana, которая встречается только в двух долинах в горах Удзунгва.",
+     "why": "Открытие нового вида подчёркивает богатство биоразнообразия, хотя ареал вида очень мал."
+    }
+   }
+  },
+  {
+   "id": "gnn-app-helps-people-find-ancient-trees-nearby",
+   "title": "App helps people find ancient trees nearby",
+   "summary": "Developer Hidde Burgmans built the Ancient Trees app, which shows old or unusual trees close to the user that are worth visiting.",
+   "why": "A small, pleasant project that encourages people to value old trees.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Netherlands",
+   "published": "2026-12-24T20:00:59Z",
+   "continent": "Europe",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Una aplicació ajuda a trobar arbres antics a prop",
+     "summary": "El desenvolupador Hidde Burgmans ha creat l'aplicació Ancient Trees, que mostra arbres vells o inusuals propers a l'usuari que valen la pena visitar.",
+     "why": "Un projecte petit i agradable que encoratja a valorar els arbres antics."
+    },
+    "fr": {
+     "title": "Une application aide à trouver les arbres anciens à proximité",
+     "summary": "Le développeur Hidde Burgmans a créé l'application Ancient Trees, qui affiche les arbres vieux ou inhabituels proches de l'utilisateur et qui valent le détour.",
+     "why": "Un petit projet agréable qui encourage à valoriser les vieux arbres."
+    },
+    "ru": {
+     "title": "Приложение помогает находить древние деревья поблизости",
+     "summary": "Разработчик Хидде Бургманс создал приложение Ancient Trees, которое показывает находящиеся рядом старые или необычные деревья, достойные посещения.",
+     "why": "Небольшой, но приятный проект, который побуждает ценить старые деревья."
+    }
+   }
+  },
   {
    "id": "an-morocco-zoo-hyacinth-macaw-hatch",
    "title": "Moroccan zoo marks first hatching of an endangered hyacinth macaw",
@@ -105,6 +445,37 @@
      "title": "Заключённые на работах спасли из горящего дома двоих детей и их бабушку",
      "summary": "Трое заключённых исправительного центра округа Логан в Кентукки заметили дым по дороге на работу, вбежали в горящий дом и вывели оттуда двоих детей и их бабушку.",
      "why": "Спасённые жизни благодаря быстрым действиям, хотя это касается лишь одного домохозяйства."
+    }
+   }
+  },
+  {
+   "id": "mb-new-soil-camouflaged-spider-species-found-in-thail",
+   "title": "New soil-camouflaged spider species found in Thailand",
+   "summary": "Researchers described Cryptothele dorotabo, a walking mud spider that coats its body in soil as camouflage.",
+   "why": "Interesting discovery with little direct impact.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+   "score": 5,
+   "category": "Science",
+   "region": "Thailand",
+   "published": "2026-12-24T14:59:44Z",
+   "continent": "Asia",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Descrita a Tailàndia una nova espècie d'aranya que es camufla amb terra",
+     "summary": "Els investigadors han descrit Cryptothele dorotabo, una aranya de fang que camina i que es cobreix el cos de terra com a camuflatge.",
+     "why": "Descobriment interessant amb poc impacte directe."
+    },
+    "fr": {
+     "title": "Une nouvelle espèce d'araignée qui se camoufle sous la terre découverte en Thaïlande",
+     "summary": "Des chercheurs ont décrit Cryptothele dorotabo, une araignée de boue marcheuse qui se recouvre le corps de terre pour se camoufler.",
+     "why": "Découverte intéressante, sans impact direct notable."
+    },
+    "ru": {
+     "title": "В Таиланде найден новый вид пауков, маскирующихся под почву",
+     "summary": "Исследователи описали Cryptothele dorotabo, ходящего паука-грязевика, который покрывает тело почвой для маскировки.",
+     "why": "Интересное открытие с небольшим прямым влиянием."
     }
    }
   },
@@ -229,6 +600,37 @@
      "title": "«Деревня Санта-Клауса» подарила детям Гомы, пострадавшей от войны, праздничный отдых",
      "summary": "Рождественская «Деревня Санта-Клауса» — первая с тех пор, как повстанцы взяли под контроль Гому, — угостила детей сладостями, организовала игры и развлечения на фоне продолжающегося конфликта.",
      "why": "Короткий момент радости, который не меняет конфликт."
+    }
+   }
+  },
+  {
+   "id": "sd-gut-bacteria-pathway-linked-to-memory-loss-reverse",
+   "title": "Gut bacteria pathway linked to memory loss reversed in mice",
+   "summary": "Stanford scientists found that aging gut bacteria disrupt a gut-brain pathway behind memory decline in mice, and restoring it reversed the loss.",
+   "why": "Promising but early animal research that is not yet tested in people.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "USA",
+   "published": "2026-12-24T05:33:48Z",
+   "continent": "North America",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Revertida en ratolins una via de bacteris intestinals vinculada a la pèrdua de memòria",
+     "summary": "Científics de Stanford han descobert que els bacteris intestinals envellits alteren una via intestí-cervell que hi ha darrere del deteriorament de la memòria en ratolins, i restaurar-la n'ha revertit la pèrdua.",
+     "why": "Recerca animal prometedora però encara preliminar, que no s'ha provat en persones."
+    },
+    "fr": {
+     "title": "Chez la souris, une voie liée aux bactéries intestinales et à la perte de mémoire est inversée",
+     "summary": "Des scientifiques de Stanford ont découvert que des bactéries intestinales vieillissantes perturbent une voie intestin-cerveau à l'origine du déclin de la mémoire chez la souris, et que sa restauration a inversé cette perte.",
+     "why": "Recherche animale prometteuse mais encore préliminaire, non testée chez l'humain."
+    },
+    "ru": {
+     "title": "У мышей восстановлен путь кишечных бактерий, связанный с потерей памяти",
+     "summary": "Учёные из Стэнфорда выяснили, что стареющие кишечные бактерии нарушают работу кишечно-мозгового пути, лежащего в основе ухудшения памяти у мышей, и восстановление этого пути обратило потерю памяти вспять.",
+     "why": "Перспективное, но пока раннее исследование на животных, ещё не проверенное на людях."
     }
    }
   },
@@ -388,6 +790,37 @@
    }
   },
   {
+   "id": "mb-arctic-report-card-published-without-noaa-support",
+   "title": "Arctic Report Card published without NOAA support",
+   "summary": "The annual Arctic Report Card appeared for the first time in over 20 years without NOAA backing and describes a worrying state of the region.",
+   "why": "Continued science is a silver lining, but the findings are grim.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+   "score": 3,
+   "category": "Environment",
+   "region": "Arctic",
+   "published": "2026-12-23T15:14:20Z",
+   "continent": "Global",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Es publica l'Arctic Report Card sense el suport de la NOAA",
+     "summary": "L'Arctic Report Card anual s'ha publicat per primera vegada en més de 20 anys sense el suport de la NOAA i descriu un estat preocupant de la regió.",
+     "why": "La continuïtat de la ciència és un aspecte positiu, però les conclusions són desoladores."
+    },
+    "fr": {
+     "title": "Le rapport Arctic Report Card publié sans le soutien de la NOAA",
+     "summary": "Le rapport annuel Arctic Report Card est paru pour la première fois depuis plus de 20 ans sans le soutien de la NOAA et dresse un tableau inquiétant de la région.",
+     "why": "La poursuite de la recherche est une note positive, mais les conclusions sont sombres."
+    },
+    "ru": {
+     "title": "Доклад Arctic Report Card опубликован без поддержки NOAA",
+     "summary": "Ежегодный доклад Arctic Report Card впервые за более чем 20 лет вышел без поддержки NOAA и описывает тревожное состояние региона.",
+     "why": "Продолжение научной работы — светлое пятно, но выводы безрадостны."
+    }
+   }
+  },
+  {
    "id": "mb-wolf-gut-helps-blueberries-grow",
    "title": "Blueberry seeds sprout faster after passing through wolves",
    "summary": "A study in Biology Letters found blueberry seeds from wolf droppings germinated faster and more often, suggesting wolves help spread the plants.",
@@ -477,6 +910,37 @@
      "title": "Морская ветроэлектростанция East Anglia Three начала поставки электроэнергии",
      "summary": "Проект East Anglia Three начал вырабатывать электроэнергию с помощью первых 85 турбин; его называют крупнейшей морской ветроэлектростанцией в мире, и она должна снабжать электричеством около миллиона домов в Великобритании.",
      "why": "Вводится в строй крупная мощность чистой энергетики, хотя полная выработка ещё выходит на проектный уровень."
+    }
+   }
+  },
+  {
+   "id": "sd-orphaned-elephant-calf-returned-to-her-family",
+   "title": "Orphaned elephant calf returned to her family",
+   "summary": "Researchers rescued an orphaned African elephant calf and reunited her with her herd, offering insight into elephant communication and intelligence.",
+   "why": "A heartening rescue and reunion with scientific value for one animal.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+   "score": 7,
+   "category": "Animals",
+   "region": "Africa",
+   "published": "2026-12-23T12:20:43Z",
+   "continent": "Africa",
+   "added": "2026-12-26T05:12:30Z",
+   "i18n": {
+    "ca": {
+     "title": "Una cria d'elefant orfe torna a la seva família",
+     "summary": "Investigadors han rescatat una cria d'elefant africà orfena i l'han reunit amb la seva manada, cosa que aporta coneixement sobre la comunicació i la intel·ligència dels elefants.",
+     "why": "Un rescat i una reunió commovedors amb valor científic per a un sol animal."
+    },
+    "fr": {
+     "title": "Une jeune éléphante orpheline rendue à sa famille",
+     "summary": "Des chercheurs ont recueilli une jeune éléphante d'Afrique orpheline et l'ont réunie avec son troupeau, ce qui apporte des connaissances sur la communication et l'intelligence des éléphants.",
+     "why": "Un sauvetage et des retrouvailles émouvants, de valeur scientifique pour un seul animal."
+    },
+    "ru": {
+     "title": "Осиротевший слонёнок вернулся к семье",
+     "summary": "Исследователи спасли осиротевшего африканского слонёнка и воссоединили его со стадом, что помогает лучше понять общение и интеллект слонов.",
+     "why": "Трогательное спасение и воссоединение, имеющее научную ценность для одного животного."
     }
    }
   },
@@ -3701,626 +4165,6 @@
      "title": "Меры против конфликтов со слонами приносят облегчение рядом с эфиопским национальным парком",
      "summary": "Жители окрестностей национального парка Чебера-Чурчура отмечают некоторое облегчение благодаря новым мерам против набегов слонов на посевы, но по-прежнему ждут долгосрочных решений.",
      "why": "Частичный прогресс при сохранении проблем."
-    }
-   }
-  },
-  {
-   "id": "mb-hong-kong-shrimp-ponds-smart-wetlands",
-   "title": "Hong Kong shrimp ponds act as wetlands to curb typhoon flooding",
-   "summary": "Traditional shrimp ponds at Mai Po Nature Reserve were drained ahead of Super Typhoon Ragasa and absorbed storm-surge seawater, helping protect nearby areas.",
-   "why": "Nature-based flood protection that worked in practice.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Hong Kong",
-   "published": "2026-12-16T03:50:49Z",
-   "continent": "Asia",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els estanys de gambes de Hong Kong actuen com a aiguamolls per frenar les inundacions dels tifons",
-     "summary": "Els estanys tradicionals de gambes de la reserva natural de Mai Po es van buidar abans del supertifó Ragasa i van absorbir aigua de marea de tempesta, cosa que va ajudar a protegir les zones properes.",
-     "why": "Protecció contra inundacions basada en la natura que va funcionar a la pràctica."
-    },
-    "fr": {
-     "title": "Les bassins à crevettes de Hong Kong jouent le rôle de zones humides pour limiter les inondations liées aux typhons",
-     "summary": "Les bassins traditionnels à crevettes de la réserve naturelle de Mai Po ont été vidangés avant le super typhon Ragasa et ont absorbé l'eau de mer de la surcote, contribuant à protéger les zones voisines.",
-     "why": "Protection contre les inondations fondée sur la nature, qui a fonctionné concrètement."
-    },
-    "ru": {
-     "title": "Креветочные пруды в Гонконге работают как водно-болотные угодья и смягчают наводнения от тайфунов",
-     "summary": "Традиционные креветочные пруды в природном заповеднике Май-По были осушены перед супертайфуном «Рагаса» и приняли морскую воду от штормового нагона, помогая защитить соседние территории.",
-     "why": "Защита от наводнений на основе природных решений, которая сработала на практике."
-    }
-   }
-  },
-  {
-   "id": "sd-neurons-suppress-glioma-signals",
-   "title": "Brain neurons found to dampen signals that drive glioma growth",
-   "summary": "Researchers found that inhibitory neurons reduce calcium signalling in glioma cells, weakening machinery that drives brain tumour growth.",
-   "why": "Early basic research that could inform future cancer treatments.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-16T03:15:28Z",
-   "continent": "Global",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Neurones del cervell que atenuen els senyals que impulsen el creixement del glioma",
-     "summary": "Investigadors han descobert que les neurones inhibidores redueixen la senyalització de calci a les cèl·lules del glioma, debilitant la maquinària que impulsa el creixement del tumor cerebral.",
-     "why": "Recerca bàsica inicial que podria orientar futurs tractaments contra el càncer."
-    },
-    "fr": {
-     "title": "Des neurones du cerveau atténuent les signaux qui favorisent la croissance des gliomes",
-     "summary": "Des chercheurs ont constaté que des neurones inhibiteurs réduisent la signalisation calcique dans les cellules de gliome, affaiblissant le mécanisme qui favorise la croissance de la tumeur cérébrale.",
-     "why": "Recherche fondamentale préliminaire susceptible d'éclairer de futurs traitements contre le cancer."
-    },
-    "ru": {
-     "title": "Нейроны мозга приглушают сигналы, которые стимулируют рост глиомы",
-     "summary": "Исследователи выяснили, что тормозные нейроны снижают кальциевую сигнализацию в клетках глиомы, ослабляя механизм, который способствует росту опухоли мозга.",
-     "why": "Ранние фундаментальные исследования, которые могут помочь в будущих методах лечения рака."
-    }
-   }
-  },
-  {
-   "id": "tbi-borrowed-earth-climate-art",
-   "title": "Artist's climate exhibition in Ahmedabad draws over 200 students into discussion",
-   "summary": "Filmmaker and artist Tanmay Shah showed 26 paintings and 32 photographs in Ahmedabad, prompting students to talk about climate change.",
-   "why": "Local art-led climate education.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/sustainability/tanmay-shah-climate-change-art-borrowed-earth-12912199",
-   "score": 6,
-   "category": "Culture",
-   "region": "Gujarat, India",
-   "published": "2026-12-16T02:30:37Z",
-   "continent": "Asia",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Una exposició d'art sobre el clima a Ahmedabad porta més de 200 estudiants al debat",
-     "summary": "El cineasta i artista Tanmay Shah va mostrar 26 pintures i 32 fotografies a Ahmedabad, cosa que va portar els estudiants a parlar del canvi climàtic.",
-     "why": "Educació climàtica local impulsada per l'art."
-    },
-    "fr": {
-     "title": "Une exposition sur le climat à Ahmedabad, signée par un artiste, amène plus de 200 étudiants à débattre",
-     "summary": "Le cinéaste et artiste Tanmay Shah a présenté 26 peintures et 32 photographies à Ahmedabad, incitant les étudiants à parler du changement climatique.",
-     "why": "Sensibilisation locale au climat par l'art."
-    },
-    "ru": {
-     "title": "Климатическая выставка художника в Ахмедабаде вовлекла в обсуждение более 200 студентов",
-     "summary": "Режиссёр и художник Танмай Шах показал в Ахмедабаде 26 картин и 32 фотографии, побудив студентов говорить об изменении климата.",
-     "why": "Местное климатическое просвещение с помощью искусства."
-    }
-   }
-  },
-  {
-   "id": "sd-roman-telescope-blocks-starlight",
-   "title": "Roman telescope demonstrates blocking nearly all of a star's light",
-   "summary": "NASA's Roman Space Telescope showed it can suppress over 99.9999% of a star's light, a step toward directly imaging planets around other stars.",
-   "why": "A real technical step toward imaging exoplanets, though the benefit is for science.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-16T00:19:24Z",
-   "continent": "Global",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "El telescopi Roman demostra que pot bloquejar gairebé tota la llum d'una estrella",
-     "summary": "El telescopi espacial Roman de la NASA ha demostrat que pot suprimir més del 99,9999% de la llum d'una estrella, un pas cap a la imatge directa de planetes d'altres estrelles.",
-     "why": "Un pas tècnic real cap a la detecció d'exoplanetes, tot i que el benefici és per a la ciència."
-    },
-    "fr": {
-     "title": "Le télescope Roman démontre qu'il peut bloquer presque toute la lumière d'une étoile",
-     "summary": "Le télescope spatial Roman de la NASA a montré qu'il peut supprimer plus de 99,9999 % de la lumière d'une étoile, une étape vers l'imagerie directe de planètes autour d'autres étoiles.",
-     "why": "Une avancée technique réelle vers l'imagerie des exoplanètes, bien que le bénéfice soit scientifique."
-    },
-    "ru": {
-     "title": "Телескоп Roman продемонстрировал, что может заблокировать почти весь свет звезды",
-     "summary": "Космический телескоп Roman NASA показал, что способен подавлять более 99,9999% света звезды, — это шаг к прямому наблюдению планет у других звёзд.",
-     "why": "Реальный технический шаг к наблюдению экзопланет, хотя пока польза научная."
-    }
-   }
-  },
-  {
-   "id": "an-ukraine-500-soldiers-return-captivity",
-   "title": "500 Ukrainian soldiers return home in prisoner exchange",
-   "summary": "Ukraine and Russia exchanged 500 prisoners of war each, the first phase of a larger agreement between the two sides.",
-   "why": "Relief for families, within an ongoing war.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity/",
-   "score": 7,
-   "category": "Society",
-   "region": "Ukraine",
-   "published": "2026-12-15T21:05:13Z",
-   "continent": "Europe",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "500 soldats ucraïnesos tornen a casa en un intercanvi de presoners",
-     "summary": "Ucraïna i Rússia han intercanviat 500 presoners de guerra cadascuna, la primera fase d'un acord més ampli entre les dues parts.",
-     "why": "Alleujament per a les famílies, en mig d'una guerra en curs."
-    },
-    "fr": {
-     "title": "500 soldats ukrainiens rentrent chez eux lors d'un échange de prisonniers",
-     "summary": "L'Ukraine et la Russie ont échangé chacune 500 prisonniers de guerre, première étape d'un accord plus large entre les deux pays.",
-     "why": "Soulagement pour les familles, au sein d'une guerre en cours."
-    },
-    "ru": {
-     "title": "500 украинских военных вернулись домой в результате обмена пленными",
-     "summary": "Украина и Россия обменялись по 500 военнопленных — это первый этап более масштабного соглашения между сторонами.",
-     "why": "Облегчение для семей в условиях продолжающейся войны."
-    }
-   }
-  },
-  {
-   "id": "an-wire-car-grand-prix-emmy-philipstown",
-   "title": "Documentary on a wire-car race in a small South African town wins an Emmy",
-   "summary": "Philipstown holds an annual race of model cars made from twisted wire, and a documentary about the event won an International Emmy.",
-   "why": "Recognition for local culture and young makers.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/15/wire-car-grand-prix-brings-emmy-glory-to-small-south-african-town/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Philipstown, South Africa",
-   "published": "2026-12-15T20:11:18Z",
-   "continent": "Africa",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Un documental sobre una cursa de cotxes de filferro en una petita població de Sud-àfrica guanya un Emmy",
-     "summary": "A Philipstown se celebra cada any una cursa de models de cotxes fets amb filferro retorçat, i un documental sobre l'esdeveniment ha guanyat un Premi Emmy Internacional.",
-     "why": "Reconeixement de la cultura local i dels joves creadors."
-    },
-    "fr": {
-     "title": "Un documentaire sur une course de voitures en fil de fer dans une petite ville sud-africaine remporte un Emmy",
-     "summary": "Philipstown organise chaque année une course de modèles réduits de voitures en fil de fer torsadé, et un documentaire consacré à l'événement a remporté un Emmy international.",
-     "why": "Reconnaissance de la culture locale et des jeunes créateurs."
-    },
-    "ru": {
-     "title": "Документальный фильм о гонках проволочных машинок в небольшом южноафриканском городке получил «Эмми»",
-     "summary": "В Филипстауне каждый год проходят гонки моделей машин из скрученной проволоки, а документальный фильм об этом событии получил Международную премию «Эмми».",
-     "why": "Признание местной культуры и юных мастеров."
-    }
-   }
-  },
-  {
-   "id": "gnn-tobacco-relative-makes-chemo-drug",
-   "title": "Researchers engineer a tobacco relative to make a chemotherapy drug",
-   "summary": "University of Copenhagen researchers engineered a tobacco relative to produce paclitaxel, a widely used chemotherapy drug.",
-   "why": "Early lab result that could ease supply of a key cancer drug.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
-   "score": 6,
-   "category": "Science",
-   "region": "Denmark",
-   "published": "2026-12-15T19:30:52Z",
-   "continent": "Europe",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Investigadors modifiquen una planta emparentada amb el tabac per produir un fàrmac de quimioteràpia",
-     "summary": "Investigadors de la Universitat de Copenhaguen han modificat genèticament una planta emparentada amb el tabac perquè produeixi paclitaxel, un fàrmac de quimioteràpia molt utilitzat.",
-     "why": "Resultat inicial de laboratori que podria alleujar el subministrament d'un fàrmac clau contra el càncer."
-    },
-    "fr": {
-     "title": "Des chercheurs modifient un parent du tabac pour produire un médicament de chimiothérapie",
-     "summary": "Des chercheurs de l'Université de Copenhague ont modifié un parent du tabac pour qu'il produise du paclitaxel, un médicament de chimiothérapie largement utilisé.",
-     "why": "Résultat encourageant en laboratoire, qui pourrait faciliter l'approvisionnement d'un médicament anticancéreux essentiel."
-    },
-    "ru": {
-     "title": "Учёные изменили родственника табака, чтобы он производил химиотерапевтический препарат",
-     "summary": "Исследователи Копенгагенского университета модифицировали растение, родственное табаку, чтобы оно вырабатывало паклитаксел — широко применяемый химиотерапевтический препарат.",
-     "why": "Ранний лабораторный результат, который может облегчить поставки важного противоракового препарата."
-    }
-   }
-  },
-  {
-   "id": "mb-new-jaguar-refuges-pantanal-corridor",
-   "title": "Two new jaguar refuges close a gap in a Pantanal habitat corridor",
-   "summary": "Mato Grosso decreed two jaguar refuges covering about 44,200 hectares, completing a protected corridor of roughly 3.5 million hectares in the northern Pantanal.",
-   "why": "Large, lasting habitat protection for a threatened species.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Pantanal, Brazil",
-   "published": "2026-12-15T18:21:37Z",
-   "continent": "South America",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Dos nous refugis per a jaguars tanquen una bretxa en un corredor d'hàbitat del Pantanal",
-     "summary": "Mato Grosso ha decretat dos refugis per a jaguars que cobreixen unes 44.200 hectàrees, i completa així un corredor protegit d'unes 3,5 milions d'hectàrees al nord del Pantanal.",
-     "why": "Protecció d'hàbitat gran i duradora per a una espècie amenaçada."
-    },
-    "fr": {
-     "title": "Deux nouveaux refuges pour jaguars comblent une brèche dans un corridor d'habitat du Pantanal",
-     "summary": "Le Mato Grosso a décrété deux refuges pour jaguars couvrant environ 44 200 hectares, complétant un corridor protégé d'environ 3,5 millions d'hectares dans le nord du Pantanal.",
-     "why": "Protection importante et durable de l'habitat d'une espèce menacée."
-    },
-    "ru": {
-     "title": "Два новых убежища для ягуаров закрывают брешь в коридоре среды обитания в Пантанале",
-     "summary": "Штат Мату-Гросу объявил о создании двух убежищ для ягуаров общей площадью около 44 200 гектаров, завершив защищённый коридор примерно в 3,5 миллиона гектаров на севере Пантанала.",
-     "why": "Крупная и долговременная защита среды обитания находящегося под угрозой вида."
-    }
-   }
-  },
-  {
-   "id": "mb-jane-goodall-foundation-first-grants",
-   "title": "Jane Goodall foundation awards first competitive grants",
-   "summary": "The Jane Goodall Legacy Foundation gave more than $1.5 million to 10 projects worldwide in its first competitive grant round.",
-   "why": "Funding for conservation work across several countries.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-15T15:43:06Z",
-   "continent": "Global",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "La fundació de Jane Goodall concedeix les primeres subvencions competitives",
-     "summary": "La Jane Goodall Legacy Foundation ha donat més d'1,5 milions de dòlars a 10 projectes d'arreu del món en la seva primera convocatòria competitiva de subvencions.",
-     "why": "Finançament per a treballs de conservació en diversos països."
-    },
-    "fr": {
-     "title": "La fondation Jane Goodall attribue ses premières subventions compétitives",
-     "summary": "La Jane Goodall Legacy Foundation a versé plus de 1,5 million de dollars à 10 projets dans le monde lors de son premier appel à subventions compétitif.",
-     "why": "Financement de travaux de conservation dans plusieurs pays."
-    },
-    "ru": {
-     "title": "Фонд Джейн Гудолл впервые присудил конкурсные гранты",
-     "summary": "Фонд Jane Goodall Legacy Foundation выделил более 1,5 миллиона долларов 10 проектам по всему миру в ходе своего первого конкурсного раунда грантов.",
-     "why": "Финансирование природоохранной работы в нескольких странах."
-    }
-   }
-  },
-  {
-   "id": "an-south-africa-urban-farms-fresh-food",
-   "title": "South African urban farms give families fresh, cheaper food",
-   "summary": "Urban farms in South Africa give families nearby access to vegetables and help them spend less on groceries, and some growers supply local supermarkets.",
-   "why": "Local food access and savings for communities.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/15/south-africas-urban-farms-help-families-grow-fresh-food/",
-   "score": 6,
-   "category": "Society",
-   "region": "South Africa",
-   "published": "2026-12-15T15:33:16Z",
-   "continent": "Africa",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els horts urbans de Sud-àfrica donen a les famílies aliments frescos i més barats",
-     "summary": "Els horts urbans de Sud-àfrica donen a les famílies accés proper a verdures i els ajuden a gastar menys en la compra, i alguns productors subministren supermercats locals.",
-     "why": "Accés local als aliments i estalvi per a les comunitats."
-    },
-    "fr": {
-     "title": "Des fermes urbaines sud-africaines offrent aux familles des aliments frais et moins chers",
-     "summary": "Les fermes urbaines d'Afrique du Sud permettent aux familles d'accéder à proximité à des légumes et de dépenser moins pour leurs courses ; certains producteurs approvisionnent des supermarchés locaux.",
-     "why": "Accès local à l'alimentation et économies pour les communautés."
-    },
-    "ru": {
-     "title": "Городские фермы в Южной Африке дают семьям свежие и более дешёвые продукты",
-     "summary": "Городские фермы в Южной Африке обеспечивают семьям доступ к овощам поблизости и помогают тратить меньше на продукты; некоторые фермеры поставляют овощи местным супермаркетам.",
-     "why": "Доступ местных жителей к продуктам и экономия для общин."
-    }
-   }
-  },
-  {
-   "id": "mb-new-dog-faced-bat-atlantic-forest",
-   "title": "New dog-faced bat species described in the Atlantic Forest",
-   "summary": "Researchers described Molossops olrogi, the southern rufous dog-faced bat, found mainly in Brazil's Atlantic Forest and northern Argentina.",
-   "why": "New species adds to knowledge of regional biodiversity.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Brazil and Argentina",
-   "published": "2026-12-15T15:02:57Z",
-   "continent": "South America",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Es descriu una nova espècie de ratpenat de cara de gos a la Mata Atlàntica",
-     "summary": "Investigadors han descrit Molossops olrogi, el ratpenat de cara de gos rogenc meridional, que es troba sobretot a la Mata Atlàntica del Brasil i al nord de l'Argentina.",
-     "why": "Una nova espècie amplia el coneixement de la biodiversitat regional."
-    },
-    "fr": {
-     "title": "Une nouvelle espèce de chauve-souris à tête de chien décrite dans la forêt atlantique",
-     "summary": "Des chercheurs ont décrit Molossops olrogi, la chauve-souris à tête de chien rousse méridionale, présente principalement dans la forêt atlantique brésilienne et dans le nord de l'Argentine.",
-     "why": "Une nouvelle espèce enrichit la connaissance de la biodiversité régionale."
-    },
-    "ru": {
-     "title": "В атлантическом лесу описан новый вид летучих мышей с собачьей мордой",
-     "summary": "Исследователи описали Molossops olrogi, южную рыжую собакоголовую летучую мышь, которая встречается главным образом в атлантическом лесу Бразилии и на севере Аргентины.",
-     "why": "Новый вид расширяет знания о биоразнообразии региона."
-    }
-   }
-  },
-  {
-   "id": "am-mangroves-florida-housing-value",
-   "title": "Mangroves add about $18 billion to Florida home values",
-   "summary": "A PNAS study estimates mangroves add roughly $18 billion to property values across seven Florida counties, strengthening the economic case for protecting them.",
-   "why": "Useful evidence for conservation, not a direct improvement.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion/?utm_source=rss&utm_medium=rss&utm_campaign=mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion",
-   "score": 5,
-   "category": "Environment",
-   "region": "Florida, USA",
-   "published": "2026-12-15T14:00:44Z",
-   "continent": "North America",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Els manglars afegeixen uns 18.000 milions de dòlars al valor dels habitatges de Florida",
-     "summary": "Un estudi publicat a PNAS estima que els manglars afegeixen uns 18.000 milions de dòlars al valor de les propietats en set comtats de Florida, cosa que reforça el cas econòmic per protegir-los.",
-     "why": "Evidència útil per a la conservació, però no és una millora directa."
-    },
-    "fr": {
-     "title": "Les mangroves ajoutent environ 18 milliards de dollars à la valeur des logements en Floride",
-     "summary": "Une étude publiée dans PNAS estime que les mangroves ajoutent environ 18 milliards de dollars à la valeur immobilière dans sept comtés de Floride, renforçant l'argument économique en faveur de leur protection.",
-     "why": "Des éléments utiles pour la conservation, mais pas une amélioration directe."
-    },
-    "ru": {
-     "title": "Мангровые леса добавляют около 18 миллиардов долларов к стоимости домов во Флориде",
-     "summary": "По оценке исследования, опубликованного в PNAS, мангровые леса увеличивают стоимость недвижимости примерно на 18 миллиардов долларов в семи округах Флориды, что усиливает экономический довод в пользу их защиты.",
-     "why": "Полезные доказательства для природоохранной работы, но не прямое улучшение."
-    }
-   }
-  },
-  {
-   "id": "tbi-kerala-grandmother-teaches-letters",
-   "title": "Kerala grandmother has taught children their first letters for a decade",
-   "summary": "A grandmother in Kerala has spent ten years teaching young children to write their first letters in sand.",
-   "why": "Warm community story helping local children.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/senior-citizens/kerala-grandmother-indira-amma-teaching-children-sand-12911645",
-   "score": 6,
-   "category": "Society",
-   "region": "Kerala, India",
-   "published": "2026-12-15T12:01:53Z",
-   "continent": "Asia",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "Una àvia de Kerala fa deu anys que ensenya als infants les primeres lletres",
-     "summary": "Una àvia de Kerala ha dedicat deu anys a ensenyar als infants petits a escriure les primeres lletres a la sorra.",
-     "why": "Història comunitària entranyable que ajuda els infants de la zona."
-    },
-    "fr": {
-     "title": "Une grand-mère du Kerala enseigne les premières lettres aux enfants depuis dix ans",
-     "summary": "Une grand-mère du Kerala consacre depuis dix ans son temps à apprendre aux jeunes enfants à tracer leurs premières lettres dans le sable.",
-     "why": "Récit communautaire touchant qui aide les enfants de la région."
-    },
-    "ru": {
-     "title": "Бабушка из Кералы уже десять лет учит детей первым буквам",
-     "summary": "Бабушка из Кералы в течение десяти лет учит маленьких детей писать первые буквы на песке.",
-     "why": "Тёплая история сообщества, которая помогает местным детям."
-    }
-   }
-  },
-  {
-   "id": "an-russia-ukraine-holiday-ceasefire",
-   "title": "Russia and Ukraine confirm a ceasefire over the year-end holidays",
-   "summary": "Both countries said they will observe a ceasefire during Catholic and Orthodox Christmas and the New Year holidays.",
-   "why": "Short pause in fighting, not a lasting peace.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/15/russia-and-ukraine-confirm-ceasefire-over-end-of-year-holidays/",
-   "score": 6,
-   "category": "Society",
-   "region": "Ukraine and Russia",
-   "published": "2026-12-15T11:55:44Z",
-   "continent": "Europe",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Rússia i Ucraïna confirmen un alto el foc durant les festes de final d'any",
-     "summary": "Tots dos països han dit que observaran un alto el foc durant el Nadal catòlic i ortodox i les festes de Cap d'Any.",
-     "why": "Pausa breu en els combats, no una pau duradora."
-    },
-    "fr": {
-     "title": "La Russie et l'Ukraine confirment un cessez-le-feu pendant les fêtes de fin d'année",
-     "summary": "Les deux pays ont annoncé qu'ils respecteront un cessez-le-feu pendant les fêtes de Noël catholique et orthodoxe ainsi que pendant le Nouvel An.",
-     "why": "Courte pause dans les combats, et non une paix durable."
-    },
-    "ru": {
-     "title": "Россия и Украина подтвердили перемирие на период новогодних праздников",
-     "summary": "Обе страны заявили, что будут соблюдать перемирие во время католического и православного Рождества и новогодних праздников.",
-     "why": "Короткая пауза в боевых действиях, а не прочный мир."
-    }
-   }
-  },
-  {
-   "id": "sd-roman-telescope-orion-nebula",
-   "title": "Roman Space Telescope images Orion Nebula in 10 hours",
-   "summary": "NASA's Roman Space Telescope produced a high-resolution panorama of the Orion Nebula, showing newborn stars, planet-forming disks and stellar jets.",
-   "why": "Impressive science milestone for astronomy.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-15T11:21:03Z",
-   "continent": "Global",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "El Telescopi Espacial Roman fotografia la nebulosa d'Orió en 10 hores",
-     "summary": "El Telescopi Espacial Roman de la NASA ha produït un panorama d'alta resolució de la nebulosa d'Orió, on es veuen estrelles acabades de néixer, discos on es formen planetes i jets estel·lars.",
-     "why": "Una fita científica impressionant per a l'astronomia."
-    },
-    "fr": {
-     "title": "Le télescope spatial Roman photographie la nébuleuse d'Orion en 10 heures",
-     "summary": "Le télescope spatial Roman de la NASA a réalisé un panorama à haute résolution de la nébuleuse d'Orion, montrant des étoiles nouvellement formées, des disques où naissent des planètes et des jets stellaires.",
-     "why": "Une étape scientifique impressionnante pour l'astronomie."
-    },
-    "ru": {
-     "title": "Космический телескоп Roman снял туманность Ориона за 10 часов",
-     "summary": "Космический телескоп Roman НАСА создал панорамное изображение туманности Ориона высокого разрешения, на котором видны новорождённые звёзды, диски, где формируются планеты, и звёздные струи.",
-     "why": "Впечатляющее достижение в астрономии."
-    }
-   }
-  },
-  {
-   "id": "pn-london-mental-health-charity-lady-gaga",
-   "title": "London charity run by young people supported by Lady Gaga's foundation",
-   "summary": "Young Londoners won funding from Lady Gaga's foundation for a mental health charity that supports other young people in the city.",
-   "why": "Community-level help for youth mental health.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/lifestyle/arts/the-london-mental-health-charity-changing-young-lives-with-a-little-help-from-lady-gaga/",
-   "score": 6,
-   "category": "Health",
-   "region": "London, UK",
-   "published": "2026-12-15T10:55:04Z",
-   "continent": "Europe",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una entitat de Londres dirigida per joves rep el suport de la fundació de Lady Gaga",
-     "summary": "Joves londinencs han obtingut finançament de la fundació de Lady Gaga per a una entitat de salut mental que dona suport a altres joves de la ciutat.",
-     "why": "Ajuda de proximitat per a la salut mental juvenil."
-    },
-    "fr": {
-     "title": "Une association londonienne dirigée par des jeunes soutenue par la fondation de Lady Gaga",
-     "summary": "De jeunes Londoniens ont obtenu un financement de la fondation de Lady Gaga pour une association de santé mentale qui accompagne d'autres jeunes de la ville.",
-     "why": "Aide de proximité pour la santé mentale des jeunes."
-    },
-    "ru": {
-     "title": "Лондонская благотворительная организация, которую создали молодые люди, получила поддержку фонда Леди Гаги",
-     "summary": "Молодые лондонцы получили финансирование от фонда Леди Гаги для организации в области психического здоровья, которая поддерживает других молодых людей в городе.",
-     "why": "Помощь на уровне сообщества для психического здоровья молодёжи."
-    }
-   }
-  },
-  {
-   "id": "sd-arginine-alzheimers-mice",
-   "title": "Oral arginine reduces Alzheimer's-linked damage in mice",
-   "summary": "Korean researchers report that oral arginine lowered toxic amyloid buildup in two mouse models of Alzheimer's disease.",
-   "why": "Promising but only in mice so far.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "South Korea",
-   "published": "2026-12-15T10:38:55Z",
-   "continent": "Asia",
-   "added": "2026-12-16T05:12:13Z",
-   "i18n": {
-    "ca": {
-     "title": "L'arginina oral redueix el dany associat a l'Alzheimer en ratolins",
-     "summary": "Investigadors coreans han informat que l'arginina oral va reduir l'acumulació tòxica d'amiloide en dos models de ratolí de la malaltia d'Alzheimer.",
-     "why": "Prometedor, però de moment només en ratolins."
-    },
-    "fr": {
-     "title": "L'arginine par voie orale réduit les lésions liées à Alzheimer chez la souris",
-     "summary": "Des chercheurs sud-coréens rapportent que l'arginine administrée par voie orale a réduit l'accumulation toxique d'amyloïde dans deux modèles murins de la maladie d'Alzheimer.",
-     "why": "Résultats prometteurs, mais jusqu'ici uniquement chez la souris."
-    },
-    "ru": {
-     "title": "Пероральный аргинин уменьшает повреждения, связанные с болезнью Альцгеймера, у мышей",
-     "summary": "Корейские исследователи сообщают, что пероральный аргинин снизил токсичное накопление амилоида в двух моделях болезни Альцгеймера на мышах.",
-     "why": "Многообещающе, но пока только на мышах."
-    }
-   }
-  },
-  {
-   "id": "rtbc-cooking-oil-into-soap-ingredients",
-   "title": "Startup turns waste cooking oil into palm-oil-free soap ingredients",
-   "summary": "Dispersa ferments food waste such as used cooking oil to make biosurfactants, offering an alternative to palm oil and petroleum-based cleaning ingredients.",
-   "why": "Promising waste-to-product idea, still early in scale.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Canada",
-   "published": "2026-12-15T08:00:47Z",
-   "continent": "North America",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Una startup transforma l'oli de cuina usat en ingredients per a sabó sense oli de palma",
-     "summary": "Dispersa fermenta residus alimentaris, com ara l'oli de cuina usat, per obtenir biosurfactants, una alternativa a l'oli de palma i als ingredients de neteja derivats del petroli.",
-     "why": "Idea prometedora de convertir residus en productes, encara en una fase inicial d'escalat."
-    },
-    "fr": {
-     "title": "Une start-up transforme l'huile de friture usagée en ingrédients de savon sans huile de palme",
-     "summary": "Dispersa fait fermenter des déchets alimentaires, comme l'huile de friture usagée, pour produire des biosurfactants, une alternative à l'huile de palme et aux ingrédients de nettoyage à base de pétrole.",
-     "why": "Idée prometteuse de transformation de déchets en produits, encore au début de sa montée en échelle."
-    },
-    "ru": {
-     "title": "Стартап превращает отработанное кухонное масло в компоненты мыла без пальмового масла",
-     "summary": "Dispersa ферментирует пищевые отходы, такие как отработанное кухонное масло, чтобы получать биосурфактанты — альтернативу пальмовому маслу и моющим компонентам на нефтяной основе.",
-     "why": "Перспективная идея превращения отходов в продукт, но пока на раннем этапе масштабирования."
-    }
-   }
-  },
-  {
-   "id": "mb-africa-plastic-waste-reuse-art",
-   "title": "Artists and communities reuse plastic waste in Nigeria, DRC and Sierra Leone",
-   "summary": "Grassroots and artistic projects in Nigeria, the DRC and Sierra Leone are finding new uses for plastic waste.",
-   "why": "Creative local solutions, limited in scale.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Nigeria, DRC, Sierra Leone",
-   "published": "2026-12-15T08:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-18T05:12:20Z",
-   "i18n": {
-    "ca": {
-     "title": "Artistes i comunitats reutilitzen residus de plàstic a Nigèria, la RDC i Sierra Leone",
-     "summary": "Projectes comunitaris i artístics a Nigèria, la RDC i Sierra Leone estan trobant nous usos per als residus de plàstic.",
-     "why": "Solucions creatives i locals, de dimensió limitada."
-    },
-    "fr": {
-     "title": "Artistes et communautés réutilisent les déchets plastiques au Nigeria, en RDC et en Sierra Leone",
-     "summary": "Des projets citoyens et artistiques au Nigeria, en RDC et en Sierra Leone trouvent de nouveaux usages aux déchets plastiques.",
-     "why": "Solutions locales créatives, à portée encore limitée."
-    },
-    "ru": {
-     "title": "Художники и общины перерабатывают пластиковые отходы в Нигерии, ДРК и Сьерра-Леоне",
-     "summary": "Низовые и художественные проекты в Нигерии, ДРК и Сьерра-Леоне находят новое применение пластиковым отходам.",
-     "why": "Творческие местные решения, но ограниченного масштаба."
-    }
-   }
-  },
-  {
-   "id": "mb-chinantec-women-tracking-jaguars-mexico",
-   "title": "Indigenous women track jaguars in Mexico's La Chinantla rainforest",
-   "summary": "Chinantec women use camera traps and local knowledge to document at least 24 mammal species, including jaguars, in some of Mexico's last rainforests.",
-   "why": "Community-led conservation with local benefits.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
-   "score": 7,
-   "category": "Animals",
-   "region": "La Chinantla, Mexico",
-   "published": "2026-12-15T07:44:14Z",
-   "continent": "North America",
-   "added": "2026-12-17T05:12:14Z",
-   "i18n": {
-    "ca": {
-     "title": "Dones indígenes segueixen la pista dels jaguars a la selva de La Chinantla, a Mèxic",
-     "summary": "Les dones chinantegues fan servir càmeres-trampa i el coneixement local per documentar almenys 24 espècies de mamífers, entre elles els jaguars, en algunes de les últimes selves de Mèxic.",
-     "why": "Conservació liderada per la comunitat amb beneficis locals."
-    },
-    "fr": {
-     "title": "Des femmes autochtones suivent les jaguars dans la forêt tropicale de La Chinantla, au Mexique",
-     "summary": "Les femmes chinantèques utilisent des pièges photographiques et leurs connaissances locales pour recenser au moins 24 espèces de mammifères, dont les jaguars, dans certaines des dernières forêts tropicales du Mexique.",
-     "why": "Conservation menée par la communauté, avec des bénéfices locaux."
-    },
-    "ru": {
-     "title": "Женщины из народа чинантеков выслеживают ягуаров в тропических лесах Чинантлы в Мексике",
-     "summary": "Женщины народа чинантеков с помощью фотоловушек и местных знаний фиксируют не менее 24 видов млекопитающих, включая ягуаров, в некоторых из последних тропических лесов Мексики.",
-     "why": "Природоохранная работа под руководством общины, приносящая местную пользу."
     }
    }
   }
