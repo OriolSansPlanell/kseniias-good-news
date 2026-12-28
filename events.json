@@ -1,395 +1,6 @@
 {
- "updated": "2026-12-21T09:05:07Z",
+ "updated": "2026-12-28T08:17:28Z",
  "events": [
-  {
-   "id": "christmas-markets-2026",
-   "date": "2026-11-27",
-   "end": "2026-12-24",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Christmas markets light up Europe",
-   "summary": "From Nuremberg's famous Christkindlesmarkt, open until Christmas Eve, to Vienna and Strasbourg, town squares fill with wooden stalls, gingerbread, mulled wine and handmade decorations.",
-   "where": "Germany, Austria, France and Central Europe",
-   "link": "https://tourismus.nuernberg.de/en/traveltrade/nuremberg-christkindlesmarkt/at-a-glance/",
-   "i18n": {
-    "ca": {
-     "title": "Els mercats de Nadal il·luminen Europa",
-     "summary": "Del famós Christkindlesmarkt de Nuremberg, obert fins a la nit de Nadal, a Viena i Estrasburg, les places s'omplen de parades de fusta, pa de pessic amb espècies, vi calent i adorns fets a mà.",
-     "where": "Alemanya, Àustria, França i l'Europa central"
-    },
-    "fr": {
-     "title": "Les marchés de Noël illuminent l'Europe",
-     "summary": "Du célèbre Christkindlesmarkt de Nuremberg, ouvert jusqu'au 24 décembre, à Vienne et Strasbourg, les places se remplissent de chalets en bois, de pain d'épices, de vin chaud et de décorations artisanales.",
-     "where": "Allemagne, Autriche, France et Europe centrale"
-    },
-    "ru": {
-     "title": "Рождественские ярмарки по всей Европе",
-     "summary": "От знаменитой нюрнбергской ярмарки Christkindlesmarkt, открытой до Сочельника, до Вены и Страсбурга: площади заполняются деревянными домиками, имбирными пряниками, глинтвейном и украшениями ручной работы.",
-     "where": "Германия, Австрия, Франция и Центральная Европа"
-    }
-   }
-  },
-  {
-   "id": "yule-lads-2026",
-   "date": "2026-12-12",
-   "end": "2026-12-24",
-   "category": "Culture",
-   "importance": 1,
-   "title": "Iceland's Yule Lads arrive",
-   "summary": "Thirteen mischievous Yule Lads come down from the mountains, one each night, leaving small gifts in children's shoes on the windowsill, or a raw potato for the naughty ones.",
-   "where": "Iceland",
-   "link": "https://en.wikipedia.org/wiki/Yule_Lads",
-   "i18n": {
-    "ca": {
-     "title": "Arriben els follets de Nadal d'Islàndia",
-     "summary": "Tretze follets entremaliats baixen de les muntanyes, un cada nit, i deixen petits regals a les sabates que els infants posen a la finestra, o una patata crua si s'han portat malament.",
-     "where": "Islàndia"
-    },
-    "fr": {
-     "title": "Arrivée des lutins de Noël islandais",
-     "summary": "Treize lutins farceurs descendent des montagnes, un chaque nuit, et laissent de petits cadeaux dans les chaussures posées à la fenêtre, ou une pomme de terre crue pour les enfants pas sages.",
-     "where": "Islande"
-    },
-    "ru": {
-     "title": "В Исландию приходят Йольские парни",
-     "summary": "Тринадцать озорных Йольских парней спускаются с гор, по одному за ночь, и оставляют в детских ботинках на подоконнике маленькие подарки, а непослушным — сырую картофелину.",
-     "where": "Исландия"
-    }
-   }
-  },
-  {
-   "id": "las-posadas-2026",
-   "date": "2026-12-16",
-   "end": "2026-12-24",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Las Posadas",
-   "summary": "Nine nights of processions re-enacting Mary and Joseph's search for shelter. Neighbours sing at each other's doors, then share tamales, hot fruit punch and a star-shaped piñata.",
-   "where": "Mexico and Central America",
-   "link": "https://en.wikipedia.org/wiki/Las_Posadas",
-   "i18n": {
-    "ca": {
-     "title": "Las Posadas",
-     "summary": "Nou nits de processons que recreen la recerca d'allotjament de Maria i Josep. Els veïns canten a les portes dels altres i després comparteixen tamales, ponx calent de fruita i una piñata en forma d'estrella.",
-     "where": "Mèxic i l'Amèrica Central"
-    },
-    "fr": {
-     "title": "Las Posadas",
-     "summary": "Neuf nuits de processions qui rejouent la recherche d'un abri par Marie et Joseph. Les voisins chantent aux portes les uns des autres, puis partagent tamales, punch chaud aux fruits et une piñata en forme d'étoile.",
-     "where": "Mexique et Amérique centrale"
-    },
-    "ru": {
-     "title": "Лас-Посадас",
-     "summary": "Девять вечеров шествий в память о том, как Мария и Иосиф искали ночлег. Соседи поют у дверей друг друга, а потом вместе едят тамалес, пьют горячий фруктовый пунш и разбивают пиньяту-звезду.",
-     "where": "Мексика и Центральная Америка"
-    }
-   }
-  },
-  {
-   "id": "simbang-gabi-2026",
-   "date": "2026-12-16",
-   "end": "2026-12-24",
-   "category": "Culture",
-   "importance": 2,
-   "title": "Simbang Gabi",
-   "summary": "Filipinos attend nine dawn masses before Christmas, then gather outside the churches for bibingka rice cakes and purple puto bumbong under glowing parol star lanterns.",
-   "where": "Philippines",
-   "link": "https://en.wikipedia.org/wiki/Simbang_Gabi",
-   "i18n": {
-    "ca": {
-     "title": "Simbang Gabi",
-     "summary": "Els filipins assisteixen a nou misses a trenc d'alba abans de Nadal i després es troben davant les esglésies per menjar pastissos d'arròs bibingka i puto bumbong sota fanals d'estel parol.",
-     "where": "Filipines"
-    },
-    "fr": {
-     "title": "Simbang Gabi",
-     "summary": "Les Philippins assistent à neuf messes à l'aube avant Noël, puis se retrouvent devant les églises autour de gâteaux de riz bibingka et de puto bumbong, sous les lanternes étoilées parol.",
-     "where": "Philippines"
-    },
-    "ru": {
-     "title": "Симбанг Габи",
-     "summary": "Перед Рождеством филиппинцы посещают девять предрассветных месс, а после собираются у церквей за рисовыми пирожками бибингка и путо бумбонг под светящимися фонарями-звёздами парол.",
-     "where": "Филиппины"
-    }
-   }
-  },
-  {
-   "id": "solidarity-day-2026",
-   "date": "2026-12-20",
-   "category": "Society",
-   "title": "International Human Solidarity Day",
-   "summary": "A UN day to celebrate unity in diversity and remind us that people working together can tackle shared challenges.",
-   "link": "https://www.un.org/en/observances/human-solidarity-day",
-   "i18n": {
-    "ca": {
-     "title": "Dia Internacional de la Solidaritat Humana",
-     "summary": "Un dia de l'ONU per celebrar la unitat en la diversitat i recordar que, units, podem afrontar els reptes compartits."
-    },
-    "fr": {
-     "title": "Journée internationale de la solidarité humaine",
-     "summary": "Une journée de l'ONU pour célébrer l'unité dans la diversité et rappeler qu'ensemble, nous pouvons relever les défis communs."
-    },
-    "ru": {
-     "title": "Международный день человеческой солидарности",
-     "summary": "День ООН, посвящённый единству в многообразии и напоминающий, что вместе мы справляемся с общими задачами."
-    }
-   }
-  },
-  {
-   "id": "solstice-2026",
-   "date": "2026-12-21",
-   "category": "Sky",
-   "title": "December solstice",
-   "summary": "The longest night in the north and the longest day in the south; from here, northern days start getting longer.",
-   "link": "https://starwalk.space/en/news/astronomy-calendar-2026",
-   "i18n": {
-    "ca": {
-     "title": "Solstici de desembre",
-     "summary": "La nit més llarga a l'hemisferi nord i el dia més llarg al sud; a partir d'ara, els dies del nord s'allarguen."
-    },
-    "fr": {
-     "title": "Solstice de décembre",
-     "summary": "La nuit la plus longue dans l'hémisphère nord et le jour le plus long au sud ; ensuite, les jours rallongent au nord."
-    },
-    "ru": {
-     "title": "Декабрьское солнцестояние",
-     "summary": "Самая длинная ночь в Северном полушарии и самый длинный день в Южном; дальше дни на севере начинают расти."
-    }
-   }
-  },
-  {
-   "id": "yalda-2026",
-   "date": "2026-12-21",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Yalda Night",
-   "summary": "On the longest night of the year, Iranian families stay up together eating pomegranates and watermelon, reading the poetry of Hafez and welcoming the return of the sun.",
-   "where": "Iran, Afghanistan and Central Asia",
-   "link": "https://en.wikipedia.org/wiki/Yalda_Night",
-   "i18n": {
-    "ca": {
-     "title": "Nit de Yalda",
-     "summary": "La nit més llarga de l'any, les famílies iranianes vetllen juntes menjant magranes i síndria, llegint la poesia de Hafez i donant la benvinguda al retorn del sol.",
-     "where": "Iran, Afganistan i Àsia Central"
-    },
-    "fr": {
-     "title": "Nuit de Yalda",
-     "summary": "Pendant la nuit la plus longue de l'année, les familles iraniennes veillent ensemble en mangeant grenades et pastèque, en lisant la poésie de Hafez et en saluant le retour du soleil.",
-     "where": "Iran, Afghanistan et Asie centrale"
-    },
-    "ru": {
-     "title": "Ночь Ялда",
-     "summary": "В самую длинную ночь года иранские семьи не спят до утра: едят гранаты и арбуз, читают стихи Хафиза и встречают возвращение солнца.",
-     "where": "Иран, Афганистан и Центральная Азия"
-    }
-   }
-  },
-  {
-   "id": "ursids-2026",
-   "date": "2026-12-22",
-   "category": "Sky",
-   "title": "Ursid meteor shower peaks",
-   "summary": "A quiet but charming shower of shooting stars from the Little Dipper, best seen on dark nights around the solstice.",
-   "link": "https://starwalk.space/en/news/astronomy-calendar-2026",
-   "i18n": {
-    "ca": {
-     "title": "Pic de la pluja de meteors de les Ursids",
-     "summary": "Una pluja d'estels fugaços discreta però encantadora, des de l'Óssa Menor, millor visible en nits fosques al voltant del solstici."
-    },
-    "fr": {
-     "title": "Pic de la pluie de météores des Ursides",
-     "summary": "Une averse d'étoiles filantes discrète mais charmante, issue de la Petite Ourse, mieux visible les nuits sombres autour du solstice."
-    },
-    "ru": {
-     "title": "Пик метеорного потока Урсиды",
-     "summary": "Тихий, но очаровательный метеорный поток, видимый из созвездия Малой Медведицы; лучше всего наблюдать в тёмные ночи около солнцестояния."
-    }
-   }
-  },
-  {
-   "id": "dongzhi-2026",
-   "date": "2026-12-22",
-   "category": "Culture",
-   "importance": 3,
-   "title": "Winter Solstice Festival",
-   "summary": "In China, Dongzhi means a family dinner of dumplings or sweet rice balls. Koreans eat red bean porridge, and in Japan people soak in hot baths with floating yuzu fruit.",
-   "where": "China, Taiwan, Korea and Japan",
-   "link": "https://en.wikipedia.org/wiki/Dongzhi_Festival",
-   "i18n": {
-    "ca": {
-     "title": "Festa del solstici d'hivern",
-     "summary": "A la Xina, el Dongzhi vol dir sopar en família amb raviolis o boletes dolces d'arròs. Els coreans mengen farinetes de mongetes vermelles, i al Japó la gent es banya en aigua calenta amb fruits de yuzu.",
-     "where": "Xina, Taiwan, Corea i Japó"
-    },
-    "fr": {
-     "title": "Fête du solstice d'hiver",
-     "summary": "En Chine, Dongzhi rime avec dîner de famille autour de raviolis ou de boulettes de riz sucrées. Les Coréens mangent une bouillie de haricots rouges, et au Japon on prend un bain chaud où flottent des yuzus.",
-     "where": "Chine, Taïwan, Corée et Japon"
-    },
-    "ru": {
-     "title": "Праздник зимнего солнцестояния",
-     "summary": "В Китае Дунчжи — это семейный ужин с пельменями или сладкими рисовыми шариками. Корейцы едят кашу из красной фасоли, а японцы принимают горячую ванну с плодами юдзу.",
-     "where": "Китай, Тайвань, Корея и Япония"
-    }
-   }
-  },
-  {
-   "id": "el-gordo-2026",
-   "date": "2026-12-22",
-   "category": "Culture",
-   "importance": 2,
-   "title": "Spain's Christmas lottery, El Gordo",
-   "summary": "Schoolchildren sing out the winning numbers live on TV all morning. Because tickets are shared by whole offices, villages and families, winners often celebrate together in the street.",
-   "where": "Spain",
-   "link": "https://en.wikipedia.org/wiki/Spanish_Christmas_Lottery",
-   "i18n": {
-    "ca": {
-     "title": "La Loteria de Nadal",
-     "summary": "Els nens de San Ildefonso canten els números premiats en directe tot el matí. Com que els bitllets es comparteixen entre oficines, pobles i famílies, sovint els guanyadors ho celebren junts al carrer.",
-     "where": "Espanya"
-    },
-    "fr": {
-     "title": "La loterie de Noël espagnole, El Gordo",
-     "summary": "Des écoliers chantent les numéros gagnants en direct à la télévision toute la matinée. Comme les billets sont partagés par des bureaux, des villages et des familles entiers, les gagnants fêtent souvent ça ensemble dans la rue.",
-     "where": "Espagne"
-    },
-    "ru": {
-     "title": "Рождественская лотерея Испании «Эль Гордо»",
-     "summary": "Школьники всё утро нараспев объявляют выигрышные номера в прямом эфире. Билеты обычно покупают вскладчину целыми офисами, деревнями и семьями, поэтому победители часто празднуют вместе прямо на улице.",
-     "where": "Испания"
-    }
-   }
-  },
-  {
-   "id": "noche-de-rabanos-2026",
-   "date": "2026-12-23",
-   "category": "Culture",
-   "importance": 1,
-   "title": "Night of the Radishes",
-   "summary": "In Oaxaca's main square, farmers and artists show off giant radishes carved into nativity scenes, saints, animals and dancers, in a contest held since 1897.",
-   "where": "Oaxaca, Mexico",
-   "link": "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
-   "i18n": {
-    "ca": {
-     "title": "Nit dels Raves",
-     "summary": "A la plaça major d'Oaxaca, pagesos i artistes exhibeixen raves gegants tallats en forma de pessebres, sants, animals i ballarins, en un concurs que se celebra des de 1897.",
-     "where": "Oaxaca, Mèxic"
-    },
-    "fr": {
-     "title": "Nuit des radis",
-     "summary": "Sur la grand-place d'Oaxaca, paysans et artistes exposent des radis géants sculptés en crèches, en saints, en animaux et en danseurs, lors d'un concours organisé depuis 1897.",
-     "where": "Oaxaca, Mexique"
-    },
-    "ru": {
-     "title": "Ночь редисок",
-     "summary": "На главной площади Оахаки фермеры и художники показывают гигантские редиски, вырезанные в виде вертепов, святых, животных и танцоров. Этот конкурс проводят с 1897 года.",
-     "where": "Оахака, Мексика"
-    }
-   }
-  },
-  {
-   "id": "supermoon-2026-12",
-   "date": "2026-12-24",
-   "category": "Sky",
-   "title": "Christmas Eve supermoon",
-   "summary": "A bright full Moon close to Earth lights up the night before Christmas.",
-   "link": "https://starwalk.space/en/news/astronomy-calendar-2026",
-   "i18n": {
-    "ca": {
-     "title": "Superlluna de Nadal",
-     "summary": "Una lluna plena brillant i propera a la Terra il·lumina la nit de Nadal."
-    },
-    "fr": {
-     "title": "Super Lune de Noël",
-     "summary": "Une pleine Lune brillante et proche de la Terre éclaire la nuit de Noël."
-    },
-    "ru": {
-     "title": "Суперлуние в сочельник",
-     "summary": "Яркая полная Луна, близкая к Земле, освещает ночь перед Рождеством."
-    }
-   }
-  },
-  {
-   "id": "christmas-eve-2026",
-   "date": "2026-12-24",
-   "category": "Culture",
-   "importance": 4,
-   "title": "Christmas Eve",
-   "summary": "The main Christmas celebration in much of Europe and Latin America: Poland's Wigilia supper, Germany's Heiligabend, Spain's Nochebuena and France's réveillon, often followed by midnight mass.",
-   "where": "Europe and Latin America",
-   "link": "https://en.wikipedia.org/wiki/Christmas_Eve",
-   "i18n": {
-    "ca": {
-     "title": "Nit de Nadal",
-     "summary": "La gran celebració nadalenca de bona part d'Europa i l'Amèrica Llatina: la Wigilia polonesa, el Heiligabend alemany, la Nochebuena espanyola i el réveillon francès, sovint amb missa del gall.",
-     "where": "Europa i Amèrica Llatina"
-    },
-    "fr": {
-     "title": "Réveillon de Noël",
-     "summary": "La grande fête de Noël dans une bonne partie de l'Europe et de l'Amérique latine : la Wigilia polonaise, le Heiligabend allemand, la Nochebuena espagnole et le réveillon français, souvent suivis de la messe de minuit.",
-     "where": "Europe et Amérique latine"
-    },
-    "ru": {
-     "title": "Сочельник",
-     "summary": "Главный рождественский вечер в большей части Европы и Латинской Америки: польская Вигилия, немецкий Heiligabend, испанская Ночебуэна и французский ревейон, а после — часто полуночная месса.",
-     "where": "Европа и Латинская Америка"
-    }
-   }
-  },
-  {
-   "id": "caga-tio-2026",
-   "date": "2026-12-24",
-   "category": "Culture",
-   "importance": 1,
-   "title": "Caga Tió",
-   "summary": "Catalan children 'feed' a smiling log for weeks under a blanket. On Christmas Eve or Day they tap it with sticks while singing, and it 'gives' sweets and small presents.",
-   "where": "Catalonia",
-   "link": "https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal",
-   "i18n": {
-    "ca": {
-     "title": "Fer cagar el tió",
-     "summary": "Durant setmanes, la canalla «alimenta» un tronc somrient tapat amb una manta. La nit o el dia de Nadal el piquen amb bastons tot cantant, i el tió «caga» llaminadures i petits regals.",
-     "where": "Catalunya"
-    },
-    "fr": {
-     "title": "Caga Tió",
-     "summary": "Pendant des semaines, les enfants catalans « nourrissent » une bûche souriante couverte d'une couverture. Le soir ou le jour de Noël, ils la frappent avec des bâtons en chantant, et elle leur « donne » des bonbons et de petits cadeaux.",
-     "where": "Catalogne"
-    },
-    "ru": {
-     "title": "Кага Тио",
-     "summary": "Несколько недель каталонские дети «кормят» улыбающееся полено, укрытое пледом. В Сочельник или на Рождество его постукивают палками под песенку, и оно «дарит» сладости и маленькие подарки.",
-     "where": "Каталония"
-    }
-   }
-  },
-  {
-   "id": "christmas-2026",
-   "date": "2026-12-25",
-   "category": "Culture",
-   "importance": 5,
-   "title": "Christmas Day",
-   "summary": "Billions of people celebrate with family meals, gifts and carols, from Bethlehem to Manila, where Christmas lights have been up since September. In Japan, it is a day for strawberry sponge cake.",
-   "where": "Worldwide",
-   "link": "https://en.wikipedia.org/wiki/Christmas",
-   "i18n": {
-    "ca": {
-     "title": "Nadal",
-     "summary": "Milers de milions de persones ho celebren amb àpats en família, regals i nadales, de Betlem a Manila, on els llums de Nadal brillen des del setembre. Al Japó és el dia del pastís de maduixes.",
-     "where": "Arreu del món"
-    },
-    "fr": {
-     "title": "Noël",
-     "summary": "Des milliards de personnes le fêtent avec repas de famille, cadeaux et chants, de Bethléem à Manille, où les illuminations brillent depuis septembre. Au Japon, c'est le jour du gâteau aux fraises.",
-     "where": "Monde entier"
-    },
-    "ru": {
-     "title": "Рождество",
-     "summary": "Миллиарды людей празднуют семейным застольем, подарками и гимнами — от Вифлеема до Манилы, где рождественские огни горят с сентября. В Японии это день клубничного бисквитного торта.",
-     "where": "Весь мир"
-    }
-   }
-  },
   {
    "id": "st-stephens-day-2026",
    "date": "2026-12-26",
@@ -2722,8 +2333,145 @@
      "where": "Япония"
     }
    }
+  },
+  {
+   "id": "holy-week-2027",
+   "date": "2027-03-21",
+   "end": "2027-03-28",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Holy Week, Semana Santa, ending with Easter Sunday",
+   "summary": "Palm Sunday begins a week of solemn candlelit processions with hooded brotherhoods, carved floats and saeta songs in Spain and Latin America, ending with Easter Sunday feasts and church bells.",
+   "where": "Spain, Latin America, Philippines, Europe",
+   "link": "https://www.calendardate.com/easter_2027.htm",
+   "i18n": {
+    "ca": {
+     "title": "Setmana Santa (Semana Santa), que acaba amb el Diumenge de Pasqua",
+     "summary": "El Diumenge de Rams obre una setmana de processons solemnes amb espelmes, confraries encaputxades, passos tallats i cants de saeta a Espanya i Amèrica Llatina, i acaba amb els àpats del Diumenge de Pasqua i el repic de campanes.",
+     "where": "Espanya, Amèrica Llatina, Filipines, Europa"
+    },
+    "fr": {
+     "title": "La Semaine sainte (Semana Santa), qui se termine le dimanche de Pâques",
+     "summary": "Le dimanche des Rameaux ouvre une semaine de processions solennelles aux bougies, avec confréries encapuchonnées, chars sculptés et chants de saeta en Espagne et en Amérique latine, et se termine par les repas du dimanche de Pâques et le son des cloches.",
+     "where": "Espagne, Amérique latine, Philippines, Europe"
+    },
+    "ru": {
+     "title": "Страстная неделя (Semana Santa), завершающаяся Пасхальным воскресеньем",
+     "summary": "Вербное воскресенье открывает неделю торжественных процессий со свечами: в Испании и Латинской Америке идут братства в капюшонах, несут резные платформы с фигурами и поют сагеты. Неделя завершается пасхальными трапезами и звоном колоколов.",
+     "where": "Испания, Латинская Америка, Филиппины, Европа"
+    }
+   }
+  },
+  {
+   "id": "holi-2027",
+   "date": "2027-03-22",
+   "end": "2027-03-23",
+   "category": "Culture",
+   "importance": 4,
+   "title": "Holi, the Hindu festival of colours",
+   "summary": "Bonfires are lit on the eve; the next day people smear each other with bright powders, splash coloured water, dance to drums and share sweets like gujiya and thandai.",
+   "where": "India, Nepal, Indian diaspora",
+   "link": "https://www.prokerala.com/festivals/holi.html",
+   "i18n": {
+    "ca": {
+     "title": "Holi, la festa hindú dels colors",
+     "summary": "La nit abans s'encenen fogueres; l'endemà la gent es pinta amb pols de colors vius, es llença aigua acolorida, balla al so dels tambors i comparteix dolços com gujiya i thandai.",
+     "where": "Índia, Nepal, diàspora índia"
+    },
+    "fr": {
+     "title": "Holi, la fête hindoue des couleurs",
+     "summary": "La veille au soir, on allume des feux de joie ; le lendemain, les gens se couvrent de poudres vives, s'aspergent d'eau colorée, dansent au son des tambours et partagent des friandises comme les gujiya et le thandai.",
+     "where": "Inde, Népal, diaspora indienne"
+    },
+    "ru": {
+     "title": "Холи, индуистский праздник красок",
+     "summary": "Накануне зажигают костры; на следующий день люди покрывают друг друга яркими порошками, обливаются цветной водой, танцуют под барабаны и угощают друг друга сладостями, например гуджией и тхандаи.",
+     "where": "Индия, Непал, индийская диаспора"
+    }
+   }
+  },
+  {
+   "id": "purim-2027",
+   "date": "2027-03-23",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Purim, the Jewish festival of costumes and joy",
+   "summary": "People dress in costumes, hear the Book of Esther read with noisy rattles, give gifts of food and charity, hold parades and bake triangular hamantaschen.",
+   "where": "Israel and Jewish communities worldwide",
+   "link": "https://hebcal.com/h/purim-2027",
+   "i18n": {
+    "ca": {
+     "title": "Purim, la festa jueva dels disfressos i l'alegria",
+     "summary": "La gent es disfressa, escolta la lectura del Llibre d'Ester amb carraques sorolloses, fa regals d'aliments i almoines, organitza desfilades i prepara hamantaixen triangulars.",
+     "where": "Israel i comunitats jueves de tot el món"
+    },
+    "fr": {
+     "title": "Pourim, la fête juive des déguisements et de la joie",
+     "summary": "On se déguise, on écoute la lecture du livre d'Esther au son de crécelles bruyantes, on offre des cadeaux de nourriture et on fait des dons aux pauvres, on organise des défilés et on prépare des hamantaschen, des pâtisseries triangulaires.",
+     "where": "Israël et communautés juives du monde entier"
+    },
+    "ru": {
+     "title": "Пурим, еврейский праздник маскарадов и радости",
+     "summary": "Люди надевают маскарадные костюмы, слушают чтение Книги Есфирь под шум трещоток, дарят продукты и делают пожертвования, устраивают шествия и пекут треугольное печенье гаманташен.",
+     "where": "Израиль и еврейские общины по всему миру"
+    }
+   }
+  },
+  {
+   "id": "greek-independence-2027",
+   "date": "2027-03-25",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Greek Independence Day and the Annunciation",
+   "summary": "Schoolchildren in traditional costume and soldiers parade in Athens; families eat fried salt cod with garlic sauce, and flags decorate towns across Greece and Cyprus.",
+   "where": "Greece, Cyprus",
+   "link": "https://www.tovima.com/politics/march-25-greece-hellenism-worldwide-celebrate-independence-day/amp/",
+   "i18n": {
+    "ca": {
+     "title": "Dia de la Independència de Grècia i l'Anunciació",
+     "summary": "Escolars amb vestits tradicionals i soldats desfilen a Atenes; les famílies mengen bacallà salat fregit amb salsa d'all, i les banderes decoren viles de tot Grècia i Xipre.",
+     "where": "Grècia, Xipre"
+    },
+    "fr": {
+     "title": "Fête de l'Indépendance grecque et de l'Annonciation",
+     "summary": "À Athènes, des écoliers en costume traditionnel et des soldats défilent ; les familles mangent de la morue salée frite avec une sauce à l'ail, et des drapeaux ornent les villes de Grèce et de Chypre.",
+     "where": "Grèce, Chypre"
+    },
+    "ru": {
+     "title": "День независимости Греции и Благовещение",
+     "summary": "В Афинах школьники в традиционных костюмах и военные проходят парадом; семьи едят жареную солёную треску с чесночным соусом, а флаги украшают города Греции и Кипра.",
+     "where": "Греция, Кипр"
+    }
+   }
+  },
+  {
+   "id": "bangladesh-independence-2027",
+   "date": "2027-03-26",
+   "category": "Culture",
+   "importance": 3,
+   "title": "Bangladesh Independence Day",
+   "summary": "Dhaka marks the day with flag raising, national parades, flower tributes, cultural shows, fairs and illuminated buildings, with families filling parks in red and green.",
+   "where": "Bangladesh",
+   "link": "https://en.wikipedia.org/wiki/Independence_Day_(Bangladesh)",
+   "i18n": {
+    "ca": {
+     "title": "Dia de la Independència de Bangladesh",
+     "summary": "Dhaka commemora el dia amb l'hissada de la bandera, desfilades nacionals, ofrenes de flors, espectacles culturals, fires i edificis il·luminats; les famílies omplen els parcs de vermell i verd.",
+     "where": "Bangladesh"
+    },
+    "fr": {
+     "title": "Fête de l'indépendance du Bangladesh",
+     "summary": "Dacca célèbre la journée par le lever du drapeau, des défilés nationaux, des dépôts de fleurs, des spectacles culturels, des foires et des bâtiments illuminés ; les familles remplissent les parcs de rouge et de vert.",
+     "where": "Bangladesh"
+    },
+    "ru": {
+     "title": "День независимости Бангладеш",
+     "summary": "В Дакке день отмечают поднятием флага, национальными парадами, возложением цветов, культурными программами, ярмарками и подсветкой зданий; семьи заполняют парки в красном и зелёном цветах.",
+     "where": "Бангладеш"
+    }
+   }
   }
  ],
  "source_file": "events-20261123T0653Z.json",
- "changes_through": "calendar-20261221T0653Z.json"
+ "changes_through": "calendar-20261228T0653Z.json"
 }

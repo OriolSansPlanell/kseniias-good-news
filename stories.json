@@ -1,18 +1,81 @@
 {
- "updated": "2026-12-27T05:12:33Z",
+ "updated": "2026-12-28T05:12:20Z",
  "sources": [
-  "Positive News",
   "Good News Network",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Grist",
-  "Africanews"
+  "Anthropocene Magazine",
+  "Africanews",
+  "Positive News",
+  "Grist"
  ],
- "count": 125,
- "last_run": "run-20261227T0512Z.json",
- "note": "15 new, 45 skipped, 24 pruned, 0 translations added, failed feeds: Reasons to be Cheerful, The Optimist Daily, Anthropocene Magazine",
+ "count": 127,
+ "last_run": "run-20261228T0512Z.json",
+ "note": "15 new, 45 skipped, 13 pruned, 0 translations added, failed feeds: Reasons to be Cheerful, The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-adhd-community-not-so-typical",
+   "title": "After an ADHD diagnosis at 28, Shivani Modi builds a 700-member peer community",
+   "summary": "Shivani Modi started Not So Typical, an online peer-support community with over 700 members, after being diagnosed with ADHD at 28.",
+   "why": "Meaningful support for a community, at modest scale.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/startup/neurodivergent-community-shivani-modi-not-so-typical-startup-mental-health-support-12944491",
+   "score": 6,
+   "category": "Society",
+   "region": "India",
+   "published": "2026-12-28T02:30:00Z",
+   "continent": "Asia",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Després d'un diagnòstic de TDAH als 28 anys, Shivani Modi crea una comunitat de suport entre iguals de 700 membres",
+     "summary": "Shivani Modi va fundar Not So Typical, una comunitat en línia de suport entre iguals amb més de 700 membres, després de ser diagnosticada de TDAH als 28 anys.",
+     "why": "Suport significatiu per a una comunitat, a una escala modesta."
+    },
+    "fr": {
+     "title": "Après un diagnostic de TDAH à 28 ans, Shivani Modi crée une communauté d'entraide de 700 membres",
+     "summary": "Shivani Modi a fondé Not So Typical, une communauté d'entraide en ligne qui compte plus de 700 membres, après avoir reçu un diagnostic de TDAH à 28 ans.",
+     "why": "Un soutien concret pour une communauté, à une échelle modeste."
+    },
+    "ru": {
+     "title": "После диагноза СДВГ в 28 лет Шивани Моди создала сообщество взаимной поддержки из 700 участников",
+     "summary": "Шивани Моди основала Not So Typical, онлайн-сообщество взаимной поддержки, в котором более 700 участников, после того как в 28 лет ей поставили диагноз СДВГ.",
+     "why": "Значимая поддержка для сообщества, пусть и в небольшом масштабе."
+    }
+   }
+  },
+  {
+   "id": "gnn-greek-mosaic-aristotle-school",
+   "title": "Archaeologists uncover 2,500-year-old pebble mosaic at Aristotle's school",
+   "summary": "A roughly 150-square-metre pebble mosaic floor has been uncovered in Mieza, northern Greece, in the royal school where Aristotle taught Alexander the Great.",
+   "why": "A notable archaeological find that adds to shared cultural heritage.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Greece",
+   "published": "2026-12-27T16:39:00Z",
+   "continent": "Europe",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Arqueòlegs descobreixen un mosaic de còdols de fa 2.500 anys a l'escola d'Aristòtil",
+     "summary": "A Mieza, al nord de Grècia, s'ha descobert un paviment de mosaic de còdols d'uns 150 metres quadrats a l'escola reial on Aristòtil va ensenyar Alexandre el Gran.",
+     "why": "Una troballa arqueològica destacada que enriqueix el patrimoni cultural compartit."
+    },
+    "fr": {
+     "title": "Des archéologues découvrent une mosaïque de galets vieille de 2 500 ans dans l'école d'Aristote",
+     "summary": "Un sol en mosaïque de galets d'environ 150 mètres carrés a été mis au jour à Mieza, dans le nord de la Grèce, dans l'école royale où Aristote enseignait à Alexandre le Grand.",
+     "why": "Une découverte archéologique remarquable qui enrichit le patrimoine culturel commun."
+    },
+    "ru": {
+     "title": "Археологи обнаружили 2500-летнюю мозаику из галек в школе Аристотеля",
+     "summary": "В Миезе на севере Греции, в царской школе, где Аристотель учил Александра Македонского, найден мозаичный пол из галек площадью около 150 квадратных метров.",
+     "why": "Заметная археологическая находка, которая дополняет общее культурное наследие."
+    }
+   }
+  },
   {
    "id": "tbi-one-leg-handloom-tiruppur",
    "title": "Weaver builds a loom operable with one leg after illness",
@@ -41,6 +104,161 @@
      "title": "Ткач сконструировал станок, который можно приводить в действие одной ногой после болезни",
      "summary": "После того как чикунгунья отняла у него силы, мастер-ткач В. Каррапан из района Тируппур создал ручной ткацкий станок, который можно приводить в действие одной ногой.",
      "why": "Практичное изобретение помогает ремесленнику продолжать работать; пока польза касается только одного человека."
+    }
+   }
+  },
+  {
+   "id": "tbi-india-wastewater-resource-recovery",
+   "title": "Engineer argues India should treat wastewater and faecal sludge as resources",
+   "summary": "Engineer Kartik Chandran says India should recover water and materials from sewage and faecal sludge, given treatment gaps and falling groundwater.",
+   "why": "An informed proposal rather than a delivered project.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/changemakers/india-water-crisis-wastewater-recycling-faecal-sludge-management-12942650",
+   "score": 5,
+   "category": "Environment",
+   "region": "India",
+   "published": "2026-12-27T06:30:00Z",
+   "continent": "Asia",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Un enginyer defensa que l'Índia hauria de tractar les aigües residuals i els fangs fecals com a recursos",
+     "summary": "L'enginyer Kartik Chandran afirma que l'Índia hauria de recuperar aigua i materials de les aigües residuals i dels fangs fecals, atesos els dèficits de tractament i la baixada del nivell de les aigües subterrànies.",
+     "why": "Una proposta fonamentada més que un projecte ja executat."
+    },
+    "fr": {
+     "title": "Un ingénieur plaide pour que l'Inde traite les eaux usées et les boues fécales comme des ressources",
+     "summary": "L'ingénieur Kartik Chandran estime que l'Inde devrait récupérer de l'eau et des matières issues des eaux usées et des boues fécales, compte tenu des lacunes du traitement et de la baisse des nappes phréatiques.",
+     "why": "Une proposition documentée plutôt qu'un projet réalisé."
+    },
+    "ru": {
+     "title": "Инженер считает, что Индии следует рассматривать сточные воды и фекальный ил как ресурс",
+     "summary": "Инженер Картик Чандран заявляет, что Индии стоит извлекать воду и материалы из сточных вод и фекального ила, учитывая пробелы в очистке и падение уровня грунтовых вод.",
+     "why": "Обоснованное предложение, а не уже реализованный проект."
+    }
+   }
+  },
+  {
+   "id": "gnn-wisconsin-tuition-promise-100k",
+   "title": "University of Wisconsin-Madison widens tuition-free offer to families earning up to $100,000",
+   "summary": "Bucky's Tuition Promise now covers tuition and fees for students from Wisconsin families earning $100,000 or less a year, lowering a major barrier to university.",
+   "why": "Real financial help for many families, though limited to one state's students.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "score": 7,
+   "category": "Society",
+   "region": "Wisconsin, USA",
+   "published": "2026-12-26T20:10:00Z",
+   "continent": "North America",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "La Universitat de Wisconsin-Madison amplia la matrícula gratuïta a les famílies que guanyen fins a 100.000 dòlars",
+     "summary": "El programa Bucky's Tuition Promise cobreix ara la matrícula i les taxes per als estudiants de famílies de Wisconsin que guanyen 100.000 dòlars o menys a l'any, i redueix una barrera important per accedir a la universitat.",
+     "why": "Ajuda financera real per a moltes famílies, tot i que es limita als estudiants d'un sol estat."
+    },
+    "fr": {
+     "title": "L'université du Wisconsin-Madison étend son offre de scolarité gratuite aux familles gagnant jusqu'à 100 000 dollars",
+     "summary": "Le programme Bucky's Tuition Promise couvre désormais les frais de scolarité et les droits d'inscription des étudiants issus de familles du Wisconsin gagnant 100 000 dollars par an ou moins, levant un obstacle majeur à l'accès à l'université.",
+     "why": "Une aide financière concrète pour de nombreuses familles, bien que limitée aux étudiants d'un seul État."
+    },
+    "ru": {
+     "title": "Университет Висконсин-Мэдисон расширяет программу бесплатного обучения для семей с доходом до 100 000 долларов",
+     "summary": "Программа Bucky's Tuition Promise теперь покрывает плату за обучение и сборы для студентов из семей штата Висконсин, зарабатывающих 100 000 долларов в год или меньше, что снижает серьёзный барьер для поступления в университет.",
+     "why": "Реальная финансовая поддержка для многих семей, хотя она ограничена студентами одного штата."
+    }
+   }
+  },
+  {
+   "id": "gnn-hard-cheese-heart-health-study",
+   "title": "Review of studies finds moderate hard cheese is not harmful to heart health",
+   "summary": "A review of dozens of earlier studies concluded that moderate amounts of hard cheese do not harm heart health and can fit into a healthy diet.",
+   "why": "Reassuring for many people, but a review of existing studies, not new trials.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+   "score": 5,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-26T14:51:00Z",
+   "continent": "Global",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Una revisió d'estudis conclou que el formatge dur en quantitats moderades no és perjudicial per al cor",
+     "summary": "Una revisió de desenes d'estudis anteriors conclou que les quantitats moderades de formatge dur no perjudiquen la salut del cor i poden formar part d'una dieta saludable.",
+     "why": "Tranquil·litzador per a molta gent, però és una revisió d'estudis existents, no de proves noves."
+    },
+    "fr": {
+     "title": "Une revue d'études conclut que le fromage à pâte dure consommé modérément n'est pas nocif pour le cœur",
+     "summary": "Une revue de plusieurs dizaines d'études antérieures conclut que des quantités modérées de fromage à pâte dure ne nuisent pas à la santé cardiaque et peuvent s'intégrer à une alimentation saine.",
+     "why": "Rassurant pour beaucoup de personnes, mais il s'agit d'une revue d'études existantes et non de nouveaux essais."
+    },
+    "ru": {
+     "title": "Обзор исследований показал, что умеренное употребление твёрдых сыров не вредит сердцу",
+     "summary": "Обзор десятков более ранних исследований пришёл к выводу, что умеренное количество твёрдых сыров не вредит здоровью сердца и может входить в здоровый рацион.",
+     "why": "Успокаивает многих людей, однако это обзор существующих исследований, а не новые испытания."
+    }
+   }
+  },
+  {
+   "id": "sd-stool-test-colorectal-cancer-90",
+   "title": "Stool test with machine learning detects 90% of colorectal cancer cases",
+   "summary": "Researchers used machine learning on gut bacteria patterns in stool samples to detect about 90% of colorectal cancers, pointing to simpler and cheaper screening.",
+   "why": "Promising screening tool, but still at the research stage.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-26T13:54:00Z",
+   "continent": "Global",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Una prova de femta amb aprenentatge automàtic detecta el 90% dels casos de càncer colorectal",
+     "summary": "Investigadors han aplicat aprenentatge automàtic als patrons de bacteris intestinals de mostres de femta i han detectat un 90% aproximadament dels càncers colorectals, cosa que apunta a un cribratge més senzill i barat.",
+     "why": "Eina de cribratge prometedora, però encara en fase d'investigació."
+    },
+    "fr": {
+     "title": "Un test de selles fondé sur l'apprentissage automatique détecte 90 % des cancers colorectaux",
+     "summary": "Des chercheurs ont utilisé l'apprentissage automatique sur les profils de bactéries intestinales présents dans des échantillons de selles et ont détecté environ 90 % des cancers colorectaux, ce qui laisse entrevoir un dépistage plus simple et moins coûteux.",
+     "why": "Outil de dépistage prometteur, mais encore au stade de la recherche."
+    },
+    "ru": {
+     "title": "Анализ кала с машинным обучением выявляет 90% случаев колоректального рака",
+     "summary": "Исследователи применили машинное обучение к паттернам кишечных бактерий в образцах кала и выявили около 90% колоректальных раков, что указывает на возможность более простого и дешёвого скрининга.",
+     "why": "Перспективный инструмент скрининга, но пока он находится на стадии исследований."
+    }
+   }
+  },
+  {
+   "id": "sd-heart-muscle-regeneration-brake",
+   "title": "Study finds the heart's beating machinery suppresses its own repair",
+   "summary": "Researchers found the machinery that keeps heart muscle beating also blocks regeneration in those cells, and releasing that block could eventually support heart repair therapies.",
+   "why": "Early lab insight that may guide future treatments.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-26T12:50:00Z",
+   "continent": "Global",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi revela que la maquinària que fa batre el cor frena la seva pròpia reparació",
+     "summary": "Investigadors han descobert que la maquinària que manté el múscul cardíac en moviment també bloqueja la regeneració d'aquestes cèl·lules; alliberar aquest bloqueig podria acabar donant suport a teràpies de reparació del cor.",
+     "why": "Coneixement inicial de laboratori que podria orientar tractaments futurs."
+    },
+    "fr": {
+     "title": "Une étude montre que la machinerie qui fait battre le cœur freine sa propre réparation",
+     "summary": "Des chercheurs ont constaté que le mécanisme qui maintient le muscle cardiaque en battement bloque aussi la régénération de ces cellules ; lever ce blocage pourrait à terme soutenir des thérapies de réparation cardiaque.",
+     "why": "Une découverte de laboratoire précoce qui pourrait guider de futurs traitements."
+    },
+    "ru": {
+     "title": "Исследование: механизм, поддерживающий сокращения сердца, подавляет его собственное восстановление",
+     "summary": "Исследователи выяснили, что механизм, поддерживающий работу сердечной мышцы, также блокирует регенерацию этих клеток; снятие этой блокировки может со временем помочь в терапии восстановления сердца.",
+     "why": "Ранний лабораторный результат, который может направить будущие методы лечения."
     }
    }
   },
@@ -134,6 +352,130 @@
      "title": "Гвинейский ансамбль Bembeya Jazz National передаёт наследие новому поколению",
      "summary": "Спустя десятилетия после основания ансамбль продолжают молодые музыканты вместе с легендарными участниками.",
      "why": "Культурное наследие сохраняется благодаря передаче от поколения к поколению."
+    }
+   }
+  },
+  {
+   "id": "sd-webb-most-distant-quasar",
+   "title": "James Webb confirms the most distant quasar known",
+   "summary": "Webb observed a quasar from about 630 million years after the Big Bang, powered by a black hole hundreds of millions of times the Sun's mass.",
+   "why": "Advances understanding of early black holes, with no direct everyday benefit.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-26T10:08:00Z",
+   "continent": "Global",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "James Webb confirma el quàsar més llunyà conegut",
+     "summary": "Webb ha observat un quàsar de fa uns 630 milions d'anys després del Big Bang, alimentat per un forat negre de centenars de milions de vegades la massa del Sol.",
+     "why": "Millora la comprensió dels forats negres primitius, sense un benefici directe en la vida quotidiana."
+    },
+    "fr": {
+     "title": "James Webb confirme le quasar le plus lointain connu",
+     "summary": "Webb a observé un quasar datant d'environ 630 millions d'années après le Big Bang, alimenté par un trou noir de plusieurs centaines de millions de fois la masse du Soleil.",
+     "why": "Fait progresser la compréhension des premiers trous noirs, sans bénéfice direct au quotidien."
+    },
+    "ru": {
+     "title": "Джеймс Уэбб подтвердил самый далёкий из известных квазаров",
+     "summary": "Уэбб наблюдал квазар, возникший примерно через 630 миллионов лет после Большого взрыва; его питает чёрная дыра массой в сотни миллионов Солнц.",
+     "why": "Углубляет понимание ранних чёрных дыр, но не даёт прямой пользы в повседневной жизни."
+    }
+   }
+  },
+  {
+   "id": "sd-arctic-sea-ice-hidden-life",
+   "title": "Arctic sea ice shelters far more small marine life than expected",
+   "summary": "Tiny animals living in and under Arctic sea ice survive months of darkness there, and the ice serves as a winter refuge, feeding ground and nursery for ocean life.",
+   "why": "Adds to knowledge of Arctic ecosystems, which also shows what is at stake as ice declines.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "score": 5,
+   "category": "Environment",
+   "region": "Arctic",
+   "published": "2026-12-26T06:29:00Z",
+   "continent": "Global",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "El gel marí àrtic acull molta més vida marina petita de la que s'esperava",
+     "summary": "Els petits animals que viuen dins i sota el gel marí àrtic sobreviuen mesos de foscor, i el gel fa de refugi hivernal, zona d'alimentació i zona de cria per a la vida oceànica.",
+     "why": "Amplia el coneixement dels ecosistemes àrtics, i també mostra què hi ha en joc amb la disminució del gel."
+    },
+    "fr": {
+     "title": "La banquise arctique abrite bien plus de petits organismes marins qu'on ne le pensait",
+     "summary": "De minuscules animaux qui vivent dans la banquise arctique et sous celle-ci survivent des mois d'obscurité ; la glace sert de refuge hivernal, de zone d'alimentation et de nurserie à la vie océanique.",
+     "why": "Enrichit les connaissances sur les écosystèmes arctiques, et montre aussi ce qui est en jeu alors que la glace recule."
+    },
+    "ru": {
+     "title": "Морской лёд Арктики укрывает гораздо больше мелких морских организмов, чем ожидалось",
+     "summary": "Крошечные животные, живущие во льдах Арктики и под ними, переживают месяцы полярной ночи; лёд служит для них зимним убежищем, пастбищем и местом для выращивания потомства.",
+     "why": "Расширяет знания об арктических экосистемах и показывает, что поставлено на карту по мере сокращения льдов."
+    }
+   }
+  },
+  {
+   "id": "sd-fossil-flower-found-in-rock",
+   "title": "100-million-year-old flower found inside a museum rock by X-ray scanning",
+   "summary": "Scanning a museum rock collected over 130 years ago revealed a preserved flower from the age of dinosaurs, named Tomlinsoniella pedicellata.",
+   "why": "A neat discovery for palaeontology made without damaging the specimen.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-26T04:28:00Z",
+   "continent": "Global",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Trobada una flor de 100 milions d'anys dins d'una roca de museu mitjançant escàner de raigs X",
+     "summary": "L'escaneig d'una roca de museu recollida fa més de 130 anys ha revelat una flor fossilitzada de l'època dels dinosaures, batejada com a Tomlinsoniella pedicellata.",
+     "why": "Un descobriment interessant per a la paleontologia, obtingut sense malmetre l'exemplar."
+    },
+    "fr": {
+     "title": "Une fleur vieille de 100 millions d'années découverte dans une roche de musée grâce à un scanner à rayons X",
+     "summary": "Le scanner d'une roche de musée recueillie il y a plus de 130 ans a révélé une fleur préservée de l'ère des dinosaures, baptisée Tomlinsoniella pedicellata.",
+     "why": "Une découverte remarquable pour la paléontologie, réalisée sans endommager le spécimen."
+    },
+    "ru": {
+     "title": "Цветок возрастом 100 миллионов лет найден внутри музейного камня с помощью рентгеновского сканирования",
+     "summary": "Сканирование музейного камня, собранного более 130 лет назад, выявило сохранившийся цветок эпохи динозавров, получивший название Tomlinsoniella pedicellata.",
+     "why": "Интересное открытие для палеонтологии, сделанное без повреждения образца."
+    }
+   }
+  },
+  {
+   "id": "an-congolese-breakdancers-kinshasa",
+   "title": "Congolese breakdancers build a distinct style in Kinshasa",
+   "summary": "Young dancers in Kinshasa are developing their own breakdance style, shown at the annual 100% Breakdance Festival, though they still lack structures to reach the global circuit.",
+   "why": "Cultural creativity thriving despite limited support.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/25/congolese-breakdancers-struggle-to-gain-global-recognition/",
+   "score": 5,
+   "category": "Culture",
+   "region": "DR Congo",
+   "published": "2026-12-25T16:42:00Z",
+   "continent": "Africa",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Ballarins de breakdance congolesos creen un estil propi a Kinshasa",
+     "summary": "Joves ballarins de Kinshasa estan desenvolupant el seu propi estil de breakdance, que es mostra al festival anual 100% Breakdance, tot i que encara no disposen d'estructures per arribar al circuit global.",
+     "why": "La creativitat cultural prospera malgrat el suport limitat."
+    },
+    "fr": {
+     "title": "Des breakdanseurs congolais développent un style propre à Kinshasa",
+     "summary": "De jeunes danseurs de Kinshasa élaborent leur propre style de breakdance, présenté au festival annuel 100% Breakdance, mais ils manquent encore de structures pour atteindre le circuit mondial.",
+     "why": "La créativité culturelle s'épanouit malgré un soutien limité."
+    },
+    "ru": {
+     "title": "Конголезские брейкдансеры создают самобытный стиль в Киншасе",
+     "summary": "Молодые танцоры из Киншасы развивают собственный стиль брейкданса, который представлен на ежегодном фестивале 100% Breakdance, однако у них пока нет структур для выхода на мировой уровень.",
+     "why": "Культурное творчество процветает, несмотря на ограниченную поддержку."
     }
    }
   },
@@ -479,6 +821,37 @@
    }
   },
   {
+   "id": "mb-zanzibar-tree-hyrax-decline",
+   "title": "Zanzibar's tree hyraxes may be a distinct species at risk of disappearing",
+   "summary": "Researchers think Zanzibar's tree hyraxes could be a separate species living in under 100 hectares of forest, with few cave and cavity refuges limiting numbers.",
+   "why": "Scientific interest in the animal, but its tiny range is a warning.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Zanzibar, Tanzania",
+   "published": "2026-12-25T07:04:00Z",
+   "continent": "Africa",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Els damans arborícoles de Zanzíbar podrien ser una espècie diferent i en perill de desaparèixer",
+     "summary": "Els investigadors creuen que els damans arborícoles de Zanzíbar podrien ser una espècie independent que viu en menys de 100 hectàrees de bosc, i la falta de refugis en coves i cavitats limita el nombre d'exemplars.",
+     "why": "Interès científic per l'animal, però la seva àrea tan petita és un avís."
+    },
+    "fr": {
+     "title": "Les damans arboricoles de Zanzibar pourraient former une espèce distincte menacée de disparition",
+     "summary": "Les chercheurs pensent que les damans arboricoles de Zanzibar pourraient constituer une espèce à part, vivant dans moins de 100 hectares de forêt ; le peu de refuges dans les grottes et les cavités limite leurs effectifs.",
+     "why": "Intérêt scientifique pour cet animal, mais son aire de répartition très réduite est un signal d'alerte."
+    },
+    "ru": {
+     "title": "Древесные даманы Занзибара могут оказаться отдельным видом, которому грозит исчезновение",
+     "summary": "Исследователи считают, что древесные даманы Занзибара могут быть отдельным видом, обитающим на менее чем 100 гектарах леса; нехватка пещер и полостей-убежищ ограничивает их численность.",
+     "why": "Научный интерес к животному, но его очень маленький ареал служит предупреждением."
+    }
+   }
+  },
+  {
    "id": "mb-manatees-reappear-across-the-caribbean",
    "title": "Manatees reappear across the Caribbean",
    "summary": "A rehabilitated manatee was seen in Guadeloupe in 2025, the first free-ranging one there in years, and conservationists urge regional cooperation.",
@@ -696,6 +1069,37 @@
    }
   },
   {
+   "id": "mb-sri-lanka-insect-seizure-sinharaja",
+   "title": "Sri Lanka seizure of insects highlights trade in unprotected invertebrates",
+   "summary": "Officers arrested four foreign nationals near Sinharaja Forest Reserve and seized over 250 specimens; an expert warns many insects lack legal protection.",
+   "why": "Enforcement success, but it exposes a legal gap.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Sri Lanka",
+   "published": "2026-12-24T15:10:00Z",
+   "continent": "Asia",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "La confiscació d'insectes a Sri Lanka posa en relleu el comerç d'invertebrats sense protecció",
+     "summary": "Els agents van detenir quatre estrangers prop de la reserva forestal de Sinharaja i van confiscar més de 250 exemplars; un expert avisa que molts insectes no tenen protecció legal.",
+     "why": "Un èxit en l'aplicació de la llei, però posa al descobert un buit legal."
+    },
+    "fr": {
+     "title": "La saisie d'insectes au Sri Lanka met en lumière le commerce d'invertébrés non protégés",
+     "summary": "Les agents ont arrêté quatre étrangers près de la réserve forestière de Sinharaja et saisi plus de 250 spécimens ; un expert met en garde : de nombreux insectes ne bénéficient d'aucune protection juridique.",
+     "why": "Une réussite en matière de contrôle, mais qui révèle un vide juridique."
+    },
+    "ru": {
+     "title": "Изъятие насекомых на Шри-Ланке выявило торговлю незащищёнными беспозвоночными",
+     "summary": "Сотрудники задержали четырёх иностранцев недалеко от лесного заповедника Синхараджа и изъяли более 250 экземпляров; эксперт предупреждает, что многие насекомые не имеют юридической защиты.",
+     "why": "Успех в правоприменении, но он обнажает пробел в законодательстве."
+    }
+   }
+  },
+  {
    "id": "gnn-kentucky-inmates-rescue-family",
    "title": "Inmates on work detail rescue two children and grandmother from burning home",
    "summary": "Three Logan County Detention Center inmates in Kentucky saw smoke on their way to work, ran into a burning house and got two children and their grandmother out.",
@@ -785,6 +1189,37 @@
      "title": "Школа в Пуне учит всех учеников земледелию от яслей до 8 класса",
      "summary": "В школе Deep Griha Academy в Пуне занятия по сельскому хозяйству проходят для всех 176 учеников; цель — изменить представления детей о сельском хозяйстве.",
      "why": "Позитивная школьная инициатива, охватывающая небольшое число детей."
+    }
+   }
+  },
+  {
+   "id": "mb-columbia-wetlands-connected-habitat",
+   "title": "Columbia River headwaters wetlands keep habitat connected for wildlife",
+   "summary": "The Columbia Wetlands in British Columbia, a Ramsar site, form one of North America's longest undammed floodplains and support wildlife, water storage and flood control.",
+   "why": "An intact natural system offering resilience as the climate warms.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+   "score": 6,
+   "category": "Environment",
+   "region": "British Columbia, Canada",
+   "published": "2026-12-24T14:13:00Z",
+   "continent": "North America",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Els aiguamolls de les capçaleres del riu Columbia mantenen connectat l'hàbitat per a la fauna",
+     "summary": "Els aiguamolls de Columbia, a la Colúmbia Britànica, un lloc Ramsar, formen una de les planes d'inundació sense preses més llargues d'Amèrica del Nord i sostenen la fauna, l'emmagatzematge d'aigua i el control de les inundacions.",
+     "why": "Un sistema natural intacte que ofereix resiliència davant l'escalfament del clima."
+    },
+    "fr": {
+     "title": "Les zones humides des sources du fleuve Columbia maintiennent un habitat connecté pour la faune",
+     "summary": "Les zones humides de la Columbia, en Colombie-Britannique, site Ramsar, forment l'une des plus longues plaines inondables sans barrage d'Amérique du Nord ; elles abritent la faune, stockent l'eau et contribuent à la maîtrise des crues.",
+     "why": "Un système naturel préservé qui offre de la résilience face au réchauffement climatique."
+    },
+    "ru": {
+     "title": "Водно-болотные угодья в верховьях реки Колумбия поддерживают связанную среду обитания для дикой природы",
+     "summary": "Водно-болотные угодья Колумбия в Британской Колумбии, объект Рамсарской конвенции, образуют одну из самых длинных незарегулированных пойм Северной Америки и поддерживают дикую природу, запасы воды и контроль наводнений.",
+     "why": "Сохранившаяся природная система, которая повышает устойчивость в условиях потепления климата."
     }
    }
   },
@@ -1777,6 +2212,37 @@
      "title": "Новые лесные правила могут помочь исчезающему попугаю-стрижу на Тасмании",
      "summary": "Попугай-стриж гнездится только в дуплистых деревьях Тасмании; новые лесные правила могут изменить его перспективы, но неясно, насколько существенно.",
      "why": "Вид по-прежнему находится под угрозой, но есть шанс на улучшение защиты."
+    }
+   }
+  },
+  {
+   "id": "gnn-utah-fifth-graders-hot-chocolate-teacher",
+   "title": "Utah fifth graders raise over $4,500 for their teacher's family",
+   "summary": "Three fifth graders ran a hot chocolate stand and raised more than $4,500 for their teacher after her husband was diagnosed with a brain tumour.",
+   "why": "A kind community act helping one family.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+   "score": 6,
+   "category": "Society",
+   "region": "Utah, USA",
+   "published": "2026-12-22T13:30:00Z",
+   "continent": "North America",
+   "added": "2026-12-28T05:12:20Z",
+   "i18n": {
+    "ca": {
+     "title": "Alumnes de cinquè de Utah recapten més de 4.500 dòlars per a la família de la seva mestra",
+     "summary": "Tres alumnes de cinquè van muntar una parada de xocolata calenta i van recaptar més de 4.500 dòlars per a la seva mestra després que al seu marit li diagnosticessin un tumor cerebral.",
+     "why": "Un gest solidari de la comunitat que ajuda una família."
+    },
+    "fr": {
+     "title": "Des élèves de CM2 de l'Utah récoltent plus de 4 500 dollars pour la famille de leur enseignante",
+     "summary": "Trois élèves de CM2 ont tenu un stand de chocolat chaud et récolté plus de 4 500 dollars pour leur enseignante, après que son mari a reçu un diagnostic de tumeur cérébrale.",
+     "why": "Un geste de solidarité qui vient en aide à une famille."
+    },
+    "ru": {
+     "title": "Пятиклассники из Юты собрали более 4500 долларов для семьи своей учительницы",
+     "summary": "Трое пятиклассников организовали киоск с горячим шоколадом и собрали больше 4500 долларов для своей учительницы после того, как её мужу поставили диагноз: опухоль головного мозга.",
+     "why": "Добрый поступок сообщества, который помогает одной семье."
     }
    }
   },
@@ -3482,409 +3948,6 @@
      "title": "Экстракорпоральное оплодотворение кораллов призвано помочь угрожаемым рифам адаптироваться к жаре и болезням",
      "summary": "Учёные оплодотворяют коралловые эмбрионы в лаборатории, чтобы помочь кораллам размножаться и проверить генетические комбинации, которые могут быть устойчивы к жаре и болезням.",
      "why": "Обнадёживающий метод, но пока в небольших масштабах."
-    }
-   }
-  },
-  {
-   "id": "mb-indonesia-haze-fires-supreme-court",
-   "title": "Indonesian residents win Supreme Court case over haze-causing fires",
-   "summary": "Indonesia's Supreme Court partly granted an appeal by residents and Greenpeace, ordering three pulpwood suppliers to answer for fires that caused haze.",
-   "why": "Landmark legal accountability, though enforcement remains to be seen.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Indonesia",
-   "published": "2026-12-18T04:03:28Z",
-   "continent": "Asia",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Residents d'Indonèsia guanyen al Tribunal Suprem un cas per incendis que van causar boira de fum",
-     "summary": "El Tribunal Suprem d'Indonèsia ha estimat en part un recurs presentat per residents i per Greenpeace, i ordena a tres proveïdors de fusta per a pasta que responguin pels incendis que van provocar la boira de fum.",
-     "why": "Rendició de comptes legal històrica, tot i que encara cal veure si es fa complir."
-    },
-    "fr": {
-     "title": "Des habitants d'Indonésie remportent une victoire devant la Cour suprême après des incendies à l'origine de la brume",
-     "summary": "La Cour suprême d'Indonésie a partiellement accueilli un recours déposé par des habitants et par Greenpeace, et ordonne à trois fournisseurs de bois à pâte de répondre des incendies à l'origine de la brume.",
-     "why": "Précédent juridique important, même si son application reste à confirmer."
-    },
-    "ru": {
-     "title": "Жители Индонезии выиграли дело в Верховном суде из-за пожаров, вызвавших смог",
-     "summary": "Верховный суд Индонезии частично удовлетворил апелляцию жителей и Greenpeace и обязал трёх поставщиков древесины для целлюлозы ответить за пожары, которые вызвали задымление.",
-     "why": "Знаковое решение о юридической ответственности, хотя его исполнение ещё предстоит проверить."
-    }
-   }
-  },
-  {
-   "id": "mb-rohingya-agroforestry-bangladesh",
-   "title": "Rohingya refugees restore degraded land with traditional agroforestry",
-   "summary": "Refugees in Cox's Bazar are reviving ancestral farming methods, using multi-layered agroforestry plots to restore degraded landscapes.",
-   "why": "Community-led restoration that also supports livelihoods.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Bangladesh",
-   "published": "2026-12-18T03:56:54Z",
-   "continent": "Asia",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Refugiats rohingya restauren terres degradades amb agrosilvicultura tradicional",
-     "summary": "Refugiats a Cox's Bazar recuperen mètodes agrícoles ancestrals i utilitzen parcel·les d'agrosilvicultura de diversos estrats per restaurar paisatges degradats.",
-     "why": "Restauració liderada per la comunitat que també dona suport als mitjans de vida."
-    },
-    "fr": {
-     "title": "Des réfugiés rohingyas restaurent des terres dégradées grâce à l'agroforesterie traditionnelle",
-     "summary": "Des réfugiés de Cox's Bazar font revivre des méthodes agricoles ancestrales et utilisent des parcelles agroforestières à plusieurs étages pour restaurer des paysages dégradés.",
-     "why": "Restauration portée par la communauté, qui soutient aussi les moyens de subsistance."
-    },
-    "ru": {
-     "title": "Беженцы рохинья восстанавливают деградировавшие земли традиционным агролесоводством",
-     "summary": "Беженцы в Кокс-Базаре возрождают древние методы земледелия, создавая многоярусные агролесные участки для восстановления деградировавших ландшафтов.",
-     "why": "Восстановление, которым руководит сама община и которое одновременно поддерживает средства к существованию."
-    }
-   }
-  },
-  {
-   "id": "sd-narwhal-seal-competition",
-   "title": "Warming Arctic waters may raise food competition between seals and narwhals",
-   "summary": "Researchers found that narwhals, with their specialised diet, could be especially vulnerable if seals compete for the same prey in a warming Arctic.",
-   "why": "A useful warning for conservation.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-   "score": 4,
-   "category": "Animals",
-   "region": "Arctic",
-   "published": "2026-12-18T02:54:17Z",
-   "continent": "Global",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "L'escalfament de les aigües àrtiques podria augmentar la competència pel menjar entre foques i narvals",
-     "summary": "Els investigadors han constatat que els narvals, amb una dieta especialitzada, podrien ser especialment vulnerables si les foques competeixen per les mateixes preses en un Àrtic que s'escalfa.",
-     "why": "Un avís útil per a la conservació."
-    },
-    "fr": {
-     "title": "Le réchauffement des eaux arctiques pourrait accroître la concurrence alimentaire entre phoques et narvals",
-     "summary": "Des chercheurs ont constaté que les narvals, dont le régime alimentaire est spécialisé, pourraient être particulièrement vulnérables si les phoques entrent en concurrence pour les mêmes proies dans un Arctique qui se réchauffe.",
-     "why": "Un avertissement utile pour la conservation."
-    },
-    "ru": {
-     "title": "Потепление арктических вод может усилить конкуренцию за пищу между тюленями и нарвалами",
-     "summary": "Исследователи выяснили, что нарвалы с их узкоспециализированной диетой могут оказаться особенно уязвимыми, если тюлени будут конкурировать с ними за одну и ту же добычу в потепляющейся Арктике.",
-     "why": "Полезное предупреждение для охраны природы."
-    }
-   }
-  },
-  {
-   "id": "mb-mesoamerican-reef-record-low",
-   "title": "Mesoamerican Reef health hits record low",
-   "summary": "The latest report card gives the Mesoamerican Reef a record-low health score after coral cover fell by nearly half.",
-   "why": "Serious warning about a major reef.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
-   "score": 2,
-   "category": "Environment",
-   "region": "Mesoamerica",
-   "published": "2026-12-18T01:59:57Z",
-   "continent": "North America",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "La salut de l'arrecife mesoamericà arriba al nivell més baix registrat",
-     "summary": "El darrer informe atorga a l'arrecife mesoamericà la puntuació de salut més baixa registrada, després que la cobertura de coral hagi caigut gairebé a la meitat.",
-     "why": "Advertència greu sobre un dels grans arrecifs."
-    },
-    "fr": {
-     "title": "La santé de la barrière de corail mésoaméricaine atteint un niveau record bas",
-     "summary": "Le dernier bilan attribue à la barrière de corail mésoaméricaine un score de santé historiquement bas, après une chute de près de moitié de la couverture corallienne.",
-     "why": "Avertissement sérieux concernant un grand récif."
-    },
-    "ru": {
-     "title": "Мезоамериканский риф достиг рекордно низкого уровня здоровья",
-     "summary": "Согласно последнему отчёту, состояние Мезоамериканского рифа оценено как рекордно низкое: площадь коралловых покровов сократилась почти вдвое.",
-     "why": "Серьёзное предупреждение о состоянии крупного рифа."
-    }
-   }
-  },
-  {
-   "id": "mb-edna-detects-cassowary",
-   "title": "Environmental DNA used to detect elusive cassowaries in Australia",
-   "summary": "Researchers detected southern cassowaries by sampling genetic traces in water and air, a method that could help monitor the elusive bird.",
-   "why": "Useful new conservation monitoring tool.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Queensland, Australia",
-   "published": "2026-12-17T20:45:01Z",
-   "continent": "Oceania",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "L'ADN ambiental serveix per detectar casuaris esquius a Austràlia",
-     "summary": "Investigadors han detectat casuaris del sud a partir de mostres de material genètic present a l'aigua i a l'aire, un mètode que podria ajudar a monitoritzar aquesta au esquiva.",
-     "why": "Nova eina útil per al seguiment de la conservació."
-    },
-    "fr": {
-     "title": "L'ADN environnemental permet de détecter le casoar, un oiseau insaisissable, en Australie",
-     "summary": "Des chercheurs ont détecté des casoars du Sud à partir de traces génétiques prélevées dans l'eau et dans l'air, une méthode qui pourrait aider à surveiller cet oiseau difficile à repérer.",
-     "why": "Nouvel outil utile pour le suivi de la conservation."
-    },
-    "ru": {
-     "title": "В Австралии с помощью эДНК обнаружили трудноуловимых казуаров",
-     "summary": "Исследователи обнаружили южных казуаров по генетическим следам, взятым из воды и воздуха. Этот метод может помочь в мониторинге редкой птицы.",
-     "why": "Полезный новый инструмент для мониторинга охраны природы."
-    }
-   }
-  },
-  {
-   "id": "mb-se-asia-leopards-habitat-remains",
-   "title": "Enough habitat remains for Southeast Asian leopards to recover",
-   "summary": "A study finds enough habitat remains for Indochinese leopards to return if snaring stops, though they have largely vanished from parts of Cambodia and Laos.",
-   "why": "Hopeful but conditional on stopping poaching.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Cambodia and Laos",
-   "published": "2026-12-17T19:35:43Z",
-   "continent": "Asia",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Hi ha prou hàbitat perquè els lleopards del sud-est asiàtic es recuperin",
-     "summary": "Un estudi conclou que encara queda prou hàbitat perquè els lleopards indoxinesos tornin, sempre que es deixi de caçar amb trampes, tot i que han desaparegut en gran part de zones de Cambodja i Laos.",
-     "why": "Esperançador, però condicionat a aturar la caça furtiva."
-    },
-    "fr": {
-     "title": "Il reste assez d'habitat pour que les léopards d'Asie du Sud-Est se rétablissent",
-     "summary": "Une étude indique qu'il reste suffisamment d'habitat pour que les léopards indochinois reviennent si le braconnage au moyen de collets cesse, bien qu'ils aient largement disparu de certaines régions du Cambodge et du Laos.",
-     "why": "Espoir réel, mais subordonné à l'arrêt du braconnage."
-    },
-    "ru": {
-     "title": "В Юго-Восточной Азии сохранилось достаточно среды обитания для восстановления популяции леопардов",
-     "summary": "Исследование показало, что для возвращения индокитайских леопардов сохранилось достаточно среды обитания, если прекратится браконьерство с использованием силков, хотя в ряде районов Камбоджи и Лаоса эти животные практически исчезли.",
-     "why": "Обнадеживающий вывод, но при условии прекращения браконьерства."
-    }
-   }
-  },
-  {
-   "id": "gnn-brazil-jaguar-corridor-reserve",
-   "title": "New Brazilian reserve links a large jaguar habitat corridor",
-   "summary": "A new 110,000-acre reserve in Brazil connects a vast corridor in the Pantanal region, protecting habitat for over 1,000 jaguars.",
-   "why": "Large, lasting habitat protection for a threatened big cat.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Brazil",
-   "published": "2026-12-17T19:30:42Z",
-   "continent": "South America",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Una nova reserva brasilera uneix un gran corredor d'hàbitat per als jaguars",
-     "summary": "Una nova reserva brasilera de 110.000 acres connecta un vast corredor a la regió del Pantanal i protegeix l'hàbitat de més de 1.000 jaguars.",
-     "why": "Protecció duradora i de gran extensió de l'hàbitat d'un felí amenaçat."
-    },
-    "fr": {
-     "title": "Une nouvelle réserve brésilienne relie un vaste corridor d'habitat pour les jaguars",
-     "summary": "Une nouvelle réserve brésilienne de 110 000 acres relie un vaste corridor dans la région du Pantanal et protège l'habitat de plus de 1 000 jaguars.",
-     "why": "Protection étendue et durable de l'habitat d'un grand félin menacé."
-    },
-    "ru": {
-     "title": "В Бразилии новый заповедник соединяет обширный коридор для ягуаров",
-     "summary": "Новый заповедник площадью 110 000 акров в Бразилии соединяет обширный коридор в регионе Пантанал и защищает места обитания более чем 1000 ягуаров.",
-     "why": "Масштабная и долговременная охрана среды обитания находящейся под угрозой большой кошки."
-    }
-   }
-  },
-  {
-   "id": "gnn-nursing-home-prom-105",
-   "title": "Nursing home throws a winter prom for a 105-year-old resident",
-   "summary": "Staff at a Pennsylvania nursing home organised a winter-themed prom for Lucy Taylor's 105th birthday, with the community joining in.",
-   "why": "Warm local story with small reach.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
-   "score": 6,
-   "category": "Society",
-   "region": "Pennsylvania, United States",
-   "published": "2026-12-17T15:22:24Z",
-   "continent": "North America",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Una residència organitza un ball de graduació d'hivern per a una resident de 105 anys",
-     "summary": "El personal d'una residència de Pennsilvània va organitzar un ball de graduació d'estil hivernal pel 105è aniversari de Lucy Taylor, amb la participació de la comunitat.",
-     "why": "Història local i entranyable amb un abast reduït."
-    },
-    "fr": {
-     "title": "Une maison de retraite organise un bal de promo d'hiver pour une résidente de 105 ans",
-     "summary": "Le personnel d'une maison de retraite de Pennsylvanie a organisé un bal de promo sur le thème de l'hiver pour le 105e anniversaire de Lucy Taylor, auquel la communauté s'est associée.",
-     "why": "Histoire locale chaleureuse à faible portée."
-    },
-    "ru": {
-     "title": "Дом престарелых устроил зимний выпускной бал для 105-летней жительницы",
-     "summary": "Персонал дома престарелых в Пенсильвании организовал зимний выпускной бал в честь 105-летия Люси Тейлор, и к празднованию присоединилось местное сообщество.",
-     "why": "Тёплая местная история с небольшим охватом."
-    }
-   }
-  },
-  {
-   "id": "am-perovskite-solar-car-range",
-   "title": "Stacked solar cells bring solar-powered cars closer",
-   "summary": "Researchers improved the stability of stacked perovskite-silicon solar cells for vehicle use and estimate they could add meaningful driving range.",
-   "why": "Promising lab progress, not yet on the road.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/the-solar-car-was-an-appealing-idea-now-its-a-plausible-one/?utm_source=rss&utm_medium=rss&utm_campaign=solar-panels-on-ev-range",
-   "score": 6,
-   "category": "Energy",
-   "region": "Global",
-   "published": "2026-12-17T13:00:38Z",
-   "continent": "Global",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Les cèl·lules solars apilades acosten els cotxes amb energia solar",
-     "summary": "Investigadors han millorat l'estabilitat de cèl·lules solars apilades de perovskita i silici per a ús en vehicles, i estimen que podrien afegir una autonomia de conducció considerable.",
-     "why": "Progrés prometedor en laboratori, encara no aplicat a la carretera."
-    },
-    "fr": {
-     "title": "Des cellules solaires superposées rapprochent les voitures solaires de la réalité",
-     "summary": "Des chercheurs ont amélioré la stabilité de cellules solaires superposées pérovskite-silicium destinées aux véhicules, et estiment qu'elles pourraient apporter une autonomie de conduite non négligeable.",
-     "why": "Avancée prometteuse en laboratoire, pas encore sur la route."
-    },
-    "ru": {
-     "title": "Многослойные солнечные элементы приближают автомобили на солнечной энергии",
-     "summary": "Исследователи повысили стабильность многослойных перовскит-кремниевых солнечных элементов для автомобилей и считают, что они могут заметно увеличить запас хода.",
-     "why": "Перспективный прогресс в лабораторных условиях, но пока не на дорогах."
-    }
-   }
-  },
-  {
-   "id": "sd-arctic-microbe-carbon",
-   "title": "Newly identified Arctic microbe both feeds on acetone and captures carbon",
-   "summary": "Genetic evidence suggests an Arctic bacterium uses acetone to fix carbon dioxide while also harvesting sunlight, a surprising mix of lifestyles.",
-   "why": "Interesting basic science with possible climate relevance.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "Arctic",
-   "published": "2026-12-17T12:15:25Z",
-   "continent": "Global",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Un microbi àrtic recentment identificat s'alimenta d'acetona i alhora captura carboni",
-     "summary": "Les proves genètiques suggereixen que un bacteri àrtic utilitza l'acetona per fixar diòxid de carboni i alhora aprofita la llum del sol, una combinació sorprenent d'estils de vida.",
-     "why": "Ciència bàsica interessant amb possible rellevància per al clima."
-    },
-    "fr": {
-     "title": "Un microbe de l'Arctique récemment identifié se nourrit d'acétone et capte du carbone",
-     "summary": "Des preuves génétiques suggèrent qu'une bactérie arctique utilise l'acétone pour fixer le dioxyde de carbone tout en captant la lumière du soleil, un mélange surprenant de modes de vie.",
-     "why": "Science fondamentale intéressante, avec une pertinence possible pour le climat."
-    },
-    "ru": {
-     "title": "Недавно выявленный арктический микроб одновременно питается ацетоном и связывает углерод",
-     "summary": "Генетические данные указывают, что арктическая бактерия использует ацетон для связывания углекислого газа и при этом улавливает энергию солнечного света, что необычно сочетает разные способы жизни.",
-     "why": "Интересные фундаментальные исследования с возможным значением для климата."
-    }
-   }
-  },
-  {
-   "id": "gnn-pet-shelters-donation-law",
-   "title": "Congress protects donations of surplus pet supplies to shelters",
-   "summary": "A new US federal law gives liability protection to good-faith donations of expired or secondhand pet supplies, so shelters can receive items that would otherwise be thrown away.",
-   "why": "Practical help for shelters across the US, though modest in scale.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
-   "score": 6,
-   "category": "Society",
-   "region": "United States",
-   "published": "2026-12-17T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "El Congrés protegeix les donacions d'excedents de productes per a mascotes als refugis",
-     "summary": "Una nova llei federal dels Estats Units ofereix protecció de responsabilitat a les donacions de bona fe de productes per a mascotes caducats o de segona mà, perquè els refugis puguin rebre articles que altrament es llençarien.",
-     "why": "Ajuda pràctica per als refugis de tot el país, tot i que de dimensions modestes."
-    },
-    "fr": {
-     "title": "Le Congrès protège les dons de fournitures pour animaux de compagnie aux refuges",
-     "summary": "Une nouvelle loi fédérale américaine accorde une protection en responsabilité civile aux dons de bonne foi de fournitures pour animaux périmées ou d'occasion, afin que les refuges puissent recevoir des articles qui seraient autrement jetés.",
-     "why": "Une aide concrète pour les refuges à travers les États-Unis, bien que d'une portée modeste."
-    },
-    "ru": {
-     "title": "Конгресс защищает пожертвования излишков зоотоваров приютам",
-     "summary": "Новый федеральный закон США защищает от ответственности добросовестные пожертвования просроченных или бывших в употреблении зоотоваров, чтобы приюты могли получать вещи, которые иначе были бы выброшены.",
-     "why": "Практическая помощь приютам по всей стране, хотя и скромного масштаба."
-    }
-   }
-  },
-  {
-   "id": "mb-nigerian-activist-oil-pollution",
-   "title": "Young Nigerian activist trains communities to document oil pollution",
-   "summary": "Jethro Christopher's group Tech4Rural trains Niger Delta youth and communities to record oil pollution so its toll becomes visible.",
-   "why": "Community action on a serious problem, with the pollution itself ongoing.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Niger Delta, Nigeria",
-   "published": "2026-12-17T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Un jove activista nigerià forma comunitats a documentar la contaminació per petroli",
-     "summary": "El grup Tech4Rural, de Jethro Christopher, forma joves i comunitats del delta del Níger per registrar la contaminació per petroli perquè les seves conseqüències siguin visibles.",
-     "why": "Acció comunitària davant d'un problema greu, mentre la contaminació continua."
-    },
-    "fr": {
-     "title": "Un jeune militant nigérian forme des communautés à documenter la pollution pétrolière",
-     "summary": "Le groupe Tech4Rural de Jethro Christopher forme des jeunes et des communautés du delta du Niger à enregistrer la pollution pétrolière afin de rendre visibles ses conséquences.",
-     "why": "Action communautaire face à un problème grave, alors que la pollution se poursuit."
-    },
-    "ru": {
-     "title": "Молодой нигерийский активист учит общины документировать загрязнение нефтью",
-     "summary": "Группа Tech4Rural, которую возглавляет Джетро Кристофер, обучает молодёжь и местные общины дельты Нигера фиксировать загрязнение нефтью, чтобы его последствия стали видимыми.",
-     "why": "Общественные действия по серьёзной проблеме, при том что загрязнение продолжается."
-    }
-   }
-  },
-  {
-   "id": "tbi-india-zika-vaccine-phase1",
-   "title": "Indian-developed Zika vaccine candidate heads toward first human trials",
-   "summary": "A Zika vaccine candidate from Indian Immunologicals and Griffith University has been cleared by an expert committee for phase 1 human trials.",
-   "why": "Early-stage step toward protection against a serious virus.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
-   "score": 6,
-   "category": "Health",
-   "region": "India",
-   "published": "2026-12-17T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Una candidata a vacuna contra el zika desenvolupada a l'Índia s'acosta als primers assaigs en humans",
-     "summary": "Una candidata a vacuna contra el zika d'Indian Immunologicals i la Universitat Griffith ha estat aprovada per un comitè d'experts per als assaigs de fase 1 en humans.",
-     "why": "Pas inicial cap a la protecció contra un virus greu."
-    },
-    "fr": {
-     "title": "Un candidat vaccin contre le Zika développé en Inde se rapproche des premiers essais sur l'humain",
-     "summary": "Un candidat vaccin contre le virus Zika mis au point par Indian Immunologicals et l'université Griffith a été validé par un comité d'experts pour des essais cliniques de phase 1 sur l'humain.",
-     "why": "Une étape précoce vers la protection contre un virus grave."
-    },
-    "ru": {
-     "title": "Индийский кандидат в вакцины от Зика приближается к первым испытаниям на людях",
-     "summary": "Кандидат в вакцины от вируса Зика, разработанный компанией Indian Immunologicals и Университетом Гриффита, одобрен экспертным комитетом для испытаний первой фазы на людях.",
-     "why": "Ранний этап на пути к защите от опасного вируса."
     }
    }
   }
