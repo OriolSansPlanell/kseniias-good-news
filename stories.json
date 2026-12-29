@@ -1,19 +1,361 @@
 {
- "updated": "2026-12-28T05:12:20Z",
+ "updated": "2026-12-29T05:12:15Z",
  "sources": [
   "Good News Network",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Anthropocene Magazine",
   "Africanews",
   "Positive News",
+  "Reasons to be Cheerful",
+  "Anthropocene Magazine",
   "Grist"
  ],
- "count": 127,
- "last_run": "run-20261228T0512Z.json",
- "note": "15 new, 45 skipped, 13 pruned, 0 translations added, failed feeds: Reasons to be Cheerful, The Optimist Daily",
+ "count": 120,
+ "last_run": "run-20261229T0512Z.json",
+ "note": "15 new, 45 skipped, 22 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-agastya-kuppam-forest-campus",
+   "title": "Former banker turns 172 barren acres into science campus",
+   "summary": "Agastya International Foundation's founder restored a 172-acre site near Kuppam, Andhra Pradesh, into a green campus for hands-on science learning.",
+   "why": "Land restoration combined with education.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/sustainability/agastya-foundation-kuppam-barren-land-forest-science-campus-12956951",
+   "score": 7,
+   "category": "Environment",
+   "region": "Andhra Pradesh, India",
+   "published": "2026-12-29T02:30:00Z",
+   "continent": "Asia",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Un antic banquer transforma 172 acres de terra erma en un campus científic",
+     "summary": "El fundador de la Agastya International Foundation va restaurar un terreny de 172 acres prop de Kuppam, a Andhra Pradesh, i el va convertir en un campus verd per aprendre ciència a través de la pràctica.",
+     "why": "Restauració de terres combinada amb educació."
+    },
+    "fr": {
+     "title": "Un ancien banquier transforme 172 acres de terres arides en campus scientifique",
+     "summary": "Le fondateur de l'Agastya International Foundation a restauré un site de 172 acres près de Kuppam, dans l'Andhra Pradesh, pour en faire un campus verdoyant dédié à l'apprentissage pratique des sciences.",
+     "why": "Restauration des terres associée à l'éducation."
+    },
+    "ru": {
+     "title": "Бывший банкир превратил 172 акра бесплодной земли в научный кампус",
+     "summary": "Основатель фонда Agastya International Foundation восстановил участок площадью 172 акра близ Куппама в штате Андхра-Прадеш и создал на нём зелёный кампус для практического изучения естественных наук.",
+     "why": "Восстановление земель сочетается с образованием."
+    }
+   }
+  },
+  {
+   "id": "an-ethiopia-refugees-train-italy-jobs",
+   "title": "Refugees in Ethiopia train for jobs in Italy through legal migration",
+   "summary": "A training programme in Addis Ababa is preparing refugees for employment in Italy under a legal migration scheme.",
+   "why": "A safe legal pathway helps some people, though numbers are limited.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
+   "score": 6,
+   "category": "Society",
+   "region": "Ethiopia",
+   "published": "2026-12-28T16:51:00Z",
+   "continent": "Africa",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Refugiats a Etiòpia es formen per trobar feina a Itàlia mitjançant la migració legal",
+     "summary": "Un programa de formació a Addis Abeba prepara refugiats per a feines a Itàlia, en el marc d'un esquema de migració legal.",
+     "why": "Una via legal i segura beneficia algunes persones, tot i que el nombre de places és limitat."
+    },
+    "fr": {
+     "title": "Des réfugiés en Éthiopie se forment à des emplois en Italie grâce à la migration légale",
+     "summary": "Un programme de formation à Addis-Abeba prépare des réfugiés à occuper des emplois en Italie, dans le cadre d'un dispositif de migration légale.",
+     "why": "Une voie légale et sûre profite à certaines personnes, même si les effectifs restent limités."
+    },
+    "ru": {
+     "title": "Беженцы в Эфиопии проходят обучение для работы в Италии по программе легальной миграции",
+     "summary": "Учебная программа в Аддис-Абебе готовит беженцев к трудоустройству в Италии в рамках программы легальной миграции.",
+     "why": "Безопасный легальный путь помогает некоторым людям, хотя количество мест ограничено."
+    }
+   }
+  },
+  {
+   "id": "gnn-volunteering-record-us",
+   "title": "Volunteering in the US reaches record rate",
+   "summary": "A two-year survey found 83.8 million Americans volunteered through an organization in 2025, the highest share of the population on record.",
+   "why": "Broad civic participation at a record level, though it is one country.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+   "score": 7,
+   "category": "Society",
+   "region": "United States",
+   "published": "2026-12-28T16:30:00Z",
+   "continent": "North America",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "El voluntariat als Estats Units arriba a una taxa rècord",
+     "summary": "Una enquesta de dos anys indica que 83,8 milions d'estatunidencs van fer voluntariat a través d'una organització el 2025, la proporció més alta de la població registrada mai.",
+     "why": "Participació cívica àmplia a un nivell rècord, tot i que es tracta d'un sol país."
+    },
+    "fr": {
+     "title": "Le bénévolat aux États-Unis atteint un niveau record",
+     "summary": "Une enquête portant sur deux ans indique que 83,8 millions d'Américains ont été bénévoles au sein d'une organisation en 2025, soit la part la plus élevée de la population jamais enregistrée.",
+     "why": "Une participation civique large à un niveau record, bien qu'il ne s'agisse que d'un seul pays."
+    },
+    "ru": {
+     "title": "Волонтёрство в США достигло рекордного уровня",
+     "summary": "По результатам двухлетнего опроса, в 2025 году 83,8 миллиона американцев занимались волонтёрством через какую-либо организацию — это наибольшая доля населения за всю историю наблюдений.",
+     "why": "Широкое гражданское участие на рекордном уровне, хотя речь идёт только об одной стране."
+    }
+   }
+  },
+  {
+   "id": "mb-himalayan-medicinal-plants-women",
+   "title": "Women farmers in India revive threatened Himalayan herbs",
+   "summary": "Women in Uttarakhand are growing threatened high-altitude medicinal plants such as kutki on farm plots, with saplings from a state institute and an NGO.",
+   "why": "Supports both livelihoods and wild plant conservation.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Uttarakhand, India",
+   "published": "2026-12-28T13:51:00Z",
+   "continent": "Asia",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Agricultores indis revitalitzen herbes medicinals de l'Himàlaia amenaçades",
+     "summary": "Dones d'Uttarakhand conreen en petites parcel·les plantes medicinals d'alta muntanya amenaçades, com la kutki, amb plançons d'un institut estatal i d'una ONG.",
+     "why": "Beneficia alhora els mitjans de vida i la conservació de les plantes silvestres."
+    },
+    "fr": {
+     "title": "Des agricultrices indiennes font revivre des plantes médicinales himalayennes menacées",
+     "summary": "Des femmes de l'Uttarakhand cultivent sur leurs parcelles des plantes médicinales de haute altitude menacées, comme la kutki, à partir de jeunes plants fournis par un institut d'État et une ONG.",
+     "why": "Soutient à la fois les moyens de subsistance et la conservation des plantes sauvages."
+    },
+    "ru": {
+     "title": "Индийские фермерки возрождают находящиеся под угрозой гималайские лекарственные травы",
+     "summary": "Женщины в штате Уттаракханд выращивают на своих участках находящиеся под угрозой лекарственные растения высокогорья, такие как kutki, с саженцами из государственного института и неправительственной организации.",
+     "why": "Поддерживает одновременно средства к существованию и охрану дикорастущих растений."
+    }
+   }
+  },
+  {
+   "id": "gnn-ucf-oldest-graduate-99",
+   "title": "99-year-old veteran becomes oldest graduate of UCF",
+   "summary": "Ed Cerni, a 99-year-old Navy veteran of World War II, received his diploma from the University of Central Florida, the oldest graduate in its history.",
+   "why": "Heartwarming personal milestone with limited wider impact.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+   "score": 6,
+   "category": "Society",
+   "region": "Florida, USA",
+   "published": "2026-12-28T13:21:00Z",
+   "continent": "North America",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Un veterà de 99 anys esdevé el graduat més gran de la UCF",
+     "summary": "Ed Cerni, veterà de 99 anys de la Marina dels Estats Units durant la Segona Guerra Mundial, ha rebut el diploma de la Universitat Central de Florida, el graduat de més edat de la seva història.",
+     "why": "Una fita personal emotiva amb poc impacte més ampli."
+    },
+    "fr": {
+     "title": "Un vétéran de 99 ans devient le plus âgé des diplômés de l'UCF",
+     "summary": "Ed Cerni, vétéran de la Marine américaine pendant la Seconde Guerre mondiale, âgé de 99 ans, a reçu son diplôme de l'University of Central Florida, le plus âgé de ses diplômés de toute l'histoire de l'établissement.",
+     "why": "Une étape personnelle touchante, à portée plus large limitée."
+    },
+    "ru": {
+     "title": "99-летний ветеран стал самым пожилым выпускником UCF",
+     "summary": "Эд Серни, 99-летний ветеран ВМС США, участник Второй мировой войны, получил диплом Университета Центральной Флориды — самого пожилого выпускника за всю историю вуза.",
+     "why": "Трогательное личное достижение с ограниченным более широким значением."
+    }
+   }
+  },
+  {
+   "id": "gnn-london-buried-rivers-daylighting",
+   "title": "London plans to uncover more of its buried rivers",
+   "summary": "City Hall intends to restore further buried waterways to open air, building on a 2016 project that uncovered part of a Pymmes Brook tributary.",
+   "why": "Good for urban nature and flood resilience, but still at planning stage.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+   "score": 7,
+   "category": "Environment",
+   "region": "London, UK",
+   "published": "2026-12-28T12:30:00Z",
+   "continent": "Europe",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Londres planeja descobrir més dels seus rius soterrats",
+     "summary": "L'Ajuntament pretén restaurar a l'aire lliure més cursos d'aigua soterrats, continuant un projecte de 2016 que va fer aflorar una part d'un afluent del Pymmes Brook.",
+     "why": "Positiu per a la natura urbana i la resiliència davant les inundacions, però encara està en fase de planificació."
+    },
+    "fr": {
+     "title": "Londres prévoit de mettre au jour davantage de ses rivières enterrées",
+     "summary": "La mairie de Londres entend rétablir à ciel ouvert d'autres cours d'eau enterrés, dans la continuité d'un projet de 2016 qui avait fait réapparaître une partie d'un affluent du Pymmes Brook.",
+     "why": "Bénéfique pour la nature urbaine et la résilience face aux inondations, mais encore au stade de la planification."
+    },
+    "ru": {
+     "title": "Лондон планирует вернуть на поверхность больше своих подземных рек",
+     "summary": "Городские власти намерены вывести на поверхность и другие подземные водотоки, продолжая проект 2016 года, в ходе которого была открыта часть притока Pymmes Brook.",
+     "why": "Полезно для городской природы и защиты от наводнений, но проект пока находится на стадии планирования."
+    }
+   }
+  },
+  {
+   "id": "an-kinshasa-meets-baroque",
+   "title": "Kinshasa production blends baroque music with Congolese creativity",
+   "summary": "A production combining concert, opera and dance celebrates Congolese creativity and is presented as a form of joyful resistance.",
+   "why": "Cultural vitality amid a difficult year.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/28/kinshasa-meets-baroque-a-celebration-of-congolese-creativity/",
+   "score": 5,
+   "category": "Culture",
+   "region": "DR Congo",
+   "published": "2026-12-28T12:06:00Z",
+   "continent": "Africa",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Una producció de Kinshasa combina el barroc amb la creativitat congolesa",
+     "summary": "Una producció que combina concert, òpera i dansa celebra la creativitat congolesa i es presenta com una forma de resistència joiosa.",
+     "why": "Vitalitat cultural en un any difícil."
+    },
+    "fr": {
+     "title": "À Kinshasa, une production allie musique baroque et créativité congolaise",
+     "summary": "Une production associant concert, opéra et danse célèbre la créativité congolaise et se présente comme une forme de résistance joyeuse.",
+     "why": "Vitalité culturelle dans une année difficile."
+    },
+    "ru": {
+     "title": "Постановка в Киншасе соединяет барочную музыку с конголезским творчеством",
+     "summary": "Постановка, объединяющая концерт, оперу и танец, прославляет конголезское творчество и представлена как форма радостного сопротивления.",
+     "why": "Культурная активность в непростой год."
+    }
+   }
+  },
+  {
+   "id": "mb-bolivia-lithium-consent-questions",
+   "title": "Bolivia's lithium plans face questions on technology and consent",
+   "summary": "As Bolivia prepares a new lithium law, some experts say evaporation ponds suit Salar de Uyuni poorly and favor direct extraction, with community consent also at issue.",
+   "why": "Mixed: scrutiny may improve the outcome, but risks remain.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/",
+   "score": 4,
+   "category": "Environment",
+   "region": "Bolivia",
+   "published": "2026-12-28T11:37:00Z",
+   "continent": "South America",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "El pla de liti de Bolívia planteja dubtes sobre la tecnologia i el consentiment",
+     "summary": "Mentre Bolívia prepara una nova llei del liti, alguns experts afirmen que les basses d'evaporació no s'adapten bé al Salar de Uyuni i que afavoreixen l'extracció directa, i el consentiment de les comunitats també està en qüestió.",
+     "why": "Balanç mixt: l'escrutini pot millorar el resultat, però els riscos persisteixen."
+    },
+    "fr": {
+     "title": "Le projet bolivien de lithium soulève de nouvelles questions sur la technologie et le consentement",
+     "summary": "Alors que la Bolivie prépare une nouvelle loi sur le lithium, certains experts jugent que les bassins d'évaporation conviennent mal au Salar de Uyuni et favorisent l'extraction directe ; le consentement des communautés est également en jeu.",
+     "why": "Bilan mitigé : l'examen attentif peut améliorer le résultat, mais des risques demeurent."
+    },
+    "ru": {
+     "title": "Литиевые планы Боливии вызывают вопросы о технологии и согласии общин",
+     "summary": "Пока Боливия готовит новый закон о литии, некоторые эксперты утверждают, что испарительные бассейны плохо подходят для Салар-де-Уюни и что предпочтительнее прямая добыча; под вопросом остаётся и согласие местных общин.",
+     "why": "Неоднозначно: общественный контроль может улучшить результат, однако риски сохраняются."
+    }
+   }
+  },
+  {
+   "id": "mb-uk-insect-decline-bug-splats",
+   "title": "Bug splat survey shows steep UK insect decline",
+   "summary": "The Bugs Matter citizen-science survey, counting insects on number plates, reports an average annual decline of 18% in flying insects.",
+   "why": "A warning, though citizen science helps track it.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+   "score": 4,
+   "category": "Environment",
+   "region": "United Kingdom",
+   "published": "2026-12-28T11:16:00Z",
+   "continent": "Europe",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Un sondatge de les taques d'insectes mostra un fort declivi dels insectes al Regne Unit",
+     "summary": "L'enquesta de ciència ciutadana Bugs Matter, que compta els insectes sobre les matrícules dels cotxes, indica una disminució mitjana anual del 18 % dels insectes voladors.",
+     "why": "Un avís, tot i que la ciència ciutadana ajuda a fer-ne el seguiment."
+    },
+    "fr": {
+     "title": "Un relevé des insectes écrasés sur les plaques révèle un fort déclin des insectes au Royaume-Uni",
+     "summary": "L'enquête participative Bugs Matter, qui compte les insectes collés aux plaques d'immatriculation, fait état d'un recul annuel moyen de 18 % des insectes volants.",
+     "why": "Un signal d'alerte, même si la science participative aide à suivre le phénomène."
+    },
+    "ru": {
+     "title": "Опрос по следам насекомых на номерных знаках показал резкое сокращение числа насекомых в Великобритании",
+     "summary": "Гражданский научный проект Bugs Matter, подсчитывающий насекомых на номерных знаках автомобилей, сообщает о среднем ежегодном снижении числа летающих насекомых на 18%.",
+     "why": "Тревожный сигнал, однако гражданская наука помогает отслеживать эту тенденцию."
+    }
+   }
+  },
+  {
+   "id": "tbi-udan-khatola-phone-screen-pavilion",
+   "title": "Pavilion built from waste phone screens addresses screen addiction",
+   "summary": "Artist Ansh Kumar's installation Udan Khatola, shown at Serendipity Arts Festival 2026 in Goa, uses discarded phone screens to reflect on childhood screen use.",
+   "why": "Creative reuse of e-waste with a social message.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/culture/udan-khatola-discarded-phone-screens-childhood-doomscrolling-12940217",
+   "score": 5,
+   "category": "Culture",
+   "region": "Goa, India",
+   "published": "2026-12-28T06:46:00Z",
+   "continent": "Asia",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Un pavelló construït amb pantalles de telèfon usades aborda l'addicció a les pantalles",
+     "summary": "La instal·lació Udan Khatola, de l'artista Ansh Kumar, presentada al Serendipity Arts Festival 2026 de Goa, utilitza pantalles de telèfon descartades per reflexionar sobre l'ús de pantalles a la infància.",
+     "why": "Reutilització creativa de residus electrònics amb un missatge social."
+    },
+    "fr": {
+     "title": "Un pavillon construit à partir d'écrans de téléphone usagés interroge la dépendance aux écrans",
+     "summary": "L'installation Udan Khatola de l'artiste Ansh Kumar, présentée au Serendipity Arts Festival 2026 à Goa, utilise des écrans de téléphone mis au rebut pour réfléchir à l'usage des écrans pendant l'enfance.",
+     "why": "Réutilisation créative des déchets électroniques porteuse d'un message social."
+    },
+    "ru": {
+     "title": "Павильон из отработанных экранов телефонов посвящён зависимости от гаджетов",
+     "summary": "Инсталляция Udan Khatola художника Анша Кумара, представленная на Serendipity Arts Festival 2026 в Гоа, использует выброшенные экраны телефонов, чтобы поразмышлять о детском использовании экранов.",
+     "why": "Творческое переиспользование электронных отходов с социальным посланием."
+    }
+   }
+  },
+  {
+   "id": "mb-fungi-boost-tigernut-nigeria",
+   "title": "Fungi could boost tigernut yields in poor soils",
+   "summary": "Nigerian researchers found Glomus fungi improved tigernut health and yield over two seasons in acidic, nutrient-poor soils.",
+   "why": "Low-cost farming option, though early-stage research.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
+   "score": 6,
+   "category": "Science",
+   "region": "Nigeria",
+   "published": "2026-12-28T04:37:00Z",
+   "continent": "Africa",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Els fongs podrien augmentar el rendiment de la xufla en sòls pobres",
+     "summary": "Investigadors nigerians han constatat que els fongs del gènere Glomus van millorar la salut i el rendiment de la xufla durant dues temporades en sòls àcids i pobres en nutrients.",
+     "why": "Opció agrícola de baix cost, tot i que es tracta d'una recerca en fase inicial."
+    },
+    "fr": {
+     "title": "Des champignons pourraient accroître les rendements du souchet comestible sur des sols pauvres",
+     "summary": "Des chercheurs nigérians ont constaté que des champignons du genre Glomus amélioraient la santé et le rendement du souchet comestible pendant deux saisons, dans des sols acides et pauvres en nutriments.",
+     "why": "Une option agricole peu coûteuse, bien que la recherche en soit encore à ses débuts."
+    },
+    "ru": {
+     "title": "Грибы могут повысить урожайность тигрового ореха на бедных почвах",
+     "summary": "Нигерийские исследователи выяснили, что грибы рода Glomus в течение двух сезонов улучшали состояние и урожайность тигрового ореха на кислых почвах, бедных питательными веществами.",
+     "why": "Недорогой вариант для сельского хозяйства, хотя исследование находится на раннем этапе."
+    }
+   }
+  },
   {
    "id": "tbi-adhd-community-not-so-typical",
    "title": "After an ADHD diagnosis at 28, Shivani Modi builds a 700-member peer community",
@@ -42,6 +384,37 @@
      "title": "После диагноза СДВГ в 28 лет Шивани Моди создала сообщество взаимной поддержки из 700 участников",
      "summary": "Шивани Моди основала Not So Typical, онлайн-сообщество взаимной поддержки, в котором более 700 участников, после того как в 28 лет ей поставили диагноз СДВГ.",
      "why": "Значимая поддержка для сообщества, пусть и в небольшом масштабе."
+    }
+   }
+  },
+  {
+   "id": "gnn-la-captures-stormwater",
+   "title": "Los Angeles captures 3.3 billion gallons of storm runoff",
+   "summary": "Los Angeles stored about 3.3 billion gallons of stormwater from early December storms, roughly 5,000 Olympic-sized pools, for later use.",
+   "why": "Practical water-supply gain for a dry region.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Los Angeles, USA",
+   "published": "2026-12-27T19:28:00Z",
+   "continent": "North America",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Los Angeles recull 3.300 milions de galons d'aigua de pluja",
+     "summary": "Los Angeles ha emmagatzemat uns 3.300 milions de galons d'aigua de pluja procedent de les tempestes de principis de desembre, equivalents a unes 5.000 piscines olímpiques, per utilitzar-la més endavant.",
+     "why": "Un guany pràctic per a l'abastament d'aigua en una regió seca."
+    },
+    "fr": {
+     "title": "Los Angeles capte 3,3 milliards de gallons d'eaux de ruissellement",
+     "summary": "Los Angeles a stocké environ 3,3 milliards de gallons d'eau de pluie provenant des orages du début de décembre, soit l'équivalent d'environ 5 000 piscines olympiques, en vue de leur utilisation ultérieure.",
+     "why": "Un gain concret pour l'approvisionnement en eau d'une région aride."
+    },
+    "ru": {
+     "title": "Лос-Анджелес собрал 3,3 миллиарда галлонов ливневых стоков",
+     "summary": "Лос-Анджелес накопил около 3,3 миллиарда галлонов дождевой воды, выпавшей во время декабрьских штормов, — примерно как 5 000 олимпийских бассейнов — для последующего использования.",
+     "why": "Практическое приращение водных ресурсов для засушливого региона."
     }
    }
   },
@@ -77,6 +450,68 @@
    }
   },
   {
+   "id": "sd-salt-substitutes-blood-pressure",
+   "title": "Salt substitutes remain rarely used despite heart benefits",
+   "summary": "Use of salt substitutes among US adults fell to about 2.5% by 2020, even though they may help lower blood pressure.",
+   "why": "Useful health insight, but it describes an unused opportunity.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "United States",
+   "published": "2026-12-27T16:03:00Z",
+   "continent": "North America",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Els substituts de la sal encara s'utilitzen poc malgrat els seus beneficis per al cor",
+     "summary": "L'ús de substituts de la sal entre els adults dels Estats Units va baixar fins a aproximadament el 2,5 % el 2020, tot i que poden ajudar a reduir la pressió arterial.",
+     "why": "Informació útil sobre la salut, però descriu una oportunitat desaprofitada."
+    },
+    "fr": {
+     "title": "Les substituts de sel restent peu utilisés malgré leurs bienfaits pour le cœur",
+     "summary": "Aux États-Unis, la part des adultes utilisant des substituts de sel est tombée à environ 2,5 % en 2020, alors que ceux-ci peuvent contribuer à réduire la tension artérielle.",
+     "why": "Une information de santé utile, mais qui décrit une occasion inexploitée."
+    },
+    "ru": {
+     "title": "Заменители соли по-прежнему редко используются, несмотря на пользу для сердца",
+     "summary": "Доля взрослых американцев, использующих заменители соли, снизилась примерно до 2,5% к 2020 году, хотя они могут помочь снизить артериальное давление.",
+     "why": "Полезная медицинская информация, но она говорит о неиспользованной возможности."
+    }
+   }
+  },
+  {
+   "id": "sd-spain-bronze-age-burials",
+   "title": "Spanish coastal tombs suggest communal burial monuments lasted longer",
+   "summary": "Tombs in southern Spain indicate large communal burial monuments stayed in use much longer than thought, possibly into the Bronze Age.",
+   "why": "Interesting archaeology with no direct impact on lives.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Southern Spain",
+   "published": "2026-12-27T15:36:00Z",
+   "continent": "Europe",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Les tombes costaneres d'Espanya suggereixen que els monuments funeraris comunitaris van durar més",
+     "summary": "Les tombes del sud d'Espanya indiquen que els grans monuments funeraris comunitaris van continuar en ús molt més temps del que es pensava, possiblement fins a l'edat del bronze.",
+     "why": "Arqueologia interessant sense impacte directe en la vida de les persones."
+    },
+    "fr": {
+     "title": "Des tombes côtières espagnoles suggèrent que les monuments funéraires collectifs ont duré plus longtemps",
+     "summary": "Des tombes du sud de l'Espagne indiquent que de grands monuments funéraires collectifs sont restés en usage bien plus longtemps qu'on ne le pensait, peut-être jusqu'à l'âge du bronze.",
+     "why": "Archéologie intéressante, sans effet direct sur la vie des gens."
+    },
+    "ru": {
+     "title": "Прибрежные гробницы в Испании указывают, что общинные погребальные памятники использовались дольше",
+     "summary": "Гробницы на юге Испании свидетельствуют о том, что крупные общинные погребальные памятники использовались гораздо дольше, чем считалось, возможно, вплоть до бронзового века.",
+     "why": "Интересная археология без прямого влияния на жизнь людей."
+    }
+   }
+  },
+  {
    "id": "tbi-one-leg-handloom-tiruppur",
    "title": "Weaver builds a loom operable with one leg after illness",
    "summary": "After chikungunya limited his strength, master weaver V Karappan near Tiruppur designed a handloom that can be run with a single leg.",
@@ -104,6 +539,37 @@
      "title": "Ткач сконструировал станок, который можно приводить в действие одной ногой после болезни",
      "summary": "После того как чикунгунья отняла у него силы, мастер-ткач В. Каррапан из района Тируппур создал ручной ткацкий станок, который можно приводить в действие одной ногой.",
      "why": "Практичное изобретение помогает ремесленнику продолжать работать; пока польза касается только одного человека."
+    }
+   }
+  },
+  {
+   "id": "sd-skin-inspired-fire-coating",
+   "title": "Skin-inspired spray coating resists fire and water",
+   "summary": "Researchers developed a spray-on coating modeled on human skin that repels water and is flame-retardant, reducing heat release and slowing fire growth.",
+   "why": "Promising safety material, but results are from the lab.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-27T11:04:00Z",
+   "continent": "Global",
+   "added": "2026-12-29T05:12:15Z",
+   "i18n": {
+    "ca": {
+     "title": "Un recobriment en esprai inspirat en la pell resisteix el foc i l'aigua",
+     "summary": "Investigadors han desenvolupat un recobriment en esprai inspirat en la pell humana que repel l'aigua i és ignífug, reduint l'alliberament de calor i alentint la propagació del foc.",
+     "why": "Material prometedor per a la seguretat, però els resultats procedeixen del laboratori."
+    },
+    "fr": {
+     "title": "Un revêtement en spray inspiré de la peau résiste au feu et à l'eau",
+     "summary": "Des chercheurs ont mis au point un revêtement à pulvériser, calqué sur la peau humaine, qui repousse l'eau et est ignifuge, réduisant le dégagement de chaleur et ralentissant la propagation du feu.",
+     "why": "Un matériau prometteur pour la sécurité, mais les résultats proviennent du laboratoire."
+    },
+    "ru": {
+     "title": "Вдохновлённое кожей распыляемое покрытие защищает от огня и воды",
+     "summary": "Исследователи создали напыляемое покрытие по образцу человеческой кожи, которое отталкивает воду и обладает огнезащитными свойствами, снижая выделение тепла и замедляя распространение огня.",
+     "why": "Перспективный материал для безопасности, но результаты получены в лабораторных условиях."
     }
    }
   },
@@ -3266,688 +3732,6 @@
      "title": "Куба сообщает о 1500 МВт солнечной мощности и 190 000 домов с солнечными панелями",
      "summary": "Куба заявляет, что к концу 2026 года установила 1500 МВт солнечных мощностей, а более 190 000 домов используют панели, несмотря на нефтяную блокаду со стороны США.",
      "why": "Реальный прогресс в сфере чистой энергетики, рожденный кризисом."
-    }
-   }
-  },
-  {
-   "id": "mb-amazon-ornamental-fish-tourism",
-   "title": "Brazilian fishing families guide tourists to see ornamental fish in the wild",
-   "summary": "In Brazil's Rio Negro Basin, families are shifting from collecting aquarium fish to guiding visitors to watch them in their natural habitat.",
-   "why": "Community livelihoods tied to conserving wildlife.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Rio Negro, Brazil",
-   "published": "2026-12-19T09:56:31Z",
-   "continent": "South America",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Famílies de pescadors brasilers guien turistes per veure peixos ornamentals en estat salvatge",
-     "summary": "A la conca del Rio Negro, a Brasil, les famílies passen de recollir peixos d'aquari a guiar visitants perquè puguin observar-los en el seu hàbitat natural.",
-     "why": "Mitjans de vida de les comunitats vinculats a la conservació de la fauna."
-    },
-    "fr": {
-     "title": "Des familles de pêcheurs brésiliens guident les touristes pour observer des poissons d'ornement dans la nature",
-     "summary": "Dans le bassin du Rio Negro, au Brésil, des familles délaissent la capture de poissons d'aquarium pour accompagner des visiteurs et les observer dans leur habitat naturel.",
-     "why": "Moyens de subsistance communautaires liés à la préservation de la faune."
-    },
-    "ru": {
-     "title": "Семьи бразильских рыбаков водят туристов, чтобы показать декоративных рыб в природе",
-     "summary": "В бассейне реки Риу-Негру в Бразилии семьи переходят от отлова аквариумных рыб к сопровождению посетителей, которые наблюдают за ними в естественной среде обитания.",
-     "why": "Средства к существованию местных сообществ, связанные с охраной дикой природы."
-    }
-   }
-  },
-  {
-   "id": "tbi-odisha-tribal-women-homestays",
-   "title": "Tribal women in Odisha turn wildlife tourism into livelihoods",
-   "summary": "Women in Dhodrokusum near Debrigarh Wildlife Sanctuary now run homestays for visitors, earning income from nearby wildlife tourism.",
-   "why": "Local income tied to conservation.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
-   "score": 7,
-   "category": "Society",
-   "region": "Odisha, India",
-   "published": "2026-12-19T04:30:37Z",
-   "continent": "Asia",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Dones tribals d'Odisha converteixen el turisme de fauna en ingressos",
-     "summary": "Dones de Dhodrokusum, prop del santuari de fauna de Debrigarh, regenten ara allotjaments en domicilis particulars per a visitants i obtenen ingressos del turisme de fauna de la zona.",
-     "why": "Ingressos locals vinculats a la conservació."
-    },
-    "fr": {
-     "title": "Des femmes tribales d'Odisha font du tourisme animalier une source de revenus",
-     "summary": "Des femmes de Dhodrokusum, près du sanctuaire faunique de Debrigarh, accueillent désormais les visiteurs en chambres d'hôtes chez l'habitant et tirent des revenus du tourisme animalier de la région.",
-     "why": "Des revenus locaux liés à la conservation."
-    },
-    "ru": {
-     "title": "Женщины из племенных общин штата Одиша зарабатывают на туризме, связанном с дикой природой",
-     "summary": "Женщины из деревни Додрокусум, расположенной рядом с заповедником дикой природы Дебригарх, теперь принимают гостей в своих домах и получают доход от связанного с дикой природой туризма в этом районе.",
-     "why": "Местный доход, связанный с охраной природы."
-    }
-   }
-  },
-  {
-   "id": "sd-honeybee-semen-parasite-defence",
-   "title": "Honeybee semen contains acids that curb a deadly parasite",
-   "summary": "UC Riverside researchers found male honeybees add protective acids to seminal fluid that curb a parasite harming colonies.",
-   "why": "Interesting finding that may help bee health.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-   "score": 6,
-   "category": "Science",
-   "region": "California, USA",
-   "published": "2026-12-19T04:11:40Z",
-   "continent": "North America",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "El semen de les abelles mascle conté àcids que frenen un paràsit letal",
-     "summary": "Investigadors de la UC Riverside han descobert que les abelles mascle afegeixen àcids protectors al líquid seminal, que frenen un paràsit que perjudica les colònies.",
-     "why": "Descobriment interessant que podria ajudar la salut de les abelles."
-    },
-    "fr": {
-     "title": "Le sperme des abeilles mâles contient des acides qui freinent un parasite mortel",
-     "summary": "Des chercheurs de l'UC Riverside ont constaté que les abeilles mâles ajoutent à leur liquide séminal des acides protecteurs qui freinent un parasite nuisible aux colonies.",
-     "why": "Découverte intéressante qui pourrait contribuer à la santé des abeilles."
-    },
-    "ru": {
-     "title": "Сперма самцов медоносных пчёл содержит кислоты, которые сдерживают смертельного паразита",
-     "summary": "Исследователи из Калифорнийского университета в Риверсайде выяснили, что самцы медоносных пчёл добавляют в семенную жидкость защитные кислоты, которые сдерживают паразита, вредящего пчелиным колониям.",
-     "why": "Интересное открытие, которое может помочь сохранению здоровья пчёл."
-    }
-   }
-  },
-  {
-   "id": "gnn-galileo-telescope-description",
-   "title": "Archive find suggests Galileo described a four-lens telescope",
-   "summary": "A 17th-century description of a four-lens telescope found in Spain's National Archives is attributed to Galileo, adding to the history of the instrument.",
-   "why": "Interesting historical discovery with limited practical impact.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Spain",
-   "published": "2026-12-18T16:30:28Z",
-   "continent": "Europe",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Un document trobat a un arxiu suggereix que Galileu va descriure un telescopi de quatre lents",
-     "summary": "Una descripció del segle XVII d'un telescopi de quatre lents, trobada als Arxius Nacionals d'Espanya, s'atribueix a Galileu i amplia la història de l'instrument.",
-     "why": "Descobriment històric interessant amb un impacte pràctic limitat."
-    },
-    "fr": {
-     "title": "Une découverte dans les archives suggère que Galilée a décrit un télescope à quatre lentilles",
-     "summary": "Une description datant du XVIIe siècle d'un télescope à quatre lentilles, conservée aux Archives nationales d'Espagne, est attribuée à Galilée et enrichit l'histoire de cet instrument.",
-     "why": "Découverte historique intéressante, à l'impact pratique limité."
-    },
-    "ru": {
-     "title": "Находка в архиве указывает, что Галилей описал телескоп с четырьмя линзами",
-     "summary": "Описание телескопа с четырьмя линзами, датированное XVII веком и найденное в Национальном архиве Испании, приписывается Галилею и дополняет историю этого прибора.",
-     "why": "Интересное историческое открытие с ограниченным практическим значением."
-    }
-   }
-  },
-  {
-   "id": "mb-el-nino-explorer-map",
-   "title": "New interactive map shows how El Nino could reshape rainfall and temperatures",
-   "summary": "The El Nino Explorer tool shows regional rainfall and temperature scenarios through June 2027 across four continents.",
-   "why": "Useful planning tool for communities.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
-   "score": 5,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-18T15:37:13Z",
-   "continent": "Global",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Un nou mapa interactiu mostra com El Nino podria canviar les pluges i les temperatures",
-     "summary": "L'eina El Nino Explorer mostra escenaris regionals de pluja i temperatura fins al juny del 2027 a quatre continents.",
-     "why": "Eina útil per a la planificació de les comunitats."
-    },
-    "fr": {
-     "title": "Une nouvelle carte interactive montre comment El Nino pourrait modifier les précipitations et les températures",
-     "summary": "L'outil El Nino Explorer présente des scénarios régionaux de précipitations et de températures jusqu'en juin 2027, sur quatre continents.",
-     "why": "Outil de planification utile pour les communautés."
-    },
-    "ru": {
-     "title": "Новая интерактивная карта показывает, как явление El Nino может изменить осадки и температуру",
-     "summary": "Инструмент El Nino Explorer показывает региональные сценарии осадков и температуры до июня 2027 года на четырёх континентах.",
-     "why": "Полезный инструмент планирования для местных сообществ."
-    }
-   }
-  },
-  {
-   "id": "tbi-kashmir-dal-lake-weed-decor",
-   "title": "Kashmiri woman makes Christmas decor from Dal Lake weeds",
-   "summary": "Simran Irshad crafts decorations from weeds removed from Dal Lake, giving the plant waste a second use.",
-   "why": "Small-scale upcycling story.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
-   "score": 6,
-   "category": "Culture",
-   "region": "Kashmir, India",
-   "published": "2026-12-18T14:30:37Z",
-   "continent": "Asia",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Una dona de Caixmir fa decoracions de Nadal amb herbes del llac Dal",
-     "summary": "Simran Irshad crea decoracions amb les herbes retirades del llac Dal, i així dona un segon ús als residus vegetals.",
-     "why": "Petita història de reciclatge creatiu."
-    },
-    "fr": {
-     "title": "Une Cachemirienne fabrique des décorations de Noël avec des plantes aquatiques du lac Dal",
-     "summary": "Simran Irshad confectionne des décorations à partir des plantes aquatiques retirées du lac Dal, donnant ainsi une seconde vie à ces déchets végétaux.",
-     "why": "Petite histoire de recyclage créatif."
-    },
-    "ru": {
-     "title": "Кашмирка делает рождественские украшения из водных растений озера Дал",
-     "summary": "Симран Иршад мастерит украшения из водных растений, которые убирают с озера Дал, и даёт растительным отходам второе применение.",
-     "why": "Небольшая история о переработке и творческом подходе."
-    }
-   }
-  },
-  {
-   "id": "gnn-orinoco-crocodiles-released",
-   "title": "Colombia releases 19 critically endangered Orinoco crocodiles",
-   "summary": "Colombian authorities released 19 adult Orinoco crocodiles into the river in the first reintroduction of large adults of the species.",
-   "why": "Landmark release for a critically endangered species, though recovery is early.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Colombia",
-   "published": "2026-12-18T14:00:32Z",
-   "continent": "South America",
-   "added": "2026-12-19T05:15:00Z",
-   "i18n": {
-    "ca": {
-     "title": "Colòmbia allibera 19 cocodrils de l'Orinoco en perill crític d'extinció",
-     "summary": "Les autoritats colombianes han alliberat 19 cocodrils de l'Orinoco adults al riu, en la primera reintroducció d'exemplars adults grans de l'espècie.",
-     "why": "Alliberament històric per a una espècie en perill crític, tot i que la recuperació només ha fet els primers passos."
-    },
-    "fr": {
-     "title": "La Colombie relâche 19 crocodiles de l'Orénoque en danger critique d'extinction",
-     "summary": "Les autorités colombiennes ont relâché 19 crocodiles de l'Orénoque adultes dans le fleuve, lors de la première réintroduction de grands adultes de l'espèce.",
-     "why": "Lâcher historique pour une espèce en danger critique, même si le rétablissement n'en est qu'à ses débuts."
-    },
-    "ru": {
-     "title": "Колумбия выпустила 19 крокодилов Ориноко, находящихся под угрозой исчезновения",
-     "summary": "Колумбийские власти выпустили в реку 19 взрослых крокодилов Ориноко — впервые в ходе реинтродукции крупных взрослых особей этого вида.",
-     "why": "Знаковый выпуск для вида, находящегося под угрозой исчезновения, хотя восстановление популяции только начинается."
-    }
-   }
-  },
-  {
-   "id": "mb-peru-women-protect-medicinal-plants",
-   "title": "Women farmers in the Peruvian Andes document and protect medicinal plants",
-   "summary": "Quechua farmers in northern Peru are cataloguing medicinal plants in the paramo near Huaylillas Peak, hoping to safeguard them from mining concessions.",
-   "why": "Community-led conservation, outcome uncertain.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Northern Peru",
-   "published": "2026-12-18T12:47:59Z",
-   "continent": "South America",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Agricultores dones dels Andes peruans documenten i protegeixen les plantes medicinals",
-     "summary": "Agricultors quítxues del nord del Perú cataloguen les plantes medicinals del páramo prop del pic Huaylillas, amb l'objectiu de protegir-les de les concessions mineres.",
-     "why": "Conservació liderada per la comunitat, amb un resultat incert."
-    },
-    "fr": {
-     "title": "Des agricultrices des Andes péruviennes recensent et protègent les plantes médicinales",
-     "summary": "Des agriculteurs quechuas du nord du Pérou répertorient les plantes médicinales du páramo près du pic Huaylillas, dans l'espoir de les protéger des concessions minières.",
-     "why": "Conservation menée par la communauté, dont le résultat reste incertain."
-    },
-    "ru": {
-     "title": "Крестьянки в перуанских Андах описывают и защищают лекарственные растения",
-     "summary": "Фермеры народа кечуа на севере Перу составляют каталог лекарственных растений парамо у пика Уайлильяс, надеясь уберечь их от горнодобывающих концессий.",
-     "why": "Охрана природы, которой руководит местное сообщество; результат пока неясен."
-    }
-   }
-  },
-  {
-   "id": "sd-australian-frog-colour-shift",
-   "title": "Endangered Australian frog found to shift its skin between blue and green",
-   "summary": "Researchers found an endangered Australian frog whose skin shifts between blue and green, which may help explain how frogs use colour.",
-   "why": "Interesting basic science with no direct conservation gain yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-   "score": 5,
-   "category": "Animals",
-   "region": "Australia",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Oceania",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Una granota australiana amenaçada canvia la pell entre blau i verd",
-     "summary": "Investigadors han descobert que una granota australiana amenaçada canvia la pell entre blau i verd, cosa que podria ajudar a explicar com les granotes utilitzen el color.",
-     "why": "Ciència bàsica interessant, sense benefici directe per a la conservació de moment."
-    },
-    "fr": {
-     "title": "Une grenouille australienne menacée change la couleur de sa peau entre le bleu et le vert",
-     "summary": "Des chercheurs ont constaté qu'une grenouille australienne menacée d'extinction fait varier la couleur de sa peau entre le bleu et le vert, ce qui pourrait aider à expliquer comment les grenouilles utilisent la couleur.",
-     "why": "Science fondamentale intéressante, sans gain direct pour la conservation pour l'instant."
-    },
-    "ru": {
-     "title": "У исчезающей австралийской лягушки кожа меняется между синим и зелёным",
-     "summary": "Исследователи обнаружили, что кожа исчезающей австралийской лягушки меняет цвет между синим и зелёным, что может помочь объяснить, как лягушки используют окраску.",
-     "why": "Интересная фундаментальная наука, но прямой пользы для охраны природы пока нет."
-    }
-   }
-  },
-  {
-   "id": "mb-prague-imperfect-christmas-trees",
-   "title": "Prague shoppers buy 'imperfect' Christmas trees from Czech forests",
-   "summary": "Misshapen trees left over from forest thinning are being sold in Prague at a fraction of the price of farm-grown trees.",
-   "why": "A small, sensible use of forestry by-products.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Czech Republic",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Els compradors de Praga adquireixen arbres de Nadal «imperfectes» procedents de boscos txecs",
-     "summary": "A Praga es venen arbres de Nadal deformats, sobrants de les clarejades forestals, a una fracció del preu dels arbres de conreu.",
-     "why": "Un aprofitament petit i sensat dels subproductes forestals."
-    },
-    "fr": {
-     "title": "À Prague, les acheteurs se procurent des sapins de Noël « imparfaits » venus des forêts tchèques",
-     "summary": "À Prague, des arbres de Noël difformes, issus des éclaircies forestières, se vendent à une fraction du prix des sapins cultivés en exploitation.",
-     "why": "Une utilisation modeste mais judicieuse des sous-produits forestiers."
-    },
-    "ru": {
-     "title": "Жители Праги покупают «несовершенные» рождественские ёлки из чешских лесов",
-     "summary": "В Праге продаются деформированные ёлки, оставшиеся после прореживания леса, по цене, которая составляет малую долю стоимости деревьев, выращенных на фермах.",
-     "why": "Небольшое, разумное использование лесохозяйственных отходов."
-    }
-   }
-  },
-  {
-   "id": "mb-sri-lankan-salt-pot-microplastics",
-   "title": "Traditional Sri Lankan salt pot may reduce microplastics in salt",
-   "summary": "A lab study found coconut-shell salt containers cut microplastics in salt by about 73% over three months.",
-   "why": "Low-cost idea, but only a lab result so far.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Sri Lanka",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Un recipient tradicional de sal de Sri Lanka podria reduir els microplàstics de la sal",
-     "summary": "Un estudi de laboratori va constatar que els recipients de sal de closca de coco redueixen en un 73 % els microplàstics de la sal al cap de tres mesos.",
-     "why": "Idea de baix cost, però de moment només és un resultat de laboratori."
-    },
-    "fr": {
-     "title": "Un pot à sel traditionnel du Sri Lanka pourrait réduire les microplastiques présents dans le sel",
-     "summary": "Une étude en laboratoire a montré que des récipients à sel en coque de noix de coco réduisent d'environ 73 % les microplastiques présents dans le sel au bout de trois mois.",
-     "why": "Une idée peu coûteuse, mais qui ne repose pour l'instant que sur un résultat de laboratoire."
-    },
-    "ru": {
-     "title": "Традиционный шри-ланкийский горшок для соли может сократить количество микропластика в соли",
-     "summary": "Лабораторное исследование показало, что контейнеры для соли из кокосовой скорлупы за три месяца снижают содержание микропластика в соли примерно на 73%.",
-     "why": "Недорогая идея, но пока это только результат лабораторного исследования."
-    }
-   }
-  },
-  {
-   "id": "mb-global-wildlife-seizures-139-countries",
-   "title": "Global operation across 139 countries seizes over 60,000 wildlife specimens",
-   "summary": "INTERPOL and the World Customs Organization reported seizures of wildlife, rhino horns, pangolin scales and timber in an annual coordinated operation.",
-   "why": "Enforcement success, though trafficking continues.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Una operació mundial en 139 països confisca més de 60.000 exemplars de fauna salvatge",
-     "summary": "INTERPOL i l'Organització Mundial de Duanes han informat de confiscacions de fauna salvatge, banyes de rinoceront, escames de pangolí i fusta en una operació anual coordinada.",
-     "why": "Èxit en l'aplicació de la llei, tot i que el tràfic continua."
-    },
-    "fr": {
-     "title": "Une opération mondiale menée dans 139 pays saisit plus de 60 000 spécimens d'espèces sauvages",
-     "summary": "INTERPOL et l'Organisation mondiale des douanes ont fait état de saisies d'animaux sauvages, de cornes de rhinocéros, d'écailles de pangolin et de bois dans le cadre d'une opération annuelle coordonnée.",
-     "why": "Une réussite en matière d'application de la loi, même si le trafic se poursuit."
-    },
-    "ru": {
-     "title": "Глобальная операция в 139 странах изъяла более 60 000 экземпляров диких животных и растений",
-     "summary": "ИНТЕРПОЛ и Всемирная таможенная организация сообщили об изъятии диких животных, рогов носорогов, чешуи панголинов и древесины в ходе ежегодной скоординированной операции.",
-     "why": "Успех в правоохранительной деятельности, хотя незаконная торговля дикой природой продолжается."
-    }
-   }
-  },
-  {
-   "id": "mb-afro-brazilian-sacred-groves-cooling",
-   "title": "Afro-Brazilian sacred groves help cool a Brazilian city",
-   "summary": "A study of a terreiro in Salvador found its tree cover lowered temperatures by up to 1.5°C, with cooling extending into surrounding areas.",
-   "why": "Shows a local, community-held green space delivering real benefits.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Salvador, Brazil",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Els boscos sagrats afrobrasilers ajuden a refredar una ciutat brasilera",
-     "summary": "Un estudi d'un terreiro a Salvador va constatar que la seva coberta arbòria va reduir les temperatures fins a 1,5 °C, i el refredament s'estenia a les zones veïnes.",
-     "why": "Mostra un espai verd local, gestionat per la comunitat, que aporta beneficis reals."
-    },
-    "fr": {
-     "title": "Les bosquets sacrés afro-brésiliens contribuent à rafraîchir une ville brésilienne",
-     "summary": "Une étude menée sur un terreiro de Salvador a montré que son couvert arboré abaisse les températures jusqu'à 1,5 °C, et que ce rafraîchissement s'étend aux zones environnantes.",
-     "why": "Un espace vert local, géré par la communauté, qui apporte des bénéfices concrets."
-    },
-    "ru": {
-     "title": "Священные рощи афро-бразильских общин помогают охладить город в Бразилии",
-     "summary": "Исследование терейру в Салвадоре показало, что древесный покров снижает температуру до 1,5°C, и эффект охлаждения распространяется и на прилегающие территории.",
-     "why": "Показывает, что местное зелёное пространство, находящееся в управлении общины, приносит реальную пользу."
-    }
-   }
-  },
-  {
-   "id": "am-cacao-farms-peru-forest-mosaic",
-   "title": "Peruvian cacao farms mixing forest and crops can balance chocolate and rainforest",
-   "summary": "A study of 28 small cacao farms in the Peruvian Amazon found a mosaic of forest, orchards and crops can support wildlife while producing cacao.",
-   "why": "Useful evidence for farmers and conservation, from a limited sample.",
-   "source": "Anthropocene Magazine",
-   "url": "https://www.anthropocenemagazine.org/2026/12/farming-cacao-with-birds-bats-and-bugs-could-save-the-amazon/?utm_source=rss&utm_medium=rss&utm_campaign=farming-cacao-with-birds-bats-and-bugs-could-save-the-amazon",
-   "score": 7,
-   "category": "Environment",
-   "region": "Peru",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Les plantacions de cacau del Perú que combinen bosc i conreus poden conciliar xocolata i selva",
-     "summary": "Un estudi de 28 petites plantacions de cacau de l'Amazònia peruana va constatar que un mosaic de bosc, horts i conreus pot acollir fauna salvatge mentre es produeix cacau.",
-     "why": "Dades útils per a pagesos i per a la conservació, a partir d'una mostra limitada."
-    },
-    "fr": {
-     "title": "Au Pérou, les cacaoyères associant forêt et cultures peuvent concilier chocolat et forêt tropicale",
-     "summary": "Une étude portant sur 28 petites cacaoyères de l'Amazonie péruvienne a montré qu'une mosaïque de forêt, de vergers et de cultures peut accueillir la faune sauvage tout en produisant du cacao.",
-     "why": "Des données utiles pour les agriculteurs comme pour la conservation, mais issues d'un échantillon limité."
-    },
-    "ru": {
-     "title": "Перуанские какао-плантации, сочетающие лес и культуры, могут совместить шоколад и тропический лес",
-     "summary": "Исследование 28 небольших какао-плантаций в перуанской Амазонии показало, что мозаика из леса, садов и культур может поддерживать дикую природу и при этом давать какао.",
-     "why": "Полезные данные для фермеров и для охраны природы, но выборка ограничена."
-    }
-   }
-  },
-  {
-   "id": "rtbc-palestinian-nature-traveling-museum",
-   "title": "Mobile museum brings Palestinian natural history to rural West Bank",
-   "summary": "The Palestine Museum of Natural History's traveling exhibit takes nature education to rural communities in the West Bank.",
-   "why": "Education reaching underserved communities.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-   "score": 6,
-   "category": "Culture",
-   "region": "West Bank",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Un museu itinerant porta la història natural palestina a les zones rurals de Cisjordània",
-     "summary": "L'exposició itinerant del Museu Palestí d'Història Natural porta l'educació sobre la natura a comunitats rurals de Cisjordània.",
-     "why": "Educació que arriba a comunitats desateses."
-    },
-    "fr": {
-     "title": "Un musée itinérant fait découvrir l'histoire naturelle palestinienne dans les zones rurales de Cisjordanie",
-     "summary": "L'exposition itinérante du Musée palestinien d'histoire naturelle apporte l'éducation à la nature à des communautés rurales de Cisjordanie.",
-     "why": "Une éducation qui atteint des communautés mal desservies."
-    },
-    "ru": {
-     "title": "Передвижной музей знакомит сельские районы Западного берега с природной историей Палестины",
-     "summary": "Передвижная выставка Палестинского музея естественной истории приносит экологическое просвещение в сельские общины Западного берега.",
-     "why": "Образование, которое доходит до обделённых вниманием общин."
-    }
-   }
-  },
-  {
-   "id": "an-chagos-roadmap-mauritius-uk",
-   "title": "Mauritius and UK agree roadmap on the future of the Chagos Islands",
-   "summary": "Mauritius and Britain agreed a roadmap towards Mauritius reclaiming the Chagos Islands, which host a joint military base.",
-   "why": "A diplomatic step toward settling a long-running dispute.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future/",
-   "score": 6,
-   "category": "Society",
-   "region": "Mauritius",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Maurici i el Regne Unit acorden un full de ruta sobre el futur de les illes Chagos",
-     "summary": "Maurici i el Regne Unit han acordat un full de ruta perquè Maurici recuperi les illes Chagos, on hi ha una base militar conjunta.",
-     "why": "Un pas diplomàtic cap a la resolució d'una disputa de llarga durada."
-    },
-    "fr": {
-     "title": "Maurice et le Royaume-Uni s'accordent sur une feuille de route pour l'avenir des îles Chagos",
-     "summary": "Maurice et le Royaume-Uni ont conclu une feuille de route en vue de la restitution des îles Chagos à Maurice, qui accueillent une base militaire conjointe.",
-     "why": "Une avancée diplomatique vers le règlement d'un différend de longue date."
-    },
-    "ru": {
-     "title": "Маврикий и Великобритания договорились о дорожной карте будущего Чагосских островов",
-     "summary": "Маврикий и Великобритания договорились о дорожной карте, предусматривающей возвращение Чагосских островов Маврикию; на островах расположена совместная военная база.",
-     "why": "Дипломатический шаг к урегулированию давнего спора."
-    }
-   }
-  },
-  {
-   "id": "gnn-ridgeway-500000-christmas-cards",
-   "title": "Girl who asked for Christmas cards in 1960 received over half a million",
-   "summary": "In 1960 nine-year-old Dorothy Ridgeway, thought to be dying, asked for Christmas cards and received more than 500,000 from around the world; she survived and now tells the story.",
-   "why": "Heartwarming kindness story, with limited wider impact.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
-   "score": 6,
-   "category": "Society",
-   "region": "Virginia, United States",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Una nena que va demanar targetes de Nadal el 1960 n'ha rebut més de mig milió",
-     "summary": "El 1960, Dorothy Ridgeway, de nou anys, que es creia que es moria, va demanar targetes de Nadal i en va rebre més de 500.000 de tot el món; va sobreviure i ara explica la història.",
-     "why": "Història commovedora d'amabilitat, amb un impacte més ampli limitat."
-    },
-    "fr": {
-     "title": "Une fillette qui avait demandé des cartes de Noël en 1960 en a reçu plus d'un demi-million",
-     "summary": "En 1960, Dorothy Ridgeway, âgée de neuf ans et considérée comme mourante, a demandé des cartes de Noël et en a reçu plus de 500 000 du monde entier ; elle a survécu et raconte aujourd'hui cette histoire.",
-     "why": "Histoire touchante de générosité, à l'impact plus large restreint."
-    },
-    "ru": {
-     "title": "Девочка, попросившая рождественские открытки в 1960 году, получила более полумиллиона",
-     "summary": "В 1960 году девятилетняя Дороти Ридгуэй, которую считали умирающей, попросила рождественские открытки и получила более 500 000 из разных стран мира; она выжила и теперь рассказывает эту историю.",
-     "why": "Трогательная история доброты с ограниченным более широким эффектом."
-    }
-   }
-  },
-  {
-   "id": "sd-tardigrades-could-survive-mars-1000-years",
-   "title": "Study suggests tardigrades could survive on Mars for over 1,000 years",
-   "summary": "Modelling indicates dormant tardigrades could last more than a millennium on Mars if shielded from ultraviolet radiation, though they are surprisingly vulnerable without such protection.",
-   "why": "Interesting basic science with no direct benefit yet.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-   "score": 5,
-   "category": "Science",
-   "region": "Space",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi suggereix que els tardigrads podrien sobreviure a Mart durant més de 1.000 anys",
-     "summary": "Els models indiquen que els tardigrads en estat latent podrien durar més d'un mil·lenni a Mart si estan protegits de la radiació ultraviolada, tot i que són sorprenentment vulnerables sense aquesta protecció.",
-     "why": "Ciència bàsica interessant, sense benefici directe encara."
-    },
-    "fr": {
-     "title": "Une étude suggère que les tardigrades pourraient survivre plus de 1 000 ans sur Mars",
-     "summary": "Selon des modélisations, des tardigrades en dormance pourraient survivre plus d'un millénaire sur Mars si elles sont protégées des rayons ultraviolets, bien qu'elles soient étonnamment vulnérables sans cette protection.",
-     "why": "Science fondamentale intéressante, sans bénéfice direct pour l'instant."
-    },
-    "ru": {
-     "title": "Исследование: тихоходки могут выживать на Марсе более 1000 лет",
-     "summary": "Моделирование показывает, что тихоходки в состоянии покоя могут прожить на Марсе более тысячелетия, если защищены от ультрафиолетового излучения, однако без такой защиты они удивительно уязвимы.",
-     "why": "Интересная фундаментальная наука без прямой пользы пока что."
-    }
-   }
-  },
-  {
-   "id": "an-carthage-film-festival-turns-60",
-   "title": "Carthage Film Festival marks 60 years with 160 films",
-   "summary": "The 37th Carthage Film Festival in Tunis marked its 60th anniversary, screening 160 films from 43 countries before closing on 19 December.",
-   "why": "Milestone for African and Arab cinema.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/18/jcc-2026-carthage-turns-60-between-memory-and-new-voices/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Tunis, Tunisia",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "El Festival de Cinema de Cartago celebra 60 anys amb 160 pel·lícules",
-     "summary": "La 37a edició del Festival de Cinema de Cartago, a Tunis, ha commemorat el seu 60è aniversari amb la projecció de 160 pel·lícules de 43 països abans de clausurar-se el 19 de desembre.",
-     "why": "Fita per al cinema africà i àrab."
-    },
-    "fr": {
-     "title": "Le Festival du film de Carthage fête ses 60 ans avec 160 films",
-     "summary": "La 37e édition du Festival du film de Carthage, à Tunis, a marqué son 60e anniversaire en projetant 160 films venus de 43 pays avant sa clôture le 19 décembre.",
-     "why": "Étape marquante pour le cinéma africain et arabe."
-    },
-    "ru": {
-     "title": "Карфагенский кинофестиваль отмечает 60-летие: 160 фильмов",
-     "summary": "37-й Карфагенский кинофестиваль в Тунисе, посвященный 60-летию, показал 160 фильмов из 43 стран и завершился 19 декабря.",
-     "why": "Важная веха для африканского и арабского кино."
-    }
-   }
-  },
-  {
-   "id": "an-kakuma-doctor-sees-aid-cuts-impact",
-   "title": "Refugee-turned-doctor finds Kakuma camp hit hard by aid cuts",
-   "summary": "Elijah Ajang Bul, who grew up in Kenya's Kakuma refugee camp, returned as a doctor and found the camp badly affected by cuts to aid.",
-   "why": "A hopeful personal story set against a worsening situation.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
-   "score": 4,
-   "category": "Society",
-   "region": "Kakuma, Kenya",
-   "published": "2026-12-18T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Un metge que havia estat refugiat constata l'impacte de les retallades d'ajuda al campament de Kakuma",
-     "summary": "Elijah Ajang Bul, que va créixer al campament de refugiats de Kakuma, a Kenya, hi ha tornat com a metge i ha constatat que el campament ha estat molt afectat per les retallades de l'ajuda.",
-     "why": "Una història personal esperançadora en un context que empitjora."
-    },
-    "fr": {
-     "title": "Ancien réfugié devenu médecin, il constate les effets lourds des coupes dans l'aide au camp de Kakuma",
-     "summary": "Elijah Ajang Bul, qui a grandi dans le camp de réfugiés de Kakuma, au Kenya, y est revenu en tant que médecin et a constaté que le camp était durement touché par les coupes dans l'aide.",
-     "why": "Une histoire personnelle porteuse d'espoir, sur fond de situation qui se dégrade."
-    },
-    "ru": {
-     "title": "Бывший беженец, ставший врачом, видит, как сокращение помощи ударило по лагерю Какума",
-     "summary": "Элайджа Аджанг Бул, выросший в лагере для беженцев Какума в Кении, вернулся туда врачом и обнаружил, что лагерь сильно пострадал от сокращения помощи.",
-     "why": "Обнадеживающая личная история на фоне ухудшающейся ситуации."
-    }
-   }
-  },
-  {
-   "id": "sd-voice-brain-aging",
-   "title": "Voice analysis may reveal how fast the brain and body age",
-   "summary": "An AI speech clock tested on nearly 3,000 people linked older-sounding voices to faster aging and weaker cognition.",
-   "why": "Early research, but a cheap possible health marker.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-   "score": 6,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-18T10:47:39Z",
-   "continent": "Global",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "L'anàlisi de la veu podria revelar la velocitat amb què envelleixen el cervell i el cos",
-     "summary": "Un «rellotge de la parla» basat en intel·ligència artificial, provat amb gairebé 3.000 persones, va relacionar les veus que sonen més envellides amb un envelliment més ràpid i un pitjor rendiment cognitiu.",
-     "why": "Recerca inicial, però un possible indicador de salut barat."
-    },
-    "fr": {
-     "title": "L'analyse de la voix pourrait révéler la vitesse à laquelle le cerveau et le corps vieillissent",
-     "summary": "Une « horloge vocale » fondée sur l'IA, testée sur près de 3 000 personnes, a associé des voix qui semblent plus âgées à un vieillissement plus rapide et à des capacités cognitives plus faibles.",
-     "why": "Recherche préliminaire, mais un indicateur de santé potentiel peu coûteux."
-    },
-    "ru": {
-     "title": "Анализ голоса может показать, с какой скоростью стареют мозг и организм",
-     "summary": "«Голосовые часы» на основе искусственного интеллекта, испытанные на почти 3000 людях, связали более «старческие» голоса с более быстрым старением и ухудшением когнитивных функций.",
-     "why": "Предварительные исследования, но возможный недорогой показатель здоровья."
-    }
-   }
-  },
-  {
-   "id": "mb-lab-grown-coral-ivf",
-   "title": "Coral IVF aims to help threatened reefs adapt to heat and disease",
-   "summary": "Scientists are fertilising coral embryos in the lab to help corals reproduce and to test genetic combinations that may resist heat and disease.",
-   "why": "Hopeful method, still small scale.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-18T08:41:03Z",
-   "continent": "Global",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "La fecundació in vitro de corall vol ajudar els esculls amenaçats a adaptar-se a la calor i a les malalties",
-     "summary": "Els científics fecunden embrions de corall al laboratori per ajudar els coralls a reproduir-se i per provar combinacions genètiques que podrien resistir la calor i les malalties.",
-     "why": "Mètode esperançador, però encara a petita escala."
-    },
-    "fr": {
-     "title": "La FIV du corail vise à aider les récifs menacés à s'adapter à la chaleur et aux maladies",
-     "summary": "Des scientifiques fécondent des embryons de corail en laboratoire pour aider les coraux à se reproduire et tester des combinaisons génétiques susceptibles de résister à la chaleur et aux maladies.",
-     "why": "Méthode prometteuse, mais encore à petite échelle."
-    },
-    "ru": {
-     "title": "Экстракорпоральное оплодотворение кораллов призвано помочь угрожаемым рифам адаптироваться к жаре и болезням",
-     "summary": "Учёные оплодотворяют коралловые эмбрионы в лаборатории, чтобы помочь кораллам размножаться и проверить генетические комбинации, которые могут быть устойчивы к жаре и болезням.",
-     "why": "Обнадёживающий метод, но пока в небольших масштабах."
     }
    }
   }
