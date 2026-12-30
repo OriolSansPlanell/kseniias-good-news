@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:12:15Z",
+ "updated": "2026-12-30T05:12:13Z",
  "sources": [
   "Good News Network",
   "ScienceDaily",
@@ -11,10 +11,351 @@
   "Anthropocene Magazine",
   "Grist"
  ],
- "count": 120,
- "last_run": "run-20261229T0512Z.json",
- "note": "15 new, 45 skipped, 22 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 131,
+ "last_run": "run-20261230T0512Z.json",
+ "note": "15 new, 45 skipped, 4 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "an-calabar-carnival-2026",
+   "title": "Thousands join Calabar Carnival parade in Nigeria",
+   "summary": "Thousands of performers in elaborate costumes took part in the main parade of Nigeria's Calabar Carnival, celebrating music, dance and culture.",
+   "why": "A joyful cultural celebration for a community.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/29/calabar-carnival-2026-a-spectacular-explosion-of-colour-culture-and-rhythm/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Calabar, Nigeria",
+   "published": "2026-12-29T17:20:07Z",
+   "continent": "Africa",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Milers de persones es uneixen al desfile del carnaval de Calabar, a Nigèria",
+     "summary": "Milers d'intèrprets amb vestits elaborats van participar en el desfile principal del Carnaval de Calabar de Nigèria, que celebra la música, la dansa i la cultura.",
+     "why": "Una celebració cultural alegre per a una comunitat."
+    },
+    "fr": {
+     "title": "Des milliers de personnes participent au défilé du carnaval de Calabar, au Nigeria",
+     "summary": "Des milliers d'artistes aux costumes élaborés ont pris part au grand défilé du carnaval de Calabar, au Nigeria, célébrant la musique, la danse et la culture.",
+     "why": "Une célébration culturelle joyeuse pour une communauté."
+    },
+    "ru": {
+     "title": "Тысячи человек участвуют в параде Калабарского карнавала в Нигерии",
+     "summary": "Тысячи исполнителей в сложных костюмах приняли участие в главном параде Калабарского карнавала в Нигерии, посвящённом музыке, танцам и культуре.",
+     "why": "Радостное культурное событие для местного сообщества."
+    }
+   }
+  },
+  {
+   "id": "mb-europe-closes-doors-deforestation",
+   "title": "Europe tightens rules on deforestation as global progress lags",
+   "summary": "Five years after the Glasgow pledge to end deforestation by 2030, an annual assessment finds the world remains off track while Europe moves to restrict imports linked to it.",
+   "why": "Some regulatory progress inside a mostly off-track picture.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+   "score": 4,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-29T14:27:34Z",
+   "continent": "Global",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Europa endureix les normes contra la desforestació mentre el progrés mundial s'ha retardat",
+     "summary": "Cinc anys després del compromís de Glasgow d'acabar amb la desforestació el 2030, una avaluació anual conclou que el món no compleix els objectius, mentre Europa avança per restringir les importacions vinculades a la desforestació.",
+     "why": "Algun avenç regulador en un panorama majoritàriament fora de camí."
+    },
+    "fr": {
+     "title": "L'Europe durcit ses règles contre la déforestation alors que les progrès mondiaux sont à la traîne",
+     "summary": "Cinq ans après l'engagement de Glasgow de mettre fin à la déforestation d'ici 2030, une évaluation annuelle constate que le monde reste en retard, tandis que l'Europe entend restreindre les importations liées à la déforestation.",
+     "why": "Certains progrès réglementaires dans un tableau globalement en retard."
+    },
+    "ru": {
+     "title": "Европа ужесточает правила против вырубки лесов, тогда как мировой прогресс отстаёт",
+     "summary": "Через пять лет после глазговского обязательства прекратить вырубку лесов к 2030 году ежегодная оценка показывает, что мир по-прежнему отстаёт от графика, а Европа вводит ограничения на импорт, связанный с вырубкой.",
+     "why": "Определённый прогресс в регулировании на фоне в целом отстающей картины."
+    }
+   }
+  },
+  {
+   "id": "gnn-incunest-low-cost-incubators",
+   "title": "Low-cost IncuNest incubators have saved thousands of newborns in 37 countries",
+   "summary": "A portable, low-energy incubator designed for places with little power or money has been used to help thousands of newborns survive across 37 countries.",
+   "why": "Proven, scaled impact on newborn survival, though reach is still limited.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "score": 8,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-29T14:00:45Z",
+   "continent": "Global",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Els incubadors de baix cost IncuNest han salvat milers de nounats en 37 països",
+     "summary": "Un incubador portàtil i de baix consum, dissenyat per a llocs amb poca energia o pocs recursos, s'ha utilitzat per ajudar a sobreviure milers de nounats en 37 països.",
+     "why": "Impacte demostrat i ampliat en la supervivència dels nounats, tot i que l'abast encara és limitat."
+    },
+    "fr": {
+     "title": "Les incubateurs IncuNest, à faible coût, ont sauvé des milliers de nouveau-nés dans 37 pays",
+     "summary": "Un incubateur portable et peu énergivore, conçu pour les endroits disposant de peu d'électricité ou de moyens financiers, a aidé des milliers de nouveau-nés à survivre dans 37 pays.",
+     "why": "Impact avéré et à grande échelle sur la survie des nouveau-nés, bien que sa portée reste limitée."
+    },
+    "ru": {
+     "title": "Недорогие инкубаторы IncuNest спасли тысячи новорождённых в 37 странах",
+     "summary": "Портативный энергосберегающий инкубатор, созданный для мест с небольшим энергоснабжением и ограниченными средствами, помог выжить тысячам новорождённых в 37 странах.",
+     "why": "Подтверждённое масштабное влияние на выживаемость новорождённых, хотя охват пока ограничен."
+    }
+   }
+  },
+  {
+   "id": "tbi-dtu-student-ai-device-neurodivergent-kids",
+   "title": "Delhi student builds pocket AI device to help neurodivergent children communicate",
+   "summary": "An engineering student built a one-button device with an e-paper display that helps neurodivergent children handle everyday tasks such as ordering coffee.",
+   "why": "Useful assistive innovation, still at an early stage.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/innovation/ai-device-neurodivergent-children-dtu-student-kush-garg-innovation-12960203",
+   "score": 7,
+   "category": "Health",
+   "region": "Delhi, India",
+   "published": "2026-12-29T13:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudiant de Delhi construeix un dispositiu d'IA de butxaca per ajudar nens neurodivergents a comunicar-se",
+     "summary": "Un estudiant d'enginyeria ha creat un dispositiu d'un sol botó amb pantalla de tinta electrònica que ajuda els nens neurodivergents a fer tasques quotidianes, com demanar un cafè.",
+     "why": "Innovació d'assistència útil, encara en una fase inicial."
+    },
+    "fr": {
+     "title": "Un étudiant de Delhi crée un appareil d'IA de poche pour aider les enfants neurodivergents à communiquer",
+     "summary": "Un étudiant en ingénierie a conçu un appareil à bouton unique doté d'un écran e-paper, qui aide les enfants neurodivergents à accomplir des tâches quotidiennes, comme commander un café.",
+     "why": "Innovation d'assistance utile, mais encore à un stade précoce."
+    },
+    "ru": {
+     "title": "Студент из Дели создал карманное устройство с ИИ, которое помогает детям с нейроотличиями общаться",
+     "summary": "Студент-инженер создал устройство с одной кнопкой и экраном на основе электронных чернил, которое помогает детям с нейроотличиями справляться с повседневными задачами, например заказывать кофе.",
+     "why": "Полезная вспомогательная разработка, которая пока находится на раннем этапе."
+    }
+   }
+  },
+  {
+   "id": "mb-cambodia-fishing-cats-critical",
+   "title": "Camera-trap study estimates only 34 to 67 fishing cats remain in Cambodia",
+   "summary": "Surveys put the fishing cat population in Cambodia at 34 to 67 animals, though researchers say there is still hope for the species.",
+   "why": "Alarming numbers, but the data and some hope can guide conservation.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
+   "score": 4,
+   "category": "Animals",
+   "region": "Cambodia",
+   "published": "2026-12-29T13:08:51Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi amb càmeres trampa estima que només queden entre 34 i 67 gats pescaires a Cambodja",
+     "summary": "Les enquestes situen la població de gats pescaires a Cambodja entre 34 i 67 animals, tot i que els investigadors diuen que encara hi ha esperança per a l'espècie.",
+     "why": "Xifres alarmants, però les dades i una mica d'esperança poden orientar la conservació."
+    },
+    "fr": {
+     "title": "Une étude par pièges photographiques estime qu'il ne reste que 34 à 67 chats-pêcheurs au Cambodge",
+     "summary": "Les enquêtes évaluent la population de chats-pêcheurs au Cambodge à 34 à 67 animaux, mais les chercheurs estiment que l'espèce n'est pas condamnée.",
+     "why": "Des chiffres alarmants, mais les données et un certain espoir peuvent guider la conservation."
+    },
+    "ru": {
+     "title": "По данным фотоловушек, в Камбодже осталось всего 34–67 рыбных кошек",
+     "summary": "Исследования оценивают популяцию рыбных кошек в Камбодже в 34–67 особей, однако, по словам учёных, для вида ещё есть надежда.",
+     "why": "Тревожные цифры, но данные и некоторая надежда могут помочь в охране вида."
+    }
+   }
+  },
+  {
+   "id": "gnn-philippine-coast-guard-ferry-heroes",
+   "title": "Two Philippine coast guard members honored for leading ferry evacuation",
+   "summary": "Two coast guard members who coordinated the evacuation of hundreds of people from a sinking ferry were rescued last and recognized for their actions.",
+   "why": "Many lives saved and courage recognized, though it followed an emergency.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+   "score": 6,
+   "category": "Society",
+   "region": "Philippines",
+   "published": "2026-12-29T12:30:13Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Dos membres de la guàrdia costanera de les Filipines reben honors per dirigir l'evacuació d'un ferri que s'enfonsava",
+     "summary": "Dos membres de la guàrdia costanera que van coordinar l'evacuació de centenars de persones d'un ferri que s'enfonsava van ser els últims a ser rescatats i han estat reconeguts per les seves accions.",
+     "why": "Moltes vides salvades i valentia reconeguda, tot i que va ser després d'una emergència."
+    },
+    "fr": {
+     "title": "Deux membres des garde-côtes philippins honorés pour avoir dirigé l'évacuation d'un ferry qui coulait",
+     "summary": "Deux membres des garde-côtes qui ont coordonné l'évacuation de centaines de personnes d'un ferry qui coulait ont été sauvés en dernier et reconnus pour leurs actes.",
+     "why": "De nombreuses vies sauvées et un courage reconnu, bien que cela ait suivi une urgence."
+    },
+    "ru": {
+     "title": "Двое сотрудников береговой охраны Филиппин получили признание за руководство эвакуацией с тонущего парома",
+     "summary": "Двое сотрудников береговой охраны, которые координировали эвакуацию сотен человек с тонущего парома, были спасены последними и отмечены за свои действия.",
+     "why": "Спасены многие жизни, признана отвага, хотя всё это произошло в ходе чрезвычайной ситуации."
+    }
+   }
+  },
+  {
+   "id": "tbi-nayi-disha-anganwadi-renovation",
+   "title": "Renovated anganwadi centres reach over 5,000 children in eastern India",
+   "summary": "A corporate programme has renovated early-childhood centres in Jharkhand, Bihar and Odisha, creating better learning spaces for over 5,000 children.",
+   "why": "Better early education for thousands of children in poorer regions.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
+   "score": 6,
+   "category": "Society",
+   "region": "Jharkhand, Bihar and Odisha, India",
+   "published": "2026-12-29T11:30:38Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Els centres anganwadi renovats arriben a més de 5.000 nens a l'est de l'Índia",
+     "summary": "Un programa corporatiu ha renovat centres d'educació infantil a Jharkhand, Bihar i Odisha, i ha creat millors espais d'aprenentatge per a més de 5.000 nens.",
+     "why": "Millor educació infantil per a milers de nens en regions més pobres."
+    },
+    "fr": {
+     "title": "Des centres anganwadi rénovés accueillent plus de 5 000 enfants dans l'est de l'Inde",
+     "summary": "Un programme d'entreprise a rénové des centres de la petite enfance au Jharkhand, au Bihar et en Odisha, offrant de meilleurs espaces d'apprentissage à plus de 5 000 enfants.",
+     "why": "Une meilleure éducation de la petite enfance pour des milliers d'enfants dans des régions plus pauvres."
+    },
+    "ru": {
+     "title": "Отремонтированные центры анганвади охватили более 5000 детей на востоке Индии",
+     "summary": "Корпоративная программа отремонтировала центры раннего детского образования в Джаркханде, Бихаре и Одише, создав лучшие условия для обучения более 5000 детей.",
+     "why": "Улучшение раннего образования для тысяч детей в более бедных регионах."
+    }
+   }
+  },
+  {
+   "id": "an-refugees-ethiopia-training-italy-jobs",
+   "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
+   "summary": "Refugees in Addis Ababa are taking part in a training programme aimed at employment in Italy through a legal migration pathway.",
+   "why": "Safe, legal route to work for refugees, but on a small scale.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
+   "score": 7,
+   "category": "Society",
+   "region": "Ethiopia and Italy",
+   "published": "2026-12-29T09:31:29Z",
+   "continent": "Africa",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Refugiats d'Etiòpia es formen per trobar feina a Itàlia mitjançant un programa de migració legal",
+     "summary": "Refugiats d'Addis Abeba participen en un programa de formació orientat a l'ocupació a Itàlia, a través d'una via de migració legal.",
+     "why": "Via segura i legal cap al treball per als refugiats, però a petita escala."
+    },
+    "fr": {
+     "title": "Des réfugiés en Éthiopie se forment à des métiers en Italie dans le cadre d'un programme de migration légale",
+     "summary": "Des réfugiés d'Addis-Abeba suivent un programme de formation destiné à un emploi en Italie, par une voie de migration légale.",
+     "why": "Voie sûre et légale vers l'emploi pour les réfugiés, mais à petite échelle."
+    },
+    "ru": {
+     "title": "Беженцы в Эфиопии проходят обучение для работы в Италии по программе легальной миграции",
+     "summary": "Беженцы в Аддис-Абебе участвуют в программе обучения, нацеленной на трудоустройство в Италии по законному миграционному пути.",
+     "why": "Безопасный и законный путь к работе для беженцев, но в небольшом масштабе."
+    }
+   }
+  },
+  {
+   "id": "tbi-zero-gravity-school-transformation",
+   "title": "School-renovation group aims to transform 1,000 more schools after Nagpur story",
+   "summary": "After attention to a crumbling Nagpur school, the Zero Gravity initiative reportedly doubled its target for turning schools into better learning spaces.",
+   "why": "Local project scaling up, though figures are self-reported.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/impact/zero-gravity-school-transformation-the-better-india-impact-12956248",
+   "score": 6,
+   "category": "Society",
+   "region": "Nagpur, India",
+   "published": "2026-12-29T06:30:38Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un grup de reforma d'escoles vol transformar 1.000 escoles més després de la història de Nagpur",
+     "summary": "Després de l'atenció rebuda per una escola en runes a Nagpur, la iniciativa Zero Gravity va doblar, segons es informa, el seu objectiu de transformar escoles en millors espais d'aprenentatge.",
+     "why": "Projecte local que s'amplia, tot i que les xifres són autoinformades."
+    },
+    "fr": {
+     "title": "Un groupe de rénovation d'écoles veut en transformer 1 000 de plus après l'histoire de Nagpur",
+     "summary": "Après l'attention portée à une école délabrée de Nagpur, l'initiative Zero Gravity aurait doublé son objectif de transformation d'écoles en meilleurs espaces d'apprentissage.",
+     "why": "Projet local en expansion, bien que les chiffres soient autodéclarés."
+    },
+    "ru": {
+     "title": "Группа по ремонту школ намерена преобразовать ещё 1000 школ после истории о Нагпуре",
+     "summary": "После внимания к разрушающейся школе в Нагпуре инициатива Zero Gravity, как сообщается, удвоила свою цель по превращению школ в лучшие пространства для обучения.",
+     "why": "Местный проект расширяется, хотя данные приведены самой организацией."
+    }
+   }
+  },
+  {
+   "id": "mb-sacred-forests-biodiversity-review",
+   "title": "Review finds sacred forests often hold more biodiversity than unprotected forest",
+   "summary": "A review of 172 studies found sacred forests often support more biodiversity than unprotected forest, though many are shrinking.",
+   "why": "Encouraging finding offset by ongoing forest loss.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-29T06:17:55Z",
+   "continent": "Global",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Una revisió conclou que els boscos sagrats sovint tenen més biodiversitat que els boscos no protegits",
+     "summary": "Una revisió de 172 estudis constata que els boscos sagrats sovint acullen més biodiversitat que els boscos no protegits, tot i que molts d'ells s'estan reduint.",
+     "why": "Una troballa esperançadora, contrarestada per la pèrdua contínua de boscos."
+    },
+    "fr": {
+     "title": "Une revue de littérature montre que les forêts sacrées abritent souvent plus de biodiversité que les forêts non protégées",
+     "summary": "Une revue de 172 études constate que les forêts sacrées abritent souvent plus de biodiversité que les forêts non protégées, bien que beaucoup d'entre elles se réduisent.",
+     "why": "Constat encourageant, atténué par la perte continue de forêts."
+    },
+    "ru": {
+     "title": "Обзор показал, что священные леса часто богаче биоразнообразием, чем незащищённые леса",
+     "summary": "Обзор 172 исследований показал, что священные леса нередко поддерживают большее биоразнообразие, чем незащищённые леса, хотя многие из них сокращаются.",
+     "why": "Обнадёживающий вывод, который уравновешивает продолжающаяся потеря лесов."
+    }
+   }
+  },
+  {
+   "id": "mb-rwanda-tanzania-tree-counting",
+   "title": "Machine learning on satellite images counts individual trees in Rwanda and Tanzania",
+   "summary": "Researchers used satellite imagery and machine learning to count single trees in Rwanda and Tanzania, aiming for fairer carbon and forest assessments.",
+   "why": "Promising method for fairer forest monitoring; still a research study.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Rwanda and Tanzania",
+   "published": "2026-12-29T02:53:44Z",
+   "continent": "Africa",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "L'aprenentatge automàtic amb imatges de satèl·lit compta arbres individuals a Ruanda i Tanzània",
+     "summary": "Investigadors han utilitzat imatges de satèl·lit i aprenentatge automàtic per comptar arbres individuals a Ruanda i Tanzània, amb l'objectiu de fer més justes les avaluacions del carboni i dels boscos.",
+     "why": "Mètode prometedor per a un seguiment forestal més just; encara és un estudi de recerca."
+    },
+    "fr": {
+     "title": "L'apprentissage automatique appliqué à des images satellite compte les arbres individuels au Rwanda et en Tanzanie",
+     "summary": "Des chercheurs ont utilisé l'imagerie satellite et l'apprentissage automatique pour compter des arbres isolés au Rwanda et en Tanzanie, dans le but d'évaluations forestières et carbone plus équitables.",
+     "why": "Méthode prometteuse pour un suivi forestier plus équitable ; il s'agit encore d'une étude de recherche."
+    },
+    "ru": {
+     "title": "Машинное обучение на спутниковых снимках подсчитывает отдельные деревья в Руанде и Танзании",
+     "summary": "Исследователи использовали спутниковые снимки и машинное обучение, чтобы подсчитывать отдельные деревья в Руанде и Танзании. Цель — более справедливая оценка углерода и лесов.",
+     "why": "Перспективный метод более справедливого мониторинга лесов; пока это исследование."
+    }
+   }
+  },
   {
    "id": "tbi-agastya-kuppam-forest-campus",
    "title": "Former banker turns 172 barren acres into science campus",
@@ -43,6 +384,68 @@
      "title": "Бывший банкир превратил 172 акра бесплодной земли в научный кампус",
      "summary": "Основатель фонда Agastya International Foundation восстановил участок площадью 172 акра близ Куппама в штате Андхра-Прадеш и создал на нём зелёный кампус для практического изучения естественных наук.",
      "why": "Восстановление земель сочетается с образованием."
+    }
+   }
+  },
+  {
+   "id": "mb-southeast-asia-community-conservation-2026",
+   "title": "Local communities drove Southeast Asia's conservation wins in 2026",
+   "summary": "A roundup describes grassroots efforts, including former poachers turned fishers, that continued despite shrinking foreign funding.",
+   "why": "Community-led successes under funding pressure.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Southeast Asia",
+   "published": "2026-12-29T01:41:18Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Les comunitats locals van impulsar els èxits de conservació del sud-est asiàtic el 2026",
+     "summary": "Un resum descriu els esforços de base, com ara antics caçadors furtius convertits en pescadors, que han continuat malgrat la reducció del finançament estranger.",
+     "why": "Èxits impulsats per la comunitat sota pressió financera."
+    },
+    "fr": {
+     "title": "Les communautés locales ont porté les succès de la conservation en Asie du Sud-Est en 2026",
+     "summary": "Un bilan décrit les initiatives de terrain, comme celles d'anciens braconniers devenus pêcheurs, qui se sont poursuivies malgré la baisse des financements étrangers.",
+     "why": "Des réussites menées par les communautés face aux pressions financières."
+    },
+    "ru": {
+     "title": "Местные сообщества обеспечили успехи в охране природы Юго-Восточной Азии в 2026 году",
+     "summary": "В обзоре описаны низовые инициативы, в том числе бывшие браконьеры, ставшие рыбаками, которые продолжались несмотря на сокращение иностранного финансирования.",
+     "why": "Успехи, достигнутые под руководством сообществ в условиях финансового давления."
+    }
+   }
+  },
+  {
+   "id": "gnn-photon-counting-ct-cuts-radiation",
+   "title": "Chinese hospitals adopt CT scanner that cuts radiation dose by up to 90%",
+   "summary": "Hospitals in China have begun using photon-counting CT scanners that expose patients to far less radiation than conventional machines.",
+   "why": "Real clinical rollout lowering patient risk, but in a limited number of hospitals.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+   "score": 7,
+   "category": "Health",
+   "region": "China",
+   "published": "2026-12-28T20:30:32Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Hospitals xinesos adopten un escàner TC que redueix la dosi de radiació fins a un 90%",
+     "summary": "Hospitals de la Xina han començat a utilitzar escàners TC de recompte de fotons, que exposen els pacients a molta menys radiació que les màquines convencionals.",
+     "why": "Implantació clínica real que redueix el risc per als pacients, però en un nombre limitat d'hospitals."
+    },
+    "fr": {
+     "title": "Des hôpitaux chinois adoptent un scanner à comptage de photons qui réduit la dose de rayonnement jusqu'à 90 %",
+     "summary": "Des hôpitaux chinois ont commencé à utiliser des scanners TDM à comptage de photons, qui exposent les patients à beaucoup moins de rayonnements que les appareils conventionnels.",
+     "why": "Déploiement clinique réel qui réduit les risques pour les patients, mais dans un nombre limité d'hôpitaux."
+    },
+    "ru": {
+     "title": "Китайские больницы внедряют компьютерный томограф, снижающий дозу облучения до 90%",
+     "summary": "В больницах Китая начали использовать фотонно-счётные компьютерные томографы, которые подвергают пациентов значительно меньшему облучению, чем обычные аппараты.",
+     "why": "Реальное клиническое внедрение, снижающее риски для пациентов, но пока в ограниченном числе больниц."
     }
    }
   },
@@ -291,6 +694,37 @@
      "title": "Опрос по следам насекомых на номерных знаках показал резкое сокращение числа насекомых в Великобритании",
      "summary": "Гражданский научный проект Bugs Matter, подсчитывающий насекомых на номерных знаках автомобилей, сообщает о среднем ежегодном снижении числа летающих насекомых на 18%.",
      "why": "Тревожный сигнал, однако гражданская наука помогает отслеживать эту тенденцию."
+    }
+   }
+  },
+  {
+   "id": "sd-first-denisovan-forearm-bone",
+   "title": "First Denisovan forearm bone found in southwest China",
+   "summary": "Researchers identified a 140,000-year-old forearm bone from a Denisovan, found with four other fossils, adding to the sparse record of this human relative.",
+   "why": "A notable scientific find that adds knowledge but has no direct everyday benefit.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Southwest China",
+   "published": "2026-12-28T09:53:23Z",
+   "continent": "Asia",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Trobat el primer os de l'avantbraç d'un denisovà al sud-oest de la Xina",
+     "summary": "Els investigadors han identificat un os de l'avantbraç de 140.000 anys d'un denisovà, trobat juntament amb quatre fòssils més, que s'afegeix al registre escàs d'aquest parent humà.",
+     "why": "Un descobriment científic destacat que amplia el coneixement, però sense benefici directe i quotidià."
+    },
+    "fr": {
+     "title": "Premier os d'avant-bras de Dénisovien découvert dans le sud-ouest de la Chine",
+     "summary": "Des chercheurs ont identifié un os d'avant-bras vieux de 140 000 ans appartenant à un Dénisovien, découvert avec quatre autres fossiles, ce qui enrichit le maigre registre de ce parent humain.",
+     "why": "Une découverte scientifique notable qui enrichit les connaissances, sans avantage direct au quotidien."
+    },
+    "ru": {
+     "title": "На юго-западе Китая найдена первая кость предплечья денисовского человека",
+     "summary": "Исследователи определили кость предплечья возрастом 140 000 лет, принадлежавшую денисовцу, найденную вместе с четырьмя другими ископаемыми. Это дополняет скудные данные об этом родственнике человека.",
+     "why": "Заметная научная находка, расширяющая знания, но не приносящая прямой пользы в повседневной жизни."
     }
    }
   },
@@ -632,6 +1066,37 @@
      "title": "Университет Висконсин-Мэдисон расширяет программу бесплатного обучения для семей с доходом до 100 000 долларов",
      "summary": "Программа Bucky's Tuition Promise теперь покрывает плату за обучение и сборы для студентов из семей штата Висконсин, зарабатывающих 100 000 долларов в год или меньше, что снижает серьёзный барьер для поступления в университет.",
      "why": "Реальная финансовая поддержка для многих семей, хотя она ограничена студентами одного штата."
+    }
+   }
+  },
+  {
+   "id": "gnn-neil-jones-pool-world-champion",
+   "title": "Former tradesman who bought a pool table with lottery winnings becomes world champion",
+   "summary": "Neil Jones won the WPA Blackball World title after buying a billiard table with lottery winnings.",
+   "why": "A feel-good personal story with no wider impact.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+   "score": 5,
+   "category": "Culture",
+   "region": "United Kingdom",
+   "published": "2026-12-26T16:18:55Z",
+   "continent": "Europe",
+   "added": "2026-12-30T05:12:13Z",
+   "i18n": {
+    "ca": {
+     "title": "Un antic artesà que va comprar una taula de billar amb els diners de la loteria es converteix en campió del món",
+     "summary": "Neil Jones va guanyar el títol mundial WPA de blackball després de comprar una taula de billar amb els diners guanyats a la loteria.",
+     "why": "Una història personal inspiradora sense un impacte més ampli."
+    },
+    "fr": {
+     "title": "Un ancien artisan qui s'est acheté une table de billard avec ses gains à la loterie devient champion du monde",
+     "summary": "Neil Jones a remporté le titre mondial WPA de blackball après avoir acheté une table de billard avec ses gains à la loterie.",
+     "why": "Une histoire personnelle réjouissante, sans impact plus large."
+    },
+    "ru": {
+     "title": "Бывший ремесленник, купивший бильярдный стол на выигрыш в лотерею, стал чемпионом мира",
+     "summary": "Нил Джонс выиграл мировой титул WPA в блэкболе после того, как купил бильярдный стол на выигрыш в лотерею.",
+     "why": "Вдохновляющая личная история без более широких последствий."
     }
    }
   },
@@ -3608,130 +4073,6 @@
      "title": "Сельский округ в Индиане снимает мораторий на ветровую и солнечную энергетику",
      "summary": "В округе Ньютон принят новый нормативный акт, отменяющий мораторий на возобновляемую энергетику, однако некоторые местные сторонники считают правила об отступе ветрогенераторов и защите стоимости недвижимости слишком жесткими.",
      "why": "Открывает путь для возобновляемой энергетики при строгих условиях."
-    }
-   }
-  },
-  {
-   "id": "tbi-angh-nagaland-film-tiff",
-   "title": "Nagaland debut film Angh wins a Platform Prize at Toronto festival",
-   "summary": "Theja Rio's debut feature Angh, shot in the Konyak language with non-actors, won the Platform Prize at the Toronto International Film Festival.",
-   "why": "Recognition for a regional language and community.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
-   "score": 7,
-   "category": "Culture",
-   "region": "Nagaland, India",
-   "published": "2026-12-20T06:30:38Z",
-   "continent": "Asia",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "La pel·lícula de debut de Nagaland Angh guanya el Platform Prize al festival de Toronto",
-     "summary": "El primer llargmetratge de Theja Rio, Angh, rodat en konyak amb actors no professionals, va guanyar el Platform Prize al Festival Internacional de Cinema de Toronto.",
-     "why": "Reconeixement per a una llengua i una comunitat regionals."
-    },
-    "fr": {
-     "title": "Le premier long-métrage du Nagaland, Angh, remporte le Platform Prize au festival de Toronto",
-     "summary": "Angh, le premier long-métrage de Theja Rio, tourné en konyak avec des non-professionnels, a remporté le Platform Prize au Festival international du film de Toronto.",
-     "why": "Reconnaissance pour une langue et une communauté régionales."
-    },
-    "ru": {
-     "title": "Дебютный фильм из Нагаленда «Анх» получил Platform Prize на фестивале в Торонто",
-     "summary": "Дебютный полнометражный фильм Теджи Рио «Анх», снятый на языке конъяк с непрофессиональными актёрами, получил Platform Prize на Международном кинофестивале в Торонто.",
-     "why": "Признание регионального языка и сообщества."
-    }
-   }
-  },
-  {
-   "id": "gnn-hearing-test-detect-disease",
-   "title": "Hearing test may help detect serious diseases such as cancer earlier",
-   "summary": "Researchers report that a hearing test could flag serious conditions, including cancer, before other symptoms appear. The developer says noise sensitivity may be an early signal.",
-   "why": "Promising early-detection idea, but still research.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
-   "score": 6,
-   "category": "Health",
-   "region": "United States",
-   "published": "2026-12-19T21:24:54Z",
-   "continent": "North America",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Una prova auditiva podria ajudar a detectar abans malalties greus com el càncer",
-     "summary": "Investigadors informen que una prova auditiva podria detectar condicions greus, com el càncer, abans que apareguin altres símptomes. El desenvolupador afirma que la sensibilitat al soroll podria ser un senyal precoç.",
-     "why": "Idea prometedora per a la detecció precoç, però encara es troba en fase de recerca."
-    },
-    "fr": {
-     "title": "Un test auditif pourrait aider à détecter plus tôt des maladies graves comme le cancer",
-     "summary": "Des chercheurs rapportent qu'un test auditif pourrait signaler des affections graves, dont le cancer, avant l'apparition d'autres symptômes. Le concepteur affirme que la sensibilité au bruit pourrait être un signe précoce.",
-     "why": "Idée prometteuse pour la détection précoce, mais encore au stade de la recherche."
-    },
-    "ru": {
-     "title": "Проверка слуха может помочь раньше выявлять серьёзные заболевания, включая рак",
-     "summary": "Исследователи сообщают, что проверка слуха может указывать на серьёзные состояния, в том числе на рак, до появления других симптомов. Разработчик считает, что повышенная чувствительность к шуму может быть ранним признаком.",
-     "why": "Перспективная идея для раннего выявления, но пока это исследование."
-    }
-   }
-  },
-  {
-   "id": "tbi-odisha-horseshoe-crab-women",
-   "title": "Women in an Odisha village free horseshoe crabs from fishing nets",
-   "summary": "Women and fishers in Dublagadi free horseshoe crabs trapped in ghost nets and protect their breeding areas, helping a 450-million-year-old species.",
-   "why": "Local conservation of an ancient species, limited to one area.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
-   "score": 7,
-   "category": "Animals",
-   "region": "Odisha, India",
-   "published": "2026-12-19T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-20T05:13:46Z",
-   "i18n": {
-    "ca": {
-     "title": "Dones d'un poble d'Odisha alliberen crancs de ferradura de les xarxes de pesca",
-     "summary": "Dones i pescadors de Dublagadi alliberen crancs de ferradura atrapats en xarxes fantasma i protegeixen les seves zones de reproducció, en benefici d'una espècie de 450 milions d'anys.",
-     "why": "Conservació local d'una espècie antiga, limitada a una sola zona."
-    },
-    "fr": {
-     "title": "Des femmes d'un village de l'Odisha libèrent des limules des filets de pêche",
-     "summary": "Des femmes et des pêcheurs de Dublagadi libèrent les limules prises dans des filets fantômes et protègent leurs zones de reproduction, contribuant ainsi à la survie d'une espèce vieille de 450 millions d'années.",
-     "why": "Conservation locale d'une espèce ancienne, limitée à une seule zone."
-    },
-    "ru": {
-     "title": "Женщины из деревни в Одише освобождают мечехвостов из рыболовных сетей",
-     "summary": "Женщины и рыбаки из Дублагади освобождают мечехвостов, запутавшихся в «призрачных» сетях, и защищают места их размножения, помогая виду, существующему 450 миллионов лет.",
-     "why": "Местная охрана древнего вида, ограниченная одним районом."
-    }
-   }
-  },
-  {
-   "id": "an-cuba-solar-power-drive-gains-momentum",
-   "title": "Cuba reports 1,500 MW of solar capacity and 190,000 solar homes",
-   "summary": "Cuba says it has installed 1,500 MW of solar capacity by the end of 2026, with over 190,000 homes using panels, as it copes with a US oil blockade.",
-   "why": "Real clean-energy progress born of a crisis.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
-   "score": 7,
-   "category": "Energy",
-   "region": "Cuba",
-   "published": "2026-12-19T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Cuba informa de 1.500 MW d'energia solar i 190.000 llars amb plaques solars",
-     "summary": "Cuba diu que ha instal·lat 1.500 MW de capacitat solar fins a finals del 2026, i que més de 190.000 llars utilitzen plaques, en un context de bloqueig petrolier dels Estats Units.",
-     "why": "Progrés real en energia neta nascut d'una crisi."
-    },
-    "fr": {
-     "title": "Cuba annonce 1 500 MW de capacité solaire et 190 000 foyers équipés de panneaux solaires",
-     "summary": "Cuba affirme avoir installé 1 500 MW de capacité solaire d'ici la fin de 2026, et plus de 190 000 foyers utilisent désormais des panneaux, face au blocus pétrolier imposé par les États-Unis.",
-     "why": "Progrès réel dans l'énergie propre, né d'une crise."
-    },
-    "ru": {
-     "title": "Куба сообщает о 1500 МВт солнечной мощности и 190 000 домов с солнечными панелями",
-     "summary": "Куба заявляет, что к концу 2026 года установила 1500 МВт солнечных мощностей, а более 190 000 домов используют панели, несмотря на нефтяную блокаду со стороны США.",
-     "why": "Реальный прогресс в сфере чистой энергетики, рожденный кризисом."
     }
    }
   }
