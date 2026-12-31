@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:12:13Z",
+ "updated": "2026-12-31T05:12:28Z",
  "sources": [
   "Good News Network",
   "ScienceDaily",
@@ -11,10 +11,351 @@
   "Anthropocene Magazine",
   "Grist"
  ],
- "count": 131,
- "last_run": "run-20261230T0512Z.json",
- "note": "15 new, 45 skipped, 4 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 134,
+ "last_run": "run-20261231T0512Z.json",
+ "note": "14 new, 45 skipped, 11 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "tbi-kutch-soof-embroidery-business",
+   "title": "Kutch artisan turns Soof embroidery into a Rs 12 lakh business",
+   "summary": "Laxmi Puwar, who left school after Class 7, built a thriving business from the Soof embroidery she learned at home, supporting traditional craft.",
+   "why": "Inspiring livelihood story for one community of artisans.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
+   "score": 6,
+   "category": "Culture",
+   "region": "Kutch, India",
+   "published": "2026-12-31T02:30:37Z",
+   "continent": "Asia",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Una artesana de Kutch converteix la brodada soof en un negoci de 12 lakh de rúpies",
+     "summary": "Laxmi Puwar, que va deixar l'escola després del setè curs, ha construït un negoci pròsper a partir de la brodada soof que va aprendre a casa, tot donant suport a l'artesania tradicional.",
+     "why": "Història inspiradora de subsistència per a una comunitat d'artesans."
+    },
+    "fr": {
+     "title": "Une artisane du Kutch fait de la broderie soof une entreprise à 12 lakhs de roupies",
+     "summary": "Laxmi Puwar, qui a quitté l'école après la classe de 7e, a bâti une entreprise prospère à partir de la broderie soof apprise à la maison, tout en soutenant l'artisanat traditionnel.",
+     "why": "Histoire inspirante de moyens de subsistance pour une communauté d'artisans."
+    },
+    "ru": {
+     "title": "Мастерица из Кутча превратила вышивку соф в бизнес на 12 лакхов рупий",
+     "summary": "Лакшми Пувар, бросившая школу после 7-го класса, построила успешное дело на вышивке соф, которой научилась дома, и поддерживает традиционное ремесло.",
+     "why": "Вдохновляющая история заработка для одной общины ремесленников."
+    }
+   }
+  },
+  {
+   "id": "mb-colombia-dry-forest-birds-recovery",
+   "title": "Bird sounds track dry forest recovery after fire in Colombia",
+   "summary": "A biologist used acoustic monitoring of birds to compare a forest burned in 2019 with an unburned area, showing how the ecosystem is recovering.",
+   "why": "A useful monitoring method showing recovery.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Colombia",
+   "published": "2026-12-30T20:46:45Z",
+   "continent": "South America",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Els sons dels ocells revelen la recuperació del bosc sec després d'un incendi a Colòmbia",
+     "summary": "Un biòleg ha fet servir el seguiment acústic dels ocells per comparar un bosc cremat el 2019 amb una zona no cremada, i això mostra com es recupera l'ecosistema.",
+     "why": "Un mètode de seguiment útil que mostra la recuperació."
+    },
+    "fr": {
+     "title": "Le chant des oiseaux révèle la reprise de la forêt sèche colombienne après un incendie",
+     "summary": "Un biologiste a utilisé le suivi acoustique des oiseaux pour comparer une forêt brûlée en 2019 à une zone non brûlée, ce qui montre comment l'écosystème se rétablit.",
+     "why": "Une méthode de suivi utile qui met en évidence la reconstitution."
+    },
+    "ru": {
+     "title": "Голоса птиц показывают восстановление сухого леса после пожара в Колумбии",
+     "summary": "Биолог применил акустический мониторинг птиц, чтобы сравнить лес, сгоревший в 2019 году, с незатронутым огнём участком, что показывает, как восстанавливается экосистема.",
+     "why": "Полезный метод мониторинга, который показывает восстановление экосистемы."
+    }
+   }
+  },
+  {
+   "id": "gnn-arabian-caracal-reintroduced-saudi",
+   "title": "Arabian caracals reintroduced to a Saudi reserve",
+   "summary": "Two Arabian caracals were released at a royal reserve in Saudi Arabia, the first predator reintroduction there, as part of a rewilding programme for the desert.",
+   "why": "A rare predator returns to its range, though only two animals so far.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Saudi Arabia",
+   "published": "2026-12-30T16:30:14Z",
+   "continent": "Asia",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Caracals àrabs reintroduïts en una reserva de l'Aràbia Saudita",
+     "summary": "Dos caracals àrabs han estat alliberats en una reserva reial de l'Aràbia Saudita, la primera reintroducció d'un depredador en aquest país, com a part d'un programa de renaturalització del desert.",
+     "why": "Un depredador poc comú torna a la seva àrea de distribució, tot i que, de moment, només són dos animals."
+    },
+    "fr": {
+     "title": "Des caracals arabes réintroduits dans une réserve saoudienne",
+     "summary": "Deux caracals arabes ont été relâchés dans une réserve royale d'Arabie saoudite, première réintroduction d'un prédateur dans le pays, dans le cadre d'un programme de réensauvagement du désert.",
+     "why": "Un prédateur rare revient dans son aire de répartition, bien que seuls deux animaux aient été relâchés pour l'instant."
+    },
+    "ru": {
+     "title": "Арабских каракалов вновь выпустили в природу в заповеднике Саудовской Аравии",
+     "summary": "В королевском заповеднике Саудовской Аравии выпустили двух арабских каракалов — первая реинтродукция хищника в стране в рамках программы восстановления пустынной природы.",
+     "why": "Редкий хищник возвращается в свой ареал, хотя пока речь идёт всего о двух животных."
+    }
+   }
+  },
+  {
+   "id": "tbi-ladakh-bear-and-dogs-photo",
+   "title": "Photo of a Himalayan brown bear among dogs wins a nature award",
+   "summary": "Wildlife photographer Karamjeet Singh's image from Drass, Ladakh, showing a Himalayan brown bear surrounded by dogs, won a nature photography award.",
+   "why": "Pleasant wildlife story with limited wider impact.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/himalayan-brown-bear-dogs-ladakh-karamjeet-singh-12965215",
+   "score": 5,
+   "category": "Animals",
+   "region": "Ladakh, India",
+   "published": "2026-12-30T14:16:13Z",
+   "continent": "Asia",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Una fotografia d'un ós bru del Himàlaia envoltat de gossos guanya un premi de natura",
+     "summary": "La imatge del fotògraf de fauna Karamjeet Singh, presa a Drass, Ladakh, que mostra un ós bru del Himàlaia envoltat de gossos, ha guanyat un premi de fotografia de natura.",
+     "why": "Una història agradable sobre fauna amb un impacte més ampli limitat."
+    },
+    "fr": {
+     "title": "Une photo d'un ours brun de l'Himalaya entouré de chiens remporte un prix de photographie animalière",
+     "summary": "La photo du photographe animalier Karamjeet Singh, prise à Drass, au Ladakh, montrant un ours brun de l'Himalaya entouré de chiens, a remporté un prix de photographie de nature.",
+     "why": "Une histoire agréable sur la faune, à portée plus limitée."
+    },
+    "ru": {
+     "title": "Фото гималайского бурого медведя среди собак получило награду в конкурсе природной фотографии",
+     "summary": "Снимок фотографа дикой природы Карамджита Сингха из Драсса (Ладак), на котором гималайский бурый медведь окружён собаками, получил награду в конкурсе природной фотографии.",
+     "why": "Приятная история о диких животных с ограниченным широким резонансом."
+    }
+   }
+  },
+  {
+   "id": "gnn-brazil-record-low-deforestation",
+   "title": "Brazil records lowest deforestation on record in Amazon and Cerrado",
+   "summary": "Brazil reported its lowest recorded deforestation levels in both the Amazon rainforest and the Cerrado savannah, two of its most important ecosystems.",
+   "why": "Record lows in two critical ecosystems benefit climate and biodiversity at large scale.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+   "score": 8,
+   "category": "Environment",
+   "region": "Brazil",
+   "published": "2026-12-30T14:00:39Z",
+   "continent": "South America",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "El Brasil registra la deforestació més baixa de la història a l'Amazònia i al Cerrado",
+     "summary": "El Brasil ha informat dels nivells de deforestació més baixos mai registrats tant a la selva amazònica com a la sabana del Cerrado, dos dels seus ecosistemes més importants.",
+     "why": "Els mínims rècords en dos ecosistemes crítics beneficien el clima i la biodiversitat a gran escala."
+    },
+    "fr": {
+     "title": "Le Brésil enregistre le plus faible taux de déforestation jamais observé en Amazonie et dans le Cerrado",
+     "summary": "Le Brésil a annoncé les niveaux de déforestation les plus bas jamais enregistrés, tant dans la forêt amazonienne que dans la savane du Cerrado, deux de ses écosystèmes les plus importants.",
+     "why": "Des minimums record dans deux écosystèmes essentiels profitent au climat et à la biodiversité à grande échelle."
+    },
+    "ru": {
+     "title": "В Бразилии зафиксировано рекордно низкое обезлесение в Амазонии и Серрадо",
+     "summary": "Бразилия сообщила о самых низких за всю историю наблюдений уровнях вырубки лесов как в амазонской сельве, так и в саванне серрадо — двух важнейших экосистемах страны.",
+     "why": "Рекордно низкие показатели в двух критически важных экосистемах приносят пользу климату и биоразнообразию в широких масштабах."
+    }
+   }
+  },
+  {
+   "id": "an-congo-brazzaville-opposition-leaders-freed",
+   "title": "Two Congo-Brazzaville opposition leaders freed after presidential pardon",
+   "summary": "Gen. Jean-Marie Michel Mokoko and André Okombi Salissa were released from prison after a presidential pardon in Congo-Brazzaville.",
+   "why": "Release of political prisoners is welcome, though context is a contested political system.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/30/congo-brazzaville-two-opposition-leaders-freed-after-presidential-pardon/",
+   "score": 6,
+   "category": "Society",
+   "region": "Congo-Brazzaville",
+   "published": "2026-12-30T06:15:35Z",
+   "continent": "Africa",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Dos líders de l'oposició del Congo-Brazzaville surten de la presó després d'un indult presidencial",
+     "summary": "El general Jean-Marie Michel Mokoko i André Okombi Salissa han estat alliberats de la presó després d'un indult presidencial al Congo-Brazzaville.",
+     "why": "L'alliberament de presos polítics és benvingut, tot i que el context és un sistema polític en disputa."
+    },
+    "fr": {
+     "title": "Deux dirigeants de l'opposition du Congo-Brazzaville libérés après une grâce présidentielle",
+     "summary": "Le général Jean-Marie Michel Mokoko et André Okombi Salissa ont été libérés de prison après une grâce présidentielle au Congo-Brazzaville.",
+     "why": "La libération de prisonniers politiques est bienvenue, même si le contexte est celui d'un système politique contesté."
+    },
+    "ru": {
+     "title": "Двух лидеров оппозиции Конго-Браззавиля освободили после президентского помилования",
+     "summary": "Генерал Жан-Мари Мишель Мококо и Андре Окомби Салиса вышли на свободу из тюрьмы после президентского помилования в Конго-Браззавиле.",
+     "why": "Освобождение политзаключённых приветствуется, хотя контекст — спорная политическая система."
+    }
+   }
+  },
+  {
+   "id": "mb-skate-nursery-western-canada",
+   "title": "Millions of skate eggs reveal huge deep-sea nursery off western Canada",
+   "summary": "Researchers found what they describe as the largest known deep-sea skate nursery, with egg cases covering a large seafloor area off Canada's Pacific coast.",
+   "why": "A notable discovery that may support protection of the site.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+   "score": 6,
+   "category": "Animals",
+   "region": "British Columbia, Canada",
+   "published": "2026-12-30T06:10:50Z",
+   "continent": "North America",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Milions d'ous de raja revelen un enorme criadero d'aigües profundes al Canadà occidental",
+     "summary": "Els investigadors han trobat el que descriuen com el criadero de rajades d'aigües profundes més gran que es coneix, amb càpsules d'ous que cobreixen una àmplia superfície del fons marí davant la costa pacífica del Canadà.",
+     "why": "Un descobriment notable que pot ajudar a protegir el lloc."
+    },
+    "fr": {
+     "title": "Des millions d'œufs de raies révèlent une immense nurserie en eaux profondes au large de l'ouest du Canada",
+     "summary": "Des chercheurs ont découvert ce qu'ils décrivent comme la plus grande nurserie de raies des profondeurs connue, avec des capsules d'œufs couvrant une vaste zone du fond marin au large de la côte pacifique du Canada.",
+     "why": "Une découverte notable qui pourrait contribuer à la protection du site."
+    },
+    "ru": {
+     "title": "Миллионы яиц скатов выявили огромный глубоководный питомник у западного побережья Канады",
+     "summary": "Исследователи обнаружили то, что они называют крупнейшим известным глубоководным питомником скатов: капсулы с яйцами покрывают большую площадь морского дна у тихоокеанского побережья Канады.",
+     "why": "Значимое открытие, которое может способствовать защите этого участка."
+    }
+   }
+  },
+  {
+   "id": "tbi-sparrow-conservation-tamil-nadu-schools",
+   "title": "Tamil Nadu man helps more than 80 schools bring back house sparrows",
+   "summary": "Through his work, over 80 schools in Tamil Nadu have taken up house sparrow conservation, involving children in protecting the declining bird.",
+   "why": "Local conservation with education benefits.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/web-stories/sustainability/house-sparrow-conservation-schools-india-koodugal-trust-12960938",
+   "score": 7,
+   "category": "Animals",
+   "region": "Tamil Nadu, India",
+   "published": "2026-12-30T05:54:07Z",
+   "continent": "Asia",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Un home de Tamil Nadu ajuda més de 80 escoles a recuperar els pardals comuns",
+     "summary": "Gràcies a la seva feina, més de 80 escoles de Tamil Nadu han adoptat la conservació del pardal comú, i els infants participen en la protecció d'aquesta au en declivi.",
+     "why": "Conservació local amb beneficis educatius."
+    },
+    "fr": {
+     "title": "Un homme du Tamil Nadu aide plus de 80 écoles à faire revenir les moineaux domestiques",
+     "summary": "Grâce à son travail, plus de 80 écoles du Tamil Nadu se sont engagées dans la conservation du moineau domestique, en associant les enfants à la protection de cet oiseau en déclin.",
+     "why": "Conservation locale aux retombées éducatives."
+    },
+    "ru": {
+     "title": "Житель Тамил-Наду помогает более чем 80 школам вернуть домовых воробьёв",
+     "summary": "Благодаря его работе более 80 школ штата Тамил-Наду занялись охраной домового воробья, вовлекая детей в защиту этой птицы, численность которой сокращается.",
+     "why": "Местная охрана природы с образовательной пользой."
+    }
+   }
+  },
+  {
+   "id": "mb-ocean-protection-10-percent-2026",
+   "title": "Protected ocean area reached 10% in 2026, but 30 by 30 goal is off track",
+   "summary": "Ocean protection coverage rose to 10%, though only 3.3% is fully or highly protected, and experts say the 2030 target is still far away.",
+   "why": "Real progress but well short of the goal.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-30T05:32:17Z",
+   "continent": "Global",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "La protecció de l'oceà arriba al 10 % el 2026, però l'objectiu «30 by 30» no avança al ritme previst",
+     "summary": "La cobertura de protecció oceànica ha pujat fins al 10 %, tot i que només el 3,3 % està totalment o altament protegit, i els experts diuen que l'objectiu del 2030 encara queda lluny.",
+     "why": "Progrés real però molt per sota de l'objectiu."
+    },
+    "fr": {
+     "title": "La zone océanique protégée atteint 10 % en 2026, mais l'objectif « 30 by 30 » n'est pas en bonne voie",
+     "summary": "La part des océans protégés est passée à 10 %, mais seuls 3,3 % bénéficient d'une protection totale ou forte, et les experts estiment que l'objectif fixé pour 2030 reste lointain.",
+     "why": "Progrès réels, mais nettement en deçà de l'objectif."
+    },
+    "ru": {
+     "title": "Охраняемые акватории океана достигли 10 % в 2026 году, но цель «30 by 30» не выполняется",
+     "summary": "Доля охраняемой океанской акватории выросла до 10 %, однако полной или высокой степенью защиты обладают только 3,3 %, а до цели на 2030 год, по мнению экспертов, ещё далеко.",
+     "why": "Реальный прогресс, но он заметно отстаёт от цели."
+    }
+   }
+  },
+  {
+   "id": "mb-great-desert-skink-indigenous-rangers",
+   "title": "Indigenous rangers help protect Australia's vulnerable great desert skink",
+   "summary": "The great desert skink survives mostly on Indigenous-managed land, where rangers use traditional fire knowledge to look after its habitat.",
+   "why": "Community conservation is working for a vulnerable species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
+   "score": 7,
+   "category": "Animals",
+   "region": "Australia",
+   "published": "2026-12-30T04:59:45Z",
+   "continent": "Oceania",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Els guardaparcs indígenes ajuden a protegir la sargantana del desert australià, una espècie vulnerable",
+     "summary": "La gran sargantana del desert sobreviu sobretot en terres gestionades pels pobles indígenes, on els guardaparcs fan servir el coneixement tradicional sobre el foc per cuidar el seu hàbitat.",
+     "why": "La conservació comunitària funciona per a una espècie vulnerable."
+    },
+    "fr": {
+     "title": "Des rangers autochtones aident à protéger le grand scinque du désert, espèce vulnérable d'Australie",
+     "summary": "Le grand scinque du désert survit surtout sur des terres gérées par les peuples autochtones, où les rangers utilisent leur savoir traditionnel sur le feu pour entretenir son habitat.",
+     "why": "La conservation communautaire donne des résultats pour une espèce vulnérable."
+    },
+    "ru": {
+     "title": "Коренные рейнджеры помогают защищать уязвимую австралийскую ящерицу — большого пустынного сцинка",
+     "summary": "Большой пустынный сцинк выживает главным образом на землях, которыми управляют коренные народы; рейнджеры используют традиционные знания об огне, чтобы сохранять его среду обитания.",
+     "why": "Общинная охрана природы даёт результат для уязвимого вида."
+    }
+   }
+  },
+  {
+   "id": "mb-eu-deforestation-law-takes-effect",
+   "title": "EU anti-deforestation law takes effect for large and medium companies",
+   "summary": "The EU Deforestation Regulation began applying to large and medium companies after several delays and revisions, requiring supply chains to avoid forest-clearing commodities.",
+   "why": "A long-awaited rule with broad reach, though weakened by delays.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
+   "score": 7,
+   "category": "Environment",
+   "region": "European Union",
+   "published": "2026-12-30T04:12:21Z",
+   "continent": "Europe",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "La llei europea contra la deforestació entra en vigor per a les empreses grans i mitjanes",
+     "summary": "El Reglament de la UE sobre la deforestació ha començat a aplicar-se a les empreses grans i mitjanes després de diversos ajornaments i revisions, i exigeix que les cadenes de subministrament evitin les matèries primeres vinculades a la tala de boscos.",
+     "why": "Una norma molt esperada i de gran abast, tot i que s'ha debilitat per les pròrrogues."
+    },
+    "fr": {
+     "title": "La loi européenne contre la déforestation entre en vigueur pour les grandes et moyennes entreprises",
+     "summary": "Le règlement de l'UE sur la déforestation s'applique désormais aux grandes et moyennes entreprises, après plusieurs reports et révisions. Il impose aux chaînes d'approvisionnement d'éviter les produits issus de la déforestation.",
+     "why": "Une règle très attendue et de large portée, bien qu'affaiblie par les reports."
+    },
+    "ru": {
+     "title": "Закон ЕС против вырубки лесов начал действовать для крупных и средних компаний",
+     "summary": "Регламент ЕС о борьбе с обезлесением начал применяться к крупным и средним компаниям после нескольких отсрочек и пересмотров. Он обязывает цепочки поставок исключать товары, связанные с вырубкой лесов.",
+     "why": "Давно ожидаемое правило широкого действия, хотя и ослабленное отсрочками."
+    }
+   }
+  },
   {
    "id": "an-calabar-carnival-2026",
    "title": "Thousands join Calabar Carnival parade in Nigeria",
@@ -43,6 +384,37 @@
      "title": "Тысячи человек участвуют в параде Калабарского карнавала в Нигерии",
      "summary": "Тысячи исполнителей в сложных костюмах приняли участие в главном параде Калабарского карнавала в Нигерии, посвящённом музыке, танцам и культуре.",
      "why": "Радостное культурное событие для местного сообщества."
+    }
+   }
+  },
+  {
+   "id": "sd-apollo-rocks-earth-water-origin",
+   "title": "Apollo Moon rocks reshape ideas about where Earth's water came from",
+   "summary": "Analysis of Apollo samples suggests water-rich meteorites could not have supplied most of Earth's water, pointing to other sources.",
+   "why": "Neutral but interesting research on planetary origins.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-29T15:52:13Z",
+   "continent": "Global",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Les roques lunars de l'Apollo canvien les idees sobre l'origen de l'aigua de la Terra",
+     "summary": "L'anàlisi de les mostres de l'Apollo suggereix que els meteorits rics en aigua no podrien haver aportat la major part de l'aigua de la Terra, cosa que apunta a altres fonts.",
+     "why": "Recerca neutral però interessant sobre l'origen dels planetes."
+    },
+    "fr": {
+     "title": "Les roches lunaires d'Apollo remettent en question l'origine de l'eau terrestre",
+     "summary": "L'analyse des échantillons d'Apollo suggère que les météorites riches en eau n'ont pas pu fournir la majeure partie de l'eau de la Terre, ce qui indique d'autres sources.",
+     "why": "Recherche neutre mais intéressante sur l'origine des planètes."
+    },
+    "ru": {
+     "title": "Лунные породы «Аполлонов» меняют представления о происхождении воды на Земле",
+     "summary": "Анализ образцов «Аполлонов» показывает, что богатые водой метеориты не могли обеспечить большую часть воды на Земле, что указывает на другие источники.",
+     "why": "Нейтральное, но интересное исследование происхождения планет."
     }
    }
   },
@@ -167,6 +539,37 @@
      "title": "По данным фотоловушек, в Камбодже осталось всего 34–67 рыбных кошек",
      "summary": "Исследования оценивают популяцию рыбных кошек в Камбодже в 34–67 особей, однако, по словам учёных, для вида ещё есть надежда.",
      "why": "Тревожные цифры, но данные и некоторая надежда могут помочь в охране вида."
+    }
+   }
+  },
+  {
+   "id": "sd-myanmar-quake-curved-fault-slip",
+   "title": "Camera footage shows a fault slipping along a curved path in Myanmar quake",
+   "summary": "Video of Myanmar's 2025 earthquake gives the first visual evidence that fault slip can follow a curved path, which may improve understanding of earthquake behaviour.",
+   "why": "Interesting science that could eventually inform hazard models.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Myanmar",
+   "published": "2026-12-29T12:31:37Z",
+   "continent": "Asia",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Imatges de càmera mostren una falla que lliscava per un camí corbat durant el sisme de Myanmar",
+     "summary": "Un vídeo del terratrèmol de Myanmar del 2025 aporta la primera evidència visual que el lliscament d'una falla pot seguir un camí corbat, cosa que podria millorar la comprensió del comportament dels terratrèmols.",
+     "why": "Ciència interessant que, amb el temps, podria servir per als models de risc."
+    },
+    "fr": {
+     "title": "Des images filmées montrent une faille glissant selon une trajectoire courbe lors du séisme au Myanmar",
+     "summary": "Une vidéo du séisme de 2025 au Myanmar apporte la première preuve visuelle qu'un glissement de faille peut suivre une trajectoire courbe, ce qui pourrait améliorer la compréhension du comportement des séismes.",
+     "why": "Une recherche scientifique intéressante, susceptible à terme d'éclairer les modèles d'évaluation des risques."
+    },
+    "ru": {
+     "title": "Видео с камеры показало, как разлом смещался по изогнутой траектории при землетрясении в Мьянме",
+     "summary": "Съёмка землетрясения в Мьянме 2025 года впервые визуально подтверждает, что смещение по разлому может происходить по изогнутой траектории, что может помочь лучше понять поведение землетрясений.",
+     "why": "Интересное научное открытие, которое в будущем может быть использовано в моделях оценки сейсмической опасности."
     }
    }
   },
@@ -694,6 +1097,37 @@
      "title": "Опрос по следам насекомых на номерных знаках показал резкое сокращение числа насекомых в Великобритании",
      "summary": "Гражданский научный проект Bugs Matter, подсчитывающий насекомых на номерных знаках автомобилей, сообщает о среднем ежегодном снижении числа летающих насекомых на 18%.",
      "why": "Тревожный сигнал, однако гражданская наука помогает отслеживать эту тенденцию."
+    }
+   }
+  },
+  {
+   "id": "sd-zeaxanthin-may-boost-immunotherapy",
+   "title": "Eye-health nutrient may improve cancer immunotherapy in early tests",
+   "summary": "Early experiments suggest zeaxanthin, a nutrient found in eye supplements, could make immunotherapy work better. Benefits in people have not yet been shown.",
+   "why": "Promising but early lab-stage result.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-28T10:42:26Z",
+   "continent": "Global",
+   "added": "2026-12-31T05:12:28Z",
+   "i18n": {
+    "ca": {
+     "title": "Un nutrient bo per a la vista podria millorar la immunoteràpia contra el càncer, segons proves inicials",
+     "summary": "Els experiments inicials suggereixen que la zeaxantina, un nutrient que es troba en els suplements per als ulls, podria fer que la immunoteràpia funcioni millor. Encara no s'han demostrat beneficis en persones.",
+     "why": "Resultat prometedor però encara en fase de laboratori."
+    },
+    "fr": {
+     "title": "Un nutriment bon pour les yeux pourrait améliorer l'immunothérapie anticancéreuse, selon des tests préliminaires",
+     "summary": "Des expériences préliminaires suggèrent que la zéaxanthine, un nutriment présent dans les compléments pour les yeux, pourrait améliorer l'efficacité de l'immunothérapie. Des bénéfices chez l'humain n'ont pas encore été démontrés.",
+     "why": "Résultat prometteur, mais encore au stade de laboratoire."
+    },
+    "ru": {
+     "title": "Питательное вещество для здоровья глаз может улучшить иммунотерапию рака, показали первые опыты",
+     "summary": "Предварительные эксперименты указывают на то, что зеаксантин — питательное вещество, которое входит в состав добавок для глаз, — может повысить эффективность иммунотерапии. Пользы для людей пока не доказано.",
+     "why": "Перспективный, но пока лабораторный результат."
     }
    }
   },
@@ -3732,347 +4166,6 @@
      "title": "Школьники Ливии вернулись к занятиям после окончания забастовки учителей",
      "summary": "Школьники по всей Ливии вернулись в классы после окончания общенациональной забастовки учителей, которая длилась несколько месяцев.",
      "why": "Обучение возобновляется для многих детей после долгого перерыва."
-    }
-   }
-  },
-  {
-   "id": "pn-wee-cycling-festival-urine-tree-fertiliser",
-   "title": "Bristol startup tests festival urine as tree fertiliser",
-   "summary": "A Bristol startup is running a three-year trial using urine collected at festivals as fertiliser to grow thousands of native trees.",
-   "why": "Small circular-economy trial with promising but unproven results.",
-   "source": "Positive News",
-   "url": "https://www.positive.news/society/wee-cycling-the-startup-feeding-trees-with-festival-waste/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Bristol, UK",
-   "published": "2026-12-21T08:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Una startup de Bristol prova l'orina de festivals com a fertilitzant per als arbres",
-     "summary": "Una startup de Bristol du a terme una prova de tres anys que utilitza orina recollida als festivals com a fertilitzant per fer créixer milers d'arbres autòctons.",
-     "why": "Petita prova d'economia circular amb resultats prometedors però encara no demostrats."
-    },
-    "fr": {
-     "title": "Une start-up de Bristol teste l'urine de festival comme engrais pour arbres",
-     "summary": "Une start-up de Bristol mène un essai de trois ans utilisant l'urine collectée lors de festivals comme engrais pour faire pousser des milliers d'arbres indigènes.",
-     "why": "Petit essai d'économie circulaire aux résultats prometteurs mais non encore démontrés."
-    },
-    "ru": {
-     "title": "Стартап из Бристоля испытывает мочу с фестивалей как удобрение для деревьев",
-     "summary": "Стартап из Бристоля проводит трехлетний эксперимент, в ходе которого моча, собранная на фестивалях, используется как удобрение для выращивания тысяч местных деревьев.",
-     "why": "Небольшой эксперимент в рамках циркулярной экономики с многообещающими, но пока не подтвержденными результатами."
-    }
-   }
-  },
-  {
-   "id": "sd-missing-pollen-nutrients-honeybee-colonies",
-   "title": "Supplying missing nutrients lets honeybee colonies raise far more young",
-   "summary": "Researchers identified nutrients missing from pollen and, by supplying them, boosted honeybee colonies' brood production up to 15-fold, with later field trials following.",
-   "why": "Promising for pollinator health, but early-stage research.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "score": 7,
-   "category": "Animals",
-   "region": "Global",
-   "published": "2026-12-21T06:00:00Z",
-   "continent": "Global",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Subministrar nutrients que falten permet a les colònies d'abelles produir moltes més cries",
-     "summary": "Investigadors han identificat nutrients que falten al pol·len i, en subministrar-los, han augmentat fins a 15 vegades la producció de cria de les colònies d'abelles de la mel, amb assajos de camp posteriors.",
-     "why": "Prometedor per a la salut dels pol·linitzadors, però és una recerca en fase inicial."
-    },
-    "fr": {
-     "title": "Apporter les nutriments manquants permet aux colonies d'abeilles d'élever bien plus de couvain",
-     "summary": "Des chercheurs ont identifié des nutriments absents du pollen et, en les apportant, ont multiplié par 15 au maximum la production de couvain des colonies d'abeilles ; des essais de terrain ont suivi.",
-     "why": "Prometteur pour la santé des pollinisateurs, mais recherche encore au stade précoce."
-    },
-    "ru": {
-     "title": "Добавление недостающих питательных веществ позволяет пчелиным семьям выращивать гораздо больше расплода",
-     "summary": "Исследователи выявили питательные вещества, которых не хватает в пыльце, и, добавив их, увеличили производство расплода в пчелиных семьях до 15 раз; затем были проведены полевые испытания.",
-     "why": "Перспективно для здоровья опылителей, но это ранний этап исследований."
-    }
-   }
-  },
-  {
-   "id": "sd-antarctic-ozone-hole-among-largest",
-   "title": "Antarctic ozone hole is among the largest in nearly 50 years",
-   "summary": "The ozone hole over Antarctica has grown to one of its largest sizes in about 50 years, driven by a strong, long-lasting weather pattern.",
-   "why": "Setback in a long recovery, though the cause is mainly natural variability.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-   "score": 3,
-   "category": "Environment",
-   "region": "Antarctica",
-   "published": "2026-12-21T06:00:00Z",
-   "continent": "Antarctica",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "El forat de la capa d'ozó antàrtic és dels més grans en gairebé 50 anys",
-     "summary": "El forat de la capa d'ozó sobre l'Antàrtida ha arribat a una de les seves mides més grans en uns 50 anys, impulsat per un patró meteorològic intens i de llarga durada.",
-     "why": "Revés en una llarga recuperació, tot i que la causa és sobretot la variabilitat natural."
-    },
-    "fr": {
-     "title": "Le trou dans la couche d'ozone antarctique compte parmi les plus grands depuis près de 50 ans",
-     "summary": "Le trou dans la couche d'ozone au-dessus de l'Antarctique a atteint l'une de ses plus grandes tailles depuis environ 50 ans, sous l'effet d'un régime météorologique fort et persistant.",
-     "why": "Revers dans une longue phase de rétablissement, même si la cause est surtout naturelle."
-    },
-    "ru": {
-     "title": "Озоновая дыра над Антарктидой входит в число крупнейших почти за 50 лет",
-     "summary": "Озоновая дыра над Антарктидой достигла одного из самых больших размеров примерно за 50 лет, что вызвано сильным и продолжительным погодным явлением.",
-     "why": "Откат в долгом процессе восстановления, хотя причина в основном естественная изменчивость."
-    }
-   }
-  },
-  {
-   "id": "mb-colorado-shrew-new-us-land-mammal",
-   "title": "Tiny Colorado shrew is first new US land mammal named in 88 years",
-   "summary": "Researchers described Sorex miipuvuchi, a very small shrew from southwestern Colorado, the first new US land mammal species named in 88 years.",
-   "why": "Notable discovery, though it mainly adds knowledge.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Colorado, USA",
-   "published": "2026-12-21T06:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "La petita musaranya de Colorado és el primer mamífer terrestre nou dels EUA en 88 anys",
-     "summary": "Els investigadors han descrit Sorex miipuvuchi, una musaranya molt petita del sud-oest de Colorado, la primera espècie nova de mamífer terrestre nomenada als Estats Units en 88 anys.",
-     "why": "Descobriment notable, tot i que aporta sobretot coneixement."
-    },
-    "fr": {
-     "title": "Une minuscule musaraigne du Colorado est le premier nouveau mammifère terrestre américain décrit depuis 88 ans",
-     "summary": "Des chercheurs ont décrit Sorex miipuvuchi, une très petite musaraigne du sud-ouest du Colorado, première nouvelle espèce de mammifère terrestre nommée aux États-Unis depuis 88 ans.",
-     "why": "Découverte notable, qui apporte surtout des connaissances."
-    },
-    "ru": {
-     "title": "Крошечная землеройка из Колорадо стала первым новым наземным млекопитающим США, описанным за 88 лет",
-     "summary": "Исследователи описали Sorex miipuvuchi — очень мелкую землеройку с юго-запада Колорадо, первый новый вид наземных млекопитающих, названный в США за 88 лет.",
-     "why": "Заметное открытие, которое в основном расширяет знания."
-    }
-   }
-  },
-  {
-   "id": "mb-galapagos-brujo-flycatcher-recovery",
-   "title": "Galápagos flycatcher recovers from near extinction on Santa Cruz",
-   "summary": "The brujo flycatcher, once nearly extinct on Santa Cruz Island, has recovered to about 100 birds with the help of conservation work.",
-   "why": "Conservation success for a small, still fragile population.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
-   "score": 8,
-   "category": "Animals",
-   "region": "Galápagos, Ecuador",
-   "published": "2026-12-21T06:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "El mosquer brujo de Galápagos es recupera de la quasi extinció a l'illa de Santa Cruz",
-     "summary": "El mosquer brujo, gairebé extingit a l'illa de Santa Cruz, s'ha recuperat fins a unes 100 aus gràcies a les tasques de conservació.",
-     "why": "Èxit de conservació per a una població petita encara fràgil."
-    },
-    "fr": {
-     "title": "Le moucherolle brujo des Galápagos se remet de sa quasi-extinction à Santa Cruz",
-     "summary": "Le moucherolle brujo, presque disparu de l'île de Santa Cruz, est revenu à environ 100 oiseaux grâce à des actions de conservation.",
-     "why": "Succès de conservation pour une population réduite et encore fragile."
-    },
-    "ru": {
-     "title": "Галапагосская мухоловка брухо восстанавливается после почти полного исчезновения на острове Санта-Крус",
-     "summary": "Мухоловка брухо, некогда почти вымершая на острове Санта-Крус, восстановила численность примерно до 100 птиц благодаря природоохранным мерам.",
-     "why": "Успех в охране природы для небольшой, но всё ещё уязвимой популяции."
-    }
-   }
-  },
-  {
-   "id": "mb-maasai-women-grassland-restoration",
-   "title": "Maasai women's finance group restores grassland to withstand drought",
-   "summary": "About 150 Maasai women in northern Tanzania are restoring degraded grazing land after drought killed livestock, aiming to protect their incomes.",
-   "why": "Community-led restoration that builds resilience.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
-   "score": 7,
-   "category": "Environment",
-   "region": "Tanzania",
-   "published": "2026-12-21T06:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Un grup financer de dones maasai restaura pastures per resistir les sequeres",
-     "summary": "Unes 150 dones maasai del nord de Tanzània estan restaurant terres de pastura degradades després que la sequera matés el bestiar, amb l'objectiu de protegir els seus ingressos.",
-     "why": "Restauració liderada per la comunitat que enforteix la resiliència."
-    },
-    "fr": {
-     "title": "Un groupe financier de femmes maasaïs restaure des prairies pour résister aux sécheresses",
-     "summary": "Environ 150 femmes maasaïs du nord de la Tanzanie restaurent des pâturages dégradés après que la sécheresse a décimé leur bétail, afin de protéger leurs revenus.",
-     "why": "Restauration menée par la communauté, qui renforce la résilience."
-    },
-    "ru": {
-     "title": "Финансовая группа маасайских женщин восстанавливает пастбища, чтобы противостоять засухам",
-     "summary": "Около 150 маасайских женщин на севере Танзании восстанавливают деградировавшие пастбища после того, как засуха уничтожила скот, стремясь защитить свои доходы.",
-     "why": "Восстановление природы под руководством общины, повышающее устойчивость."
-    }
-   }
-  },
-  {
-   "id": "tbi-village-women-mental-health",
-   "title": "Village women bring mental healthcare to thousands of rural doorsteps in India",
-   "summary": "Parivartan Trust in Maharashtra trains community health workers to deliver mental healthcare to rural homes, countering myths about curses and ghosts.",
-   "why": "Scalable community health model reaching many households.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
-   "score": 8,
-   "category": "Health",
-   "region": "Maharashtra, India",
-   "published": "2026-12-21T02:30:37Z",
-   "continent": "Asia",
-   "added": "2026-12-21T05:12:41Z",
-   "i18n": {
-    "ca": {
-     "title": "Dones de poblats porten l'atenció a la salut mental a milers de llars rurals de l'Índia",
-     "summary": "Parivartan Trust, a Maharashtra, forma treballadores de salut comunitàries perquè portin l'atenció en salut mental a les llars rurals, combatent mites sobre maledicions i fantasmes.",
-     "why": "Model comunitari escalable que arriba a moltes llars."
-    },
-    "fr": {
-     "title": "Des femmes de village apportent des soins de santé mentale à des milliers de foyers ruraux en Inde",
-     "summary": "Parivartan Trust, dans le Maharashtra, forme des agents de santé communautaires pour dispenser des soins de santé mentale dans les foyers ruraux et combattre les mythes liés aux malédictions et aux fantômes.",
-     "why": "Modèle communautaire évolutif qui touche de nombreux foyers."
-    },
-    "ru": {
-     "title": "Женщины из деревень доносят помощь в сфере психического здоровья до тысяч сельских домов в Индии",
-     "summary": "Фонд Parivartan Trust в Махараштре обучает работников здравоохранения из местных общин, чтобы те оказывали помощь в сфере психического здоровья в сельских домах, опровергая мифы о проклятиях и призраках.",
-     "why": "Масштабируемая модель работы местных общин, охватывающая множество домохозяйств."
-    }
-   }
-  },
-  {
-   "id": "gnn-walnuts-linked-lower-diabetes-risk",
-   "title": "Harvard study links regular walnut eating to lower diabetes risk",
-   "summary": "Researchers found regular walnut consumption is associated with particular gut microbes that are in turn linked to a lower risk of diabetes.",
-   "why": "Observational finding; promising but not proof of cause.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
-   "score": 5,
-   "category": "Health",
-   "region": "United States",
-   "published": "2026-12-20T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Un estudi de Harvard relaciona el consum regular de nous amb un menor risc de diabetis",
-     "summary": "Els investigadors han constatat que el consum regular de nous s'associa a determinats microbis intestinals, que al seu torn es relacionen amb un menor risc de diabetis.",
-     "why": "Troballa observacional; prometedora, però no demostra causa."
-    },
-    "fr": {
-     "title": "Une étude de Harvard associe la consommation régulière de noix à un risque plus faible de diabète",
-     "summary": "Des chercheurs ont constaté que la consommation régulière de noix est associée à certains microbes intestinaux, eux-mêmes liés à un risque moindre de diabète.",
-     "why": "Constat observationnel : prometteur, mais ne prouve pas de lien de causalité."
-    },
-    "ru": {
-     "title": "Исследование Гарвардского университета связывает регулярное употребление грецких орехов с меньшим риском диабета",
-     "summary": "Исследователи обнаружили, что регулярное употребление грецких орехов связано с определенными кишечными микроорганизмами, которые, в свою очередь, связаны с меньшим риском диабета.",
-     "why": "Наблюдательное исследование: перспективно, но не доказывает причинной связи."
-    }
-   }
-  },
-  {
-   "id": "an-burundi-sacred-drum-festival-tenth-edition",
-   "title": "Burundi holds tenth traditional drumming festival",
-   "summary": "Burundi celebrated its cultural heritage with the tenth edition of its sacred drum dance festival, bringing together drummers, artists and spectators.",
-   "why": "Cultural heritage celebrated by a community.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/20/burundi-celebrates-cultural-heritage-at-traditional-drumming-festival/",
-   "score": 6,
-   "category": "Culture",
-   "region": "Burundi",
-   "published": "2026-12-20T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Burundi celebra el desè festival tradicional de tambors",
-     "summary": "Burundi ha celebrat el seu patrimoni cultural amb la desena edició del festival de danses sagrades de tambor, que ha reunit tamborers, artistes i espectadors.",
-     "why": "Patrimoni cultural celebrat per una comunitat."
-    },
-    "fr": {
-     "title": "Le Burundi organise la dixième édition de son festival traditionnel de tambours",
-     "summary": "Le Burundi a célébré son patrimoine culturel avec la dixième édition de son festival de danses sacrées au tambour, réunissant tambourinaires, artistes et spectateurs.",
-     "why": "Patrimoine culturel mis à l'honneur par une communauté."
-    },
-    "ru": {
-     "title": "В Бурунди прошел десятый традиционный фестиваль барабанщиков",
-     "summary": "Бурунди отметила свое культурное наследие десятым фестивалем священных барабанных танцев, который собрал барабанщиков, артистов и зрителей.",
-     "why": "Культурное наследие, которое отмечает местное сообщество."
-    }
-   }
-  },
-  {
-   "id": "an-nairobi-first-christmas-market",
-   "title": "Nairobi opens its first immersive Christmas market",
-   "summary": "Nairobi launched a month-long Christmas market combining entertainment, shopping and dining for the holiday season.",
-   "why": "Pleasant local event; limited wider impact.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/20/kenyans-celebrate-holiday-season-at-nairobis-first-christmas-market/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Nairobi, Kenya",
-   "published": "2026-12-20T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Nairobi inaugura el seu primer mercat de Nadal immersiu",
-     "summary": "Nairobi ha llançat un mercat de Nadal d'un mes de durada que combina entreteniment, compres i restauració per a la temporada festiva.",
-     "why": "Esdeveniment local agradable; impacte més ampli limitat."
-    },
-    "fr": {
-     "title": "Nairobi ouvre son premier marché de Noël immersif",
-     "summary": "Nairobi a lancé un marché de Noël d'un mois, alliant divertissements, shopping et restauration pour la saison des fêtes.",
-     "why": "Événement local agréable, à l'impact plus large limité."
-    },
-    "ru": {
-     "title": "В Найроби открылась первая иммерсивная рождественская ярмарка",
-     "summary": "В Найроби стартовала месячная рождественская ярмарка, сочетающая развлечения, шопинг и гастрономию к праздничному сезону.",
-     "why": "Приятное местное событие с ограниченным более широким влиянием."
-    }
-   }
-  },
-  {
-   "id": "gr-newton-county-indiana-ends-renewables-moratorium",
-   "title": "Rural Indiana county ends moratorium on wind and solar",
-   "summary": "Newton County adopted a new ordinance ending its renewables moratorium, though some local supporters say the wind setback and property-value rules are too restrictive.",
-   "why": "Opens the door to renewables, with strict conditions.",
-   "source": "Grist",
-   "url": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county/",
-   "score": 5,
-   "category": "Energy",
-   "region": "Newton County, Indiana, United States",
-   "published": "2026-12-20T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Un comtat rural d'Indiana posa fi a la moratòria sobre l'eòlica i la solar",
-     "summary": "El comtat de Newton ha aprovat una nova ordenança que posa fi a la moratòria sobre les energies renovables, tot i que alguns partidaris locals consideren que les normes de distància dels aerogeneradors i de valor immobiliari són massa restrictives.",
-     "why": "Obre la porta a les energies renovables, amb condicions estrictes."
-    },
-    "fr": {
-     "title": "Un comté rural de l'Indiana met fin à son moratoire sur l'éolien et le solaire",
-     "summary": "Le comté de Newton a adopté une nouvelle ordonnance mettant fin à son moratoire sur les énergies renouvelables, bien que certains partisans locaux jugent trop restrictives les règles de recul des éoliennes et de valeur immobilière.",
-     "why": "Ouvre la voie aux énergies renouvelables, sous conditions strictes."
-    },
-    "ru": {
-     "title": "Сельский округ в Индиане снимает мораторий на ветровую и солнечную энергетику",
-     "summary": "В округе Ньютон принят новый нормативный акт, отменяющий мораторий на возобновляемую энергетику, однако некоторые местные сторонники считают правила об отступе ветрогенераторов и защите стоимости недвижимости слишком жесткими.",
-     "why": "Открывает путь для возобновляемой энергетики при строгих условиях."
     }
    }
   }
