@@ -1,20 +1,329 @@
 {
- "updated": "2026-12-31T05:12:28Z",
+ "updated": "2027-01-01T05:12:11Z",
  "sources": [
   "Good News Network",
+  "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
   "Africanews",
-  "Positive News",
-  "Reasons to be Cheerful",
   "Anthropocene Magazine",
   "Grist"
  ],
  "count": 134,
- "last_run": "run-20261231T0512Z.json",
- "note": "14 new, 45 skipped, 11 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "last_run": "run-20270101T0512Z.json",
+ "note": "15 new, 44 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "gnn-cape-flower-landowners",
+   "title": "Private landowners volunteer land to protect South Africa's Cape flora",
+   "summary": "Landowners in South Africa's Cape floral region have offered their properties to help create new protected areas for the region's exceptionally rich plant life.",
+   "why": "Voluntary land offers expand habitat protection in a biodiversity hotspot.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "score": 8,
+   "category": "Environment",
+   "region": "South Africa",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Africa",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Propietaris privats de Sud-àfrica cedeixen terres per protegir la flora del Cap",
+     "summary": "Propietaris de terres de la regió florística del Cap, a Sud-àfrica, han ofert les seves propietats per ajudar a crear noves àrees protegides per a la riquesa excepcional de la flora de la regió.",
+     "why": "Les ofertes voluntàries de terres amplien la protecció de l'hàbitat en un punt calent de biodiversitat."
+    },
+    "fr": {
+     "title": "Des propriétaires privés offrent leurs terres pour protéger la flore du Cap, en Afrique du Sud",
+     "summary": "Des propriétaires fonciers de la région floristique du Cap, en Afrique du Sud, ont proposé leurs propriétés pour contribuer à la création de nouvelles aires protégées pour la richesse exceptionnelle de la flore régionale.",
+     "why": "Les offres volontaires de terrains élargissent la protection des habitats dans un point chaud de la biodiversité."
+    },
+    "ru": {
+     "title": "Частные землевладельцы ЮАР предлагают свои земли для защиты капской флоры",
+     "summary": "Землевладельцы Капской флористической области ЮАР предложили свои участки для создания новых охраняемых территорий, призванных защитить исключительно богатое растительное разнообразие региона.",
+     "why": "Добровольные предложения земель расширяют защиту сред обитания в одном из очагов биоразнообразия."
+    }
+   }
+  },
+  {
+   "id": "gnn-trees-absorb-more-carbon",
+   "title": "Tree-ring study finds trees absorb about 25% more carbon than a century ago",
+   "summary": "An analysis of tree-ring data from 144 species in 500 forests suggests trees have become more efficient at photosynthesis over the past hundred years.",
+   "why": "A useful natural carbon sink finding, though it does not offset emissions.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Global",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi d'anells d'arbre revela que els arbres absorbeixen un 25% més de carboni que fa un segle",
+     "summary": "Una anàlisi de dades d'anells d'arbre de 144 espècies en 500 boscos suggereix que els arbres s'han tornat més eficients en la fotosíntesi durant els darrers cent anys.",
+     "why": "Una troballa útil sobre un embornal natural de carboni, tot i que no compensa les emissions."
+    },
+    "fr": {
+     "title": "Une étude des cernes d'arbres montre que les arbres absorbent environ 25 % de carbone de plus qu'il y a un siècle",
+     "summary": "Une analyse des données de cernes de 144 espèces dans 500 forêts suggère que les arbres sont devenus plus efficaces en photosynthèse au cours des cent dernières années.",
+     "why": "Une constatation utile sur un puits naturel de carbone, qui ne compense toutefois pas les émissions."
+    },
+    "ru": {
+     "title": "Исследование годичных колец показало, что деревья поглощают примерно на 25% больше углерода, чем век назад",
+     "summary": "Анализ данных годичных колец 144 видов деревьев в 500 лесах указывает на то, что за последние сто лет деревья стали эффективнее осуществлять фотосинтез.",
+     "why": "Полезное открытие о природном поглотителе углерода, хотя оно не компенсирует выбросы."
+    }
+   }
+  },
+  {
+   "id": "mb-nwt-olf-trust",
+   "title": "Northwest Territories trust funds Indigenous-led conservation for ten years",
+   "summary": "Canada's Northwest Territories has set up a long-term funding trust to support conservation led by Indigenous communities over a ten-year period.",
+   "why": "Stable, long-term funding is a real step for Indigenous-led conservation.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+   "score": 8,
+   "category": "Environment",
+   "region": "Northwest Territories, Canada",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "North America",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Els Territoris del Nord-oest del Canadà financen durant deu anys la conservació dirigida per comunitats indígenes",
+     "summary": "Els Territoris del Nord-oest del Canadà han creat un fons fiduciari de finançament a llarg termini per donar suport a la conservació dirigida per comunitats indígenes durant un període de deu anys.",
+     "why": "El finançament estable i a llarg termini és un pas real per a la conservació dirigida per pobles indígenes."
+    },
+    "fr": {
+     "title": "Les Territoires du Nord-Ouest financent pendant dix ans la conservation menée par les peuples autochtones",
+     "summary": "Les Territoires du Nord-Ouest, au Canada, ont mis en place un fonds fiduciaire de financement à long terme pour soutenir, sur une période de dix ans, la conservation menée par des communautés autochtones.",
+     "why": "Un financement stable et à long terme constitue une avancée réelle pour la conservation menée par les peuples autochtones."
+    },
+    "ru": {
+     "title": "Северо-Западные территории Канады на десять лет финансируют природоохранные проекты коренных народов",
+     "summary": "Северо-Западные территории Канады создали долгосрочный целевой фонд для поддержки природоохранной деятельности, которую ведут коренные общины, на период в десять лет.",
+     "why": "Стабильное долгосрочное финансирование — реальный шаг для природоохранной деятельности, которую ведут коренные народы."
+    }
+   }
+  },
+  {
+   "id": "mb-indonesia-strategic-projects-ruling",
+   "title": "Indonesian court limits fast-track projects that bypass environmental protections",
+   "summary": "Indonesia's Constitutional Court ruled that projects labelled strategic cannot override environmental and community protections.",
+   "why": "A legal safeguard for communities and ecosystems, though enforcement remains to be seen.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Indonesia",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Asia",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un tribunal indonesi limita els projectes de via ràpida que eludeixen les proteccions ambientals",
+     "summary": "El Tribunal Constitucional d'Indonèsia ha dictaminat que els projectes etiquetats com a estratègics no poden anul·lar les proteccions ambientals ni les comunitàries.",
+     "why": "Una salvaguarda legal per a les comunitats i els ecosistemes, tot i que encara cal veure com s'aplica."
+    },
+    "fr": {
+     "title": "Un tribunal indonésien limite les projets à procédure accélérée qui contournent les protections environnementales",
+     "summary": "La Cour constitutionnelle indonésienne a jugé que les projets qualifiés de stratégiques ne peuvent pas primer sur les protections environnementales et communautaires.",
+     "why": "Une garantie juridique pour les communautés et les écosystèmes, même si son application reste à voir."
+    },
+    "ru": {
+     "title": "Суд Индонезии ограничил ускоренные проекты, обходящие природоохранные нормы",
+     "summary": "Конституционный суд Индонезии постановил, что проекты, отнесённые к стратегическим, не могут отменять природоохранные гарантии и гарантии защиты общин.",
+     "why": "Правовая гарантия для общин и экосистем, хотя вопрос о её соблюдении пока открыт."
+    }
+   }
+  },
+  {
+   "id": "mb-global-forest-plantation-map",
+   "title": "New satellite map better separates natural forests from plantations",
+   "summary": "A new 10-meter global map distinguishes natural forests, planted forests, plantations and tree crops, improving how forest cover can be tracked.",
+   "why": "Better monitoring tools help protect natural forests.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
+   "score": 6,
+   "category": "Environment",
+   "region": "Global",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Global",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un nou mapa per satèl·lit distingeix millor els boscos naturals de les plantacions",
+     "summary": "Un nou mapa mundial de 10 metres diferencia els boscos naturals, els boscos plantats, les plantacions i els cultius arbori, i millora el seguiment de la cobertura forestal.",
+     "why": "Millors eines de seguiment ajuden a protegir els boscos naturals."
+    },
+    "fr": {
+     "title": "Une nouvelle carte satellite distingue mieux les forêts naturelles des plantations",
+     "summary": "Une nouvelle carte mondiale au pas de 10 mètres distingue les forêts naturelles, les forêts plantées, les plantations et les cultures arborées, ce qui améliore le suivi du couvert forestier.",
+     "why": "De meilleurs outils de suivi contribuent à la protection des forêts naturelles."
+    },
+    "ru": {
+     "title": "Новая спутниковая карта лучше отличает природные леса от плантаций",
+     "summary": "Новая глобальная карта с разрешением 10 метров различает природные леса, лесные посадки, плантации и древесные культуры, что улучшает отслеживание лесного покрова.",
+     "why": "Более совершенные инструменты мониторинга помогают защищать природные леса."
+    }
+   }
+  },
+  {
+   "id": "mb-maasai-women-river-cleanup",
+   "title": "Maasai women clean a Kenyan river, though upstream pollution persists",
+   "summary": "Maasai women near Nashulai Conservancy keep clearing waste from the Sekenani River, but the largest threats lie upstream beyond their reach.",
+   "why": "Community action helps locally but cannot solve upstream pollution.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Kenya",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Africa",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Dones masai netegen un riu de Kenya, tot i que la contaminació aigües amunt persisteix",
+     "summary": "Dones masai dels voltants de la Nashulai Conservancy continuen retirant residus del riu Sekenani, però les amenaces més grans es troben aigües amunt, fora del seu abast.",
+     "why": "L'acció comunitària ajuda localment però no pot resoldre la contaminació aigües amunt."
+    },
+    "fr": {
+     "title": "Des femmes masaï nettoient une rivière kényane, mais la pollution en amont persiste",
+     "summary": "Des femmes masaï des environs de la Nashulai Conservancy continuent d'enlever les déchets de la rivière Sekenani, mais les menaces les plus graves se trouvent en amont, hors de leur portée.",
+     "why": "L'action communautaire aide localement, mais ne peut pas résoudre la pollution en amont."
+    },
+    "ru": {
+     "title": "Женщины масаи очищают кенийскую реку, но загрязнение выше по течению сохраняется",
+     "summary": "Женщины масаи из района общинного заповедника Нашулай продолжают убирать отходы из реки Секенани, однако самые серьёзные угрозы находятся выше по течению, вне их возможностей.",
+     "why": "Общинные усилия помогают на местном уровне, но не могут решить проблему загрязнения выше по течению."
+    }
+   }
+  },
+  {
+   "id": "an-kenya-seed-pencils",
+   "title": "Kenyan company makes pencils from recycled newspaper with plantable seeds",
+   "summary": "Green Pencils turns recycled newspaper into pencils that have seed capsules at the end, which can be planted after use.",
+   "why": "A practical recycling idea with a small environmental benefit.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/31/kenyan-company-gives-recycled-newspapers-a-new-life/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Kenya",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Africa",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Una empresa kenyana fabrica llapis de diari reciclat amb llavors per plantar",
+     "summary": "Green Pencils converteix diari reciclat en llapis que tenen una càpsula de llavors a l'extrem, que es pot plantar després d'usar-los.",
+     "why": "Una idea de reciclatge pràctica amb un petit benefici ambiental."
+    },
+    "fr": {
+     "title": "Une entreprise kényane fabrique des crayons en papier journal recyclé avec des graines à planter",
+     "summary": "Green Pencils transforme du papier journal recyclé en crayons munis à une extrémité d'une capsule de graines, qui peuvent être plantées une fois le crayon usé.",
+     "why": "Une idée de recyclage concrète aux effets environnementaux modestes."
+    },
+    "ru": {
+     "title": "Кенийская компания делает карандаши из переработанной газетной бумаги с семенами для посадки",
+     "summary": "Компания Green Pencils производит карандаши из переработанной газетной бумаги; на конце каждого карандаша есть капсула с семенами, которую можно посадить после использования.",
+     "why": "Практичная идея переработки с небольшой экологической пользой."
+    }
+   }
+  },
+  {
+   "id": "an-gambia-vulture-protection",
+   "title": "Gambian conservationists work to protect vultures from poisoning",
+   "summary": "Vultures in The Gambia are increasingly poisoned and beheaded, and conservationists are working to protect the birds.",
+   "why": "A worrying trend, with conservation efforts under way.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/31/gambian-conservationists-are-working-to-protect-vultures-from-rising-beheadings/",
+   "score": 4,
+   "category": "Animals",
+   "region": "The Gambia",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Africa",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Conservacionistes gambians treballen per protegir els voltors de les decapitacions creixents",
+     "summary": "Els voltors de Gàmbia són cada cop més enverinats i decapitats, i els conservacionistes treballen per protegir les aus.",
+     "why": "Una tendència preocupant, amb esforços de conservació en marxa."
+    },
+    "fr": {
+     "title": "Des défenseurs de la nature gambiens s'efforcent de protéger les vautours face à la hausse des décapitations",
+     "summary": "Les vautours de Gambie sont de plus en plus empoisonnés et décapités, et des défenseurs de la nature travaillent à protéger ces oiseaux.",
+     "why": "Une tendance inquiétante, avec des efforts de conservation en cours."
+    },
+    "ru": {
+     "title": "Природоохранники Гамбии защищают грифов от растущего числа обезглавливаний",
+     "summary": "Грифов в Гамбии всё чаще отравляют и обезглавливают, и природоохранники работают над защитой этих птиц.",
+     "why": "Тревожная тенденция, при этом природоохранные усилия уже ведутся."
+    }
+   }
+  },
+  {
+   "id": "tbi-100-year-old-lawyer",
+   "title": "Indian lawyer still practising at 100 holds a Guinness record",
+   "summary": "A 100-year-old lawyer in India continues to practise law and holds a Guinness World Record for his long career.",
+   "why": "An inspiring personal milestone.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/senior-citizens/pbalasubramanian-menon-100-year-old-lawyer-guinness-record-12965106",
+   "score": 6,
+   "category": "Society",
+   "region": "India",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Asia",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un advocat indi de 100 anys que encara exerceix ostenta un rècord Guinness",
+     "summary": "Un advocat indi de 100 anys continua exercint la professió i té un rècord Guinness World per la seva llarga carrera.",
+     "why": "Una fita personal inspiradora."
+    },
+    "fr": {
+     "title": "Un avocat indien toujours en exercice à 100 ans détient un record Guinness",
+     "summary": "Un avocat indien de 100 ans continue d'exercer et détient un record du monde Guinness pour sa longue carrière.",
+     "why": "Une étape personnelle inspirante."
+    },
+    "ru": {
+     "title": "Индийский адвокат, которому 100 лет и который продолжает работать, получил рекорд Гиннесса",
+     "summary": "Адвокат из Индии в возрасте 100 лет продолжает заниматься адвокатской практикой и имеет рекорд Книги Гиннесса за свою долгую карьеру.",
+     "why": "Вдохновляющая личная веха."
+    }
+   }
+  },
+  {
+   "id": "tbi-bar-headed-geese",
+   "title": "Study explains how bar-headed geese cross the Himalayas on thin air",
+   "summary": "Bar-headed geese cope with low oxygen on Himalayan crossings thanks to larger lungs and blood that grabs oxygen efficiently.",
+   "why": "Interesting science about animal adaptation.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/wildlife/bar-headed-goose-himalayan-migration-india-12967631",
+   "score": 5,
+   "category": "Animals",
+   "region": "Himalayas",
+   "published": "2026-12-31T12:00:00Z",
+   "continent": "Asia",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un estudi explica com les oques de cap ratllat creuen l'Himàlaia amb aire fi",
+     "summary": "Les oques de cap ratllat afronten l'oxigen baix en els creuaments de l'Himàlaia gràcies a uns pulmons més grans i a una sang que capta l'oxigen de manera eficient.",
+     "why": "Ciència interessant sobre l'adaptació dels animals."
+    },
+    "fr": {
+     "title": "Une étude explique comment les oies à tête barrée franchissent l'Himalaya dans un air raréfié",
+     "summary": "Les oies à tête barrée supportent le manque d'oxygène lors de leurs traversées de l'Himalaya grâce à des poumons plus grands et à un sang qui capte efficacement l'oxygène.",
+     "why": "Une science intéressante sur l'adaptation animale."
+    },
+    "ru": {
+     "title": "Исследование объясняет, как гуси-полосатоголовые преодолевают Гималаи в разреженном воздухе",
+     "summary": "Полосатоголовые гуси справляются с нехваткой кислорода при перелётах через Гималаи благодаря более крупным лёгким и крови, которая эффективно связывает кислород.",
+     "why": "Интересная научная работа об адаптации животных."
+    }
+   }
+  },
   {
    "id": "tbi-kutch-soof-embroidery-business",
    "title": "Kutch artisan turns Soof embroidery into a Rs 12 lakh business",
@@ -167,6 +476,99 @@
      "title": "В Бразилии зафиксировано рекордно низкое обезлесение в Амазонии и Серрадо",
      "summary": "Бразилия сообщила о самых низких за всю историю наблюдений уровнях вырубки лесов как в амазонской сельве, так и в саванне серрадо — двух важнейших экосистемах страны.",
      "why": "Рекордно низкие показатели в двух критически важных экосистемах приносят пользу климату и биоразнообразию в широких масштабах."
+    }
+   }
+  },
+  {
+   "id": "gnn-365-half-marathons",
+   "title": "English runner nears 365th daily half marathon for a hospice",
+   "summary": "Mark Allison has run a half marathon every day since 1 January to raise money for a hospice, and prepares for his 365th on New Year's Eve.",
+   "why": "A personal effort that raises funds for end-of-life care.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "score": 6,
+   "category": "Society",
+   "region": "England, UK",
+   "published": "2026-12-30T12:00:00Z",
+   "continent": "Europe",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un corredor anglès s'acosta a la 365a mitja marató diària a benefici d'un hospici",
+     "summary": "Mark Allison corre una mitja marató cada dia des de l'1 de gener per recaptar diners per a un hospici, i es prepara per a la seva 365a cursa la vetlla d'Any Nou.",
+     "why": "Un esforç personal que recapta fons per a l'atenció al final de la vida."
+    },
+    "fr": {
+     "title": "Un coureur anglais approche de son 365e semi-marathon quotidien au profit d'un hospice",
+     "summary": "Mark Allison court un semi-marathon chaque jour depuis le 1er janvier pour collecter des fonds au profit d'un hospice, et se prépare à son 365e le soir du Nouvel An.",
+     "why": "Un engagement personnel qui collecte des fonds pour les soins de fin de vie."
+    },
+    "ru": {
+     "title": "Английский бегун близок к 365-му ежедневному полумарафону в пользу хосписа",
+     "summary": "Марк Эллисон пробегает полумарафон каждый день с 1 января, чтобы собрать деньги для хосписа, и готовится к своему 365-му забегу в канун Нового года.",
+     "why": "Личные усилия, которые приносят средства на паллиативную помощь."
+    }
+   }
+  },
+  {
+   "id": "gnn-missouri-food-drive",
+   "title": "Missouri holiday food drive marks ten years of feeding families",
+   "summary": "A Christmas display built around an abandoned portable toilet in Missouri has run for ten seasons and collected food for local families.",
+   "why": "A small, lasting community effort against hunger.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "score": 6,
+   "category": "Society",
+   "region": "Missouri, USA",
+   "published": "2026-12-30T12:00:00Z",
+   "continent": "North America",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Una campanya de Nadal de Missouri fa deu anys d'alimentar famílies",
+     "summary": "Una instal·lació de Nadal construïda al voltant d'un lavabo portàtil abandonat a Missouri funciona des de fa deu temporades i ha recollit aliments per a famílies de la zona.",
+     "why": "Un esforç comunitari petit però duradora contra la fam."
+    },
+    "fr": {
+     "title": "Une collecte alimentaire de Noël dans le Missouri fête dix ans de soutien aux familles",
+     "summary": "Une installation de Noël construite autour d'une toilette portable abandonnée dans le Missouri fonctionne depuis dix saisons et a permis de collecter de la nourriture pour les familles locales.",
+     "why": "Un effort communautaire modeste mais durable contre la faim."
+    },
+    "ru": {
+     "title": "Рождественская акция сбора продуктов в Миссури отмечает десятилетие помощи семьям",
+     "summary": "Рождественская инсталляция в Миссури, построенная вокруг брошенной переносной туалетной кабинки, работает уже десять сезонов и собрала продукты для местных семей.",
+     "why": "Небольшая, но долговременная общественная инициатива против голода."
+    }
+   }
+  },
+  {
+   "id": "sd-strawberry-leaves-parkinsons",
+   "title": "Strawberry leaf extract shows promise in early Parkinson's research",
+   "summary": "Strawberry leaves contain antioxidant polyphenols, and their extract improved movement and reduced nerve cell damage in laboratory experiments.",
+   "why": "Early lab result, not yet tested in people.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+   "score": 5,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-30T12:00:00Z",
+   "continent": "Global",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un extracte de fulles de maduixa mostra potencial en una recerca inicial sobre el Parkinson",
+     "summary": "Les fulles de maduixa contenen polifenols antioxidants, i el seu extracte va millorar el moviment i va reduir el dany a les cèl·lules nervioses en experiments de laboratori.",
+     "why": "Resultat inicial de laboratori, encara no provat en persones."
+    },
+    "fr": {
+     "title": "Un extrait de feuilles de fraisier montre des résultats prometteurs dans une recherche précoce sur la maladie de Parkinson",
+     "summary": "Les feuilles de fraisier contiennent des polyphénols antioxydants ; leur extrait a amélioré les mouvements et réduit les lésions des cellules nerveuses lors d'expériences en laboratoire.",
+     "why": "Résultat de laboratoire précoce, pas encore testé chez l'humain."
+    },
+    "ru": {
+     "title": "Экстракт из листьев клубники показывает перспективы в ранних исследованиях болезни Паркинсона",
+     "summary": "Листья клубники содержат антиоксидантные полифенолы; в лабораторных экспериментах их экстракт улучшил движение и уменьшил повреждение нервных клеток.",
+     "why": "Ранний лабораторный результат, пока не проверенный на людях."
     }
    }
   },
@@ -601,6 +1003,37 @@
      "title": "Двое сотрудников береговой охраны Филиппин получили признание за руководство эвакуацией с тонущего парома",
      "summary": "Двое сотрудников береговой охраны, которые координировали эвакуацию сотен человек с тонущего парома, были спасены последними и отмечены за свои действия.",
      "why": "Спасены многие жизни, признана отвага, хотя всё это произошло в ходе чрезвычайной ситуации."
+    }
+   }
+  },
+  {
+   "id": "gnn-jung-hoo-lee-donations",
+   "title": "Baseball player turns 2026 hits into donations for children with disabilities",
+   "summary": "San Francisco Giants outfielder Jung Hoo Lee pledged donations for his hits and runs, supporting a South Korean center for children with disabilities.",
+   "why": "Generous but modest support for a specific group.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "score": 6,
+   "category": "Society",
+   "region": "South Korea",
+   "published": "2026-12-29T12:00:00Z",
+   "continent": "Asia",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Un jugador de beisbol converteix els seus hits de 2026 en donacions per a infants amb discapacitat",
+     "summary": "El jardiner del San Francisco Giants Jung Hoo Lee s'ha compromès a fer donacions pels seus hits i carreres, en suport d'un centre sud-coreà per a infants amb discapacitat.",
+     "why": "Un suport generós però modest a un grup concret."
+    },
+    "fr": {
+     "title": "Un joueur de baseball transforme ses coups sûrs de 2026 en dons pour des enfants handicapés",
+     "summary": "Le voltigeur des San Francisco Giants Jung Hoo Lee s'est engagé à verser des dons pour ses coups sûrs et ses points marqués, au profit d'un centre sud-coréen pour enfants handicapés.",
+     "why": "Un soutien généreux mais modeste à un groupe spécifique."
+    },
+    "ru": {
+     "title": "Бейсболист превращает свои хиты 2026 года в пожертвования детям с инвалидностью",
+     "summary": "Аутфилдер «Сан-Франциско Джайантс» Чон Ху Ли пообещал пожертвования за свои хиты и набранные очки в поддержку южнокорейского центра для детей с инвалидностью.",
+     "why": "Щедрая, но скромная поддержка конкретной группы людей."
     }
    }
   },
@@ -3674,6 +4107,37 @@
    }
   },
   {
+   "id": "gnn-arizona-lost-boy-found",
+   "title": "Six-year-old found alive after freezing night lost in Arizona mountains",
+   "summary": "A boy lost near Tucson survived a freezing night and was found alive after rescuers followed a faint cry.",
+   "why": "A happy rescue for one family, with limited wider impact.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+   "score": 6,
+   "category": "Society",
+   "region": "Arizona, USA",
+   "published": "2026-12-22T12:00:00Z",
+   "continent": "North America",
+   "added": "2027-01-01T05:12:11Z",
+   "i18n": {
+    "ca": {
+     "title": "Troben viu un nen de sis anys després d'una nit gelada perdut a les muntanyes d'Arizona",
+     "summary": "Un nen perdut prop de Tucson va sobreviure a una nit gelada i va ser trobat viu després que els rescatadors seguissin un crit feble.",
+     "why": "Un rescat feliç per a una família, amb un impacte més ampli limitat."
+    },
+    "fr": {
+     "title": "Un garçon de six ans retrouvé vivant après une nuit glaciale perdu dans les montagnes de l'Arizona",
+     "summary": "Un garçon égaré près de Tucson a survécu à une nuit glaciale et a été retrouvé vivant après que des secouristes eurent suivi un faible cri.",
+     "why": "Un sauvetage heureux pour une famille, avec un impact plus large limité."
+    },
+    "ru": {
+     "title": "Шестилетнего мальчика нашли живым после морозной ночи, проведённой в горах Аризоны",
+     "summary": "Мальчик, потерявшийся под Тусоном, пережил морозную ночь и был найден живым после того, как спасатели пошли на слабый крик.",
+     "why": "Счастливое спасение для одной семьи, с ограниченным более широким резонансом."
+    }
+   }
+  },
+  {
    "id": "sd-drowned-forests-become-reefs",
    "title": "Forests drowned by rising seas became thriving underwater peat reefs",
    "summary": "Forests swallowed by rising seas thousands of years ago have turned into underwater peat reefs that support marine life on a scale comparable to coral reefs.",
@@ -3701,471 +4165,6 @@
      "title": "Леса, затопленные поднявшимся морем, превратились в богатые подводные торфяные рифы",
      "summary": "Леса, поглощённые морем тысячи лет назад, превратились в подводные торфяные рифы, которые поддерживают морскую жизнь в масштабах, сопоставимых с коралловыми рифами.",
      "why": "Интересное открытие о морской среде обитания с обнадёживающим аспектом."
-    }
-   }
-  },
-  {
-   "id": "mb-hong-kong-sparrow-census-low",
-   "title": "Hong Kong census finds record-low urban sparrow population",
-   "summary": "The annual bird census estimates about 208,000 Eurasian tree sparrows in Hong Kong, the lowest recorded number, a warning about urban wildlife decline.",
-   "why": "Bad trend, but census data gives a basis for action.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
-   "score": 3,
-   "category": "Animals",
-   "region": "Hong Kong",
-   "published": "2026-12-22T06:42:36Z",
-   "continent": "Asia",
-   "added": "2026-12-25T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Un cens de Hong Kong constata el mínim històric de pardals urbans",
-     "summary": "El cens anual d'aus estima unes 208.000 pardals xarrecs a Hong Kong, la xifra més baixa registrada, un avís del declivi de la fauna urbana.",
-     "why": "Tendència negativa, però les dades del cens ofereixen una base per actuar."
-    },
-    "fr": {
-     "title": "Un recensement à Hong Kong révèle un niveau historiquement bas de moineaux urbains",
-     "summary": "Le recensement annuel des oiseaux estime à environ 208 000 le nombre de moineaux friquets à Hong Kong, le plus bas jamais enregistré, un signal d'alerte sur le déclin de la faune urbaine.",
-     "why": "Tendance négative, mais les données du recensement offrent une base pour agir."
-    },
-    "ru": {
-     "title": "Перепись в Гонконге зафиксировала рекордно низкую численность городских воробьёв",
-     "summary": "Ежегодный учёт птиц оценивает численность полевых воробьёв в Гонконге примерно в 208 000 особей — это самый низкий зафиксированный показатель, сигнал о сокращении городской фауны.",
-     "why": "Негативная тенденция, но данные учёта дают основу для действий."
-    }
-   }
-  },
-  {
-   "id": "mb-new-flying-frog-sulawesi-lake",
-   "title": "New flying frog species found at a Sulawesi mountain lake",
-   "summary": "Scientists described Rhacophorus kurniatiae, a new flying frog from high in Sulawesi's rainforest mountains that lays eggs in a jelly-like mass.",
-   "why": "New species discovery adds to knowledge of biodiversity.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Sulawesi, Indonesia",
-   "published": "2026-12-22T06:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Descobreixen una nova espècie de granota voladora en un llac de muntanya de Sulawesi",
-     "summary": "Els científics han descrit Rhacophorus kurniatiae, una nova granota voladora que viu a la selva de les muntanyes de Sulawesi i que pon els ous en una massa gelatinosa.",
-     "why": "El descobriment d'una nova espècie amplia el coneixement de la biodiversitat."
-    },
-    "fr": {
-     "title": "Une nouvelle espèce de grenouille volante découverte près d'un lac de montagne à Sulawesi",
-     "summary": "Des scientifiques ont décrit Rhacophorus kurniatiae, une nouvelle grenouille volante vivant en haute altitude dans la forêt tropicale des montagnes de Sulawesi, qui pond ses œufs dans une masse gélatineuse.",
-     "why": "La découverte d'une nouvelle espèce enrichit les connaissances sur la biodiversité."
-    },
-    "ru": {
-     "title": "В горном озере на Сулавеси обнаружен новый вид летающих лягушек",
-     "summary": "Учёные описали Rhacophorus kurniatiae — новую летающую лягушку, обитающую высоко в горных тропических лесах Сулавеси и откладывающую яйца в студенистую массу.",
-     "why": "Открытие нового вида расширяет знания о биоразнообразии."
-    }
-   }
-  },
-  {
-   "id": "tbi-pune-scientist-farm-waste-biochar-kiln",
-   "title": "Pune scientist turns farm waste into cooking fuel",
-   "summary": "Dr Priyadarshini Karve developed a kiln that converts dry organic waste into biochar fuel for cooking, offering an alternative to burning leaves.",
-   "why": "Useful local innovation reducing burning, scale still modest.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
-   "score": 6,
-   "category": "Environment",
-   "region": "Pune, India",
-   "published": "2026-12-22T06:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Una científica de Pune converteix residus agrícoles en combustible per cuinar",
-     "summary": "La doctora Priyadarshini Karve ha desenvolupat un forn que converteix residus orgànics secs en biocarbó com a combustible per cuinar, com a alternativa a cremar les fulles.",
-     "why": "Innovació local útil que redueix la crema de residus; l'escala encara és modesta."
-    },
-    "fr": {
-     "title": "Une scientifique de Pune transforme les déchets agricoles en combustible de cuisson",
-     "summary": "La Dr Priyadarshini Karve a mis au point un four qui transforme les déchets organiques secs en biocharbon destiné à la cuisson, comme alternative au brûlage des feuilles.",
-     "why": "Innovation locale utile qui réduit le brûlage, mais dont l'échelle reste modeste."
-    },
-    "ru": {
-     "title": "Учёная из Пуны превращает сельскохозяйственные отходы в топливо для готовки",
-     "summary": "Доктор Приядаршини Карве разработала печь, которая превращает сухие органические отходы в биоуголь — топливо для готовки, альтернативу сжиганию листвы.",
-     "why": "Полезная местная инновация, сокращающая сжигание отходов; масштаб пока небольшой."
-    }
-   }
-  },
-  {
-   "id": "mb-giant-african-rats-trained-to-sniff-out-wildlife-t",
-   "title": "Giant African rats trained to sniff out wildlife trafficking",
-   "summary": "APOPO is training African giant pouched rats to detect wildlife products at ports and airports, and demonstrated their skills at a California zoo.",
-   "why": "A promising tool against trafficking, still being rolled out.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
-   "score": 6,
-   "category": "Animals",
-   "region": "California, USA",
-   "published": "2026-12-21T21:03:42Z",
-   "continent": "North America",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Rates gegantes africanes entrenades per detectar el tràfic de fauna salvatge",
-     "summary": "APOPO entrena rates gegants africanes amb bossa per detectar productes de fauna salvatge als ports i aeroports, i n'ha demostrat les habilitats en un zoo de Califòrnia.",
-     "why": "Una eina prometedora contra el tràfic, encara en procés d'implantació."
-    },
-    "fr": {
-     "title": "Des rats géants d'Afrique dressés pour détecter le trafic d'espèces sauvages",
-     "summary": "APOPO dresse des rats géants d'Afrique à pochette pour détecter des produits issus de la faune sauvage dans les ports et les aéroports, et en a fait la démonstration dans un zoo de Californie.",
-     "why": "Un outil prometteur contre le trafic, encore en cours de déploiement."
-    },
-    "ru": {
-     "title": "Гигантских африканских крыс обучают находить контрабанду дикой фауны",
-     "summary": "APOPO обучает гигантских африканских сумчатых крыс обнаруживать продукцию из диких животных в портах и аэропортах и продемонстрировала их навыки в зоопарке Калифорнии.",
-     "why": "Перспективный инструмент борьбы с контрабандой, который пока внедряется."
-    }
-   }
-  },
-  {
-   "id": "sd-boosting-one-protein-helps-mouse-brains-clear-alzh",
-   "title": "Boosting one protein helps mouse brains clear Alzheimer's plaques",
-   "summary": "In mice, raising levels of a single protein led the brain's support cells to remove existing Alzheimer's-related plaques.",
-   "why": "Promising but only in mice, so human benefit is distant.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "Global",
-   "published": "2026-12-21T12:31:27Z",
-   "continent": "Global",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Potenciar una sola proteïna ajuda els cervells de ratolí a eliminar les plaques d'Alzheimer",
-     "summary": "En ratolins, l'augment dels nivells d'una sola proteïna va fer que les cèl·lules de suport del cervell eliminessin les plaques existents relacionades amb l'Alzheimer.",
-     "why": "Prometedor però només en ratolins, de manera que el benefici per a les persones encara és lluny."
-    },
-    "fr": {
-     "title": "Booster une seule protéine aide le cerveau de souris à éliminer les plaques d'Alzheimer",
-     "summary": "Chez la souris, l'augmentation du taux d'une seule protéine a conduit les cellules de soutien du cerveau à éliminer les plaques existantes liées à la maladie d'Alzheimer.",
-     "why": "Prometteur, mais uniquement chez la souris ; le bénéfice pour l'humain reste lointain."
-    },
-    "ru": {
-     "title": "Повышение уровня одного белка помогает мозгу мышей очищаться от бляшек Альцгеймера",
-     "summary": "У мышей повышение уровня одного белка заставило клетки поддержки мозга удалять существующие бляшки, связанные с болезнью Альцгеймера.",
-     "why": "Перспективно, но пока только на мышах, поэтому польза для людей пока далека."
-    }
-   }
-  },
-  {
-   "id": "gnn-canberra-man-recycles-million-cans",
-   "title": "Canberra man recycles over one million cans and bottles for charity",
-   "summary": "Ryan Gilligan, a non-verbal autistic man in Canberra, has recycled more than a million containers through his social enterprise RecycleAbilities, raising about $32,000 for charity.",
-   "why": "Employment, recycling and charity gains from one community enterprise.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
-   "score": 7,
-   "category": "Society",
-   "region": "Canberra, Australia",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "Oceania",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Un home de Canberra recicla més d'un milió de llaunes i ampolles per a una entitat benèfica",
-     "summary": "Ryan Gilligan, un home autista no verbal de Canberra, ha reciclat més d'un milió d'envasos a través de la seva empresa social RecycleAbilities i ha recaptat uns $32,000 per a una entitat benèfica.",
-     "why": "Ocupació, reciclatge i recaptació per a entitats benèfiques gràcies a una mateixa empresa comunitària."
-    },
-    "fr": {
-     "title": "Un habitant de Canberra a recyclé plus d'un million de canettes et de bouteilles au profit d'une œuvre caritative",
-     "summary": "Ryan Gilligan, un homme autiste non verbal de Canberra, a recyclé plus d'un million de contenants grâce à son entreprise sociale RecycleAbilities, collectant environ 32 000 $ au profit d'une association caritative.",
-     "why": "Emploi, recyclage et dons à une œuvre caritative grâce à une seule entreprise communautaire."
-    },
-    "ru": {
-     "title": "Житель Канберры переработал более миллиона банок и бутылок в пользу благотворительности",
-     "summary": "Райан Гиллиган, невербальный аутист из Канберры, переработал более миллиона емкостей через свое социальное предприятие RecycleAbilities и собрал около 32 000 $ для благотворительности.",
-     "why": "Трудоустройство, переработка отходов и благотворительные поступления благодаря одному общественному предприятию."
-    }
-   }
-  },
-  {
-   "id": "gnn-prague-children-drawings-christmas-lights",
-   "title": "Prague turns children's drawings into Christmas lights",
-   "summary": "Prague's third district now displays twelve festive light designs copied from kindergarten children's drawings, seven of them new this year.",
-   "why": "A charming local tradition with small but real community value.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Prague, Czechia",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "Europe",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Praga converteix els dibuixos dels infants en llums de Nadal",
-     "summary": "El tercer districte de Praga mostra ara dotze dissenys de llums festius copiats de dibuixos de nens i nenes de parvulari, set dels quals són nous aquest any.",
-     "why": "Una tradició local encantadora amb un valor comunitari petit però real."
-    },
-    "fr": {
-     "title": "Prague transforme les dessins d'enfants en illuminations de Noël",
-     "summary": "Le troisième arrondissement de Prague présente désormais douze motifs lumineux festifs, reproduits à partir de dessins d'enfants de maternelle, dont sept sont nouveaux cette année.",
-     "why": "Une tradition locale charmante, à la valeur communautaire modeste mais réelle."
-    },
-    "ru": {
-     "title": "Прага превращает детские рисунки в рождественские огни",
-     "summary": "Третий район Праги теперь демонстрирует двенадцать праздничных световых композиций, скопированных с рисунков детей из детского сада, семь из которых появились в этом году.",
-     "why": "Очаровательная местная традиция с небольшой, но реальной пользой для общины."
-    }
-   }
-  },
-  {
-   "id": "mb-thailand-million-rooftop-solar-push",
-   "title": "Thailand aims for a million rooftop solar homes within a year",
-   "summary": "Thailand's 50 billion baht People's Solar programme targets rooftop solar on a million households and 10 GW, though cost and other constraints may slow it.",
-   "why": "Large clean-energy goal, but delivery is uncertain.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
-   "score": 6,
-   "category": "Energy",
-   "region": "Thailand",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Tailàndia es proposa tenir un milió de llars amb energia solar a la teulada en un any",
-     "summary": "El programa «People's Solar» de Tailàndia, dotat amb 50.000 milions de baht, té com a objectiu instal·lar energia solar a les teulades d'un milió de llars i arribar a 10 GW, tot i que el cost i altres limitacions poden alentir-lo.",
-     "why": "Un objectiu gran d'energia neta, però la seva realització és incerta."
-    },
-    "fr": {
-     "title": "La Thaïlande vise un million de foyers équipés de panneaux solaires en toiture en un an",
-     "summary": "Le programme « People's Solar » de la Thaïlande, doté de 50 milliards de bahts, vise des panneaux solaires en toiture sur un million de foyers et 10 GW, mais le coût et d'autres contraintes pourraient ralentir sa mise en œuvre.",
-     "why": "Un objectif énergétique propre ambitieux, mais dont la réalisation est incertaine."
-    },
-    "ru": {
-     "title": "Таиланд нацелился на установку солнечных крыш в миллионе домов в течение года",
-     "summary": "Программа «People's Solar» Таиланда, на которую выделено 50 млрд бат, предусматривает установку солнечных панелей на крышах миллиона домохозяйств и мощность 10 ГВт, однако стоимость и другие ограничения могут замедлить ее реализацию.",
-     "why": "Крупная цель в сфере чистой энергетики, но ее выполнение под вопросом."
-    }
-   }
-  },
-  {
-   "id": "mb-taiwan-forest-grandma-runs-to-save-woodland",
-   "title": "Taiwan's 83-year-old 'Forest Grandma' runs for council to protect woodland",
-   "summary": "A former factory worker is standing for a Kaohsiung City Council seat to defend the 154-hectare Ciaotou Woodland from a government development plan.",
-   "why": "Local grassroots conservation effort with an uncertain outcome.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Kaohsiung, Taiwan",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "La «àvia del bosc» de Taiwan, de 83 anys, es presenta al consell municipal per salvar un bosc urbà",
-     "summary": "Una antiga treballadora de fàbrica es presenta a un escó del Consell Municipal de la ciutat de Kaohsiung per defensar el bosc de Ciaotou, de 154 hectàrees, d'un pla de desenvolupament del govern.",
-     "why": "Iniciativa de conservació de base local amb un resultat incert."
-    },
-    "fr": {
-     "title": "« Grand-mère de la forêt » à Taïwan, 83 ans, se présente aux élections municipales pour protéger un bois urbain",
-     "summary": "Ancienne ouvrière d'usine, elle se présente à un siège du conseil municipal de Kaohsiung pour défendre les 154 hectares du bois de Ciaotou contre un projet d'aménagement du gouvernement.",
-     "why": "Effort local de conservation dont l'issue est incertaine."
-    },
-    "ru": {
-     "title": "83-летняя «бабушка-лес» с Тайваня баллотируется в городской совет, чтобы защитить лесной массив",
-     "summary": "Бывшая работница фабрики баллотируется на место в городском совете Гаосюна, чтобы защитить 154-гектарный лесной массив Цяотоу от плана развития, предложенного властями.",
-     "why": "Местная общественная инициатива по охране природы с неопределенным результатом."
-    }
-   }
-  },
-  {
-   "id": "tbi-veena-devi-momsmade-thekua-business",
-   "title": "Bihar woman grows home snack-making into a Rs 75 crore business",
-   "summary": "Veena Devi, 49, built the MomsMade brand from family-recipe orders for traditional snacks like thekua and gujiya; the article says it now reaches about 3 lakh households.",
-   "why": "Entrepreneurship story with local economic benefit.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
-   "score": 6,
-   "category": "Society",
-   "region": "Bihar, India",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Una dona de Bihar converteix la preparació de llaminadures a casa en un negoci de 75 crore de rupies",
-     "summary": "Veena Devi, de 49 anys, ha construït la marca MomsMade a partir de comandes de llaminadures tradicionals amb receptes familiars, com el thekua i el gujiya; segons l'article, ara arriba a unes 300.000 llars.",
-     "why": "Història d'emprenedoria amb un benefici econòmic local."
-    },
-    "fr": {
-     "title": "Une femme du Bihar transforme la préparation de snacks à domicile en une entreprise de 75 crore de roupies",
-     "summary": "Veena Devi, 49 ans, a bâti la marque MomsMade à partir de commandes de snacks traditionnels, comme le thekua et le gujiya, préparés selon des recettes familiales ; selon l'article, la marque touche désormais 300 000 foyers.",
-     "why": "Histoire d'entrepreneuriat ayant un effet économique local."
-    },
-    "ru": {
-     "title": "Женщина из Бихара превратила домашнее приготовление закусок в бизнес на 75 крор рупий",
-     "summary": "Вина Деви, 49 лет, создала бренд MomsMade на основе заказов традиционных закусок, тхекуа и гуджии, по семейным рецептам; по данным статьи, сейчас он охватывает около 300 000 домохозяйств.",
-     "why": "История предпринимательства с местным экономическим эффектом."
-    }
-   }
-  },
-  {
-   "id": "tbi-nellore-four-visits-land-dispute-initiative",
-   "title": "Nellore district officials resolve land disputes village by village",
-   "summary": "Under the 'One Month, One Village, Four Visits' initiative, officials revisit villages to register, verify and settle land grievances; 26 of 110 villages are now problem-free.",
-   "why": "Practical governance improvement, still partial coverage.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/governance/ias-officer-nellore-land-dispute-resolution-four-visits-village-initiative-12933535",
-   "score": 7,
-   "category": "Society",
-   "region": "Nellore, India",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-22T05:12:03Z",
-   "i18n": {
-    "ca": {
-     "title": "Els funcionaris del districte de Nellore resolen els conflictes de terres poble a poble",
-     "summary": "Amb la iniciativa «Un mes, un poble, quatre visites», els funcionaris tornen als pobles per registrar, verificar i resoldre les queixes sobre terres; 26 dels 110 pobles ja estan lliures de problemes.",
-     "why": "Millora pràctica de la governança, amb una cobertura encara parcial."
-    },
-    "fr": {
-     "title": "Les fonctionnaires du district de Nellore règlent les litiges fonciers village par village",
-     "summary": "Dans le cadre de l'initiative « Un mois, un village, quatre visites », les fonctionnaires reviennent dans les villages pour enregistrer, vérifier et régler les litiges fonciers ; 26 des 110 villages sont désormais sans problème.",
-     "why": "Amélioration concrète de la gouvernance, mais couverture encore partielle."
-    },
-    "ru": {
-     "title": "Чиновники округа Неллор урегулируют земельные споры деревня за деревней",
-     "summary": "В рамках инициативы «Один месяц, одна деревня, четыре визита» чиновники возвращаются в деревни, чтобы зарегистрировать, проверить и урегулировать земельные жалобы; 26 из 110 деревень уже не имеют проблем.",
-     "why": "Практическое улучшение госуправления, но охват пока частичный."
-    }
-   }
-  },
-  {
-   "id": "gnn-floating-solar-ohio-water-plant",
-   "title": "Floating solar array powers Ohio water treatment plant",
-   "summary": "An Ohio city installed a 2-megawatt floating solar array on a reservoir to power its water utility operations.",
-   "why": "Practical clean energy that also saves land.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-   "score": 6,
-   "category": "Energy",
-   "region": "Ohio, USA",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Una instal·lació solar flotant alimenta una planta de tractament d'aigua a Ohio",
-     "summary": "Una ciutat d'Ohio ha instal·lat una matriu solar flotant de 2 megawatts sobre un embassament per alimentar les operacions de la seva empresa d'aigua.",
-     "why": "Energia neta pràctica que a més estalvia terreny."
-    },
-    "fr": {
-     "title": "Un champ solaire flottant alimente une station de traitement d'eau dans l'Ohio",
-     "summary": "Une ville de l'Ohio a installé un champ solaire flottant de 2 mégawatts sur un réservoir pour alimenter les activités de son service des eaux.",
-     "why": "Énergie propre et concrète, qui permet aussi d'économiser du foncier."
-    },
-    "ru": {
-     "title": "Плавучая солнечная электростанция питает водоочистную станцию в Огайо",
-     "summary": "Город в Огайо установил плавающую солнечную батарею мощностью 2 мегаватта на водохранилище, чтобы обеспечивать работу своей водопроводной службы.",
-     "why": "Практичная возобновляемая энергетика, которая также позволяет сберечь землю."
-    }
-   }
-  },
-  {
-   "id": "gnn-sao-paulo-barber-hairpieces-children",
-   "title": "São Paulo barber makes hairpieces for injured children",
-   "summary": "A barber in São Paulo has spent nine years making custom hair prostheses for children affected by burns and other injuries, helping over 200 so far.",
-   "why": "Direct, lasting benefit for hundreds of children.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
-   "score": 7,
-   "category": "Society",
-   "region": "São Paulo, Brazil",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Un barber de São Paulo fa perruques per a nens ferits",
-     "summary": "Un barber de São Paulo porta nou anys fabricant pròtesis capil·lars a mida per a nens afectats per cremades i altres lesions, i fins ara n'ha ajudat més de 200.",
-     "why": "Benefici directe i duradora per a centenars de nens."
-    },
-    "fr": {
-     "title": "Un coiffeur de São Paulo fabrique des prothèses capillaires pour des enfants blessés",
-     "summary": "Un coiffeur de São Paulo fabrique depuis neuf ans des prothèses capillaires sur mesure pour des enfants victimes de brûlures et d'autres blessures, et en a déjà aidé plus de 200.",
-     "why": "Bénéfice direct et durable pour des centaines d'enfants."
-    },
-    "ru": {
-     "title": "Парикмахер из Сан-Паулу делает накладные волосы для детей, пострадавших от травм",
-     "summary": "Парикмахер из Сан-Паулу уже девять лет изготавливает индивидуальные волосяные протезы для детей, получивших ожоги и другие травмы, и уже помог более чем 200 детям.",
-     "why": "Прямая и долгосрочная польза для сотен детей."
-    }
-   }
-  },
-  {
-   "id": "rtbc-bogota-streets-paint-plants",
-   "title": "Bogotá makes dangerous junctions safer with paint and plants",
-   "summary": "Residents in Bogotá's San Felipe neighbourhood report a once-dangerous junction is now safer after a low-cost street redesign using paint and planters.",
-   "why": "Cheap, replicable road-safety fix for a community.",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-   "score": 7,
-   "category": "Society",
-   "region": "Bogotá, Colombia",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "South America",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Bogotà fa més segurs els perillosos encreuaments amb pintura i plantes",
-     "summary": "Els veïns del barri de San Felipe, a Bogotà, afirmen que un encreuament abans perillós és ara més segur després d'una reforma viària de baix cost amb pintura i jardineres.",
-     "why": "Solució barata i replicable per a la seguretat viària d'una comunitat."
-    },
-    "fr": {
-     "title": "À Bogota, de la peinture et des plantes rendent des carrefours dangereux plus sûrs",
-     "summary": "Les habitants du quartier de San Felipe, à Bogota, affirment qu'un carrefour autrefois dangereux est désormais plus sûr grâce à un réaménagement de rue peu coûteux utilisant de la peinture et des bacs à plantes.",
-     "why": "Solution peu coûteuse et reproductible pour la sécurité routière d'une communauté."
-    },
-    "ru": {
-     "title": "Богота делает опасные перекрестки безопаснее с помощью краски и растений",
-     "summary": "Жители района Сан-Фелипе в Боготе утверждают, что некогда опасный перекресток стал безопаснее после недорогой перепланировки улицы с использованием краски и цветочных кашпо.",
-     "why": "Дешевое и легко тиражируемое решение для безопасности дорожного движения в общине."
-    }
-   }
-  },
-  {
-   "id": "an-libyan-students-return-teachers-strike-ends",
-   "title": "Libyan students return to class as teachers' strike ends",
-   "summary": "Students across Libya went back to classrooms after a months-long nationwide teachers' strike came to an end.",
-   "why": "Schooling resumes for many children after a long disruption.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/21/libyan-students-return-to-class-after-teachers-strike-ends/",
-   "score": 6,
-   "category": "Society",
-   "region": "Libya",
-   "published": "2026-12-21T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Els alumnes de Líbia tornen a classe quan acaba la vaga de mestres",
-     "summary": "Els alumnes de tot Líbia han tornat a les aules després que acabés una vaga nacional de mestres que va durar mesos.",
-     "why": "La escolarització es reprèn per a molts nens després d'una llarga interrupció."
-    },
-    "fr": {
-     "title": "Les élèves libyens retournent en classe après la fin de la grève des enseignants",
-     "summary": "Les élèves de toute la Libye ont repris le chemin de l'école après la fin d'une grève nationale des enseignants qui avait duré plusieurs mois.",
-     "why": "La scolarité reprend pour de nombreux enfants après une longue interruption."
-    },
-    "ru": {
-     "title": "Школьники Ливии вернулись к занятиям после окончания забастовки учителей",
-     "summary": "Школьники по всей Ливии вернулись в классы после окончания общенациональной забастовки учителей, которая длилась несколько месяцев.",
-     "why": "Обучение возобновляется для многих детей после долгого перерыва."
     }
    }
   }
