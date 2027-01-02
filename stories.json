@@ -1,19 +1,330 @@
 {
- "updated": "2027-01-01T05:12:11Z",
+ "updated": "2027-01-02T05:12:14Z",
  "sources": [
+  "Positive News",
   "Good News Network",
   "Reasons to be Cheerful",
   "ScienceDaily",
   "Mongabay",
   "The Better India",
-  "Africanews",
   "Anthropocene Magazine",
-  "Grist"
+  "Grist",
+  "Africanews"
  ],
- "count": 134,
- "last_run": "run-20270101T0512Z.json",
- "note": "15 new, 44 skipped, 15 pruned, 0 translations added, failed feeds: The Optimist Daily",
+ "count": 136,
+ "last_run": "run-20270102T0512Z.json",
+ "note": "15 new, 44 skipped, 13 pruned, 0 translations added, failed feeds: The Optimist Daily",
  "stories": [
+  {
+   "id": "gnn-evanescence-raises-over-500-000-for-charity-on-tou",
+   "title": "Evanescence raises over $500,000 for charity on tour",
+   "summary": "Rock band Evanescence and its fans raised more than $500,000 for charity on the 2026 tour, through a donation from each ticket sold.",
+   "why": "Charity money raised, modest scale.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+   "score": 6,
+   "category": "Culture",
+   "region": "United States",
+   "published": "2027-01-01T17:30:40Z",
+   "continent": "North America",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Evanescence recapta més de 500.000 dòlars per a obres benèfiques durant la gira",
+     "summary": "La banda de rock Evanescence i els seus seguidors han recaptat més de 500.000 dòlars per a obres benèfiques durant la gira del 2026, mitjançant una donació per cada entrada venuda.",
+     "why": "Diners recaptats per a obres benèfiques, d'abast modest."
+    },
+    "fr": {
+     "title": "Evanescence récolte plus de 500 000 dollars pour des associations pendant sa tournée",
+     "summary": "Le groupe de rock Evanescence et ses fans ont récolté plus de 500 000 dollars au profit d'associations lors de la tournée 2026, grâce à un don pour chaque billet vendu.",
+     "why": "Fonds collectés pour des associations, à une échelle modeste."
+    },
+    "ru": {
+     "title": "Evanescence собрала более 500 000 долларов на благотворительность во время тура",
+     "summary": "Рок-группа Evanescence и её фанаты собрали более 500 000 долларов на благотворительность во время тура 2026 года; на каждый проданный билет делалось пожертвование.",
+     "why": "Собраны деньги на благотворительность, масштаб умеренный."
+    }
+   }
+  },
+  {
+   "id": "gnn-teen-leads-repair-of-a-136-year-old-church-organ",
+   "title": "Teen leads repair of a 136-year-old church organ",
+   "summary": "A self-taught 16-year-old helped restore a 136-year-old organ at a Methodist church in Bell Buckle, Tennessee.",
+   "why": "Nice community project, local in scope.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "score": 6,
+   "category": "Culture",
+   "region": "Tennessee, United States",
+   "published": "2027-01-01T14:00:39Z",
+   "continent": "North America",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un adolescent encapçala la restauració d'un orgue d'església de 136 anys",
+     "summary": "Un adolescent de 16 anys autodidacta va ajudar a restaurar un orgue de 136 anys d'una església metodista de Bell Buckle, a Tennessee.",
+     "why": "Bon projecte comunitari, d'abast local."
+    },
+    "fr": {
+     "title": "Un adolescent dirige la restauration d'un orgue d'église vieux de 136 ans",
+     "summary": "Un jeune autodidacte de 16 ans a contribué à restaurer un orgue de 136 ans dans une église méthodiste de Bell Buckle, dans le Tennessee.",
+     "why": "Beau projet communautaire, à portée locale."
+    },
+    "ru": {
+     "title": "Подросток возглавил ремонт 136-летнего церковного органа",
+     "summary": "Самоучка 16 лет помог отреставрировать 136-летний орган в методистской церкви в Белл-Баклу, штат Теннесси.",
+     "why": "Хороший общественный проект, локального масштаба."
+    }
+   }
+  },
+  {
+   "id": "tbi-two-friends-build-a-bamboo-business-to-replace-pla",
+   "title": "Two friends build a bamboo business to replace plastic",
+   "summary": "Bamboo Anna, started by two friends in Banswara, Rajasthan, makes bamboo alternatives to plastic products and has grown substantially in five years.",
+   "why": "Good for a community and local environment.",
+   "source": "The Better India",
+   "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
+   "score": 6,
+   "category": "Environment",
+   "region": "Rajasthan, India",
+   "published": "2027-01-01T12:00:37Z",
+   "continent": "Asia",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Dos amics creen un negoci de bambú per substituir el plàstic",
+     "summary": "Bamboo Anna, iniciada per dos amics a Banswara, Rajasthan, fabrica alternatives de bambú als productes de plàstic i ha crescut de manera considerable en cinc anys.",
+     "why": "Beneficiós per a la comunitat i el medi ambient local."
+    },
+    "fr": {
+     "title": "Deux amis créent une entreprise de bambou pour remplacer le plastique",
+     "summary": "Bamboo Anna, fondée par deux amis à Banswara, au Rajasthan, fabrique des alternatives en bambou aux produits en plastique et a fortement grandi en cinq ans.",
+     "why": "Bénéfique pour la communauté et l'environnement local."
+    },
+    "ru": {
+     "title": "Два друга создали бизнес на бамбуке, чтобы заменить пластик",
+     "summary": "Bamboo Anna, основанная двумя друзьями в Бансваре, штат Раджастан, производит бамбуковые альтернативы пластиковым изделиям и за пять лет значительно выросла.",
+     "why": "Полезно для местной общины и окружающей среды."
+    }
+   }
+  },
+  {
+   "id": "gnn-students-homemade-sailboat-crosses-the-atlantic-to",
+   "title": "Students' homemade sailboat crosses the Atlantic to England",
+   "summary": "A small sailboat built by North Carolina middle schoolers drifted across the ocean over 197 days and was found in England.",
+   "why": "Fun educational project with little wider impact.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+   "score": 6,
+   "category": "Science",
+   "region": "North Atlantic",
+   "published": "2027-01-01T12:00:17Z",
+   "continent": "Global",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "La barca de vela feta a casa per estudiants travessa l'Atlàntic fins a Anglaterra",
+     "summary": "Una petita barca de vela construïda per alumnes de secundària de Carolina del Nord va derivar a través de l'oceà durant 197 dies i va ser trobada a Anglaterra.",
+     "why": "Projecte educatiu divertit amb poc impacte més ample."
+    },
+    "fr": {
+     "title": "Un voilier artisanal conçu par des élèves traverse l'Atlantique jusqu'en Angleterre",
+     "summary": "Un petit voilier construit par des collégiens de Caroline du Nord a dérivé sur l'océan pendant 197 jours avant d'être retrouvé en Angleterre.",
+     "why": "Projet éducatif amusant, sans grand impact au-delà."
+    },
+    "ru": {
+     "title": "Самодельная лодка школьников пересекла Атлантику и добралась до Англии",
+     "summary": "Маленькая парусная лодка, построенная учениками средней школы из Северной Каролины, дрейфовала через океан 197 дней и была найдена в Англии.",
+     "why": "Увлекательный образовательный проект с небольшим широким эффектом."
+    }
+   }
+  },
+  {
+   "id": "mb-georgia-protects-spawning-grounds-of-black-sea-stu",
+   "title": "Georgia protects spawning grounds of Black Sea sturgeon",
+   "summary": "Georgia created a 554-hectare reserve on the Rioni River to protect critically endangered sturgeon that spawn there.",
+   "why": "Concrete protection for a critically endangered species.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+   "score": 8,
+   "category": "Animals",
+   "region": "Georgia",
+   "published": "2027-01-01T11:36:03Z",
+   "continent": "Europe",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Geòrgia protegeix les zones de freza de l'esturió del mar Negre",
+     "summary": "Geòrgia ha creat una reserva de 554 hectàrees al riu Rioni per protegir l'esturió del mar Negre, una espècie en perill crític d'extinció que hi fa la freza.",
+     "why": "Protecció concreta per a una espècie en perill crític."
+    },
+    "fr": {
+     "title": "La Géorgie protège les frayères de l'esturgeon de la mer Noire",
+     "summary": "La Géorgie a créé une réserve de 554 hectares sur le fleuve Rioni pour protéger l'esturgeon de la mer Noire, une espèce en danger critique d'extinction qui s'y reproduit.",
+     "why": "Protection concrète pour une espèce en danger critique."
+    },
+    "ru": {
+     "title": "Грузия защитила места нереста черноморского осетра",
+     "summary": "Грузия создала заказник площадью 554 гектара на реке Риони для защиты черноморского осетра, находящегося под угрозой исчезновения, который нерестится там.",
+     "why": "Конкретная защита для вида, находящегося под критической угрозой."
+    }
+   }
+  },
+  {
+   "id": "rtbc-high-school-programs-train-teens-as-doulas",
+   "title": "High school programs train teens as doulas",
+   "summary": "Programs in Arkansas and Maine train students as doulas, giving birthing parents emotional and physical support and introducing teens to health careers.",
+   "why": "Community-level benefit to parents and students.",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+   "score": 7,
+   "category": "Health",
+   "region": "Arkansas and Maine, United States",
+   "published": "2027-01-01T08:00:33Z",
+   "continent": "North America",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Programes d'instituts formen adolescents com a doules",
+     "summary": "Programes a Arkansas i Maine formen estudiants com a doules, que ofereixen suport emocional i físic a les persones que donen a llum i introdueixen els joves en carreres sanitàries.",
+     "why": "Benefici a escala comunitària per a families i estudiants."
+    },
+    "fr": {
+     "title": "Des programmes de lycée forment des adolescents au métier de doula",
+     "summary": "Des programmes menés en Arkansas et dans le Maine forment des élèves au métier de doula, offrant un soutien émotionnel et physique aux parents qui accouchent et initiant les adolescents aux carrières de la santé.",
+     "why": "Bénéfice à l'échelle communautaire pour les parents et les élèves."
+    },
+    "ru": {
+     "title": "Школьные программы готовят подростков к работе доул",
+     "summary": "Программы в штатах Арканзас и Мэн готовят школьников к работе доул, которые оказывают эмоциональную и физическую поддержку роженицам, и знакомят подростков с карьерой в здравоохранении.",
+     "why": "Польза на уровне сообщества для родителей и учеников."
+    }
+   }
+  },
+  {
+   "id": "mb-comoros-farmers-choose-trees-as-reforestation-take",
+   "title": "Comoros farmers choose trees as reforestation takes root",
+   "summary": "A nonprofit has worked with over 6,000 farmers on Anjouan to plant about 388,000 trees, letting farmers pick the species.",
+   "why": "Community-led restoration with real numbers.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+   "score": 7,
+   "category": "Environment",
+   "region": "Comoros",
+   "published": "2027-01-01T01:56:32Z",
+   "continent": "Africa",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "A les Comores, els agricultors trien els arbres per a la reforestació",
+     "summary": "Una organització sense ànim de lucre ha treballat amb més de 6.000 agricultors d'Anjouan per plantar unes 388.000 arbres, deixant que els agricultors triïn les espècies.",
+     "why": "Restauració liderada per la comunitat, amb xifres reals."
+    },
+    "fr": {
+     "title": "Aux Comores, les agriculteurs choisissent les arbres pour la reforestation",
+     "summary": "Une association à but non lucratif a travaillé avec plus de 6 000 agriculteurs d'Anjouan pour planter environ 388 000 arbres, les agriculteurs choisissant les essences.",
+     "why": "Restauration menée par la communauté, avec des chiffres concrets."
+    },
+    "ru": {
+     "title": "На Коморских островах фермеры сами выбирают деревья для лесовосстановления",
+     "summary": "Некоммерческая организация работает с более чем 6000 фермеров на острове Анжуан и помогла посадить около 388 000 деревьев; фермеры сами выбирают виды.",
+     "why": "Восстановление природы под руководством местного сообщества, с реальными цифрами."
+    }
+   }
+  },
+  {
+   "id": "mb-indonesia-drafts-producer-responsibility-rules-for",
+   "title": "Indonesia drafts producer responsibility rules for packaging waste",
+   "summary": "Indonesia is drafting rules making companies manage their packaging waste, which could boost reuse, though recycling remains the priority.",
+   "why": "Policy still in draft, so benefits are not yet delivered.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+   "score": 5,
+   "category": "Environment",
+   "region": "Indonesia",
+   "published": "2027-01-01T01:37:52Z",
+   "continent": "Asia",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Indonèsia elabora normes de responsabilitat dels productors per als residus d'envasos",
+     "summary": "Indonèsia redacta normes que obliguen les empreses a gestionar els seus residus d'envasos, cosa que podria impulsar la reutilització, tot i que el reciclatge continua sent la prioritat.",
+     "why": "La política encara és un esborrany, de manera que els beneficis encara no s'han materialitzat."
+    },
+    "fr": {
+     "title": "L'Indonésie prépare des règles de responsabilité élargie des producteurs pour les déchets d'emballages",
+     "summary": "L'Indonésie élabore des règles obligeant les entreprises à gérer leurs déchets d'emballages, ce qui pourrait favoriser la réutilisation, même si le recyclage reste la priorité.",
+     "why": "La politique est encore en projet, donc ses bénéfices ne sont pas encore effectifs."
+    },
+    "ru": {
+     "title": "Индонезия разрабатывает правила ответственности производителей за отходы упаковки",
+     "summary": "Индонезия готовит нормы, обязывающие компании управлять своими отходами упаковки, что может стимулировать повторное использование, хотя переработка остаётся приоритетом.",
+     "why": "Политика пока в стадии проекта, поэтому выгоды ещё не получены."
+    }
+   }
+  },
+  {
+   "id": "sd-snake-like-amphibian-found-in-brazil-identified-as",
+   "title": "Snake-like amphibian found in Brazil identified as new species",
+   "summary": "A mostly underground, snake-like amphibian kept in collections for over 120 years has been identified as a new species in Brazil.",
+   "why": "Adds to knowledge of biodiversity.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+   "score": 5,
+   "category": "Animals",
+   "region": "Brazil",
+   "published": "2026-12-31T14:48:01Z",
+   "continent": "South America",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un amfibi semblant a una serp trobat al Brasil és identificat com a espècie nova",
+     "summary": "Un amfibi semblant a una serp, en gran part subterrani, que es conservava en col·leccions des de fa més de 120 anys, ha estat identificat com a espècie nova al Brasil.",
+     "why": "Amplia el coneixement de la biodiversitat."
+    },
+    "fr": {
+     "title": "Un amphibien ressemblant à un serpent découvert au Brésil est identifié comme une nouvelle espèce",
+     "summary": "Un amphibien ressemblant à un serpent, vivant en grande partie sous terre, conservé dans des collections depuis plus de 120 ans, a été identifié comme une nouvelle espèce au Brésil.",
+     "why": "Enrichit les connaissances sur la biodiversité."
+    },
+    "ru": {
+     "title": "Найденная в Бразилии земноводная, похожая на змею, оказалась новым видом",
+     "summary": "Почти подземное земноводное, похожее на змею, хранившееся в коллекциях более 120 лет, определено как новый вид из Бразилии.",
+     "why": "Расширяет знания о биоразнообразии."
+    }
+   }
+  },
+  {
+   "id": "gnn-trail-of-hot-dogs-helps-bring-lost-dog-home",
+   "title": "Trail of hot dogs helps bring lost dog home",
+   "summary": "A dog lost in the Adirondacks was found after a three-week search that included a trail of hot dogs laid by rescuers.",
+   "why": "Happy outcome for one family and pet.",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+   "score": 6,
+   "category": "Animals",
+   "region": "New York, United States",
+   "published": "2026-12-31T12:30:33Z",
+   "continent": "North America",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Un rastre de salsitxes ajuda a tornar a casa un gos perdut",
+     "summary": "Un gos perdut als Adirondacks va ser trobat després d'una cerca de tres setmanes, en què els rescatadors van fer un rastre de salsitxes.",
+     "why": "Final feliç per a una família i la seva mascota."
+    },
+    "fr": {
+     "title": "Une traînée de hot-dogs aide à ramener un chien perdu à la maison",
+     "summary": "Un chien perdu dans les Adirondacks a été retrouvé après une recherche de trois semaines, au cours de laquelle les sauveteurs ont disposé une traînée de hot-dogs.",
+     "why": "Issue heureuse pour une famille et son animal."
+    },
+    "ru": {
+     "title": "След из хот-догов помог вернуть домой потерявшуюся собаку",
+     "summary": "Собака, потерявшаяся в горах Адирондак, была найдена после трёхнедельных поисков, в ходе которых спасатели выложили след из хот-догов.",
+     "why": "Счастливый исход для одной семьи и их питомца."
+    }
+   }
+  },
   {
    "id": "gnn-cape-flower-landowners",
    "title": "Private landowners volunteer land to protect South Africa's Cape flora",
@@ -325,6 +636,99 @@
    }
   },
   {
+   "id": "sd-researchers-decode-how-plants-make-a-rare-anticanc",
+   "title": "Researchers decode how plants make a rare anticancer compound",
+   "summary": "Scientists worked out how plants produce mitraphylline, a rare compound with anticancer and anti-inflammatory properties, which could help make it at scale.",
+   "why": "Early-stage research; no treatment yet.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+   "score": 6,
+   "category": "Science",
+   "region": "Global",
+   "published": "2026-12-31T10:27:35Z",
+   "continent": "Global",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Investigadors descobreixen com les plantes produeixen un compost anticancerós poc comú",
+     "summary": "Els científics han determinat com les plantes produeixen la mitrafil·lina, un compost poc comú amb propietats anticancerígenes i antiinflamatòries, cosa que podria ajudar a produir-lo a gran escala.",
+     "why": "Recerca en fase inicial; encara no hi ha tractament."
+    },
+    "fr": {
+     "title": "Des chercheurs décryptent comment les plantes produisent un composé anticancéreux rare",
+     "summary": "Des scientifiques ont déterminé comment les plantes produisent la mitraphylline, un composé rare aux propriétés anticancéreuses et anti-inflammatoires, ce qui pourrait faciliter sa production à grande échelle.",
+     "why": "Recherche à un stade précoce ; pas encore de traitement."
+    },
+    "ru": {
+     "title": "Учёные расшифровали, как растения производят редкое противораковое соединение",
+     "summary": "Исследователи выяснили, как растения синтезируют митрафиллин, редкое соединение с противораковыми и противовоспалительными свойствами, что может помочь наладить его производство в промышленных масштабах.",
+     "why": "Ранний этап исследований; лечения пока нет."
+    }
+   }
+  },
+  {
+   "id": "sd-unusual-crocodile-relatives-dominated-australasia",
+   "title": "Unusual crocodile relatives dominated Australasia for 50 million years",
+   "summary": "A family of crocodilians, including aquatic predators, dwarf island forms and land dwellers, ruled Australasia for 50 million years before disappearing.",
+   "why": "Fossil history; neutral but interesting.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Australia",
+   "published": "2026-12-31T09:07:41Z",
+   "continent": "Oceania",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Uns parents inusuals dels cocodrils van dominar Austràlasia durant 50 milions d'anys",
+     "summary": "Una família de crocodilians, que incloïa depredadors aquàtics, formes insulars nanes i espècies terrestres, va regnar a Austràlasia durant 50 milions d'anys abans de desaparèixer.",
+     "why": "Història fòssil; neutral però interessant."
+    },
+    "fr": {
+     "title": "D'étranges cousins des crocodiles ont dominé l'Australasie pendant 50 millions d'années",
+     "summary": "Une famille de crocodiliens, comprenant des prédateurs aquatiques, des formes insulaires naines et des espèces terrestres, a régné sur l'Australasie pendant 50 millions d'années avant de disparaître.",
+     "why": "Histoire fossile ; neutre mais intéressante."
+    },
+    "ru": {
+     "title": "Необычные родственники крокодилов властвовали в Австралазии 50 миллионов лет",
+     "summary": "Семейство крокодиловых, включавшее водных хищников, карликовые островные формы и наземных животных, господствовало в Австралазии 50 миллионов лет, прежде чем исчезнуть.",
+     "why": "История ископаемых; нейтрально, но интересно."
+    }
+   }
+  },
+  {
+   "id": "sd-new-dna-molecules-may-help-identify-aging-zombie-c",
+   "title": "New DNA molecules may help identify aging 'zombie cells'",
+   "summary": "Researchers found rare DNA molecules that can identify senescent cells linked to aging and disease, which could aid future treatments.",
+   "why": "Promising but early lab result.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+   "score": 6,
+   "category": "Health",
+   "region": "Global",
+   "published": "2026-12-31T04:05:50Z",
+   "continent": "Global",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Noves molècules d'ADN podrien ajudar a identificar les «cèl·lules zombi» de l'envelliment",
+     "summary": "Investigadors han trobat molècules d'ADN poc comunes que poden identificar les cèl·lules senescents, vinculades a l'envelliment i a malalties, cosa que podria ajudar en futurs tractaments.",
+     "why": "Resultat de laboratori prometedor però encara preliminar."
+    },
+    "fr": {
+     "title": "De nouvelles molécules d'ADN pourraient aider à repérer les « cellules zombies » liées au vieillissement",
+     "summary": "Des chercheurs ont découvert des molécules d'ADN rares capables d'identifier les cellules sénescentes, liées au vieillissement et à certaines maladies, ce qui pourrait faciliter de futurs traitements.",
+     "why": "Résultat de laboratoire prometteur mais précoce."
+    },
+    "ru": {
+     "title": "Новые молекулы ДНК могут помочь выявлять «клетки-зомби», связанные со старением",
+     "summary": "Учёные обнаружили редкие молекулы ДНК, которые позволяют выявлять сенесцентные клетки, связанные со старением и болезнями, что может помочь в будущих методах лечения.",
+     "why": "Перспективный, но ранний результат лабораторных исследований."
+    }
+   }
+  },
+  {
    "id": "tbi-kutch-soof-embroidery-business",
    "title": "Kutch artisan turns Soof embroidery into a Rs 12 lakh business",
    "summary": "Laxmi Puwar, who left school after Class 7, built a thriving business from the Soof embroidery she learned at home, supporting traditional craft.",
@@ -414,6 +818,37 @@
      "title": "Арабских каракалов вновь выпустили в природу в заповеднике Саудовской Аравии",
      "summary": "В королевском заповеднике Саудовской Аравии выпустили двух арабских каракалов — первая реинтродукция хищника в стране в рамках программы восстановления пустынной природы.",
      "why": "Редкий хищник возвращается в свой ареал, хотя пока речь идёт всего о двух животных."
+    }
+   }
+  },
+  {
+   "id": "sd-microbes-could-survive-just-below-the-martian-surf",
+   "title": "Microbes could survive just below the Martian surface",
+   "summary": "Research suggests microbes could live millimeters below Mars' surface by drawing water from the air and staying dormant most of the time.",
+   "why": "Interesting but theoretical finding.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "score": 5,
+   "category": "Science",
+   "region": "Space",
+   "published": "2026-12-30T15:49:22Z",
+   "continent": "Global",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Els microbis podrien sobreviure just per sota de la superfície de Mart",
+     "summary": "Una recerca suggereix que els microbis podrien viure a mil·límetres sota la superfície de Mart, extraient aigua de l'aire i romanent latents la major part del temps.",
+     "why": "Descobriment interessant però teòric."
+    },
+    "fr": {
+     "title": "Des microbes pourraient survivre juste sous la surface de Mars",
+     "summary": "Selon une étude, des microbes pourraient vivre à quelques millimètres sous la surface de Mars, en puisant l'eau de l'air et en restant en dormance la plupart du temps.",
+     "why": "Découverte intéressante mais théorique."
+    },
+    "ru": {
+     "title": "Микробы могли бы выжить чуть ниже поверхности Марса",
+     "summary": "Исследование показывает, что микробы могли бы жить на глубине в несколько миллиметров под поверхностью Марса, извлекая воду из воздуха и большую часть времени находясь в спящем состоянии.",
+     "why": "Интересный, но теоретический вывод."
     }
    }
   },
@@ -569,6 +1004,37 @@
      "title": "Экстракт из листьев клубники показывает перспективы в ранних исследованиях болезни Паркинсона",
      "summary": "Листья клубники содержат антиоксидантные полифенолы; в лабораторных экспериментах их экстракт улучшил движение и уменьшил повреждение нервных клеток.",
      "why": "Ранний лабораторный результат, пока не проверенный на людях."
+    }
+   }
+  },
+  {
+   "id": "an-russia-and-ukraine-to-exchange-700-prisoners-each",
+   "title": "Russia and Ukraine to exchange 700 prisoners each",
+   "summary": "Russia and Ukraine plan to swap 700 soldiers each over two days, ahead of a 48-hour New Year ceasefire.",
+   "why": "Relief for families, but the war continues.",
+   "source": "Africanews",
+   "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
+   "score": 6,
+   "category": "Society",
+   "region": "Russia and Ukraine",
+   "published": "2026-12-30T09:30:11Z",
+   "continent": "Europe",
+   "added": "2027-01-02T05:12:14Z",
+   "i18n": {
+    "ca": {
+     "title": "Rússia i Ucraïna intercanviaran 700 presoners cadascuna",
+     "summary": "Rússia i Ucraïna preveuen intercanviar 700 soldats cadascuna durant dos dies, abans d'un alto el foc de 48 hores per Cap d'Any.",
+     "why": "Alleujament per a les famílies, però la guerra continua."
+    },
+    "fr": {
+     "title": "La Russie et l'Ukraine vont échanger 700 prisonniers chacune",
+     "summary": "La Russie et l'Ukraine prévoient d'échanger 700 soldats chacune sur deux jours, avant un cessez-le-feu de 48 heures pour le Nouvel An.",
+     "why": "Soulagement pour les familles, mais la guerre se poursuit."
+    },
+    "ru": {
+     "title": "Россия и Украина обменяются по 700 пленными",
+     "summary": "Россия и Украина планируют обменять по 700 военнослужащих в течение двух дней перед 48-часовым новогодним перемирием.",
+     "why": "Облегчение для семей, но война продолжается."
     }
    }
   },
@@ -3762,409 +4228,6 @@
      "title": "Местные пчёлы повышают урожайность семян горчицы, показало исследование в Западной Бенгалии",
      "summary": "Исследование 2026 года в Западной Бенгалии показало, что местные пчёлы, в том числе безжальные пчёлы, могут повысить урожайность семян горчицы.",
      "why": "Полезные данные, связывающие защиту опылителей с сельскохозяйственным производством."
-    }
-   }
-  },
-  {
-   "id": "tbi-uttar-pradesh-school-teaches-farming-and-academics",
-   "title": "Uttar Pradesh school teaches farming and academics to 75 girls",
-   "summary": "The Good Harvest School in Paschim Gaon teaches girls both academics and farming, including seed banks and poultry.",
-   "why": "A small local school expanding girls' skills and opportunities.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
-   "score": 6,
-   "category": "Society",
-   "region": "Uttar Pradesh, India",
-   "published": "2026-12-23T06:30:38Z",
-   "continent": "Asia",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Una escola de l'Uttar Pradesh ensenya agricultura i matèries acadèmiques a 75 noies",
-     "summary": "La Good Harvest School de Paschim Gaon ensenya a les noies tant matèries acadèmiques com agricultura, incloent-hi bancs de llavors i avicultura.",
-     "why": "Una petita escola local que amplia les habilitats i les oportunitats de les noies."
-    },
-    "fr": {
-     "title": "Une école de l'Uttar Pradesh enseigne l'agriculture et les matières académiques à 75 filles",
-     "summary": "La Good Harvest School de Paschim Gaon enseigne aux filles à la fois les matières académiques et l'agriculture, notamment les banques de semences et l'élevage de volailles.",
-     "why": "Une petite école locale qui élargit les compétences et les perspectives des filles."
-    },
-    "ru": {
-     "title": "Школа в Уттар-Прадеше обучает 75 девочек земледелию и школьным предметам",
-     "summary": "Школа Good Harvest в Пасчим-Гаоне обучает девочек и общеобразовательным предметам, и сельскому хозяйству, включая банки семян и птицеводство.",
-     "why": "Небольшая местная школа, которая расширяет навыки и возможности девочек."
-    }
-   }
-  },
-  {
-   "id": "mb-former-shark-hunters-in-eastern-indonesia-become-s",
-   "title": "Former shark hunters in eastern Indonesia become shark guardians",
-   "summary": "Thresher Shark Indonesia works with coastal fishers who once hunted sharks to protect them instead.",
-   "why": "Community-led conservation that shifts livelihoods away from hunting.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
-   "score": 7,
-   "category": "Animals",
-   "region": "Indonesia",
-   "published": "2026-12-23T03:00:21Z",
-   "continent": "Asia",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Antics caçadors de taurons de l'est d'Indonèsia es converteixen en guardians dels taurons",
-     "summary": "Thresher Shark Indonesia treballa amb pescadors costaners que antigament caçaven taurons per protegir-los en lloc de caçar-los.",
-     "why": "Conservació liderada per la comunitat que canvia els mitjans de vida lluny de la caça."
-    },
-    "fr": {
-     "title": "D'anciens chasseurs de requins de l'est de l'Indonésie deviennent gardiens des requins",
-     "summary": "Thresher Shark Indonesia travaille avec des pêcheurs côtiers qui chassaient autrefois les requins pour les protéger à la place.",
-     "why": "Une conservation menée par les communautés, qui détourne les moyens de subsistance de la chasse."
-    },
-    "ru": {
-     "title": "Бывшие охотники на акул на востоке Индонезии становятся их защитниками",
-     "summary": "Thresher Shark Indonesia работает с прибрежными рыбаками, которые раньше охотились на акул, чтобы вместо этого защищать их.",
-     "why": "Природоохранная работа, которую ведёт местное сообщество и которая переводит средства к существованию с охоты на другие занятия."
-    }
-   }
-  },
-  {
-   "id": "tbi-ekosight-portable-soil-test-kit",
-   "title": "Portable soil test kit gives Indian farmers results in one hour",
-   "summary": "Ekosight Technologies built a portable kit that tests soil in about an hour, helping over 20,000 farmers choose the right fertilisers.",
-   "why": "Practical tool already reaching many farmers.",
-   "source": "The Better India",
-   "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
-   "score": 7,
-   "category": "Society",
-   "region": "India",
-   "published": "2026-12-23T03:00:00Z",
-   "continent": "Asia",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Un kit portàtil d'anàlisi del sòl dona resultats als agricultors indis en una hora",
-     "summary": "Ekosight Technologies ha desenvolupat un kit portàtil que analitza el sòl en una hora aproximadament i ajuda més de 20.000 agricultors a triar els fertilitzants adequats.",
-     "why": "Eina pràctica que ja arriba a molts agricultors."
-    },
-    "fr": {
-     "title": "Un kit portable d'analyse des sols donne des résultats aux agriculteurs indiens en une heure",
-     "summary": "Ekosight Technologies a mis au point un kit portable qui analyse le sol en une heure environ et aide plus de 20 000 agriculteurs à choisir les engrais adaptés.",
-     "why": "Outil pratique qui touche déjà de nombreux agriculteurs."
-    },
-    "ru": {
-     "title": "Портативный набор для анализа почвы дает индийским фермерам результаты за один час",
-     "summary": "Компания Ekosight Technologies создала портативный набор, который анализирует почву примерно за час и помогает более чем 20 000 фермеров выбирать подходящие удобрения.",
-     "why": "Практичный инструмент, который уже помогает многим фермерам."
-    }
-   }
-  },
-  {
-   "id": "mb-bangladesh-dove-numbers-rise-after-air-rifle-ban",
-   "title": "Bangladesh dove numbers rise after air rifle ban",
-   "summary": "Dove populations in Bangladesh have grown since the government banned airguns in December 2021, though hunting and conflict continue.",
-   "why": "A policy visibly helping birds, with problems remaining.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
-   "score": 6,
-   "category": "Animals",
-   "region": "Bangladesh",
-   "published": "2026-12-23T02:41:29Z",
-   "continent": "Asia",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Augmenta el nombre de tórtores a Bangladesh després de la prohibició de les carabines d'aire comprimit",
-     "summary": "Les poblacions de tórtores a Bangladesh han crescut des que el govern va prohibir les carabines d'aire comprimit el desembre del 2021, tot i que la caça i els conflictes continuen.",
-     "why": "Una política que ajuda visiblement els ocells, amb problemes que encara persisteixen."
-    },
-    "fr": {
-     "title": "Les populations de tourterelles augmentent au Bangladesh après l'interdiction des carabines à air comprimé",
-     "summary": "Les populations de tourterelles du Bangladesh ont augmenté depuis que le gouvernement a interdit les carabines à air comprimé en décembre 2021, bien que la chasse et les conflits se poursuivent.",
-     "why": "Une politique qui aide visiblement les oiseaux, même si des problèmes subsistent."
-    },
-    "ru": {
-     "title": "Численность голубей в Бангладеш растёт после запрета пневматических винтовок",
-     "summary": "Популяции голубей в Бангладеш выросли с тех пор, как в декабре 2021 года правительство запретило пневматическое оружие, однако охота и конфликты продолжаются.",
-     "why": "Политика, которая заметно помогает птицам, хотя проблемы сохраняются."
-    }
-   }
-  },
-  {
-   "id": "gnn-drowned-ancient-forests-off-mozambique-now-shelter",
-   "title": "Drowned ancient forests off Mozambique now shelter marine life",
-   "summary": "Forests that grew on Mozambique's coast thousands of years ago now lie under the sea and have become peat reefs with rich fish diversity.",
-   "why": "A surprising new habitat for marine life, but a discovery rather than a protection effort.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-   "score": 6,
-   "category": "Environment",
-   "region": "Mozambique",
-   "published": "2026-12-22T19:30:06Z",
-   "continent": "Africa",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Els antics boscos submergits davant Moçambic ara acullen la vida marina",
-     "summary": "Els boscos que van créixer fa milers d'anys a la costa de Moçambic ara són sota el mar i s'han convertit en esculls de torba amb una gran diversitat de peixos.",
-     "why": "Un hàbitat sorprenent per a la vida marina, però és un descobriment i no pas una iniciativa de protecció."
-    },
-    "fr": {
-     "title": "Les anciennes forêts submergées au large du Mozambique abritent désormais la vie marine",
-     "summary": "Les forêts qui poussaient sur la côte du Mozambique il y a des milliers d'années se trouvent aujourd'hui sous la mer et sont devenues des récifs de tourbe riches en diversité de poissons.",
-     "why": "Un habitat inattendu pour la vie marine, mais il s'agit d'une découverte et non d'une démarche de protection."
-    },
-    "ru": {
-     "title": "Затопленные древние леса у побережья Мозамбика стали убежищем морских организмов",
-     "summary": "Леса, которые тысячи лет назад росли на побережье Мозамбика, теперь находятся под водой и превратились в торфяные рифы с богатым разнообразием рыб.",
-     "why": "Неожиданная новая среда обитания морских организмов, но это открытие, а не результат природоохранных мер."
-    }
-   }
-  },
-  {
-   "id": "mb-young-maasai-warriors-compete-in-olympic-style-gam",
-   "title": "Young Maasai warriors compete in Olympic-style games instead of hunting lions",
-   "summary": "At least 140 young Maasai took part in the seventh Maasai Olympics in Kimana, Kenya, an event that replaces lion killing as a test of prowess.",
-   "why": "A cultural shift that protects lions and keeps tradition alive.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
-   "score": 7,
-   "category": "Culture",
-   "region": "Kenya",
-   "published": "2026-12-22T18:34:59Z",
-   "continent": "Africa",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Joves guerrers masai competeixen en uns jocs d'estil olímpic en lloc de caçar lleons",
-     "summary": "Almenys 140 joves masai van participar en la setena edició dels Jocs Olímpics Masai a Kimana (Kenya), un esdeveniment que substitueix la caça de lleons com a prova de destresa.",
-     "why": "Un canvi cultural que protegeix els lleons i manté viva la tradició."
-    },
-    "fr": {
-     "title": "De jeunes guerriers maasaï s'affrontent lors de jeux de type olympique au lieu de chasser les lions",
-     "summary": "Au moins 140 jeunes Maasaï ont participé à la septième édition des Jeux olympiques maasaï à Kimana, au Kenya, un événement qui remplace la mise à mort de lions comme épreuve d'habileté.",
-     "why": "Un changement culturel qui protège les lions et préserve la tradition."
-    },
-    "ru": {
-     "title": "Молодые воины масаи соревнуются в играх по образцу Олимпиады вместо охоты на львов",
-     "summary": "Не менее 140 молодых масаи приняли участие в седьмых Олимпийских играх масаи в Кимане (Кения) — мероприятии, которое заменяет убийство львов как испытание доблести.",
-     "why": "Культурный сдвиг, который защищает львов и сохраняет традицию."
-    }
-   }
-  },
-  {
-   "id": "sd-stanford-sea-squirt-plasmalogens",
-   "title": "Sea squirt compounds improve memory in early aging research",
-   "summary": "Stanford researchers found plasmalogens, compounds naturally found in sea squirts, improved memory and reduced brain inflammation in experiments on aging.",
-   "why": "Promising but early result, not yet shown in people.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-   "score": 5,
-   "category": "Health",
-   "region": "United States",
-   "published": "2026-12-22T15:37:12Z",
-   "continent": "North America",
-   "added": "2026-12-25T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Compostos de les ascídies milloren la memòria en una recerca inicial sobre l'envelliment",
-     "summary": "Investigadors de Stanford han descobert que els plasmalògens, compostos que es troben de manera natural a les ascídies, van millorar la memòria i van reduir la inflamació cerebral en experiments sobre l'envelliment.",
-     "why": "Resultat prometedor però inicial, encara no demostrat en persones."
-    },
-    "fr": {
-     "title": "Des composés d'ascidies améliorent la mémoire dans une recherche précoce sur le vieillissement",
-     "summary": "Des chercheurs de Stanford ont constaté que les plasmalogènes, des composés naturellement présents chez les ascidies, ont amélioré la mémoire et réduit l'inflammation cérébrale lors d'expériences sur le vieillissement.",
-     "why": "Résultat prometteur mais précoce, pas encore démontré chez l'humain."
-    },
-    "ru": {
-     "title": "Соединения асцидий улучшают память в ранних исследованиях старения",
-     "summary": "Исследователи Стэнфордского университета обнаружили, что плазмалогены — соединения, естественно содержащиеся в асцидиях, — улучшили память и уменьшили воспаление в мозге в экспериментах по старению.",
-     "why": "Перспективный, но предварительный результат, пока не подтверждённый на людях."
-    }
-   }
-  },
-  {
-   "id": "mb-new-forestry-rules-may-help-tasmania-s-critically",
-   "title": "New forestry rules may help Tasmania's critically threatened swift parrot",
-   "summary": "The swift parrot nests only in hollow-bearing Tasmanian trees; new forestry rules could change its prospects, though it is unclear how much.",
-   "why": "Species still at risk, with some chance of improved protection.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
-   "score": 4,
-   "category": "Animals",
-   "region": "Tasmania, Australia",
-   "published": "2026-12-22T15:08:59Z",
-   "continent": "Oceania",
-   "added": "2026-12-24T05:12:04Z",
-   "i18n": {
-    "ca": {
-     "title": "Les noves normes forestals poden beneficiar el lloro veloç de Tasmània, en perill crític",
-     "summary": "El lloro veloç només nia en arbres de Tasmània amb cavitats; les noves normes forestals podrien canviar-ne les perspectives, tot i que no està clar fins a quin punt.",
-     "why": "Una espècie encara en risc, amb alguna possibilitat de millorar la protecció."
-    },
-    "fr": {
-     "title": "De nouvelles règles forestières pourraient aider la perruche rapide, en danger critique en Tasmanie",
-     "summary": "La perruche rapide ne niche que dans les arbres à cavités de Tasmanie ; de nouvelles règles forestières pourraient modifier ses perspectives, mais on ignore dans quelle mesure.",
-     "why": "Une espèce toujours menacée, avec une certaine chance d'une meilleure protection."
-    },
-    "ru": {
-     "title": "Новые лесные правила могут помочь исчезающему попугаю-стрижу на Тасмании",
-     "summary": "Попугай-стриж гнездится только в дуплистых деревьях Тасмании; новые лесные правила могут изменить его перспективы, но неясно, насколько существенно.",
-     "why": "Вид по-прежнему находится под угрозой, но есть шанс на улучшение защиты."
-    }
-   }
-  },
-  {
-   "id": "gnn-utah-fifth-graders-hot-chocolate-teacher",
-   "title": "Utah fifth graders raise over $4,500 for their teacher's family",
-   "summary": "Three fifth graders ran a hot chocolate stand and raised more than $4,500 for their teacher after her husband was diagnosed with a brain tumour.",
-   "why": "A kind community act helping one family.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-   "score": 6,
-   "category": "Society",
-   "region": "Utah, USA",
-   "published": "2026-12-22T13:30:00Z",
-   "continent": "North America",
-   "added": "2026-12-28T05:12:20Z",
-   "i18n": {
-    "ca": {
-     "title": "Alumnes de cinquè de Utah recapten més de 4.500 dòlars per a la família de la seva mestra",
-     "summary": "Tres alumnes de cinquè van muntar una parada de xocolata calenta i van recaptar més de 4.500 dòlars per a la seva mestra després que al seu marit li diagnosticessin un tumor cerebral.",
-     "why": "Un gest solidari de la comunitat que ajuda una família."
-    },
-    "fr": {
-     "title": "Des élèves de CM2 de l'Utah récoltent plus de 4 500 dollars pour la famille de leur enseignante",
-     "summary": "Trois élèves de CM2 ont tenu un stand de chocolat chaud et récolté plus de 4 500 dollars pour leur enseignante, après que son mari a reçu un diagnostic de tumeur cérébrale.",
-     "why": "Un geste de solidarité qui vient en aide à une famille."
-    },
-    "ru": {
-     "title": "Пятиклассники из Юты собрали более 4500 долларов для семьи своей учительницы",
-     "summary": "Трое пятиклассников организовали киоск с горячим шоколадом и собрали больше 4500 долларов для своей учительницы после того, как её мужу поставили диагноз: опухоль головного мозга.",
-     "why": "Добрый поступок сообщества, который помогает одной семье."
-    }
-   }
-  },
-  {
-   "id": "gnn-new-york-bans-surveillance-pricing",
-   "title": "New York City bans surveillance pricing",
-   "summary": "New York City became the second US city to prohibit online retailers from using personal data to set individualized prices.",
-   "why": "Consumer protection law, though limited to one city.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-   "score": 6,
-   "category": "Society",
-   "region": "New York, USA",
-   "published": "2026-12-22T12:00:00Z",
-   "continent": "North America",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Nova York prohibeix la fixació de preus basada en la vigilància",
-     "summary": "La ciutat de Nova York es converteix en la segona ciutat dels Estats Units que prohibeix als minoristes en línia utilitzar dades personals per fixar preus individualitzats.",
-     "why": "Llei de protecció del consumidor, tot i que limitada a una sola ciutat."
-    },
-    "fr": {
-     "title": "New York interdit la tarification fondée sur la surveillance",
-     "summary": "La ville de New York devient la deuxième ville américaine à interdire aux détaillants en ligne d'utiliser des données personnelles pour fixer des prix individualisés.",
-     "why": "Loi de protection des consommateurs, mais limitée à une seule ville."
-    },
-    "ru": {
-     "title": "В Нью-Йорке запретили ценообразование на основе слежки",
-     "summary": "Нью-Йорк стал вторым городом в США, запретившим интернет-ритейлерам использовать персональные данные для установления индивидуальных цен.",
-     "why": "Закон о защите потребителей, однако он ограничен одним городом."
-    }
-   }
-  },
-  {
-   "id": "an-saqqara-tomb-ramses-ii-family",
-   "title": "Archaeologists find tomb linked to Ramses II's family at Saqqara",
-   "summary": "Egyptian archaeologists uncovered a new burial site tied to the royal family of Ramses II at the Saqqara necropolis.",
-   "why": "Interesting heritage discovery with limited wider impact.",
-   "source": "Africanews",
-   "url": "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/",
-   "score": 5,
-   "category": "Culture",
-   "region": "Egypt",
-   "published": "2026-12-22T12:00:00Z",
-   "continent": "Africa",
-   "added": "2026-12-23T05:11:47Z",
-   "i18n": {
-    "ca": {
-     "title": "Arqueòlegs descobreixen una tomba vinculada a la família de Ramsès II a Saqqara",
-     "summary": "Arqueòlegs egipcis han descobert un nou jaciment funerari vinculat a la família reial de Ramsès II a la necròpolis de Saqqara.",
-     "why": "Descobriment patrimonial interessant amb un impacte més ampli limitat."
-    },
-    "fr": {
-     "title": "Des archéologues découvrent une tombe liée à la famille de Ramsès II à Saqqarah",
-     "summary": "Des archéologues égyptiens ont mis au jour un nouveau site funéraire lié à la famille royale de Ramsès II, dans la nécropole de Saqqarah.",
-     "why": "Découverte patrimoniale intéressante, à portée plus large limitée."
-    },
-    "ru": {
-     "title": "Археологи нашли гробницу, связанную с семьей Рамсеса II, в Саккаре",
-     "summary": "Египетские археологи обнаружили новое погребальное место, связанное с царской семьей Рамсеса II, в некрополе Саккара.",
-     "why": "Интересное археологическое открытие с ограниченным более широким значением."
-    }
-   }
-  },
-  {
-   "id": "gnn-arizona-lost-boy-found",
-   "title": "Six-year-old found alive after freezing night lost in Arizona mountains",
-   "summary": "A boy lost near Tucson survived a freezing night and was found alive after rescuers followed a faint cry.",
-   "why": "A happy rescue for one family, with limited wider impact.",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
-   "score": 6,
-   "category": "Society",
-   "region": "Arizona, USA",
-   "published": "2026-12-22T12:00:00Z",
-   "continent": "North America",
-   "added": "2027-01-01T05:12:11Z",
-   "i18n": {
-    "ca": {
-     "title": "Troben viu un nen de sis anys després d'una nit gelada perdut a les muntanyes d'Arizona",
-     "summary": "Un nen perdut prop de Tucson va sobreviure a una nit gelada i va ser trobat viu després que els rescatadors seguissin un crit feble.",
-     "why": "Un rescat feliç per a una família, amb un impacte més ampli limitat."
-    },
-    "fr": {
-     "title": "Un garçon de six ans retrouvé vivant après une nuit glaciale perdu dans les montagnes de l'Arizona",
-     "summary": "Un garçon égaré près de Tucson a survécu à une nuit glaciale et a été retrouvé vivant après que des secouristes eurent suivi un faible cri.",
-     "why": "Un sauvetage heureux pour une famille, avec un impact plus large limité."
-    },
-    "ru": {
-     "title": "Шестилетнего мальчика нашли живым после морозной ночи, проведённой в горах Аризоны",
-     "summary": "Мальчик, потерявшийся под Тусоном, пережил морозную ночь и был найден живым после того, как спасатели пошли на слабый крик.",
-     "why": "Счастливое спасение для одной семьи, с ограниченным более широким резонансом."
-    }
-   }
-  },
-  {
-   "id": "sd-drowned-forests-become-reefs",
-   "title": "Forests drowned by rising seas became thriving underwater peat reefs",
-   "summary": "Forests swallowed by rising seas thousands of years ago have turned into underwater peat reefs that support marine life on a scale comparable to coral reefs.",
-   "why": "Interesting finding about marine habitat with a hopeful angle.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-   "score": 6,
-   "category": "Environment",
-   "region": "Global",
-   "published": "2026-12-22T11:51:55Z",
-   "continent": "Global",
-   "added": "2026-12-25T05:12:26Z",
-   "i18n": {
-    "ca": {
-     "title": "Boscos inundats per l'augment del nivell del mar es converteixen en arrecifs de torba submarins",
-     "summary": "Els boscos engolits pel mar en pujar fa milers d'anys s'han convertit en arrecifs de torba submarins que sostenen la vida marina en una escala comparable a la dels arrecifs de coral.",
-     "why": "Descobriment interessant sobre un hàbitat marí amb un enfocament esperançador."
-    },
-    "fr": {
-     "title": "Des forêts submergées par la montée des mers sont devenues des récifs de tourbe sous-marins prospères",
-     "summary": "Des forêts englouties par la montée des mers il y a des milliers d'années se sont transformées en récifs de tourbe sous-marins qui abritent une vie marine d'une ampleur comparable à celle des récifs coralliens.",
-     "why": "Découverte intéressante sur un habitat marin, porteuse d'un message d'espoir."
-    },
-    "ru": {
-     "title": "Леса, затопленные поднявшимся морем, превратились в богатые подводные торфяные рифы",
-     "summary": "Леса, поглощённые морем тысячи лет назад, превратились в подводные торфяные рифы, которые поддерживают морскую жизнь в масштабах, сопоставимых с коралловыми рифами.",
-     "why": "Интересное открытие о морской среде обитания с обнадёживающим аспектом."
     }
    }
   }
